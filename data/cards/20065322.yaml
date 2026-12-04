@@ -1,0 +1,161 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6636
+password: 20065322
+name:
+  en: The Flute of Summoning Kuriboh
+  de: Die Flöte der Kuriboh-Beschwörung
+  es: La Flauta de Invocación de Kuriboh
+  fr: Flûte d'Invocation Kuriboh
+  it: Il Flauto Evoca-Kuriboh
+  pt: A Flauta para Invocação de Kuriboh
+  ja: クリボーを<ruby>呼<rt>よ</rt></ruby>ぶ<ruby>笛<rt>ふえ</rt></ruby>
+  ja_romaji: Kuribō o Yobu Fue
+  ko: 크리보를 부르는 피리
+  ko_rr: Keuribo-reul Bureu-neun Piri
+  zh-TW: 庫里波召喚笛
+  zh-CN: 库里波召唤笛
+text:
+  en: |-
+    Take 1 "Kuriboh" or 1 "Winged Kuriboh" from your Deck, and either add it to your hand or Special Summon it.
+  de: |-
+    Nimm 1 „Kuriboh“ oder 1 „Geflügelter Kuriboh“ von deinem Deck und füge ihn entweder deiner Hand hinzu oder beschwöre ihn als Spezialbeschwörung.
+  es: |-
+    Toma 1 "Kuriboh" o 1 "Kuriboh Alado" en tu Deck y añádelo a tu mano o Invócalo de Modo Especial.
+  fr: |-
+    Prenez 1 "Kuriboh" ou 1 "Kuriboh Ailé" depuis votre Deck, et soit ajoutez-le à votre main soit Invoquez-le Spécialement.
+  it: |-
+    Prendi 1 "Kuriboh" o 1 "Kuriboh Alato" dal tuo Deck e aggiungilo alla tua mano oppure Evocalo Specialmente.
+  pt: |-
+    Pegue 1 "Kuriboh" ou 1 "Kuriboh Alado" do seu Deck e adicione-o à sua mão ou Invoque-o por Invocação-Especial.
+  ja: |-
+    自分のデッキから「クリボー」または「ハネクリボー」１体を選択し、手札に加えるか自分フィールド上に特殊召喚する事ができる。
+  ko: |-
+    ①: 덱에서 "크리보" 또는 "날개 크리보" 1장을 고르고, 패에 넣거나 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    从自己卡组选择1只「栗子球」或者「羽翼栗子球」，加入手卡或在自己场上特殊召唤。
+card_type: Spell
+property: Quick-Play
+series:
+- Kuriboh
+images:
+- index: 1
+  image: TheFluteofSummoningKuriboh-GFP2-EN-UR-1E.png
+sets:
+  en:
+  - set_number: LCGX-EN087
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: RYMP-EN022
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: AC19-EN020
+    set_name: Yu-Gi-Oh! Advent Calendar (2019)
+    rarities:
+    - Ultra Rare
+  - set_number: GFP2-EN152
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  - set_number: MDP2-EN004
+    set_name: McDonald's Promotional Cards 2
+    rarities:
+    - Rare
+  - set_number: DT04-EN046
+    set_name: Duel Terminal 4
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: MDP2-EN004
+    set_name: McDonald's Promotional Cards 2
+    rarities:
+    - Rare
+  de:
+  - set_number: LCGX-DE087
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: RYMP-DE022
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: AC19-DE020
+    set_name: Yu-Gi-Oh! Advent Calendar (2019)
+    rarities:
+    - Ultra Rare
+  - set_number: GFP2-DE152
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: RYMP-SP022
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: GFP2-SP152
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: MDP2-FR004
+    set_name: McDonald's Promotional Cards 2
+    rarities:
+    - Rare
+  - set_number: RYMP-FR022
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: AC19-FR020
+    set_name: Yu-Gi-Oh! Advent Calendar (2019)
+    rarities:
+    - Ultra Rare
+  - set_number: GFP2-FR152
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: LCGX-IT087
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: RYMP-IT022
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: GFP2-IT152
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: GFP2-PT152
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: PP9-JP002
+    set_name: Premium Pack 9
+    rarities:
+    - Secret Rare
+  - set_number: DT07-JP046
+    set_name: Duel Terminal - Charge of the Genex!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  ko:
+  - set_number: PP02-KR009
+    set_name: Premium Pack Vol.2
+    rarities:
+    - Ultra Rare
+  - set_number: AE17-KR022
+    set_name: Advanced Event Pack 2022 Vol.1 Version 1
+    rarities:
+    - Common
+  - set_number: AE17-KRS22
+    set_name: Advanced Event Pack 2022 Vol.1 Version 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 5947
+master_duel_rarity: SR

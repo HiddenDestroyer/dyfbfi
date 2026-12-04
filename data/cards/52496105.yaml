@@ -1,0 +1,88 @@
+konami_id: 7310
+password: 52496105
+name:
+  en: Gladiator Beast's Battle Manica
+  de: Kampfarmschutz der Gladiatorungeheuer
+  es: Guantelete de Batalla de las Bestias Gladiador
+  fr: Manica de Combat des Bêtes Gladiateurs
+  it: Manica da Battaglia del Gladiatore Bestia
+  pt: Manga de Batalha da Besta Gladiadora
+  ja: <ruby>剣闘獣<rt>グラディアルビースト</rt></ruby>の<ruby>闘<rt>とう</rt></ruby><ruby>器<rt>き</rt></ruby>マニカ
+  ja_romaji: Guradiaru Bīsuto no Tōki Manika
+  ko: 검투수의 투기 매니커
+  ko_rr:
+  zh-TW: 劍鬥獸的鬥器 護臂
+  zh-CN: 剑斗兽的斗器 护臂
+text:
+  en: |-
+    Equip only to a "Gladiator Beast" monster. It cannot be destroyed by battle (Damage calculation is applied normally). When the equipped monster is returned from your side of the field to the Deck and this card is sent to the Graveyard, return this card to your hand.
+  de: |-
+    Du kannst nur ein „Gladiatorungeheuer“-Monster mit dieser Karte ausrüsten. Es kann nicht durch Kampf zerstört werden (führe die Schadensberechnung normal durch). Wenn das ausgerüstete Monster von deiner Spielfeldseite ins Deck zurückgelegt und diese Karte auf den Friedhof gelegt wird, bringe diese Karte auf deine Hand zurück.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo "Bestia Gladiador". El monstruo no puede ser destruido en batalla (El cálculo de daño se aplica normalmente). Cuando el monstruo equipado es devuelto de tu Campo al Deck y esta carta es mandada al Cementerio, devuélvela a tu mano.
+  fr: |-
+    Équipable uniquement sur un monstre "Bête Gladiateur". Il ne peut pas être détruit au combat (le calcul des dommages s'applique normalement). Lorsque le monstre équipé est renvoyé depuis votre Terrain au Deck et que cette carte est envoyée au Cimetière, renvoyez cette carte dans votre main.
+  it: |-
+    Equipaggia solo ad un mostro "Gladiatore Bestia". Questo non può essere distrutto in battaglia (il calcolo dei danni viene applicato normalmente). Quando il mostro equipaggiato torna dal Terreno nel Deck e questa carta è mandata al Cimitero, fai ritornare questa carta nella tua mano.
+  pt:
+  ja: |-
+    「剣闘獣」と名のついたモンスターにのみ装備可能。装備モンスターは戦闘では破壊されない。装備モンスターが自分フィールド上からデッキに戻る事によってこのカードが墓地へ送られた時、このカードを手札に戻す。
+  ko: |-
+    "검투수"라는 이름이 붙은 몬스터에만 장착 가능. 이 카드를 장착하고 있는 한, 장착 몬스터는 전투에 의해서는 파괴되지 않는다(데미지 계산은 적용한다). 장착 몬스터가 자신 필드 위에서 덱으로 되돌아가는 것에 의해서 이 카드가 묘지로 보내졌을 때, 이 카드를 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    名字带有「剑斗兽」的怪兽才能装备。装备怪兽不会被战斗破坏。装备怪兽从自己场上回到卡组让这张卡被送去墓地时，这张卡回到手卡。
+card_type: Spell
+property: Equip
+series:
+- Dueling Equipment
+- Gladiator
+- Gladiator Beast
+images:
+- index: 1
+  image: GladiatorBeastsBattleManica-GLAS-EN-R-1E.png
+sets:
+  en:
+  - set_number: GLAS-EN057
+    set_name: Gladiator's Assault
+    rarities:
+    - Rare
+  de:
+  - set_number: GLAS-DE057
+    set_name: Gladiator's Assault
+    rarities:
+    - Rare
+  es:
+  - set_number: GLAS-SP057
+    set_name: Gladiator's Assault
+    rarities:
+    - Rare
+  fr:
+  - set_number: GLAS-FR057
+    set_name: Gladiator's Assault
+    rarities:
+    - Rare
+  it:
+  - set_number: GLAS-IT057
+    set_name: Gladiator's Assault
+    rarities:
+    - Rare
+  ja:
+  - set_number: GLAS-JP057
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: DE02-JP053
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: GLAS-KR057
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 537229
+master_duel_rarity: N

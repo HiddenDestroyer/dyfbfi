@@ -1,0 +1,185 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5120
+password: 58775978
+name:
+  en: Nightmare's Steelcage
+  de: Stahlkäfig des Albtraums
+  es: Caja-acero de Pesadilla
+  fr: Cage d'Acier de Cauchemar
+  it: Gabbia d'Acciaio dell'Incubo
+  pt: Jaula de Metal do Pesadelo
+  ja: <ruby>悪<rt>あく</rt></ruby><ruby>夢<rt>む</rt></ruby>の<ruby>鉄<rt>てつ</rt></ruby><ruby>檻<rt>おり</rt></ruby>
+  ja_romaji: Akumu no Tetsuori
+  ko: 악몽의 쇠창살
+  ko_rr:
+  zh-TW: 惡夢的鐵檻
+  zh-CN: 恶梦的铁槛
+text:
+  en: |-
+    This card remains on the field for 2 of your opponent's turns. While this card is face-up on the field, no monsters can attack.
+  de: |-
+    Diese Karte verbleibt für 2 Spielzüge deines Gegners auf dem Spielfeld. Solange diese Karte offen auf dem Spielfeld liegt, kann kein Monster angreifen.
+  es: |-
+    Esta carta permanece en el Campo durante 2 turnos de tu adversario. Mientras esta carta está boca arriba en el Campo, ningún monstruo puede atacar.
+  fr: |-
+    Cette carte reste sur le Terrain pour 2 tours de votre adversaire. Tant que cette carte est face recto sur le Terrain, aucun monstre ne peut attaquer.
+  it: |-
+    Questa carta rimane sul Terreno per 2 turni del tuo avversario. Mentre questa carta è scoperta sul Terreno, nessun mostro può attaccare.
+  pt: |-
+    Este card permanece no campo por 2 dos turnos do seu oponente. Enquanto este card estiver com a face para cima no campo, os monstros não podem atacar.
+  ja: |-
+    このカードは発動後、フィールドに残り続け、相手ターンで数えて２ターン後の相手エンドフェイズに破壊される。①：このカードが魔法＆罠ゾーンに存在する限り、モンスターは攻撃できない。
+  ko: |-
+    모든 몬스터는 (상대 턴에서 세어서) 2턴 동안 공격할 수 없다. 2턴 후, 이 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    全部怪兽在2回合（用对方回合计算）内不能攻击。2回合后这张卡破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: NightmaresSteelcage-DEM3-EU-C-UE.png
+sets:
+  en:
+  - set_number: SD6-EN031
+    set_name: "Structure Deck: Spellcaster's Judgment"
+    rarities:
+    - Common
+  - set_number: SDWS-EN022
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: SDMA-EN021
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  - set_number: BP02-EN148
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DEM3-EN014
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  de:
+  - set_number: SD6-DE031
+    set_name: "Structure Deck: Spellcaster's Judgment"
+    rarities:
+    - Common
+  - set_number: SDWS-DE022
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: SDMA-DE021
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  - set_number: BP02-DE148
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DEM3-DE014
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  es:
+  - set_number: SDWS-SP022
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: SDMA-SP021
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  - set_number: BP02-SP148
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  fr:
+  - set_number: SD6-FR031
+    set_name: "Structure Deck: Spellcaster's Judgment"
+    rarities:
+    - Common
+  - set_number: SDWS-FR022
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: SDMA-FR021
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  - set_number: BP02-FR148
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DEM3-FR014
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  it:
+  - set_number: SD6-IT031
+    set_name: "Structure Deck: Spellcaster's Judgment"
+    rarities:
+    - Common
+  - set_number: SDWS-IT022
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: SDMA-IT021
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  - set_number: BP02-IT148
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DEM3-IT014
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  pt:
+  - set_number: BP02-PT148
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  ja:
+  - set_number: VB-04
+    set_name: The Valuable Book 3 promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: PE-34
+    set_name: 'Structure Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SDM-029
+    set_name: 'Structure Deck: Marik (OCG)'
+    rarities:
+    - Common
+  - set_number: SD6-JP031
+    set_name: "Structure Deck: Spellcaster's Judgment"
+    rarities:
+    - Common
+  - set_number: SD12-JP017
+    set_name: 'Structure Deck: Curse of Darkness'
+    rarities:
+    - Common
+  - set_number: DR02-JPA19
+    set_name: Duel Royale Deck Set EX Round 2
+    rarities:
+    - Common
+  ko:
+  - set_number: SD6-KR031
+    set_name: "Structure Deck: Spellcaster's Judgment"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 2162
+master_duel_rarity: R

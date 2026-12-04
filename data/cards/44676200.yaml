@@ -1,0 +1,139 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6495
+password: 44676200
+name:
+  en: Hero Barrier
+  de: Heldenbarriere
+  es: Barrera de Héroes
+  fr: Barrière Héroïque
+  it: Barriera dell'Eroe
+  pt: Barreira do Herói
+  ja: ヒーローバリア
+  ja_romaji: Hīrō Baria
+  ko: 히어로 베리어
+  ko_rr:
+  zh-TW: 英雄屏障
+  zh-CN: 英雄屏障
+text:
+  en: |-
+    Negate 1 attack from an opponent's monster. You must control a face-up "Elemental HERO" monster to resolve this effect.
+  de: |-
+    Annulliere 1 Angriff von einem Monster deines Gegners. Du musst ein offenes „Elementar-HELD“-Monster kontrollieren, um diesen Effekt aufzulösen.
+  es: |-
+    Si hay un monstruo boca arriba en tu Campo que incluye "HÉROE Elemental" en su nombre, niega el ataque de 1 monstruo de tu adversario.
+  fr: |-
+    Si vous contrôlez un monstre "HÉROS Élémentaire" face recto, annulez 1 attaque d'un monstre contrôlé par votre adversaire.
+  it: |-
+    Annulla 1 attacco di un mostro del tuo avversario. Devi controllare un mostro "EROE Elementale" scoperto per risolvere questo effetto.
+  pt:
+  ja: |-
+    自分フィールド上に「Ｅ・ＨＥＲＯ」と名のついたモンスターが表側表示で存在する場合、相手モンスターの攻撃を１度だけ無効にする。
+  ko: |-
+    자신 필드 위에 "엘리멘틀 히어로"라는 이름이 붙은 몬스터가 앞면 표시로 존재할 경우, 상대 몬스터의 공격을 1장만 무효로 한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有名字带有「元素英雄」的怪兽表侧表示存在的场合，对方怪兽的攻击只有1次无效。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: HeroBarrier-LCGX-EN-C-1E.png
+sets:
+  en:
+  - set_number: EEN-EN049
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-EN027
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: LCGX-EN108
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: DR04-EN109
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: EEN-DE049
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-DE027
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: LCGX-DE108
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  es:
+  - set_number: EEN-SP049
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-SP027
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  fr:
+  - set_number: EEN-FR049
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-FR027
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  it:
+  - set_number: EEN-IT049
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-IT027
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: LCGX-IT108
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  ja:
+  - set_number: EEN-JP049
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+  - set_number: DP03-JP027
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: EE04-JP109
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: EEN-KR049
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-KR027
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: HGP4-KR109
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 7560
+master_duel_rarity: N

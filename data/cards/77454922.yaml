@@ -1,0 +1,133 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4706
+password: 77454922
+name:
+  en: Fortress Whale's Oath
+  de: Eid des Festungswals
+  es: Juramento de la Ballena Fortaleza
+  fr: Serment de la Baleine Forteresse
+  it: Giuramento della Balena Fortezza
+  pt: Juramento da Baleia Fortaleza
+  ja: <ruby>要<rt>よう</rt></ruby><ruby>塞<rt>さい</rt></ruby>クジラの<ruby>誓<rt>ちか</rt></ruby>い
+  ja_romaji: Yōsai Kujira no Chikai
+  ko: 요새 고래의 맹세
+  ko_rr:
+  zh-TW: 要塞鯨魚的誓言
+  zh-CN: 要塞鲸鱼之誓
+text:
+  en: |-
+    This card is used to Ritual Summon "Fortress Whale". You must also Tribute monsters from your hand or field whose total Levels equal 7 or more.
+  de: |-
+    Diese Karte wird verwendet, um „Festungswal“ als Ritualbeschwörung zu beschwören. Du musst zusätzlich Monster von deiner Hand oder Spielfeldseite als Tribut anbieten, deren gemeinsame Stufe 7 oder mehr entspricht.
+  es: |-
+    Esta carta se usa para Invocar por Ritual a "Ballena Fortaleza". También debes Sacrificar monstruos en tu mano o Campo cuyos Niveles totales sean iguales a 7 o más.
+  fr: |-
+    Cette carte est utilisée pour Invoquer Rituellement "Baleine Forteresse". Vous devez aussi Sacrifier des monstres depuis votre main ou Terrain dont le Niveau total est égal à min. 7.
+  it: |-
+    Questa carta viene utilizzata per Evocare tramite Rituale "Balena Fortezza". Devi anche offrire come Tributo mostri dalla tua mano o Terreno con Livello totale pari o superiore a 7.
+  pt: |-
+    Este card é usado para a Invocação-Ritual de "Baleia Fortaleza". Você também deve oferecer como Tributo monstros da sua mão ou do campo cuja soma dos Níveis seja igual a 7 ou mais.
+  ja: |-
+    「要塞クジラ」の降臨に必要。場か手札から、星の数が合計７個以上になるようカードを生け贄に捧げなければならない。
+  ko:
+  zh-TW:
+  zh-CN: |-
+    ①：为使合计等级达到7以上，解放自己手牌・场上的怪兽，从手牌将“要塞鲸鱼”仪式召唤。
+card_type: Spell
+property: Ritual
+series:
+- Fortress Whale
+images:
+- index: 1
+  image: FortressWhalesOath-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: TP7-EN011
+    set_name: Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SBSC-EN016
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SBC1-ENC17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: TP7-DE011
+    set_name: Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SBSC-DE016
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SBC1-DEC17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: TP7-SP011
+    set_name: Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SBSC-SP016
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SBC1-SPC17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: TP7-FR011
+    set_name: Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SBSC-FR016
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SBC1-FRC17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: TP7-IT011
+    set_name: Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SBSC-IT016
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SBC1-ITC17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SBSC-PT016
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SBC1-PTC17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Dark Ceremony Edition
+    rarities:
+    - Super Rare
+  zh-CN:
+  - set_number: 26BZ-SC336
+    set_name: Immortal Phoenix Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 8617
+master_duel_rarity: R

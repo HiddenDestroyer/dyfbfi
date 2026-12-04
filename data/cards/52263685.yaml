@@ -1,0 +1,82 @@
+konami_id: 9679
+password: 52263685
+name:
+  en: Peeking Goblin
+  de: Lugender Goblin
+  es: Goblin Espiando
+  fr: Gobelin Voyeur
+  it: Goblin Spione
+  pt: Goblin Curioso
+  ja: <ruby>盗<rt>ぬす</rt></ruby>み<ruby>見<rt>み</rt></ruby>ゴブリン
+  ja_romaji: Nusumimi Goburin
+  ko: 엿보는 고블린
+  ko_rr:
+  zh-TW: 偷窺格布林
+  zh-CN: 偷窥格布林
+text:
+  en: |-
+    Your opponent reveals the top 3 cards of their Deck. Choose one to place on the bottom of the Deck and place the other two on top of the Deck in any order.
+  de: |-
+    Dein Gegner zeigt die obersten 3 Karten seines Decks vor. Bestimme eine, lege sie unter sein Deck und lege die anderen beiden in beliebiger Reihenfolge auf sein Deck.
+  es: |-
+    Tu adversario muestra las 3 cartas de la parte superior de su Deck. Elige una y ponla en la parte inferior del Deck, y pon las otras dos en la parte superior del Deck, en cualquier orden.
+  fr: |-
+    Votre adversaire révèle les 3 cartes du dessus de son Deck. Choisissez-en une à placer au-dessous du Deck et placez les deux autres au-dessus du Deck dans l'ordre de votre choix.
+  it: |-
+    Il tuo avversario rivela le prime 3 carte del suo Deck. Selezionane una e mettila in fondo al Deck e metti le altre due in cima al Deck in qualsiasi ordine.
+  pt:
+  ja: |-
+    相手はデッキの上からカードを３枚めくる。自分はその中から１枚を選択して相手のデッキの一番下に戻し、残りのカードを好きな順番で相手のデッキの上に戻す。
+  ko: |-
+    상대는 덱 위에서 카드를 3장 넘긴다. 자신은 그 중에서 1장을 선택하여 상대 덱의 맨 아래로 되돌리고, 남은 카드를 좋아하는 순서대로 상대의 덱 위로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    对方从卡组上面把3张卡翻开。自己从那之中选择1张回到对方卡组最下面，剩下的卡用喜欢的顺序回到对方卡组上面。
+card_type: Spell
+property: Normal
+series:
+- Goblin
+images:
+- index: 1
+  image: PeekingGoblin-GENF-EN-SP-1E.png
+sets:
+  en:
+  - set_number: GENF-EN062
+    set_name: Generation Force
+    rarities:
+    - Common
+  de:
+  - set_number: GENF-DE062
+    set_name: Generation Force
+    rarities:
+    - Common
+  es:
+  - set_number: GENF-SP062
+    set_name: Generation Force
+    rarities:
+    - Common
+  fr:
+  - set_number: GENF-FR062
+    set_name: Generation Force
+    rarities:
+    - Common
+  it:
+  - set_number: GENF-IT062
+    set_name: Generation Force
+    rarities:
+    - Common
+  ja:
+  - set_number: GENF-JP062
+    set_name: Generation Force
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: GENF-KR062
+    set_name: Generation Force
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 175620
+master_duel_rarity: SR

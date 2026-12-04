@@ -1,0 +1,100 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6786
+password: 3837261
+name:
+  en: Dragonic Warrior
+  de: Drachenkrieger
+  es: Guerrero Dracónico
+  fr: Guerrier Dragonique
+  it: Guerriero Dragonico
+  pt: Guerreiro Dragônico
+  ja: <ruby>契<rt>けい</rt></ruby><ruby>約<rt>やく</rt></ruby>を<ruby>結<rt>むす</rt></ruby>びし<ruby>竜の戦士<rt>ドラゴン・ウォリアー</rt></ruby>
+  ja_romaji: Keiyaku o Musubishi Doragon Woriā
+  ko: 계약을 맺은 드래곤 워리어
+  ko_rr:
+  zh-TW: 締結契約的龍之戰士
+  zh-CN: 缔结契约的龙之战士
+text:
+  en: |-
+    You can discard 1 card; Special Summon 1 Level 4 or lower Dragon monster from your hand or Deck, except "Dragonic Warrior", but negate its effects. You can only use this effect of "Dragonic Warrior" once per turn.
+  de: |-
+    Du kannst 1 Karte abwerfen; beschwöre 1 Drache-Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deiner Hand oder deinem Deck, außer „Drachenkrieger“, aber annulliere seine Effekte. Du kannst diesen Effekt von „Drachenkrieger“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Puedes descartar 1 carta; Invoca de Modo Especial, desde tu mano o Deck, 1 monstruo Dragón de Nivel 4 o menor, excepto "Guerrero Dracónico", pero niega sus efectos. Sólo puedes usar este efecto de "Guerrero Dracónico" una vez por turno.
+  fr: |-
+    Vous pouvez défausser 1 carte ; Invoquez Spécialement 1 monstre Dragon de max. Niveau 4 ("Guerrier Dragonique" exclu) depuis votre main ou Deck, mais annulez ses effets. Vous ne pouvez utiliser cet effet de "Guerrier Dragonique" qu'une fois par tour.
+  it: |-
+    Puoi scartare 1 carta; Evoca Specialmente 1 mostro Drago di Livello 4 o inferiore dalla tua mano o Deck, eccetto "Guerriero Dragonico", ma annulla i suoi effetti. Puoi utilizzare questo effetto di "Guerriero Dragonico" una sola volta per turno.
+  pt: |-
+    Você pode descartar 1 card; Invoque por Invocação-Especial 1 monstro Dragão de Nível 4 ou menos da sua mão ou do Deck, exceto "Guerreiro Dragônico", mas negue seus efeitos. Você só pode usar este efeito de "Guerreiro Dragônico" uma vez por turno.
+  ja: |-
+    このカード名の効果は１ターンに１度しか使用できない。①：手札を１枚捨てて発動できる。「契約を結びし竜の戦士」を除く、レベル４以下のドラゴン族モンスター１体を手札・デッキから特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化される。
+  ko: |-
+    이 카드명의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 패를 1장 버리고 발동할 수 있다. "계약을 맺은 드래곤 워리어"가 아닌, 레벨 4 이하의 드래곤족 몬스터 1장을 패 / 덱에서 특수 소환한다. 이 효과로 특수 소환한 몬스터의 효과는 무효화된다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的效果1回合仅可使用1次。①：舍弃1张手牌可以发动。从手牌・牌组将除“缔结契约的龙之战士”以外的1只等级4以下的龙族怪兽特殊召唤。以此效果特殊召唤的怪兽的效果无效化。
+card_type: Monster
+monster_type_line: Dragon / Effect
+attribute: FIRE
+level: 4
+atk: 1500
+def: 1000
+series:
+- Warrior
+images:
+- index: 1
+  image: DragonicWarrior-MZMU-EN-R-1E.png
+sets:
+  en:
+  - set_number: MZMU-EN043
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  de:
+  - set_number: MZMU-DE043
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  es:
+  - set_number: MZMU-SP043
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  fr:
+  - set_number: MZMU-FR043
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  it:
+  - set_number: MZMU-IT043
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  pt:
+  - set_number: MZMU-PT043
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  ja:
+  - set_number: VJMP-JP274
+    set_name: V Jump Fall 2025 subscription bonus
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: 26PP-KR035
+    set_name: Premium Pack 2026
+    rarities:
+    - Secret Rare
+  zh-CN:
+  - set_number: BLZD-SC084
+    set_name: Blazing Dominion
+    rarities:
+    - Ultimate Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1123397
+master_duel_rarity: UR

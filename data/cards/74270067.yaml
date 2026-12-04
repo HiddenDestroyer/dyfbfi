@@ -1,0 +1,167 @@
+konami_id: 6224
+password: 74270067
+name:
+  en: Pikeru's Circle of Enchantment
+  de: Pikerus Kreis der Verzauberung
+  es: Círculo de Encantamiento de Pikeru
+  fr: Cercle d'Enchantement de Pikeru
+  it: Cerchio Incantatore di Pikeru
+  pt: Círculo de Encantamentos de Pikeru
+  ja: ピケルの<ruby>魔<rt>ま</rt></ruby><ruby>法<rt>ほう</rt></ruby><ruby>陣<rt>じん</rt></ruby>
+  ja_romaji: Pikeru no Mahōjin
+  ko: 피켈의 마법진
+  ko_rr:
+  zh-TW: 比可兒的魔法陣
+  zh-CN: 比可儿的魔法阵
+text:
+  en: |-
+    You take no effect damage until the end of this turn.
+  de: |-
+    Schaden durch Karteneffekte, der dem Spieler, der diese Karte kontrolliert, bis zur End Phase dieses Spielzugs zugefügt wird, wird zu 0.
+  es: |-
+    El daño al controlador de esta carta por el efecto de cartas se convierte en 0 hasta la End Phase de este turno.
+  fr: |-
+    Jusqu'à la fin de ce tour, les dommages qui vous sont infligés par des effets de cartes deviennent 0.
+  it: |-
+    Il danno al controllore di questa carta per gli effetti di carte diventa 0 fino alla End Phase di questo turno.
+  pt: |-
+    Dano ao controlador deste card por efeitos de cards torna-se 0 até à End Phase deste turno.
+  ja: |-
+    このターンのエンドフェイズまで、このカードのコントローラーへのカードの効果によるダメージは０になる。
+  ko: |-
+    이 턴의 엔드 페이즈까지, 이 카드의 컨트롤러에게 주어지는 카드의 효과에 의한 데미지는 0 이 된다.
+  zh-TW:
+  zh-CN: |-
+    直到这个回合的结束阶段，对这张卡的控制者的卡的效果的伤害变成0。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: PikerusCircleofEnchantment-SGX2-EN-C-1E.png
+sets:
+  en:
+  - set_number: RDS-EN057
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-EN117
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: CP03-EN010
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Rare
+  - set_number: SGX2-ENE09
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  de:
+  - set_number: RDS-DE057
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-DE117
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: CP03-DE010
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Rare
+  - set_number: SGX2-DEE09
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  es:
+  - set_number: RDS-SP057
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-SP117
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: SGX2-SPE09
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  fr:
+  - set_number: RDS-FR057
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-FR117
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: CP03-FR010
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Rare
+  - set_number: SGX2-FRE09
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  it:
+  - set_number: RDS-IT057
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-IT117
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: CP03-IT010
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Rare
+  - set_number: SGX2-ITE09
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  pt:
+  - set_number: RDS-PT057
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: SGX2-PTE09
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  ja:
+  - set_number: RDS-JP057
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: EE3-JP117
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Super Rare
+  ko:
+  - set_number: RDS-KR057
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: HGP3-KR117
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Super Rare
+  - set_number: ESP4-KR027
+    set_name: Expansion Pack Vol.4
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 11577
+master_duel_rarity: N

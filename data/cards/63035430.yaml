@@ -1,0 +1,277 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6399
+password: 63035430
+name:
+  en: Skyscraper
+  de: Wolkenkratzer
+  es: Rascacielos
+  fr: Gratte-Ciel
+  it: Grattacielo
+  pt: Arranha-Céu
+  ja: <ruby>摩<rt>ま</rt></ruby><ruby>天<rt>てん</rt></ruby><ruby>楼<rt>ろう</rt></ruby> －スカイスクレイパー－
+  ja_romaji: Matenrō -Sukaisukureipā-
+  ko: 마천루－스카이스크레이퍼－
+  ko_rr: Macheonnu -Seukaiseukeureipeo-
+  zh-TW: 摩天樓
+  zh-CN: 摩天楼
+text:
+  en: |-
+    If an "Elemental HERO" monster attacks a monster that has a higher ATK, the attacking monster gains 1000 ATK during damage calculation only.
+  de: |-
+    Falls ein „Elementar-HELD“-Monster ein Monster mit höheren ATK angreift, erhält das angreifende Monster nur während der Schadensberechnung 1000 ATK.
+  es: |-
+    Si un monstruo "HÉROE Elemental" ataca a un monstruo que tenga ATK mayor, el monstruo atacante gana 1000 ATK sólo durante el cálculo de daño.
+  fr: |-
+    Si un monstre "HÉROS Élémentaire" attaque un monstre qui a une ATK supérieure, le monstre attaquant gagne 1000 ATK durant le calcul des dommages uniquement.
+  it: |-
+    Se un mostro "EROE Elementale" attacca un mostro che ha un ATK superiore, il mostro attaccante guadagna 1000 ATK solamente durante il calcolo dei danni.
+  pt: |-
+    Se um monstro "HERÓI do Elemento" atacar um monstro que tenha um ATK maior, o monstro atacante ganha 1000 de ATK apenas durante o cálculo de dano.
+  ja: |-
+    ①：「Ｅ・ＨＥＲＯ」モンスターの攻撃力は、自身の攻撃力より高い攻撃力を持つモンスターに攻撃するダメージ計算時のみ１０００アップする。
+  ko: |-
+    ①: "엘리멘틀 히어로" 몬스터의 공격력은, 자신의 공격력보다 높은 공격력을 가지는 몬스터에 공격하는 데미지 계산시에만 1000 올린다.
+  zh-TW:
+  zh-CN: |-
+    ①：“元素-英雄”怪兽的攻击力仅在攻击拥有更高攻击力的怪兽的伤害计算时上升1000。
+card_type: Spell
+property: Field
+series:
+- Skyscraper
+images:
+- index: 1
+  image: Skyscraper-LDS3-EN-C-1E.png
+sets:
+  en:
+  - set_number: CRV-EN048
+    set_name: Cybernetic Revolution
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP1-EN021
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Rare
+  - set_number: GLD2-EN038
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCGX-EN082
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: LED6-EN021
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: SGX1-ENA15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-EN105
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: DR04-EN048
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Rare
+  de:
+  - set_number: CRV-DE048
+    set_name: Cybernetic Revolution
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP1-DE021
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Rare
+  - set_number: GLD2-DE038
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCGX-DE082
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: LED6-DE021
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: SGX1-DEA15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-DE105
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  es:
+  - set_number: CRV-SP048
+    set_name: Cybernetic Revolution
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP1-SP021
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Rare
+  - set_number: GLD2-SP038
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LED6-SP021
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: SGX1-SPA15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-SP105
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  fr:
+  - set_number: CRV-FR048
+    set_name: Cybernetic Revolution
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP1-FR021
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Rare
+  - set_number: GLD2-FR038
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LED6-FR021
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: SGX1-FRA15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-FR105
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  it:
+  - set_number: CRV-IT048
+    set_name: Cybernetic Revolution
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP1-IT021
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Rare
+  - set_number: GLD2-IT038
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCGX-IT082
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: LED6-IT021
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: SGX1-ITA15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-IT105
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  pt:
+  - set_number: CRV-PT048
+    set_name: Cybernetic Revolution
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: LED6-PT021
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: SGX1-PTA15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-PT105
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  ja:
+  - set_number: CRV-JP048
+    set_name: Cybernetic Revolution
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP1-JP021
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Rare
+  - set_number: YSD2-JP030
+    set_name: Starter Deck 2007
+    rarities:
+    - Common
+  - set_number: EE04-JP048
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Rare
+  - set_number: AT17-JP007
+    set_name: Advanced Tournament Pack 2017 Vol.1
+    rarities:
+    - Common
+  - set_number: DP23-JP021
+    set_name: 'Duelist Pack: Legend Duelist 6'
+    rarities:
+    - Common
+  - set_number: LPG1-JP051
+    set_name: 'Limited Pack GX: Slifer Red'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  ko:
+  - set_number: CRV-KR048
+    set_name: Cybernetic Revolution
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP1-KR021
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Rare
+  - set_number: HGP4-KR048
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Rare
+  - set_number: AE10-KR020
+    set_name: Advanced Event Pack 2017 Vol.1
+    rarities:
+    - Common
+  - set_number: DP23-KR021
+    set_name: 'Duelist Pack: Legend Duelist 6'
+    rarities:
+    - Common
+  - set_number: SYP3-KR070
+    set_name: 'Synergy Pack 03: Heroes Universe'
+    rarities:
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: SD27-SC025
+    set_name: "Structure Deck: HERO's Strike"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 1537
+master_duel_rarity: N

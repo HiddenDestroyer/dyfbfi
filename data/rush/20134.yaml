@@ -1,0 +1,69 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 20134
+name:
+  en: Lovely Return
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ラヴ・リターン
+  ja_romaji: Ravu Ritān
+  ko: 라브 리턴
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    When you conduct a normal draw during the Draw Phase while you have a face-up Fairy Type monster with 0 original ATK and DEF on your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドに元々の攻撃力・守備力が０の表側表示モンスター（天使族）がいる場合、自分がドローフェイズに通常のドローをした時に発動できる。
+  ko: |-
+    자신 필드에 원래의 공격력 / 수비력이 0 인 앞면 표시 몬스터(천사족)가 있을 경우, 자신이 드로우 페이즈에 일반 드로우를 했을 때에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Return all face-up monsters with the highest original ATK on the field to the owner's hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    お互いのフィールドの表側表示モンスターの内、元々の攻撃力が一番高いモンスターを全て持ち主の手札に戻す。
+  ko: |-
+    서로의 필드의 앞면 표시 몬스터 중, 원래 공격력이 가장 높은 몬스터를 전부 주인의 패로 되돌린다.
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+series:
+- Lovely
+images:
+- index: 1
+  image: LovelyReturn-RDORP2-JP-C.png
+sets:
+  ja:
+  - set_number: RD/ORP2-JP055
+    set_name: Over Rush Pack 2
+    rarities:
+    - Common
+    - Secret Rare
+  ko:
+  - set_number: RD/ORP2-KR055
+    set_name: Over Rush Pack 2
+    rarities:
+    - Common
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1044315

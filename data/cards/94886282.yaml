@@ -1,0 +1,345 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7868
+password: 94886282
+name:
+  en: Charge of the Light Brigade
+  de: Angriff der Lichtbrigade
+  es: Carga de la Caballería Ligera
+  fr: Renfort de Lumière
+  it: Carica della Brigata della Luce
+  pt: Investida da Brigada da Luz
+  ja: <ruby>光<rt>ひかり</rt></ruby>の<ruby>援<rt>えん</rt></ruby><ruby>軍<rt>ぐん</rt></ruby>
+  ja_romaji: Hikari no Engun
+  ko: 빛의 원군
+  ko_rr: Bich-ui Wongun
+  zh-TW: 光之援軍
+  zh-CN: 光之援军
+text:
+  en: |-
+    Send the top 3 cards of your Deck to the GY; add 1 Level 4 or lower "Lightsworn" monster from your Deck to your hand.
+  de: |-
+    Lege die obersten 3 Karten deines Decks auf den Friedhof; füge deiner Hand 1 „Lichtverpflichtet“-Monster der Stufe 4 oder niedriger von deinem Deck hinzu.
+  es: |-
+    Manda al Cementerio las 3 cartas de la parte superior de tu Deck; añade a tu mano 1 monstruo "Luminoso/a" de Nivel 4 o menor en tu Deck.
+  fr: |-
+    Envoyez les 3 cartes du dessus de votre Deck au Cimetière ; ajoutez 1 monstre "Seigneur Lumière" de max. Niveau 4 depuis votre Deck à votre main.
+  it: |-
+    Manda le prime 3 carte del tuo Deck al Cimitero; aggiungi 1 mostro "Fedele della Luce" di Livello 4 o inferiore dal tuo Deck alla tua mano.
+  pt: |-
+    Envie os 3 cards do topo do seu Deck para o Cemitério; adicione 1 monstro "Luminoso(a)" de Nível 4 ou menos do seu Deck à sua mão.
+  ja: |-
+    ①：自分のデッキの上からカードを３枚墓地へ送って発動できる。デッキからレベル４以下の「ライトロード」モンスター１体を手札に加える。
+  ko: |-
+    ①: 자신의 덱 위에서 카드를 3장 묘지로 보내고 발동할 수 있다. 덱에서 레벨 4 이하의 "라이트로드" 몬스터 1장을 패에 넣는다.
+  zh-TW: |-
+    可从我方牌组的上方依序将3张卡牌送入墓地并发动。从牌组中将1只等级4或以下、冠有「光道」之名的怪兽加入手牌。
+  zh-CN: |-
+    ①：从自己的牌组上面将３张卡送至墓地可以发动。从牌组将１只等级４以下的“光道”怪兽加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: ChargeoftheLightBrigade-RA02-EN-SR-1E.png
+sets:
+  en:
+  - set_number: TDGS-EN089
+    set_name: The Duelist Genesis
+    rarities:
+    - Secret Rare
+  - set_number: SOVR-ENSE2
+    set_name: 'Stardust Overdrive: Special Edition'
+    rarities:
+    - Super Rare
+  - set_number: SDDC-EN035
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDLI-EN027
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  - set_number: AP05-EN011
+    set_name: Astral Pack Five
+    rarities:
+    - Super Rare
+  - set_number: PGL2-EN052
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SR02-EN033
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: RA02-EN055
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: 25YC-ENP08
+    set_name: Yu-Gi-Oh! Championship Series 2025 prize cards
+    rarities:
+    - Rare
+  de:
+  - set_number: TDGS-DE089
+    set_name: The Duelist Genesis
+    rarities:
+    - Secret Rare
+  - set_number: SOVR-DESE2
+    set_name: 'Stardust Overdrive: Special Edition'
+    rarities:
+    - Super Rare
+  - set_number: SDDC-DE035
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDLI-DE027
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  - set_number: AP05-DE011
+    set_name: Astral Pack Five
+    rarities:
+    - Super Rare
+  - set_number: PGL2-DE052
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SR02-DE033
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: RA02-DE055
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  es:
+  - set_number: TDGS-SP089
+    set_name: The Duelist Genesis
+    rarities:
+    - Secret Rare
+  - set_number: SOVR-SPSE2
+    set_name: 'Stardust Overdrive: Special Edition'
+    rarities:
+    - Super Rare
+  - set_number: SDDC-SP035
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDLI-SP027
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  - set_number: AP05-SP011
+    set_name: Astral Pack Five
+    rarities:
+    - Super Rare
+  - set_number: PGL2-SP052
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SR02-SP033
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: RA02-SP055
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  fr:
+  - set_number: TDGS-FR089
+    set_name: The Duelist Genesis
+    rarities:
+    - Secret Rare
+  - set_number: SOVR-FRSE2
+    set_name: 'Stardust Overdrive: Special Edition'
+    rarities:
+    - Super Rare
+  - set_number: SDDC-FR035
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDLI-FR027
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  - set_number: AP05-FR011
+    set_name: Astral Pack Five
+    rarities:
+    - Super Rare
+  - set_number: PGL2-FR052
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SR02-FR033
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: RA02-FR055
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  it:
+  - set_number: TDGS-IT089
+    set_name: The Duelist Genesis
+    rarities:
+    - Secret Rare
+  - set_number: SOVR-ITSE2
+    set_name: 'Stardust Overdrive: Special Edition'
+    rarities:
+    - Super Rare
+  - set_number: SDDC-IT035
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDLI-IT027
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  - set_number: AP05-IT011
+    set_name: Astral Pack Five
+    rarities:
+    - Super Rare
+  - set_number: PGL2-IT052
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SR02-IT033
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: RA02-IT055
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  pt:
+  - set_number: SDLI-PT027
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  - set_number: AP05-PT011
+    set_name: Astral Pack Five
+    rarities:
+    - Super Rare
+  - set_number: PGL2-PT052
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SR02-PT033
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: RA02-PT055
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  ja:
+  - set_number: EXP2-JP020
+    set_name: Extra Pack Volume 2
+    rarities:
+    - Rare
+  - set_number: SD22-JP034
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  - set_number: DS14-JPL23
+    set_name: 'Duelist Set: Version Lightsworn Judgment'
+    rarities:
+    - Ultra Rare
+  - set_number: SR02-JP034
+    set_name: 'Structure Deck R: Revival of the Great Divine Dragon'
+    rarities:
+    - Common
+  - set_number: LVP1-JP015
+    set_name: LINK VRAINS Pack
+    rarities:
+    - Common
+  - set_number: QCCU-JP138
+    set_name: Quarter Century Chronicle side:Unity
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: EXP2-KR020
+    set_name: Extra Pack Volume 2
+    rarities:
+    - Rare
+  - set_number: SD22-KR034
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  - set_number: ESP4-KR070
+    set_name: Expansion Pack Vol.4
+    rarities:
+    - Secret Rare
+  - set_number: DS14-KRL25
+    set_name: 'Duelist Set: Version Lightsworn Judgment'
+    rarities:
+    - Ultra Rare
+  - set_number: SR02-KR034
+    set_name: 'Structure Deck R: Revival of the Great Divine Dragon'
+    rarities:
+    - Common
+  - set_number: LVP1-KR015
+    set_name: LINK VRAINS Pack
+    rarities:
+    - Common
+  - set_number: QCCU-KR138
+    set_name: Quarter Century Chronicle side:Unity
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  zh-TW:
+  - set_number: SD22-TC033
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: BB01-SC078
+    set_name: Secret Treasures Pack
+    rarities:
+    - Ultra Rare
+    - Collector's Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 47200
+master_duel_rarity: UR

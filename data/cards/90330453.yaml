@@ -1,0 +1,104 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4868
+password: 90330453
+name:
+  en: Last Day of Witch
+  de: Letzter Tag der Hexe
+  es: El último día de la bruja
+  fr: Le Dernier Jour de la Sorcière
+  it: Ultimo Giorno da Strega
+  pt: Último Dia da Bruxa
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>女<rt>じょ</rt></ruby><ruby>狩<rt>が</rt></ruby>り
+  ja_romaji: Majogari
+  ko: 마녀사냥
+  ko_rr:
+  zh-TW: 魔女狩獵
+  zh-CN: 魔女狩猎
+text:
+  en: |-
+    Destroy all Spellcaster monsters on the field.
+  de: |-
+    Zerstöre alle Hexer-Monster auf dem Spielfeld.
+  es: |-
+    Destruye todos los monstruos Lanzador de Conjuros en el Campo.
+  fr: |-
+    Détruisez tous les monstres Magicien sur le Terrain.
+  it: |-
+    Distruggi tutti i mostri Incantatore sul Terreno.
+  pt: |-
+    Destrua todos os monstros Mago no campo.
+  ja: |-
+    フィールド上に表側表示で存在する魔法使い族モンスターを全て破壊する。
+  ko:
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的魔法师族怪兽全部破坏。
+card_type: Spell
+property: Normal
+series:
+- Type Destroyer
+images:
+- index: 1
+  image: LastDayofWitch-DL4-JP-C.jpg
+  illustration: LastDayofWitch-TF05-JP-VG-artwork.png
+- index: '1.1'
+  image: LastDayofWitch-SBC1-EN-C-1E.png
+  illustration: LastDayofWitch-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DL9-EN001
+    set_name: Duelist League Series 9 participation card
+    rarities:
+    - Super Rare
+  - set_number: SBC1-ENI17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: SBC1-DEI17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: SBC1-SPI17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: SBC1-FRI17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: SBC1-ITI17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SBC1-PTI17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Booster 6
+    rarities:
+    - Common
+  - set_number: B3-46
+    set_name: Booster R3
+    rarities:
+    - Common
+  - set_number: BC-76
+    set_name: Booster Chronicle
+    rarities:
+    - Common
+  - set_number: DL4-118
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 7933
+master_duel_rarity: N

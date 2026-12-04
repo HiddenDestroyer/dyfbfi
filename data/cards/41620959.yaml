@@ -1,0 +1,290 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10590
+password: 41620959
+name:
+  en: Dragon Shrine
+  de: Drachenschrein
+  es: Santuario de Dragones
+  fr: Sanctuaire du Dragon
+  it: Reliquiario del Drago
+  pt: Santuário do Dragão
+  ja: <ruby>竜<rt>りゅう</rt></ruby>の<ruby>霊<rt>れい</rt></ruby><ruby>廟<rt>びょう</rt></ruby>
+  ja_romaji: Ryū no Reibyō
+  ko: 용의 영묘
+  ko_rr: Yong-ui Yeongmyo
+  zh-TW: 龍之靈廟
+  zh-CN: 龙之灵庙
+text:
+  en: |-
+    Send 1 Dragon monster from your Deck to the GY, then, if that monster in your GY is a Dragon Normal Monster, you can send 1 more Dragon monster from your Deck to the GY. You can only activate 1 "Dragon Shrine" per turn.
+  de: |-
+    Lege 1 Drache-Monster von deinem Deck auf den Friedhof, dann, falls das Monster in deinem Friedhof ein Normales Drache-Monster ist, kannst du 1 weiteres Drache-Monster von deinem Deck auf den Friedhof legen. Du kannst nur 1 „Drachenschrein“ pro Spielzug aktivieren.
+  es: |-
+    Manda al Cementerio 1 monstruo Dragón en tu Deck, y después, si ese monstruo en tu Cementerio es un Monstruo Normal Dragón, puedes mandar al Cementerio 1 monstruo Dragón más en tu Deck. Sólo puedes activar 1 "Santuario de Dragones" por turno.
+  fr: |-
+    Envoyez 1 monstre Dragon depuis votre Deck au Cimetière, puis, si le monstre dans votre Cimetière est un Monstre Normal Dragon, vous pouvez envoyer 1 monstre Dragon supplémentaire depuis votre Deck au Cimetière. Vous ne pouvez activer qu'1 "Sanctuaire du Dragon" par tour.
+  it: |-
+    Manda 1 mostro Drago dal tuo Deck al Cimitero, poi, se quel mostro nel tuo Cimitero è un Mostro Normale Drago, puoi mandare 1 mostro Drago aggiuntivo dal tuo Deck al Cimitero. Puoi attivare solo 1 "Reliquiario del Drago" per turno.
+  pt: |-
+    Envie 1 monstro Dragão do seu Deck para o Cemitério e, depois, se esse monstro no seu Cemitério for um Monstro Normal Dragão, você pode enviar mais 1 monstro Dragão do seu Deck para o Cemitério. Você só pode ativar 1 "Santuário do Dragão" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：デッキからドラゴン族モンスター１体を墓地へ送る。この効果で墓地へ送られたモンスターがドラゴン族の通常モンスターだった場合、さらにデッキからドラゴン族モンスター１体を墓地へ送る事ができる。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 덱에서 드래곤족 몬스터 1장을 묘지로 보낸다. 이 효과로 묘지로 보내진 몬스터가 드래곤족 일반 몬스터였을 경우, 추가로 덱에서 드래곤족 몬스터 1장을 묘지로 보낼 수 있다.
+  zh-TW: |-
+    从牌组将1只龙族怪兽送入墓地。若送入墓地的是龙族的通常怪兽，则可以再从牌组将1只龙族怪兽送入墓地。1个回合只能发动1张「龍之靈廟」。
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：从牌组将1只龙族怪兽送至墓地。以此效果送至墓地的怪兽是龙族的通常怪兽的情况下，可以进而再从牌组将1只龙族怪兽送至墓地。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: DragonShrine-LDS2-EN-C-1E.png
+sets:
+  en:
+  - set_number: SDBE-EN019
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: DPRP-EN029
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Rare
+  - set_number: OP06-EN020
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: LCKC-EN075
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-EN010
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDRR-EN028
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: LDS2-EN022
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  de:
+  - set_number: SDBE-DE019
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: DPRP-DE029
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Rare
+  - set_number: OP06-DE020
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: LCKC-DE075
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-DE010
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDRR-DE028
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: LDS2-DE022
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  es:
+  - set_number: SDBE-SP019
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: DPRP-SP029
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Rare
+  - set_number: OP06-SP020
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: LCKC-SP075
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-SP010
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDRR-SP028
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: LDS2-SP022
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  fr:
+  - set_number: SDBE-FR019
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: DPRP-FR029
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Rare
+  - set_number: OP06-FR020
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: LCKC-FR075
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-FR010
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDRR-FR028
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: LDS2-FR022
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  it:
+  - set_number: SDBE-IT019
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: DPRP-IT029
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Rare
+  - set_number: OP06-IT020
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: LCKC-IT075
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-IT010
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDRR-IT028
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: LDS2-IT022
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  pt:
+  - set_number: SDBE-PT019
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: DPRP-PT029
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Rare
+  - set_number: OP06-PT020
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: LCKC-PT075
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-PT010
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDRR-PT028
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: LDS2-PT022
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  ja:
+  - set_number: SD25-JP020
+    set_name: "Structure Deck: The Blue-Eyed Dragon's Thundering Descent"
+    rarities:
+    - Super Rare
+  - set_number: DP17-JP031
+    set_name: "Duelist Pack: Pharaoh's Memories"
+    rarities:
+    - Rare
+  - set_number: DP20-JP010
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+  - set_number: SD36-JP029
+    set_name: 'Structure Deck: Revolver'
+    rarities:
+    - Common
+  - set_number: SR11-JP030
+    set_name: 'Structure Deck R: Dragunity Drive'
+    rarities:
+    - Common
+  - set_number: QCCP-JP194
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: SD25-KR020
+    set_name: "Structure Deck: The Blue-Eyed Dragon's Thundering Descent"
+    rarities:
+    - Super Rare
+  - set_number: DP17-KR031
+    set_name: "Duelist Pack: Pharaoh's Memories"
+    rarities:
+    - Rare
+  - set_number: DP20-KR010
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+  - set_number: SD36-KR029
+    set_name: 'Structure Deck: Revolver'
+    rarities:
+    - Common
+  - set_number: SR11-KR030
+    set_name: 'Structure Deck R: Dragunity Drive'
+    rarities:
+    - Common
+  - set_number: QCCP-KR194
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  zh-TW:
+  - set_number: SD25-TC020
+    set_name: "Structure Deck: The Blue-Eyed Dragon's Thundering Descent"
+    rarities:
+    - Super Rare
+  zh-CN:
+  - set_number: SD25-SC020
+    set_name: "Structure Deck: The Blue-Eyed Dragon's Thundering Descent"
+    rarities:
+    - Super Rare
+  - set_number: DP20-SC010
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 278347
+master_duel_rarity: SR

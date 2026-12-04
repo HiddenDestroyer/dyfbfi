@@ -1,0 +1,130 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7225
+password: 41587307
+name:
+  en: Broken Bamboo Sword
+  de: Zerbrochenes Bambusschwert
+  es: Espada de Bambú Rota
+  fr: Épée de Bambou Brisée
+  it: Spada di Bambù Spezzata
+  pt: Espada Bambu Quebrada
+  ja: <ruby>折<rt>お</rt></ruby>れ<ruby>竹<rt>たけ</rt></ruby><ruby>光<rt>みつ</rt></ruby>
+  ja_romaji: Oretakemitsu
+  ko: 부러진 죽도
+  ko_rr: Bureojin Jokdo
+  zh-TW: 折斷的竹光
+  zh-CN: 折断的竹光
+text:
+  en: |-
+    The equipped monster gains 0 ATK.
+  de: |-
+    Das ausgerüstete Monster erhält 0 ATK.
+  es: |-
+    El monstruo equipado gana 0 ATK.
+  fr: |-
+    Le monstre équipé gagne 0 ATK.
+  it: |-
+    Il mostro equipaggiato guadagna 0 ATK.
+  pt: |-
+    O monstro equipado ganha 0 de ATK.
+  ja: |-
+    ①：装備モンスターの攻撃力は０アップする。
+  ko: |-
+    ①: 장착 몬스터의 공격력은 0 올린다.
+  zh-TW:
+  zh-CN: |-
+    ①：装备怪兽的攻击力上升0。
+card_type: Spell
+property: Equip
+series:
+- Bamboo Sword
+images:
+- index: 1
+  image: BrokenBambooSword-OP08-EN-SR-UE.png
+sets:
+  en:
+  - set_number: TAEV-EN062
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: OP08-EN009
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  de:
+  - set_number: TAEV-DE062
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: OP08-DE009
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  es:
+  - set_number: TAEV-SP062
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: OP08-SP009
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: TAEV-FR062
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: OP08-FR009
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  it:
+  - set_number: TAEV-IT062
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: OP08-IT009
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: OP08-PT009
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: TAEV-JP062
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: DE02-JP026
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  - set_number: 22TP-JP311
+    set_name: Tournament Pack 2022 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: TAEV-KR062
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: AE18-KR019
+    set_name: Advanced Event Pack 2023 Vol.1 Version 1
+    rarities:
+    - Common
+  - set_number: AE18-KRS19
+    set_name: Advanced Event Pack 2023 Vol.1 Version 2
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DOOD-SC096
+    set_name: Doom of Dimensions
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 512804
+master_duel_rarity: R

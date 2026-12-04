@@ -1,0 +1,82 @@
+konami_id: 8854
+password: 75105429
+name:
+  en: Synchro Ejection
+  de: Synchrovertreibung
+  es: Sincroeyección
+  fr: Propulsion Synchronique
+  it: Espulsione Synchro
+  pt: Ejeção Sincro
+  ja: シンクロ・イジェクション
+  ja_romaji: Shinkuro Ijekushon
+  ko: 싱크로 이젝션
+  ko_rr:
+  zh-TW: 同步驅逐
+  zh-CN: 同步驱逐
+text:
+  en: |-
+    Select 1 face-up Synchro Monster your opponent controls and remove it from play. Then, your opponent draws 1 card.
+  de: |-
+    Wähle 1 offenes Synchromonster, das dein Gegner kontrolliert, und entferne es aus dem Spiel. Dann zieht dein Gegner 1 Karte.
+  es: |-
+    Selecciona 1 Monstruo de Sincronía boca arriba que controle tu adversario y retíralo del juego. Después, tu adversario roba 1 carta.
+  fr: |-
+    Sélectionnez 1 Monstre Synchro face recto contrôlé par votre adversaire et retirez-le du jeu. Ensuite, votre adversaire pioche 1 carte.
+  it: |-
+    Scegli 1 mostro Synchro scoperto controllato dal tuo avversario e rimuovilo da gioco. Poi, il tuo avversario pesca 1 carta.
+  pt:
+  ja: |-
+    相手フィールド上に表側表示で存在するシンクロモンスター１体を選択してゲームから除外し、相手はデッキからカードを１枚ドローする。
+  ko: |-
+    상대 필드 위에 앞면 표시로 존재하는 싱크로 몬스터 1장을 선택하여 게임에서 제외하고, 상대는 덱에서 카드를 1장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    选择对方场上表侧表示存在的1只同调怪兽从游戏中除外，对方从卡组抽1张卡。
+card_type: Trap
+property: Normal
+series:
+- Synchro
+images:
+- index: 1
+  image: SynchroEjection-TSHD-EN-SR-1E.png
+sets:
+  en:
+  - set_number: TSHD-EN079
+    set_name: The Shining Darkness
+    rarities:
+    - Super Rare
+  de:
+  - set_number: TSHD-DE079
+    set_name: The Shining Darkness
+    rarities:
+    - Super Rare
+  es:
+  - set_number: TSHD-SP079
+    set_name: The Shining Darkness
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: TSHD-FR079
+    set_name: The Shining Darkness
+    rarities:
+    - Super Rare
+  it:
+  - set_number: TSHD-IT079
+    set_name: The Shining Darkness
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: TSHD-JP079
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  ko:
+  - set_number: TSHD-KR079
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 514663
+master_duel_rarity: N

@@ -1,0 +1,111 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7921
+password: 30123142
+name:
+  en: Synchro Strike
+  de: Synchroschlag
+  es: Golpe Sincro
+  fr: Attaque Synchro
+  it: Colpo Synchro
+  pt: Assalto Sincro
+  ja: シンクロ・ストライク
+  ja_romaji: Shinkuro Sutoraiku
+  ko: 싱크로 스트라이크
+  ko_rr:
+  zh-TW: 同步直擊
+  zh-CN: 同步直击
+text:
+  en: |-
+    Target Synchro Summoned monster gains 500 ATK for each Synchro Material Monster used to Summon it, until the End Phase.
+  de: |-
+    Ein als Synchrobeschwörung beschworenes Monster deiner Wahl erhält bis zur End Phase 500 ATK für jedes Synchromaterialmonster, das benutzt wurde, um es zu beschwören.
+  es: |-
+    El monstruo objetivo Invocado por Sincronía gana 500 ATK por cada Monstruo Material de Sincronía usado para Invocarlo, hasta la End Phase.
+  fr: |-
+    Le monstre Invoqué par Synchronisation ciblé, gagne 500 points d'ATK pour chaque Monstre-Matériel de Synchro utilisé pour l'Invoquer, jusqu'à la End Phase.
+  it: |-
+    Un mostro bersaglio Evocato tramite Sincronizzazione guadagna 500 ATK per ogni Mostro Materiale da Sincronizzazione utilizzato per Evocarlo fino alla End Phase.
+  pt:
+  ja: |-
+    シンクロ召喚したモンスター１体の攻撃力はエンドフェイズ時まで、シンクロ素材にしたモンスターの数×５００ポイントアップする。
+  ko: |-
+    싱크로 소환한 몬스터 1장의 공격력은 엔드 페이즈시까지, 싱크로 소재로 한 몬스터의 수 × 500 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    同调召唤的1只怪兽的攻击力直到结束阶段时上升作为同调素材的怪兽数量×500的数值。
+card_type: Trap
+property: Normal
+series:
+- Synchro
+images:
+- index: 1
+  image: SynchroStrike-CSOC-EN-C-1E.png
+sets:
+  en:
+  - set_number: CSOC-EN066
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DP08-EN028
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  de:
+  - set_number: CSOC-DE066
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DP08-DE028
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  es:
+  - set_number: CSOC-SP066
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DP08-SP028
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  fr:
+  - set_number: CSOC-FR066
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DP08-FR028
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  it:
+  - set_number: CSOC-IT066
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DP08-IT028
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  ja:
+  - set_number: CSOC-JP066
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DP08-JP028
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  ko:
+  - set_number: CSOC-KR066
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DP08-KR028
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 45648
+master_duel_rarity: R

@@ -1,0 +1,141 @@
+konami_id: 18013
+password: 55584558
+name:
+  en: Purrely Delicious Memory
+  de: Köstliche Purrely-Erinnerung
+  es: Delicioso Recuerdo Purrely
+  fr: Délicieux Souvenirs Purrely
+  it: Memoria Deliziosa Purrely
+  pt: Deliciosa Lembrança Purrely
+  ja: ピュアリィ・デリシャスメモリー
+  ja_romaji: Pyuaryi Derishasu Memorī
+  ko: 퓨어리 딜리셔스메모리
+  ko_rr: Pyueori Dillisyeoseumemori
+  zh-TW: 皮爾莉・美味回憶
+  zh-CN: 皮尔莉・美味回忆
+text:
+  en: |-
+    Choose 1 monster on the field, and until the end of the next turn, it cannot be destroyed by battle. After choosing a card, then you can apply the following effect.
+    ● Discard 1 card, and if you do, Special Summon 1 Level 1 "Purrely" monster from your Deck.
+    A "Purrely" Xyz Monster that has this card as material gains the following effect.
+    ● Gains 300 ATK/DEF for each material attached to it.
+  de: |-
+    Bestimme 1 Monster auf dem Spielfeld und bis zum Ende des nächsten Spielzugs kann es nicht durch Kampf zerstört werden. Nachdem du eine Karte bestimmt hast, kannst du dann den folgenden Effekt ausführen.
+    ● Wirf 1 Karte ab und falls du dies tust, beschwöre 1 „Purrely“-Monster der Stufe 1 als Spezialbeschwörung von deinem Deck.
+    Ein „Purrely“-Xyz-Monster, das diese Karte als Material hat, erhält den folgenden Effekt.
+    ● Diese Karte erhält für jedes an sie angehängte Material 300 ATK/DEF.
+  es: |-
+    Elige 1 monstruo en el Campo y, hasta el final del próximo turno, éste no puede ser destruido en batalla. Después de elegir una carta, después puedes aplicar el siguiente efecto.
+    ● Descarta 1 carta y, si lo haces, Invoca de Modo Especial 1 monstruo "Purrely" de Nivel 1 desde tu Deck.
+    Un Monstruo Xyz "Purrely" que tenga esta carta como material gana el siguiente efecto.
+    ● Gana 300 ATK/DEF por cada material acoplado a él.
+  fr: |-
+    Choisissez 1 monstre sur le Terrain, et jusqu'à la fin du prochain tour, il ne peut pas être détruit au combat. Après avoir choisi une carte, vous pouvez ensuite appliquer l'effet suivant.
+    ● Défaussez 1 carte, et si vous le faites, Invoquez Spécialement 1 monstre "Purrely" de Niveau 1 depuis votre Deck.
+    Un Monstre Xyz "Purrely" qui a cette carte comme Matériel gagne l'effet suivant.
+    ● Il gagne 300 ATK/DEF pour chaque Matériel qui lui est attaché.
+  it: |-
+    Seleziona 1 mostro sul Terreno e, fino alla fine del prossimo turno, esso non può essere distrutto in battaglia. Dopo aver selezionato una carta, poi puoi applicare il seguente effetto.
+    ● Scarta 1 carta e, se lo fai, Evoca Specialmente 1 mostro "Purrely" di Livello 1 dal tuo Deck.
+    Un Mostro Xyz "Purrely" che ha questa carta come materiale guadagna il seguente effetto.
+    ● Guadagna 300 ATK/DEF per ogni materiale attaccato a esso.
+  pt: |-
+    Selecione 1 monstro no campo e, até o final do próximo turno, ele não pode ser destruído em batalha. Depois de selecionar um card, você pode aplicar o seguinte efeito.
+    ● Descarte 1 card e, se isso acontecer, Invoque por Invocação-Especial do seu Deck 1 monstro "Purrely" de Nível 1.
+    Um Monstro Xyz "Purrely" que tenha este card como matéria ganha o seguinte efeito.
+    ● Ganha 300 de ATK/DEF para cada matéria associada a ele.
+  ja: |-
+    ①：フィールドのモンスター１体を選び、そのモンスターは次のターンの終了時まで戦闘では破壊されない。さらに、以下の効果を適用できる。●自分の手札を１枚選んで捨て、デッキからレベル１の「ピュアリィ」モンスター１体を特殊召喚する。②：このカードを素材として持っている「ピュアリィ」Ｘモンスターは以下の効果を得る。●このカードの攻撃力・守備力は、このカードのＸ素材の数×３００アップする。
+  ko: |-
+    ①: 필드의 몬스터 1장을 고르고, 그 몬스터는 다음 턴 종료시까지 전투로는 파괴되지 않는다. 추가로, 이하의 효과를 적용할 수 있다.
+    ●자신의 패를 1장 골라 버리고, 덱에서 레벨 1 의 "퓨어리" 몬스터 1장을 특수 소환한다.
+    ②: 이 카드를 소재로서 가지고 있는 "퓨어리" 엑시즈 몬스터는 이하의 효과를 얻는다.
+    ●이 카드의 공격력 / 수비력은, 이 카드의 엑시즈 소재의 수 × 300 올린다.
+  zh-TW:
+  zh-CN: |-
+    ①：挑选场上的１只怪兽，该怪兽直至下个回合结束时为止，不会因战斗被破坏。进而可适用以下效果。●挑选１张自己的手牌舍弃，从牌组将１只等级１的“皮尔莉”怪兽特殊召唤。②：持有此卡作为素材的“皮尔莉”超量怪兽获得以下效果。●此卡的攻击力・守备力上升相当于此卡超量素材数量×３００的数值。
+card_type: Spell
+property: Quick-Play
+series:
+- Purrely
+images:
+- index: 1
+  image: PurrelyDeliciousMemory-MP24-EN-UR-1E.png
+sets:
+  en:
+  - set_number: AMDE-EN023
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  - set_number: MP24-EN291
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: AMDE-DE023
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  - set_number: MP24-DE291
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: AMDE-SP023
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  - set_number: MP24-SP291
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: AMDE-FR023
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  - set_number: MP24-FR291
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: AMDE-IT023
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  - set_number: MP24-IT291
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: AMDE-PT023
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  - set_number: MP24-PT291
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: DBAD-JP023
+    set_name: 'Deck-Build Pack: Amazing Defenders'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: DBAD-KR023
+    set_name: 'Deck-Build Pack: Amazing Defenders'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DBAD-SC023
+    set_name: 'Deck-Build Pack: Amazing Defenders'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 716332
+master_duel_rarity: R

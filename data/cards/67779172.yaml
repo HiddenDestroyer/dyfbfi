@@ -1,0 +1,109 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8820
+password: 67779172
+name:
+  en: Black-Winged Strafe
+  de: Schwarz geflügelte Sturzkampfbombe
+  es: Bombardeo de Alas Negras
+  fr: Mitrailleuse Ailes Sombres
+  it: Mitraglia Ali Nere
+  pt: Ofensiva de Asas Negras
+  ja: ブラックフェザー・シュート
+  ja_romaji: Burakkufezā Shūto
+  ko: 블랙 페더 슛
+  ko_rr:
+  zh-TW: 黑羽射擊
+  zh-CN: 黑羽射击
+text:
+  en: |-
+    Send 1 "Blackwing" monster from your hand to the Graveyard to select 1 Defense Position monster your opponent controls. Send that monster to the Graveyard.
+  de: |-
+    Lege 1 „Schwarzflügel“-Monster von deiner Hand auf den Friedhof, um 1 Monster in Verteidigungsposition zu wählen, das dein Gegner kontrolliert. Lege das Monster auf den Friedhof.
+  es: |-
+    Manda a tu Cementerio 1 monstruo "Alanegra" en tu mano para seleccionar 1 monstruo en Posición de Defensa que controle tu adversario. Manda ese monstruo al Cementerio.
+  fr: |-
+    Envoyez 1 monstre "Aile Noire" depuis votre main au Cimetière pour sélectionner 1 monstre en Position de Défense contrôlé par votre adversaire. Envoyez ce monstre au Cimetière.
+  it: |-
+    Manda 1 mostro "Alanera" dalla tua mano al Cimitero per scegliere 1 mostro in Posizione di Difesa controllato dal tuo avversario. Manda quel mostro al Cimitero.
+  pt:
+  ja: |-
+    手札から「ＢＦ」と名のついたモンスター１体を墓地へ送り、相手フィールド上に守備表示で存在するモンスター１体を選択して発動する。選択したモンスターを墓地へ送る。
+  ko: |-
+    패에서 "BF(블랙 페더)"라는 이름이 붙은 몬스터 1장을 묘지로 보내고, 상대 필드 위에 수비 표시로 존재하는 몬스터 1장을 선택하고 발동한다. 선택한 몬스터를 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    从手卡把1只名字带有「黑羽」的怪兽送去墓地，选择对方场上守备表示存在的1只怪兽发动。选择的怪兽送去墓地。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: BlackWingedStrafe-DP11-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: TSHD-EN045
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: DP11-EN019
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  de:
+  - set_number: TSHD-DE045
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: DP11-DE019
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  es:
+  - set_number: TSHD-SP045
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: DP11-SP019
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  fr:
+  - set_number: TSHD-FR045
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: DP11-FR019
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  it:
+  - set_number: TSHD-IT045
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: DP11-IT019
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  ja:
+  - set_number: TSHD-JP045
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: DP11-JP019
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  ko:
+  - set_number: TSHD-KR045
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: DP11-KR019
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 107045
+master_duel_rarity: N

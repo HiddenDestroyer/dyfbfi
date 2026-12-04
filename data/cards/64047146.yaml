@@ -1,0 +1,242 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4320
+password: 64047146
+name:
+  en: Horn of the Unicorn
+  de: Horn des Einhorns
+  es: Cuerno del Unicornio
+  fr: Corne de l'Unicorne
+  it: Corno dell'Unicorno
+  pt: Chifre do Unicórnio
+  ja: <ruby>一<rt>いっ</rt></ruby><ruby>角<rt>かく</rt></ruby><ruby>獣<rt>じゅう</rt></ruby>のホーン
+  ja_romaji: Ikkakujū no Hōn
+  ko: 유니콘의 뿔
+  ko_rr: Yunikon-ui Ppul
+  zh-TW: 獨角獸之角
+  zh-CN: 独角兽之角
+text:
+  en: |-
+    The equipped monster gains 700 ATK and DEF. When this card is sent from the field to the Graveyard: Return it to the top of the Deck.
+  de: |-
+    Das ausgerüstete Monster erhält 700 ATK und DEF. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird: Lege sie auf das Deck zurück.
+  es: |-
+    El monstruo equipado gana 700 ATK y DEF. Cuando esta carta es mandada del Campo al Cementerio: devuélvela a la parte superior del Deck.
+  fr: |-
+    Le monstre équipé gagne 700 ATK/DEF. Lorsque cette carte est envoyée depuis le Terrain au Cimetière : renvoyez-la au-dessus du Deck.
+  it: |-
+    Il mostro equipaggiato guadagna 700 ATK e DEF. Quando questa carta viene mandata dal Terreno al Cimitero: falla ritornare in cima al Deck.
+  pt: |-
+    O monstro equipado ganha 700 de ATK e DEF. Quando este card for enviado do campo para o Cemitério: devolva-o para o topo do Deck.
+  ja: |-
+    ①：装備モンスターの攻撃力・守備力は７００アップする。②：このカードがフィールドから墓地へ送られた場合に発動する。このカードをデッキの一番上に戻す。
+  ko: |-
+    ①: 장착 몬스터의 공격력 / 수비력은 700 올린다. ②: 이 카드가 필드에서 묘지로 보내졌을 경우에 발동한다. 이 카드를 덱의 맨 위로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    ①：装备怪兽的攻击力·守备力上升700。②：这张卡从场上送去墓地的场合发动。这张卡回到卡组最上面。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: HornoftheUnicorn-SRL-EN-R-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DB1-EN034
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-EN054
+    set_name: Spell Ruler
+    rarities:
+    - Rare
+  - set_number: BP01-EN069
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-EN134
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-ENA29
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SRL-EN054
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: MRL-054
+    set_name: Magic Ruler
+    rarities:
+    - Rare
+  - set_number: SRL-054
+    set_name: Spell Ruler
+    rarities:
+    - Rare
+  - set_number: MRL-E054
+    set_name: Spell Ruler
+    rarities:
+    - Rare
+  de:
+  - set_number: SRL-G054
+    set_name: Spell Ruler
+    rarities:
+    - Rare
+  - set_number: DB1-DE034
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: BP01-DE069
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-DE134
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-DEA29
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SRL-DE054
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Rare
+  es:
+  - set_number: SDH-S054
+    set_name: Spell Ruler
+    rarities:
+    - Rare
+  - set_number: DB1-SP034
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: BP01-SP069
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-SP134
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-SPA29
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SRL-SP054
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Rare
+  fr:
+  - set_number: MDM-F054
+    set_name: Spell Ruler
+    rarities:
+    - Rare
+  - set_number: BP01-FR069
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-FR134
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-FRA29
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SRL-FR054
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Rare
+  it:
+  - set_number: SDM-I054
+    set_name: Spell Ruler
+    rarities:
+    - Rare
+  - set_number: BP01-IT069
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-IT134
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-ITA29
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SRL-IT054
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Rare
+  pt:
+  - set_number: BP02-PT134
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-PTA29
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SRL-PT054
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Rare
+  ja:
+  - set_number: PS-03
+    set_name: Pharaoh's Servant (Japanese)
+    rarities:
+    - Super Rare
+  - set_number: DL1-040
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: BE1-JP034
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP030
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  - set_number: 15AY-JPA29
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+  - set_number: SSD1-JP016
+    set_name: Speed Start Deck Link Edition
+    rarities:
+    - Common
+  ko:
+  - set_number: SRL-K054
+    set_name: Spell Ruler
+    rarities:
+    - Rare
+  - set_number: BP1-KR034
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: 15AY-KRA29
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+  - set_number: SSD1-KR016
+    set_name: Speed Start Deck Link Edition
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 3579
+master_duel_rarity: R

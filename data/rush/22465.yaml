@@ -1,0 +1,66 @@
+konami_id: 22465
+name:
+  en: By Order of the Monarch
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>帝<rt>てい</rt></ruby><ruby>王<rt>おう</rt></ruby>の<ruby>采<rt>さい</rt></ruby><ruby>配<rt>はい</rt></ruby>
+  ja_romaji: Teiō no Saihai
+  ko: 제왕의 지휘
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 1 DARK or LIGHT Attribute Effect Monster with 800 ATK/1000 DEF from your Graveyard to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地の効果モンスター（闇属性・光属性／攻撃力８００／守備力１０００）１体を選んで手札に加える。
+  ko: |-
+    자신 묘지의 효과 몬스터(어둠 속성・빛 속성 / 공격력 800 / 수비력 1000) 1장을 고르고 패에 넣는다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Monarch
+images:
+- index: 1
+  image: ByOrderoftheMonarch-RDKP23-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP23-JP060
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP23-KR060
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1158893

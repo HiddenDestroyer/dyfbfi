@@ -1,0 +1,101 @@
+konami_id: 8996
+password: 97922283
+name:
+  en: Howl of the Wild
+  de: Heulen der Wildnis
+  es: Aullido del Viento
+  fr: Hurlement Sauvage
+  it: Ululato Selvaggio
+  pt: Uivo Selvagem
+  ja: <ruby>野<rt>や</rt></ruby><ruby>生<rt>せい</rt></ruby>の<ruby>咆<rt>ほう</rt></ruby><ruby>哮<rt>こう</rt></ruby>
+  ja_romaji: Yasei no Hōkō
+  ko: 야생의 포효
+  ko_rr:
+  zh-TW: 野生的咆哮
+  zh-CN: 野生的咆哮
+text:
+  en: |-
+    If your monster destroys an opponent's monster by battle and sends it to the GY: Inflict 300 damage to your opponent for each Beast monster you control.
+  de: |-
+    Falls dein Monster ein Monster eines Gegners durch Kampf zerstört und auf den Friedhof legt: Füge deinem Gegner für jedes Ungeheuer-Monster, das du kontrollierst, 300 Schaden zu.
+  es: |-
+    Si tu monstruo destruye un monstruo del adversario en batalla y lo manda al Cementerio: inflige 300 puntos de daño a tu adversario por cada monstruo Bestia que controles.
+  fr: |-
+    Si votre monstre détruit un monstre de l'adversaire au combat et l'envoie au Cimetière : infligez 300 points de dommages à votre adversaire pour chaque monstre Bête que vous contrôlez.
+  it: |-
+    Se un tuo mostro distrugge un mostro dell'avversario in battaglia e lo manda al Cimitero: infliggi 300 danni al tuo avversario per ogni mostro Bestia che controlli.
+  pt:
+  ja: |-
+    自分フィールド上に存在するモンスターが戦闘によって相手モンスターを破壊し墓地へ送った時、自分フィールド上に表側表示で存在する獣族モンスター１体につき相手ライフに３００ポイントダメージを与える。
+  ko: |-
+    자신 필드 위에 존재하는 몬스터가 전투에 의해서 상대 몬스터를 파괴하고 묘지로 보냈을 때, 자신 필드 위에 앞면 표시로 존재하는 야수족 몬스터 1장당 상대 라이프에 300 포인트 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    自己场上存在的怪兽战斗破坏对方怪兽送去墓地时，自己场上表侧表示存在的兽族怪兽每有1只给与对方基本分300分伤害。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: HowloftheWild-SBCB-EN-C-1E.png
+sets:
+  en:
+  - set_number: DREV-EN065
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: SBCB-EN060
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  de:
+  - set_number: DREV-DE065
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: SBCB-DE060
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  es:
+  - set_number: DREV-SP065
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: SBCB-SP060
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: DREV-FR065
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: SBCB-FR060
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  it:
+  - set_number: DREV-IT065
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: SBCB-IT060
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: DREV-JP065
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  ko:
+  - set_number: DREV-KR065
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 122538
+master_duel_rarity: R

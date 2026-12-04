@@ -1,0 +1,147 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4658
+password: 64389297
+name:
+  en: Magical Labyrinth
+  de: Magisches Labyrinth
+  es: Laberinto Mágico
+  fr: Labyrinthe Magique
+  it: Labirinto Magico
+  pt: Labirinto Mágico
+  ja: <ruby>迷<rt>めい</rt></ruby><ruby>宮<rt>きゅう</rt></ruby><ruby>変<rt>へん</rt></ruby><ruby>化<rt>げ</rt></ruby>
+  ja_romaji: Meikyū Henge
+  ko: 미궁 변화
+  ko_rr:
+  zh-TW: 迷宮變化
+  zh-CN: 迷宫变化
+text:
+  en: |-
+    Equip only to "Labyrinth Wall". You can Tribute the equipped monster; Special Summon "Wall Shadow" from your Deck.
+  de: |-
+    Rüste nur „Labyrinthmauern“ mit dieser Karte aus. Du kannst das ausgerüstete Monster als Tribut anbieten; beschwöre „Mauerschatten“ als Spezialbeschwörung von deinem Deck.
+  es: |-
+    Sólo puedes equipar esta carta a "Muro Laberinto". Puedes Sacrificar el monstruo equipado; Invoca de Modo Especial, desde tu Deck, "Muro de Sombra".
+  fr: |-
+    Équipable uniquement à "Mur du Labyrinthe". Vous pouvez Sacrifier le monstre équipé ; Invoquez Spécialement "Ombre du Mur" depuis votre Deck.
+  it: |-
+    Equipaggia solo a "Mura Labirintiche". Puoi offrire come Tributo il mostro equipaggiato; Evoca Specialmente "Muro-Ombra" dal tuo Deck.
+  pt: |-
+    Só pode ser equipado a "Paredes do Labirinto". Você pode oferecer o monstro equipado como Tributo; Invoque por Invocação-Especial "Parede das Sombras" do seu Deck.
+  ja: |-
+    「迷宮壁－ラビリンス・ウォール－」に装備する。「迷宮壁－ラビリンス・ウォール－」と装備したこのカードを生け贄に捧げる事で、デッキから「ウォール・シャドウ」を特殊召喚する。
+  ko: |-
+    "미궁출현－래버린스 월－"에 장착한다. "미궁출현－래버린스 월－"을 장착한 이 카드를 제물로 바치는 것으로, 덱에서 "월 섀도우"를 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    给「迷宮壁」装备。可以通过把「迷宮壁」和装备的这张卡作为祭品，从卡组把「墙壁之影」特殊召唤。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: MagicalLabyrinth-SRL-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: SRL-EN059
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: LCJW-EN231
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-EN059
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRL-059
+    set_name: Magic Ruler
+    rarities:
+    - Common
+  - set_number: SRL-059
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: MRL-E059
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  de:
+  - set_number: SRL-G059
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: LCJW-DE231
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-DE059
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: SDH-S059
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: LCJW-SP231
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-SP059
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F059
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: LCJW-FR231
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-FR059
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I059
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: LCJW-IT231
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-IT059
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT231
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-PT059
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: PS-08
+    set_name: Pharaoh's Servant (Japanese)
+    rarities:
+    - Common
+  - set_number: DL1-043
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: SRL-K059
+    set_name: Spell Ruler
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 3676
+master_duel_rarity: N

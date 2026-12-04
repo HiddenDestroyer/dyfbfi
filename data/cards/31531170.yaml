@@ -1,0 +1,109 @@
+konami_id: 11738
+password: 31531170
+name:
+  en: Harmonic Oscillation
+  de: Harmonische Oszillation
+  es: Oscilación Armónica
+  fr: Oscillation Harmonique
+  it: Oscillazione Armonica
+  pt: Oscilação Harmônica
+  ja: <ruby>共<rt>きょう</rt></ruby><ruby>鳴<rt>めい</rt></ruby>する<ruby>振<rt>しん</rt></ruby><ruby>動<rt>どう</rt></ruby>
+  ja_romaji: Kyōmeisuru Shindō
+  ko: 공명하는 진동
+  ko_rr:
+  zh-TW:
+  zh-CN: 共鸣的振动
+text:
+  en: |-
+    If your opponent has 2 cards in their Pendulum Zones: Target those 2 cards; while both targets are in their Pendulum Zones, you can Pendulum Summon using their Pendulum Scales this turn, but only from the Extra Deck.
+  de: |-
+    Falls dein Gegner 2 Karten in seinen Pendelzonen hat: Wähle die 2 Karten; solange beide gewählte Ziele in ihren Pendelzonen liegen, kannst du in diesem Spielzug Pendelbeschwörungen durchführen und ihre Pendelbereiche dafür verwenden, aber nur vom Extra Deck.
+  es: |-
+    Si tu adversario tiene 2 cartas en sus Zonas del Péndulo: selecciona esas 2 cartas; mientras ambos objetivos estén en sus Zonas del Péndulo, este turno puedes Invocar por Péndulo usando sus Escalas de Péndulo, pero sólo desde el Deck Extra.
+  fr: |-
+    Si votre adversaire a 2 cartes dans ses Zones Pendule : ciblez ces 2 cartes ; tant que les deux cibles sont dans leur Zone Pendule, vous pouvez Invoquer par Pendulation en utilisant leur Échelle Pendule ce tour, mais uniquement depuis l'Extra Deck.
+  it: |-
+    Se il tuo avversario ha 2 carte nelle sue Zone Pendulum: scegli come bersaglio quelle 2 carte; mentre entrambi i bersagli sono nella sua Zona Pendulum, puoi Evocare Pendulum utilizzando i suoi Valori Pendulum in questo turno, ma solo dall'Extra Deck.
+  pt: |-
+    Se seu oponente tiver 2 cards nas Zonas de Pêndulo dele: escolha esses 2 cards; enquanto os dois alvos estiverem nas Zonas de Pêndulo dele, neste turno, você pode Invocar por Invocação-Pêndulo usando as Escalas de Pêndulo dele, mas apenas do Deck Adicional.
+  ja: |-
+    ①：相手のＰゾーンにカードが２枚存在する場合、そのカード２枚を対象として発動できる。そのカード２枚が相手のＰゾーンに存在し、このターン自分がＰ召喚する場合、相手のＰスケール一組でＰ召喚できる。その場合、エクストラデッキからしかモンスターをＰ召喚できない。
+  ko: |-
+    ①: 상대 펜듈럼 존에 카드가 2장 존재할 경우, 그 카드 2장을 대상으로 하고 발동할 수 있다. 그 카드 2장이 상대 펜듈럼 존에 존재하고, 이 턴에 자신이 펜듈럼 소환할 경우, 상대 펜듈럼 스케일 1세트로 펜듈럼 소환할 수 있다. 그 경우, 엑스트라 덱에서밖에 몬스터를 펜듈럼 소환할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：对方的灵摆区域有2张卡存在的场合，以那2张卡为对象才能发动。那2张卡在对方的灵摆区域存在，这个回合自己灵摆召唤的场合，可以用对方一组灵摆刻度来灵摆召唤。那个场合，不是从额外卡组不能把怪兽灵摆召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: HarmonicOscillation-MP16-EN-C-1E.png
+sets:
+  en:
+  - set_number: CROS-EN063
+    set_name: Crossed Souls
+    rarities:
+    - Short Print
+  - set_number: MP16-EN028
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: CROS-DE063
+    set_name: Crossed Souls
+    rarities:
+    - Short Print
+  - set_number: MP16-DE028
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: CROS-SP063
+    set_name: Crossed Souls
+    rarities:
+    - Short Print
+  - set_number: MP16-SP028
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: CROS-FR063
+    set_name: Crossed Souls
+    rarities:
+    - Short Print
+  - set_number: MP16-FR028
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: CROS-IT063
+    set_name: Crossed Souls
+    rarities:
+    - Short Print
+  - set_number: MP16-IT028
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: CROS-PT063
+    set_name: Crossed Souls
+    rarities:
+    - Short Print
+  - set_number: MP16-PT028
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: CROS-JP063
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  ko:
+  - set_number: CROS-KR063
+    set_name: Crossed Souls
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 334823

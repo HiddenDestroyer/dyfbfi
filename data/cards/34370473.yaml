@@ -1,0 +1,139 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5903
+password: 34370473
+name:
+  en: Gryphon's Feather Duster
+  de: Gryphons Flederwisch
+  es: Polvo de Ala de Grifo
+  fr: Plumeau en Plume de Griffon
+  it: Spolverino del Grifone
+  pt: Espanador de Grifo
+  ja: グリフォンの<ruby>羽<rt>は</rt></ruby><ruby>根<rt>ね</rt></ruby><ruby>帚<rt>ぼうき</rt></ruby>
+  ja_romaji: Gurifon no Hanebōki
+  ko: 그리폰의 깃털
+  ko_rr:
+  zh-TW: 獅鷲羽毛掃
+  zh-CN: 狮鹫羽毛扫
+text:
+  en: |-
+    Destroy all Spell and Trap Cards on your side of the field. Increase your Life Points by the number of destroyed cards x 500 points.
+  de: |-
+    Zerstöre alle Zauber- und Fallenkarten auf deiner Spielfeldseite. Erhöhe deine Life Points um die Anzahl der Karten x 500 Punkte.
+  es: |-
+    Destruye todas las Cartas Mágicas y de Trampa en tu Campo. Aumenta tus Life Points en el número de cartas destruidas x 500 puntos.
+  fr: |-
+    Détruisez toutes les Cartes Magie et Piège sur votre Terrain. Augmentez vos Life Points du nombre de cartes détruites x 500 points.
+  it: |-
+    Distruggi tutte le Carte Magia e Trappola sul tuo Terreno. Aumenta i tuoi Life Points del numero delle carte distrutte x 500 punti.
+  pt: |-
+    Destrua todos os Cards de Magia e Armadilha no seu campo. Aumente seus PV pelo número de cards destruídos x 500.
+  ja: |-
+    自分フィールド上に存在する全ての魔法・罠カードを破壊する。自分は破壊したカードの数×５００ライフポイント回復する。
+  ko: |-
+    자신 필드 위에 존재하는 모든 마법/함정 카드를 파괴한다. 자신은 파괴한 카드의 수 × 500 라이프 포인트를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上存在的全部魔法·陷阱卡破坏。自己回复破坏的卡数量×500基本分。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: GryphonsFeatherDuster-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN092
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN091
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: IOC-EN091
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-091
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE092
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE091
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: IOC-DE091
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP092
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP091
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: IOC-SP091
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR092
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR091
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: IOC-FR091
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT092
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT091
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: IOC-IT091
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: IOC-PT091
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 307-036
+    set_name: Invader of Darkness (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP092
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR091
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR092
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12688
+master_duel_rarity: N

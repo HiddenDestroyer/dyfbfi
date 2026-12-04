@@ -1,0 +1,101 @@
+konami_id: 10285
+password: 23269426
+name:
+  en: Final Gesture
+  de: Abschiedsgeste
+  es: Gesto Final
+  fr: Geste Final
+  it: Gesto Finale
+  pt: Gesto Final
+  ja: <ruby>最<rt>さい</rt></ruby><ruby>期<rt>ご</rt></ruby>の<ruby>同<rt>どう</rt></ruby><ruby>調<rt>ちょう</rt></ruby>
+  ja_romaji: Saigo no Dōchō
+  ko: 최후의 동조
+  ko_rr:
+  zh-TW: 臨終的同調
+  zh-CN: 最后的同调
+text:
+  en: |-
+    Target 1 face-up Level 3 monster you control; Special Summon 1 monster with the same name as that monster from your hand or Graveyard. Its effects are negated. During the End Phase of this turn, destroy the face-up monster that was targeted by this card.
+  de: |-
+    Wähle 1 offenes Monster der Stufe 3, das du kontrollierst; beschwöre 1 Monster mit demselben Namen wie das Monster als Spezialbeschwörung von deiner Hand oder deinem Friedhof. Seine Effekte werden annulliert. Während der End Phase dieses Spielzugs, zerstöre das offene Monster, das durch diese Karte als Ziel gewählt wurde.
+  es: |-
+    Selecciona 1 monstruo de Nivel 3 boca arriba que controles; Invoca de Modo Especial, desde tu mano o Cementerio, 1 monstruo con el mismo nombre que ese monstruo. Sus efectos son negados. Durante la End Phase de este turno, destruye al monstruo boca arriba que fue seleccionado por esta carta.
+  fr: |-
+    Ciblez 1 monstre de Niveau 3 face recto que vous contrôlez ; Invoquez Spécialement 1 monstre du même nom que le monstre depuis votre main ou Cimetière. Ses effets sont annulés. Durant la End Phase de ce tour, détruisez le monstre face recto qui était ciblé par cette carte.
+  it: |-
+    Scegli come bersaglio 1 mostro di Livello 3 scoperto che controlli; Evoca Specialmente 1 mostro con lo stesso nome di quel mostro dalla tua mano o Cimitero. I suoi effetti sono annullati. Durante la End Phase di questo turno, distruggi il mostro scoperto che è stato scelto come bersaglio da questa carta.
+  pt:
+  ja: |-
+    ①：自分フィールドのレベル３モンスター１体を対象として発動できる。その同名モンスター１体を自分の手札・墓地から特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化される。対象のモンスターはこのターンのエンドフェイズに破壊される。
+  ko: |-
+    ①: 자신 필드의 레벨 3 몬스터 1장을 대상으로 하고 발동할 수 있다. 그와 같은 이름의 몬스터 1장을 자신의 패 / 묘지에서 특수 소환한다. 이 효과로 특수 소환한 몬스터의 효과는 무효화된다. 대상 몬스터는 이 턴의 엔드 페이즈에 파괴된다.
+  zh-TW: |-
+    可选择我方场上的1只等级3的怪兽并发动。从我方手牌、墓地挑选1只与被选择怪兽同名的怪兽特殊召唤。以此效果特殊召唤的怪兽的效果被无效化。此回合的结束阶段时，破坏被选择的怪兽。
+  zh-CN: |-
+    ①：以自己场上的１只等级３怪兽为对象可以发动。从自己的手牌・墓地将１只该同名怪兽特殊召唤。以此效果特殊召唤的怪兽的效果无效化。对象怪兽将在此回合的结束阶段被破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: FinalGesture-ABYR-EN-C-1E.png
+sets:
+  en:
+  - set_number: ABYR-EN063
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  de:
+  - set_number: ABYR-DE063
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  es:
+  - set_number: ABYR-SP063
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  fr:
+  - set_number: ABYR-FR063
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  it:
+  - set_number: ABYR-IT063
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  ja:
+  - set_number: ABYR-JP063
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  - set_number: TW01-JP096
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: ABYR-KR063
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  - set_number: TW01-KR096
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-TW:
+  - set_number: ABYR-TC063
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: TW01-SC096
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 242926
+master_duel_rarity: N

@@ -1,0 +1,213 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6054
+password: 3136426
+name:
+  en: Level Limit - Area B
+  de: Stufenbeschränkung - Gebiet B
+  es: Límite de Nivel - Área B
+  fr: Limite de Niveau - Zone B
+  it: Livello Limite - Area B
+  pt: Limite de Nível- Área B
+  ja: レベル<ruby>制<rt>せい</rt></ruby><ruby>限<rt>げん</rt></ruby>Ｂ<ruby>地<rt>ち</rt></ruby><ruby>区<rt>く</rt></ruby>
+  ja_romaji: Reberu Seigen Bī Chiku
+  ko: 레벨 제한 B구역
+  ko_rr:
+  zh-TW: 等級限制B地區
+  zh-CN: 等级限制Ｂ地区
+text:
+  en: |-
+    Change all face-up Level 4 or higher monsters to Defense Position.
+  de: |-
+    Ändere alle offenen Monster der Stufe 4 oder höher in die Verteidigungsposition.
+  es: |-
+    Cambia todos los monstruos boca arriba de Nivel 4 o mayor a Posición de Defensa.
+  fr: |-
+    Changez tous les monstres de min. Niveau 4 face recto en Position de Défense.
+  it: |-
+    Metti in Posizione di Difesa tutti i mostri scoperti di Livello 4 o superiore.
+  pt: |-
+    Coloque em Posição de Defesa todos os monstros de Nível 4 ou mais com a face para cima.
+  ja: |-
+    フィールド上のレベル４以上のモンスターは守備表示になる。
+  ko: |-
+    필드 위의 레벨 4 이상의 몬스터는 수비 표시가 된다.
+  zh-TW: |-
+    场上等级4或以上的怪兽变为守备表示。
+  zh-CN: |-
+    场上的4星以上的怪兽变成守备表示。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: LevelLimitAreaB-AP07-EN-SR-UE.png
+sets:
+  en:
+  - set_number: SD3-EN024
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR2-EN205
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: LCYW-EN279
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: AP07-EN010
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  - set_number: AST-092
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  de:
+  - set_number: AST-DE092
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: SD3-DE024
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR2-DE205
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: LCYW-DE279
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: AP07-DE010
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  es:
+  - set_number: AST-SP092
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: SD3-SP024
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR2-SP205
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: LCYW-SP279
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: AP07-SP010
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: AST-FR092
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: SD3-FR024
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR2-FR205
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: LCYW-FR279
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: AP07-FR010
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  it:
+  - set_number: AST-IT092
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: SD3-IT024
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR2-IT205
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: LCYW-IT279
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: AP07-IT010
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: AST-PT092
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: SD3-PT024
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: AP07-PT010
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: 309-037
+    set_name: Pharaoh's Inheritance
+    rarities:
+    - Common
+  - set_number: SD3-JP024
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: EE2-JP205
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Rare
+  - set_number: GS05-JP016
+    set_name: Gold Series 2013
+    rarities:
+    - Common
+    - Gold Rare
+    - Gold Secret Rare
+  ko:
+  - set_number: AST-KR092
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: SD3-KR024
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: HGP2-KR205
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Rare
+  - set_number: ESP3-KR039
+    set_name: Expansion Pack Vol.3
+    rarities:
+    - Rare
+  - set_number: GS05-KR016
+    set_name: Gold Series 2013
+    rarities:
+    - Common
+    - Gold Rare
+    - Gold Secret Rare
+  zh-TW:
+  - set_number: SP02-TC049
+    set_name: Starter Pack Volume 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 333
+master_duel_rarity: R

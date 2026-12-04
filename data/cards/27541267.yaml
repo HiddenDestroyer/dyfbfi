@@ -1,0 +1,118 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10010
+password: 27541267
+name:
+  en: Infestation Pandemic
+  de: Befallpandemie
+  es: Pandemia de Infestación
+  fr: Pandémie d'Infestation
+  it: Infestazione Pandemica
+  pt: Infestação Pandêmica
+  ja: <ruby>侵<rt>しん</rt></ruby><ruby>略<rt>りゃく</rt></ruby>の<ruby>汎<rt>はん</rt></ruby><ruby>発<rt>ぱつ</rt></ruby><ruby>感<rt>かん</rt></ruby><ruby>染<rt>せん</rt></ruby>
+  ja_romaji: Shinryaku no Hanpatsu Kansen
+  ko: 침략의 범발감염
+  ko_rr:
+  zh-TW: 侵略的泛發感染
+  zh-CN: 侵略的泛发感染
+text:
+  en: |-
+    All face-up "lswarm" monsters you currently control are unaffected by other Spell/Trap effects this turn.
+  de: |-
+    Alle offenen „lschar“-Monster, die du derzeit kontrollierst, bleiben in diesem Spielzug von anderen Zauber-/Falleneffekten unberührt.
+  es: |-
+    Todos los monstruos "Horda" boca arriba que controles en este momento no son afectados este turno por otras Cartas Mágicas/de Trampa.
+  fr: |-
+    Ce tour, tous les monstres "Colonie" face recto que vous contrôlez actuellement ne sont pas affectés par d'autres effets de Magie/Piège.
+  it: |-
+    Tutti i mostri "Branco" scoperti che controlli attualmente sono immuni agli effetti delle altre Carte Magia/Trappola in questo turno.
+  pt: |-
+    Todos os monstros "Hordeum" com a face para cima que você controla atualmente não são afetados por outros efeitos de Magia/Armadilha neste turno.
+  ja: |-
+    ①：自分フィールドの全ての「ヴェルズ」モンスターは、ターン終了時までこのカード以外の魔法・罠カードの効果を受けない。
+  ko: |-
+    ①: 자신 필드의 모든 "벨즈" 몬스터는, 턴 종료시까지 이 카드 이외의 마법 / 함정 카드의 효과를 받지 않는다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上的所有“邪蚀”怪兽直至回合结束时为止不受其他魔法・陷阱卡的效果影响。
+card_type: Spell
+property: Quick-Play
+series:
+- Infestation
+images:
+- index: 1
+  image: InfestationPandemic-HA07-EN-ScR-1E.png
+sets:
+  en:
+  - set_number: HA07-EN068
+    set_name: 'Hidden Arsenal 7: Knight of Stars'
+    rarities:
+    - Secret Rare
+  - set_number: DT07-EN096
+    set_name: Duel Terminal 7b
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: HA07-DE068
+    set_name: 'Hidden Arsenal 7: Knight of Stars'
+    rarities:
+    - Secret Rare
+  es:
+  - set_number: HA07-SP068
+    set_name: 'Hidden Arsenal 7: Knight of Stars'
+    rarities:
+    - Secret Rare
+  fr:
+  - set_number: HA07-FR068
+    set_name: 'Hidden Arsenal 7: Knight of Stars'
+    rarities:
+    - Secret Rare
+  it:
+  - set_number: HA07-IT068
+    set_name: 'Hidden Arsenal 7: Knight of Stars'
+    rarities:
+    - Secret Rare
+  pt:
+  - set_number: HA07-PT068
+    set_name: 'Hidden Arsenal 7: Knight of Stars'
+    rarities:
+    - Secret Rare
+  ja:
+  - set_number: DT14-JP046
+    set_name: Duel Terminal - Ouroboros, Wicked Dragon of Destruction!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DTC3-JP118
+    set_name: Duel Terminal Chronicle 3 - Chapter of Destruction
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DS13-JPD23
+    set_name: 'Duelist Set: Version Dark Returner'
+    rarities:
+    - Common
+  - set_number: LVP1-JP025
+    set_name: LINK VRAINS Pack
+    rarities:
+    - Common
+  ko:
+  - set_number: DS13-KRD23
+    set_name: 'Duelist Set: Version Dark Returner'
+    rarities:
+    - Common
+  - set_number: HA07-KR068
+    set_name: 'Hidden Arsenal 7: Knight of Stars'
+    rarities:
+    - Secret Rare
+  - set_number: LVP1-KR025
+    set_name: LINK VRAINS Pack
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26SP-SC118
+    set_name: Tournament Pack 2026 Vol.1 (Simplified Chinese)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 219208
+master_duel_rarity: SR

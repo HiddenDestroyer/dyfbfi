@@ -1,0 +1,150 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11449
+password: 46259438
+name:
+  en: Contract Laundering
+  de: Vertrag verbrennen
+  es: Lavado de Contrato
+  fr: Blanchissement de Contrat
+  it: Riciclaggio di Contratto
+  pt: Quebra de Pacto
+  ja: <ruby>契約洗浄<rt>リース・ロンダリング</rt></ruby>
+  ja_romaji: Rīsu Raundaringu
+  ko: 리스 론더링
+  ko_rr:
+  zh-TW: 契約洗淨
+  zh-CN: 契约洗净
+text:
+  en: |-
+    Destroy as many "Dark Contract" cards in your Spell & Trap Zone as possible, and if you do, draw the same number of cards you destroyed, then gain 1000 LP for each card you drew with this effect.
+  de: |-
+    Zerstöre so viele „Dunkler Vertrag“-Karten in deiner Zauber- & Fallenzone wie möglich und falls du dies tust, ziehe dieselbe Anzahl Karten, die du zerstört hast, dann erhältst du 1000 LP für jede Karte, die du durch diesen Effekt gezogen hast.
+  es: |-
+    Destruye tantas cartas "Contrato Oscuro" en tu Zona de Magia y Trampas como sea posible y, si lo haces, roba la misma cantidad de cartas que destruiste, y después gana 1000 LP por cada carta que robaste por este efecto.
+  fr: |-
+    Détruisez autant de cartes "Contrat des Ténèbres" dans votre Zone Magie & Piège que possible, et si vous le faites, piochez le même nombre de cartes que vous avez détruites, puis gagnez 1000 LP pour chaque carte que vous avez piochée avec cet effet.
+  it: |-
+    Distruggi tante carte "Contratto Oscuro" nella tua Zona Magie & Trappole quante possibile e, se lo fai, pesca lo stesso numero di carte che hai distrutto, poi guadagni 1000 LP per ogni carta che hai pescato con questo effetto.
+  pt: |-
+    Destrua tantos cards "Pacto Obscuro" na sua Zona de Magias & Armadilhas quanto possível e, se isso acontecer, compre o mesmo número de cards que você destruiu e, depois, ganhe 1000 PV para cada card que você comprou com este efeito.
+  ja: |-
+    ①：自分の魔法＆罠ゾーンの「契約書」カードを全て破壊する。破壊した数だけ自分はデッキからドローする。その後、自分はドローした数×１０００ＬＰ回復する。
+  ko: |-
+    ①: 자신 마법 & 함정 존의 "계약서" 카드를 전부 파괴한다. 파괴한 수만큼 자신은 덱에서 드로우한다. 그 후, 자신은 드로우한 수 × 1000 LP 회복한다.
+  zh-TW:
+  zh-CN: |-
+    ①：将自己的魔法与陷阱区域的“契约书”卡全部破坏，自己依其数量抽牌。然后，自己恢复所抽数量×1000LP。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ContractLaundering-SDPD-EN-C-1E.png
+sets:
+  en:
+  - set_number: DOCS-EN096
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: MP16-EN171
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDPD-EN037
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  de:
+  - set_number: DOCS-DE096
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: MP16-DE171
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDPD-DE037
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: DOCS-SP096
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: MP16-SP171
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDPD-SP037
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: DOCS-FR096
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: MP16-FR171
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDPD-FR037
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: DOCS-IT096
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: MP16-IT171
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDPD-IT037
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  pt:
+  - set_number: DOCS-PT096
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: MP16-PT171
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDPD-PT037
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  ja:
+  - set_number: SPRG-JP011
+    set_name: 'Booster SP: Raging Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SD30-JP037
+    set_name: 'Structure Deck: Pendulum Domination'
+    rarities:
+    - Common
+  ko:
+  - set_number: SPRG-KR011
+    set_name: 'Booster SP: Raging Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SD30-KR037
+    set_name: 'Structure Deck: Pendulum Domination'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25BZ-SC208
+    set_name: Doom of Dimensions Patchwork Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 324436
+master_duel_rarity: N

@@ -1,0 +1,81 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7650
+password: 60627999
+name:
+  en: Sanguine Swamp
+  de: Blutroter Sumpf
+  es: Pantano Sanguíneo
+  fr: Marais de Sang
+  it: Palude Sanguigna
+  pt: Pântano Sanguíneo
+  ja: <ruby>血<rt>ち</rt></ruby>の<ruby>沼<rt>ぬま</rt></ruby><ruby>地<rt>ち</rt></ruby>
+  ja_romaji: Chi no Numachi
+  ko: 희생의 늪지
+  ko_rr:
+  zh-TW: 血之沼地
+  zh-CN: 血之沼地
+text:
+  en: |-
+    If you control any other Spell or Trap Cards, destroy this card. Face-down Spell and Trap Cards cannot be activated. Destroy this card during your 2nd Standby Phase after activation.
+  de: |-
+    Falls du andere Zauber- oder Fallenkarten kontrollierst, zerstöre diese Karte. Verdeckte Zauber- und Fallenkarten können nicht aktiviert werden. Zerstöre diese Karte während deiner 2. Standby Phase nach ihrer Aktivierung.
+  es: |-
+    Si controlas otras cartas Mágicas o de Trampa, destruye esta carta. Las Cartas Mágicas y de Trampa boca abajo no pueden ser activadas. Destruye esta carta durante la 2da. Standby Phase después de activada.
+  fr: |-
+    Si vous contrôlez une autre Carte Magie ou Piège, détruisez cette carte. Les Cartes Magie et Piège face verso ne peuvent pas être activées. Détruisez cette carte durant votre 2ème Standby Phase après l'activation.
+  it: |-
+    Se controlli una qualsiasi altra Carta Magia o Trappola, distruggi questa carta. Le Carte Magia e le Carte Trappola coperte non possono essere attivate. Distruggi questa carta durante la tua seconda Standby Phase dopo l'attivazione.
+  pt:
+  ja: |-
+    自分フィールド上にこのカード以外の魔法・罠カードが存在している場合、このカードを破壊する。このカードがフィールド上に存在する限り、魔法＆罠カードゾーンにセットされたカードは発動できない。２回目の自分のスタンバイフェイズ時にこのカードを破壊する。
+  ko: |-
+    자신 필드 위에 이 카드 이외의 마법/함정 카드가 존재하고 있을 경우, 이 카드를 파괴한다. 이 카드가 필드 위에 존재하는 한, 마법 & 함정 카드 존에 세트된 카드는 발동할 수 없다. 2번째 자신의 스텐바이 페이즈시에 이 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有这张卡以外的魔法·陷阱卡存在的场合，这张卡破坏。只要这张卡在场上存在，魔法与陷阱卡区域盖放的卡不能发动。第2次的自己的准备阶段时这张卡破坏。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: SanguineSwamp-LODT-EN-C-UE.png
+sets:
+  en:
+  - set_number: LODT-EN077
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  de:
+  - set_number: LODT-DE077
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  es:
+  - set_number: LODT-SP077
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  fr:
+  - set_number: LODT-FR077
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  it:
+  - set_number: LODT-IT077
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ja:
+  - set_number: LODT-JP077
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR077
+    set_name: Light of Destruction
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 83583
+master_duel_rarity: R

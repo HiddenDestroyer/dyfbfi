@@ -1,0 +1,85 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8690
+password: 42167046
+name:
+  en: Widespread Dud
+  de: Ferngesteuerter Blindgänger
+  es: Fiasco Extendido
+  fr: Faux Big-Bang
+  it: Fallimento Diffuso
+  pt: Fracasso Generalizado
+  ja: グレイモヤ<ruby>不<rt>ふ</rt></ruby><ruby>発<rt>はつ</rt></ruby><ruby>弾<rt>だん</rt></ruby>
+  ja_romaji: Gureimoya Fuhatsudan
+  ko: 회색 안개 불발탄
+  ko_rr:
+  zh-TW: 闊劍式未爆彈
+  zh-CN: 阔剑式未爆弹
+text:
+  en: |-
+    Select 2 face-up Attack Position monsters on the field. When any of the selected monsters are removed from the field, destroy this card. When this card is destroyed, destroy the selected monster(s).
+  de: |-
+    Wähle 2 Monster in offener Angriffsposition auf dem Spielfeld. Wenn mindestens eins der gewählten Monster vom Spielfeld entfernt wird, zerstöre diese Karte. Wenn diese Karte zerstört wird, zerstöre die gewählten Monster.
+  es: |-
+    Selecciona 2 monstruos en Posición de Ataque boca arriba en el Campo. Cuando cualquiera de los monstruos seleccionados son retirados del Campo, destruye esta carta. Cuando esta carta es destruida, destruye los monstruos seleccionados.
+  fr: |-
+    Sélectionnez 2 monstres en Position d'Attaque face recto sur le Terrain. Lorsqu'un des monstres sélectionnés est retiré du Terrain, détruisez cette carte. Lorsque cette carte est détruite, détruisez les monstres sélectionnés.
+  it: |-
+    Scegli 2 mostri scoperti in Posizione di Attacco sul Terreno. Quando uno de mostri scelti viene rimosso dal Terreno, distruggi questa carta. Quando questa carta viene distrutta, distruggi i mostri scelti.
+  pt:
+  ja: |-
+    フィールド上に表側攻撃表示で存在するモンスター２体を選択して発動できる。選択したモンスターがフィールド上から離れた時、このカードを破壊する。このカードが破壊された時、選択したモンスターを破壊する。
+  ko: |-
+    필드 위에 앞면 공격 표시로 존재하는 몬스터 2장을 선택하고 발동한다. 선택한 몬스터가 필드 위에서 벗어났을 때, 이 카드를 파괴한다. 이 카드가 파괴되었을 때, 선택한 몬스터를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    选择场上表侧攻击表示存在的2只怪兽才能发动。选择的怪兽从场上离开时，这张卡破坏。这张卡破坏时，选择的怪兽破坏。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: WidespreadDud-ABPF-EN-SP-1E.png
+sets:
+  en:
+  - set_number: ABPF-EN079
+    set_name: Absolute Powerforce
+    rarities:
+    - Short Print
+  de:
+  - set_number: ABPF-DE079
+    set_name: Absolute Powerforce
+    rarities:
+    - Short Print
+  es:
+  - set_number: ABPF-SP079
+    set_name: Absolute Powerforce
+    rarities:
+    - Short Print
+  fr:
+  - set_number: ABPF-FR079
+    set_name: Absolute Powerforce
+    rarities:
+    - Short Print
+  it:
+  - set_number: ABPF-IT079
+    set_name: Absolute Powerforce
+    rarities:
+    - Short Print
+  ja:
+  - set_number: ABPF-JP079
+    set_name: Absolute Powerforce
+    rarities:
+    - Normal Rare
+  - set_number: DE04-JP121
+    set_name: Duelist Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: ABPF-KR079
+    set_name: Absolute Powerforce
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 109256
+master_duel_rarity: R

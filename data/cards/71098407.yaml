@@ -1,0 +1,200 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10551
+password: 71098407
+name:
+  en: Memory Loss
+  de: Gedächtnisverlust
+  es: Pérdida de Memoria
+  fr: Perte de Mémoire
+  it: Perdita di Memoria
+  pt: Perda de Memória
+  ja: もの<ruby>忘<rt>わす</rt></ruby>れ
+  ja_romaji: Monowasure
+  ko: 건망증
+  ko_rr:
+  zh-TW: 喪失記憶
+  zh-CN: 丧失记忆
+text:
+  en: |-
+    When an effect of an Attack Position monster your opponent controls is activated: Negate that effect, and if you do, change that monster to face-up Defense Position.
+  de: |-
+    Wenn der Effekt eines Monsters in Angriffsposition, das dein Gegner kontrolliert, aktiviert wird: Annulliere den Effekt und falls du dies tust, ändere das Monster in die offene Verteidigungsposition.
+  es: |-
+    Cuando un efecto de un monstruo en Posición de Ataque que controle tu adversario es activado: niega ese efecto y, si lo haces, cambia ese monstruo a Posición de Defensa boca arriba.
+  fr: |-
+    Lorsqu'un effet de monstre en Position d'Attaque contrôlé par votre adversaire est activé : annulez l'effet, et si vous le faites, changez le monstre en Position de Défense face recto.
+  it: |-
+    Quando viene attivato l'effetto di un mostro in Posizione di Attacco controllato dal tuo avversario: annulla quell'effetto e, se lo fai, metti quel mostro scoperto in Posizione di Difesa.
+  pt: |-
+    Quando um efeito de um monstro em Posição de Ataque que seu oponente controla for ativado: negue esse efeito e, se isso acontecer, coloque esse monstro com a face para cima em Posição de Defesa.
+  ja: |-
+    相手フィールド上に表側攻撃表示で存在するモンスターの効果が発動した時に発動できる。その発動した効果を無効にし、そのモンスターを表側守備表示にする。
+  ko: |-
+    상대 필드 위에 앞면 공격 표시로 존재하는 몬스터의 효과가 발동했을 때에 발동할 수 있다. 그 발동한 효과를 무효로 하고, 그 몬스터를 앞면 수비 표시로 한다.
+  zh-TW: |-
+    对手场上以表侧攻击表示存的怪兽的效果发动时可发动。使该发动效果无效，该怪兽变为表侧守备表示。
+  zh-CN: |-
+    对方场上表侧攻击表示存在的怪兽的效果发动时才能发动。那个发动的效果无效，那只怪兽变成表侧守备表示。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: MemoryLoss-SGX1-EN-C-1E.png
+sets:
+  en:
+  - set_number: LTGY-EN070
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: BP03-EN229
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP14-EN045
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SGX1-ENG19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: BPW2-EN096
+    set_name: 'War of the Giants: Round 2'
+    rarities:
+    - Common
+  - set_number: WGRT-EN096
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  de:
+  - set_number: LTGY-DE070
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: WGRT-DE096
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: BP03-DE229
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP14-DE045
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SGX1-DEG19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  es:
+  - set_number: LTGY-SP070
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: WGRT-SP096
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: BP03-SP229
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP14-SP045
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SGX1-SPG19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: LTGY-FR070
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: WGRT-FR096
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: BP03-FR229
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP14-FR045
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SGX1-FRG19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  it:
+  - set_number: LTGY-IT070
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: WGRT-IT096
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: BP03-IT229
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP14-IT045
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SGX1-ITG19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: LTGY-PT070
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: WGRT-PT096
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: BP03-PT229
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP14-PT045
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SGX1-PTG19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: LTGY-JP070
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  ko:
+  - set_number: LTGY-KR070
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: LTGY-TC070
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 248948
+master_duel_rarity: R

@@ -1,0 +1,86 @@
+konami_id: 10287
+password: 95642274
+name:
+  en: The Humble Sentry
+  de: Der demütige Wachposten
+  es: El Centinela Humilde
+  fr: La Sentinelle Humble
+  it: L'Umile Sentinella
+  pt: Sentinela Humilde
+  ja: <ruby>謙<rt>けん</rt></ruby><ruby>虚<rt>きょ</rt></ruby>な<ruby>番<rt>ばん</rt></ruby><ruby>兵<rt>ぺい</rt></ruby>
+  ja_romaji: Kenkyo na Banpei
+  ko: 겸허한 파수병
+  ko_rr:
+  zh-TW: 謙虛的番兵
+  zh-CN: 谦虚的门卫
+text:
+  en: |-
+    Reveal your hand, choose 1 card, and shuffle it into the Deck.
+  de: |-
+    Zeige deine Hand vor, bestimme 1 Karte und mische sie ins Deck.
+  es: |-
+    Muestra tu mano, elige 1 carta y barájala al Deck.
+  fr: |-
+    Révélez votre main, choisissez 1 carte, et mélangez-la dans le Deck.
+  it: |-
+    Rivela la tua mano, seleziona 1 carta e mischiala nel Deck.
+  pt:
+  ja: |-
+    自分の手札を公開し、その中からカードを１枚選んでデッキに戻す。
+  ko: |-
+    자신의 패를 공개하고, 그 중에서 카드를 1장 골라 덱으로 되돌린다.
+  zh-TW: |-
+    公开我方的手牌，从中挑选1张卡牌返回至牌组。
+  zh-CN: |-
+    自己手卡公开，从那之中选1张卡回到卡组。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: TheHumbleSentry-ABYR-EN-SP-UE.png
+sets:
+  en:
+  - set_number: ABYR-EN065
+    set_name: Abyss Rising
+    rarities:
+    - Short Print
+  de:
+  - set_number: ABYR-DE065
+    set_name: Abyss Rising
+    rarities:
+    - Short Print
+  es:
+  - set_number: ABYR-SP065
+    set_name: Abyss Rising
+    rarities:
+    - Short Print
+  fr:
+  - set_number: ABYR-FR065
+    set_name: Abyss Rising
+    rarities:
+    - Short Print
+  it:
+  - set_number: ABYR-IT065
+    set_name: Abyss Rising
+    rarities:
+    - Short Print
+  ja:
+  - set_number: ABYR-JP065
+    set_name: Abyss Rising
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: ABYR-KR065
+    set_name: Abyss Rising
+    rarities:
+    - Normal Rare
+  zh-TW:
+  - set_number: ABYR-TC065
+    set_name: Abyss Rising
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 243280
+master_duel_rarity: N

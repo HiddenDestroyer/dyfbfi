@@ -1,0 +1,321 @@
+konami_id: 7399
+password: 44947065
+name:
+  en: Burden of the Mighty
+  de: Bürde des Mächtigen
+  es: Carga del Poderoso
+  fr: Fardeau du Puissant
+  it: Fardello del Potente
+  pt: Fardo do Poderoso
+  ja: <ruby>強<rt>きょう</rt></ruby><ruby>者<rt>しゃ</rt></ruby>の<ruby>苦<rt>く</rt></ruby><ruby>痛<rt>つう</rt></ruby>
+  ja_romaji: Kyōsha no Kutsū
+  ko: 강자의 고통
+  ko_rr: Gangja-ui Gotong
+  zh-TW: 強者的苦痛
+  zh-CN: 强者的苦痛
+text:
+  en: |-
+    Each face-up monster your opponent controls loses 100 ATK x its own Level.
+  de: |-
+    Jedes offene Monster, das dein Gegner kontrolliert, verliert 100 ATK x seine Stufe.
+  es: |-
+    Cada monstruo boca arriba que controle tu adversario pierde 100 ATK x su propio Nivel.
+  fr: |-
+    Chaque monstre face recto contrôlé par votre adversaire perd 100 ATK x son propre Niveau.
+  it: |-
+    Ogni mostro scoperto controllato dal tuo avversario perde 100 ATK x il suo stesso Livello.
+  pt: |-
+    Cada monstro com a face para cima que seu oponente controla perde 100 de ATK x o seu próprio Nível.
+  ja: |-
+    ①：相手フィールドのモンスターの攻撃力は、そのモンスターのレベル×１００ダウンする。
+  ko: |-
+    ①: 상대 필드의 몬스터의 공격력은, 그 몬스터의 레벨 × 100 내린다.
+  zh-TW: |-
+    对手场上怪兽的攻击力下降该怪兽等级×100点。
+  zh-CN: |-
+    ①：对方场上的怪兽的攻击力下降那怪兽的等级×100。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: BurdenoftheMighty-STAX-EN-C-1E.png
+sets:
+  en:
+  - set_number: WC08-EN002
+    set_name: Yu-Gi-Oh! World Championship 2008 promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SDWS-EN019
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: YS12-EN028
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: BP01-EN045
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Rare
+    - Starfoil Rare
+  - set_number: SDOK-EN030
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: YS16-EN029
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: YS17-EN029
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: YS18-EN030
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: STAX-EN032
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  de:
+  - set_number: WC08-DE002
+    set_name: Yu-Gi-Oh! World Championship 2008 promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SDWS-DE019
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: YS12-DE028
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: BP01-DE045
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Rare
+    - Starfoil Rare
+  - set_number: SDOK-DE030
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: YS16-DE029
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: YS17-DE029
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: YS18-DE030
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: STAX-DE032
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  es:
+  - set_number: WC08-SP002
+    set_name: Yu-Gi-Oh! World Championship 2008 promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SDWS-SP019
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: YS12-SP028
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: BP01-SP045
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Rare
+    - Starfoil Rare
+  - set_number: SDOK-SP030
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: YS16-SP029
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: YS17-SP029
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: YS18-SP030
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: STAX-SP032
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  fr:
+  - set_number: WC08-FR002
+    set_name: Yu-Gi-Oh! World Championship 2008 promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SDWS-FR019
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: YS12-FR028
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: BP01-FR045
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Rare
+    - Starfoil Rare
+  - set_number: SDOK-FR030
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: YS16-FR029
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: YS17-FR029
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: YS18-FR030
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: STAX-FR032
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  it:
+  - set_number: WC08-IT002
+    set_name: Yu-Gi-Oh! World Championship 2008 promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SDWS-IT019
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: YS12-IT028
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: BP01-IT045
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Rare
+    - Starfoil Rare
+  - set_number: SDOK-IT030
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: YS16-IT029
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: YS17-IT029
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: YS18-IT030
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: STAX-IT032
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  pt:
+  - set_number: SDOK-PT030
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: YS16-PT029
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: YS17-PT029
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: YS18-PT030
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: STAX-PT032
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  ja:
+  - set_number: WC08-JP002
+    set_name: Yu-Gi-Oh! World Championship 2008 promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: SD17-JP022
+    set_name: "Structure Deck: Warriors' Strike"
+    rarities:
+    - Common
+  - set_number: SD24-JP030
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  - set_number: ST16-JP029
+    set_name: Starter Deck 2016
+    rarities:
+    - Common
+  - set_number: ST17-JP030
+    set_name: Starter Deck 2017
+    rarities:
+    - Common
+  - set_number: ST18-JP031
+    set_name: Starter Deck 2018
+    rarities:
+    - Common
+  - set_number: ST19-JP031
+    set_name: Starter Deck 2019
+    rarities:
+    - Common
+  ko:
+  - set_number: WC08-KR002
+    set_name: Yu-Gi-Oh! World Championship 2008 promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: SD17-KR022
+    set_name: "Structure Deck: Warriors' Strike"
+    rarities:
+    - Common
+  - set_number: SD24-KR030
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  - set_number: ST16-KR029
+    set_name: Starter Deck 2016
+    rarities:
+    - Common
+  - set_number: ST17-KR030
+    set_name: Starter Deck 2017
+    rarities:
+    - Common
+  - set_number: ST18-KR031
+    set_name: Starter Deck 2018
+    rarities:
+    - Common
+  - set_number: ST19-KR031
+    set_name: Starter Deck 2019
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD24-TC031
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 509638
+master_duel_rarity: R

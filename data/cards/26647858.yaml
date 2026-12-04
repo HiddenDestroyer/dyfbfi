@@ -1,0 +1,121 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6528
+password: 26647858
+name:
+  en: Hero Ring
+  de: Heldenring
+  es: Anillo del Héroe
+  fr: Anneau du Héros
+  it: Annello dell'Eroe
+  pt: Anel do Herói
+  ja: ヒーロー・ヘイロー
+  ja_romaji: Hīrō Heirō
+  ko: 히어로 헤이로
+  ko_rr: Hieoro Heiro
+  zh-TW: 英雄光環
+  zh-CN: 英雄光环
+text:
+  en: |-
+    Target 1 Warrior monster on the field with 1500 or less ATK; equip this card to that target. Monsters your opponent controls with 1900 or more ATK cannot attack the equipped monster.
+  de: |-
+    Wähle 1 Monster vom Typ Krieger mit 1500 oder weniger ATK; rüste das gewählte Ziel mit dieser Karte aus. Monster mit 1900 oder mehr ATK, die dein Gegner kontrolliert, können das gewählte Ziel nicht angreifen.
+  es: |-
+    Luego de su activación, esta carta es tratada como si fuera una Carta de Equipo. Equípasela a 1 monstruo de Tipo Guerrero con ATK de 1500 o menos. Los monstruos de tu adversario que tengan 1900 o más puntos de ATK no pueden atacar al monstruo equipado.
+  fr: |-
+    Ciblez 1 monstre Guerrier sur le Terrain avec max. 1500 ATK ; équipez cette carte à la cible. Les monstres contrôlés par votre adversaire avec min. 1900 ATK ne peuvent pas attaquer le monstre équipé.
+  it: |-
+    Scegli come bersaglio 1 mostro di Tipo Guerriero con ATK di 1500 o inferiore; equipaggia questa carta a quel bersaglio. I mostri controllati dal tuo avversario con ATK di 1900 o superiore non possono attaccare quel bersaglio.
+  pt: |-
+    Escolha 1 monstro Guerreiro no campo com 1500 ou menos de ATK; equipe este card no alvo. Monstros que seu oponente controla com 1900 ou mais de ATK não podem atacar o monstro equipado.
+  ja: |-
+    発動後このカードは装備カードとなり、攻撃力１５００以下の戦士族モンスター１体に装備する。相手の攻撃力１９００以上のモンスターは、装備モンスターを攻撃する事ができない。
+  ko: |-
+    ①: 필드의 공격력 1500 이하의 전사족 몬스터 1장을 대상으로 하고 이 카드를 발동할 수 있다. 이 카드를 장착 카드로 취급하고, 그 공격력 1500 이하의 전사족 몬스터에 장착한다. ②: 공격력 1900 이상의 상대 몬스터는 장착 몬스터를 공격할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    发动后这张卡变成装备卡，给1只攻击力1500以下的战士族怪兽装备。对方的攻击力1900以上的怪兽不能向装备怪兽攻击。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: HeroRing-SGX2-EN-C-1E.png
+sets:
+  en:
+  - set_number: GX1-EN003
+    set_name: Yu-Gi-Oh! GX Duel Academy promotional cards
+    rarities:
+    - Super Rare
+  - set_number: LCGX-EN110
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Super Rare
+  - set_number: SGX2-ENA19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  de:
+  - set_number: GX1-DE003
+    set_name: Yu-Gi-Oh! GX Duel Academy promotional cards
+    rarities:
+    - Super Rare
+  - set_number: LCGX-DE110
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Super Rare
+  - set_number: SGX2-DEA19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  es:
+  - set_number: GX1-SP003
+    set_name: Yu-Gi-Oh! GX Duel Academy promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SGX2-SPA19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  fr:
+  - set_number: GX1-FR003
+    set_name: Yu-Gi-Oh! GX Duel Academy promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SGX2-FRA19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  it:
+  - set_number: GX1-IT003
+    set_name: Yu-Gi-Oh! GX Duel Academy promotional cards
+    rarities:
+    - Super Rare
+  - set_number: LCGX-IT110
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Super Rare
+  - set_number: SGX2-ITA19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  pt:
+  - set_number: SGX2-PTA19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  ja:
+  - set_number: GX1-JP003
+    set_name: Yu-Gi-Oh! GX Duel Academy promotional cards
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: PP14-KRB36
+    set_name: Premium Pack Vol.14 2nd Wave
+    rarities:
+    - Normal Parallel Rare
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 5923
+master_duel_rarity: N

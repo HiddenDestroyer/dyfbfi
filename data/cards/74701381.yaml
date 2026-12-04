@@ -1,0 +1,214 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4951
+password: 74701381
+name:
+  en: DNA Surgery
+  de: DNA-Operation
+  es: Cirugía de ADN
+  fr: Chirurgie ADN
+  it: Intervento sul DNA
+  pt: Cirurgia ao DNA
+  ja: ＤＮＡ<ruby>改<rt>かい</rt></ruby><ruby>造<rt>ぞう</rt></ruby><ruby>手<rt>しゅ</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>
+  ja_romaji: Dī Enu Ē Kaizō Shujutsu
+  ko: DNA 개조 수술
+  ko_rr: DNA Gaejo Susul
+  zh-TW: DNA改造手術
+  zh-CN: DNA改造手术
+text:
+  en: |-
+    Activate this card by declaring 1 Monster Type. All face-up monsters on the field become that Type.
+  de: |-
+    Aktiviere diese Karte, indem du 1 Monstertyp deklarierst. Alle offenen Monster auf dem Spielfeld werden zu jenem Typ.
+  es: |-
+    Activa esta carta declarando 1 Tipo de Monstruo. Todos los monstruos boca arriba en el Campo se convierten en ese Tipo.
+  fr: |-
+    Activez cette carte en déclarant 1 Type de Monstre. Tous les monstres face recto sur le Terrain deviennent de ce Type.
+  it: |-
+    Attiva questa carta dichiarando 1 Tipo di Mostro. Tutti i mostri scoperti sul Terreno diventano di quel Tipo.
+  pt: |-
+    Ative este card ao declarar 1 Tipo de Monstro. Todos os monstros com a face para cima no campo se tornam desse Tipo.
+  ja: |-
+    種族を１つ宣言して発動する。このカードがフィールド上に存在する限り、フィールド上に表側表示で存在する全てのモンスターは宣言した種族になる。
+  ko: |-
+    발동시에 1종류의 종족을 선언한다. 이 카드가 필드 위에 존재하는 한, 필드 위의 모든 앞면 표시 몬스터는 자신이 선언한 종족이 된다.
+  zh-TW:
+  zh-CN: |-
+    宣言1个种族发动。只要这张卡在场上存在，场上表侧表示存在的全部怪兽变成宣言的种族。
+card_type: Trap
+property: Continuous
+series:
+- DNA
+images:
+- index: 1
+  image: DNASurgery-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: DB1-EN081
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-EN026
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: LCYW-EN284
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DL18-EN015
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: PSV-EN026
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-END18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: PSV-026
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: PSV-E026
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  de:
+  - set_number: PSV-G026
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: DB1-DE081
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LCYW-DE284
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DL18-DE015
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: PSV-DE026
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-DED18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: DB1-SP081
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LCYW-SP284
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DL18-SP015
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: PSV-SP026
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-SPD18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: SDP-F026
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: LCYW-FR284
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DL18-FR015
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: PSV-FR026
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-FRD18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: SDF-I026
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: LCYW-IT284
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DL18-IT015
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: PSV-IT026
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-ITD18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: DL18-PT015
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: PSV-PT026
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-PTD18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: CA-26
+    set_name: Curse of Anubis (set)
+    rarities:
+    - Common
+  - set_number: DL1-114
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: SK2-035
+    set_name: 'Structure Deck: Kaiba Volume 2'
+    rarities:
+    - Common
+  - set_number: BE1-JP081
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP073
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: PSV-K026
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: BP1-KR081
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 5519
+master_duel_rarity: R

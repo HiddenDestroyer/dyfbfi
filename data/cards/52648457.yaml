@@ -1,0 +1,115 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4799
+password: 52648457
+name:
+  en: Gorgon's Eye
+  de: Gorgons Auge
+  es: El Ojo del Gorgon
+  fr: Œil de Gorgone
+  it: L'Occhio della Gorgone
+  pt: Olho de Gorgon
+  ja: ゴーゴンの<ruby>眼<rt>まなこ</rt></ruby>
+  ja_romaji: Gōgon no Manako
+  ko: 고르곤의 눈
+  ko_rr:
+  zh-TW: 戈耳工之眼
+  zh-CN: 戈耳工之眼
+text:
+  en: |-
+    Until the end of this turn, all effects of Defense Position monsters are negated.
+  de: |-
+    Bis zum Ende der End Phase werden alle Effekte von Monstern, die sich in Verteidigungsposition auf dem Spielfeld befinden, annulliert.
+  es: |-
+    Hasta el final de la End Phase, todos los efectos de monstruos en Posición de Defensa en el Campo son negados.
+  fr: |-
+    Jusqu'à la fin de la End Phase, tous les effets des monstres en Position de Défense sur le Terrain sont annulés.
+  it: |-
+    Fino alla fine della End Phase, tutti gli effetti dei mostri in Posizione di Difesa sul Terreno vengono annullati.
+  pt: |-
+    Até ao final da End Phase, todos os efeitos de monstros no Campo em Posição de Defesa são anulados.
+  ja: |-
+    エンドフェイズ終了時まで、フィールド上に存在する守備表示モンスターの効果は無効化される。
+  ko: |-
+    엔드 페이즈 종료시까지, 필드 위에 존재하는 수비 표시 몬스터의 효과는 무효화된다.
+  zh-TW:
+  zh-CN: |-
+    直到结束阶段结束时，场上存在的守备表示怪兽的效果无效化。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: GorgonsEye-DR3-EN-C-UE.png
+sets:
+  en:
+  - set_number: SOD-EN058
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: DR3-EN058
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  de:
+  - set_number: SOD-DE058
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: DR3-DE058
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  es:
+  - set_number: SOD-SP058
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: DR3-SP058
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  fr:
+  - set_number: SOD-FR058
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: DR3-FR058
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  it:
+  - set_number: SOD-IT058
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: DR3-IT058
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  pt:
+  - set_number: SOD-PT058
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  ja:
+  - set_number: SOD-JP058
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: EE3-JP058
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: SOD-KR058
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: HGP3-KR058
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16528
+master_duel_rarity: N

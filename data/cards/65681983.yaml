@@ -1,0 +1,388 @@
+konami_id: 14627
+password: 65681983
+name:
+  en: Crossout Designator
+  de: Auslöschungsinformant
+  es: Designador de Crossout
+  fr: Désignateur de la Suppression
+  it: Designatore del Depennamento
+  pt: Designador de Crossout
+  ja: <ruby>抹<rt>まっ</rt></ruby><ruby>殺<rt>さつ</rt></ruby>の<ruby>指<rt>し</rt></ruby><ruby>名<rt>めい</rt></ruby><ruby>者<rt>しゃ</rt></ruby>
+  ja_romaji: Massatsu no Shimeisha
+  ko: 말살의 지명자
+  ko_rr: Malsal-ui Jimyeongja
+  zh-TW: 抹殺的指名者
+  zh-CN: 抹杀之指名者
+text:
+  en: |-
+    Declare 1 card name; banish 1 of that declared card from your Main Deck, and if you do, negate its effects, as well as the activated effects and effects on the field of cards with the same original name, until the end of this turn. You can only activate 1 "Crossout Designator" per turn.
+  de: |-
+    Deklariere 1 Kartennamen; verbanne 1 jener deklarierten Karte von deinem Main Deck und falls du dies tust, annulliere bis zum Ende dieses Spielzugs ihre Effekte sowie die aktivierten Effekte und Effekte auf dem Spielfeld von Karten mit demselben Grund-Namen. Du kannst nur 1 „Auslöschungsinformant“ pro Spielzug aktivieren.
+  es: |-
+    Declara 1 nombre de carta; destierra de tu Deck Principal 1 de esa carta declarada y, si lo haces, hasta el final de este turno niega sus efectos, así como los efectos activados y los efectos en el Campo de cartas con el mismo nombre original. Sólo puedes activar 1 "Designador de Crossout" por turno.
+  fr: |-
+    Déclarez 1 nom de carte ; bannissez 1 carte déclarée depuis votre Main Deck, et si vous le faites, annulez ses effets, ainsi que les effets activés et effets sur le Terrain de cartes du même nom d'origine jusqu'à la fin de ce tour. Vous ne pouvez activer qu'1 "Désignateur de la Suppression" par tour.
+  it: |-
+    Dichiara il nome di 1 carta; bandisci 1 di quella carta dichiarata dal tuo Main Deck e, se lo fai, annulla i suoi effetti, così come gli effetti attivati e gli effetti sul Terreno delle carte con lo stesso nome originale, fino alla fine di questo turno. Puoi attivare solo 1 "Designatore del Depennamento" per turno.
+  pt: |-
+    Declare 1 nome de card; bana 1 desse card declarado do seu Deck Principal e, se isso acontecer, até o final deste turno, negue seus efeitos, assim como os efeitos ativados e efeitos no campo de cards com o mesmo nome original. Você só pode ativar 1 "Designador de Crossout" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：カード名を１つ宣言して発動できる。宣言したカード１枚をデッキから除外する。このターン中、この効果で除外したカード及びそのカードと元々のカード名が同じカードの効果は無効化される。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 카드명을 1개 선언하고 발동할 수 있다. 선언한 카드 1장을 덱에서 제외한다. 이 턴 중에, 이 효과로 제외한 카드 및 그 카드와 원래의 카드명이 같은 카드의 효과는 무효화된다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：宣言1个卡名可以发动。从牌组将1张宣言的卡除外。此回合中，以此效果除外的卡及与该卡原本卡名相同的卡的效果无效化。
+card_type: Spell
+property: Quick-Play
+series:
+- Designator
+images:
+- index: 1
+  image: CrossoutDesignator-LAVD-EN-C-1E.png
+  illustration: CrossoutDesignator-MADU-EN-VG-artwork.png
+- index: 2
+  image: CrossoutDesignator-RA05-EN-UR-1E.png
+sets:
+  en:
+  - set_number: MP21-EN258
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MP22-EN265
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA02-EN063
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L5DD-ENY28
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  - set_number: RA05-EN118
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  - set_number: WI26-EN027
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-ENL21
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  de:
+  - set_number: MP21-DE258
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MP22-DE265
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA02-DE063
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L5DD-DEY28
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  - set_number: RA05-DE118
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  - set_number: WI26-DE027
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-DEL21
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  es:
+  - set_number: MP21-SP258
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MP22-SP265
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA02-SP063
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L5DD-SPY28
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  - set_number: RA05-SP118
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  - set_number: WI26-SP027
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-SPL21
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: MP21-FR258
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MP22-FR265
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA02-FR063
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L5DD-FRY28
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  - set_number: RA05-FR118
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  - set_number: WI26-FR027
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-FRL21
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  it:
+  - set_number: MP21-IT258
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MP22-IT265
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA02-IT063
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L5DD-ITY28
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  - set_number: RA05-IT118
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  - set_number: WI26-IT027
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-ITL21
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: MP21-PT258
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MP22-PT265
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA02-PT063
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L5DD-PTY28
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  - set_number: RA05-PT118
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  - set_number: WI26-PT027
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-PTL21
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: VJMP-JP164
+    set_name: V Jump July 2019 promotional card
+    rarities:
+    - Ultra Rare
+  - set_number: RC03-JP044
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Collector's Rare
+  - set_number: SD40-JP034
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  - set_number: 21PP-JP022
+    set_name: Premium Pack 2021
+    rarities:
+    - Secret Rare
+  - set_number: QCDB-JP053
+    set_name: Quarter Century Duelist Box
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TT01-JPB22
+    set_name: 'Tactical-Try Deck: Evil★Twin the Kaito Pair'
+    rarities:
+    - Common
+  - set_number: TT02-JPB18
+    set_name: 'Tactical-Try Deck: Exosister'
+    rarities:
+    - Common
+  - set_number: TTP1-JP087
+    set_name: 'Tactical-Try Pack: Dark Magic / HERO / Mikanko'
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD48-JP028
+    set_name: 'Structure Deck: Power of Fellows'
+    rarities:
+    - Common
+  - set_number: LPST-JP036
+    set_name: 'Limited Pack: Stamp Edition'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  ko:
+  - set_number: PP14-KRB35
+    set_name: Premium Pack Vol.14 2nd Wave
+    rarities:
+    - Normal Parallel Rare
+    - Extra Secret Rare
+  - set_number: RC03-KR044
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Extra Secret Rare
+  - set_number: SD40-KR034
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  - set_number: PP16-KR022
+    set_name: Premium Pack Vol.16
+    rarities:
+    - Secret Rare
+  - set_number: QCDB-KR053
+    set_name: Quarter Century Duelist Box
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TT01-KRB22
+    set_name: 'Tactical-Try Deck: Evil★Twin the Kaito Pair'
+    rarities:
+    - Common
+  - set_number: TT02-KRB18
+    set_name: 'Tactical-Try Deck: Exosister'
+    rarities:
+    - Common
+  - set_number: TTP1-KR087
+    set_name: 'Tactical-Try Pack: Dark Magic / HERO / Mikanko'
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD48-KR028
+    set_name: 'Structure Deck: Power of Fellows Special Set'
+    rarities:
+    - Common
+  - set_number: LPST-KR036
+    set_name: 'Limited Pack: Stamp Edition'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: RC03-SC044
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Extra Secret Rare
+  - set_number: SD29-SC035
+    set_name: 'Structure Deck: Master of Pendulum'
+    rarities:
+    - Common
+  - set_number: BB01-SC140
+    set_name: Secret Treasures Pack
+    rarities:
+    - Super Rare
+    - Quarter Century Secret Rare
+  - set_number: TT02-SCB18
+    set_name: 'Tactical-Try Deck: Exosister'
+    rarities:
+    - Common
+  - set_number: SD48-SC028
+    set_name: 'Structure Deck: Power of Fellows'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Forbidden
+  ocg: Limited
+yugipedia_page_id: 606427
+master_duel_rarity: UR

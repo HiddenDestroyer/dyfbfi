@@ -1,0 +1,80 @@
+konami_id: 5332
+password: 68170903
+name:
+  en: A Feint Plan
+  de: Plan für eine Finte
+  es: Un plan de finta
+  fr: Juste une Feinte
+  it: Un Finto Piano
+  pt: Simulação de Plano
+  ja: <ruby>陽<rt>よう</rt></ruby><ruby>動<rt>どう</rt></ruby><ruby>作<rt>さく</rt></ruby><ruby>戦<rt>せん</rt></ruby>
+  ja_romaji: Yōdō Sakusen
+  ko: 양동 작전
+  ko_rr:
+  zh-TW: 欺敵作戰
+  zh-CN: 阳动作战
+text:
+  en: |-
+    Monsters cannot attack face-down monsters this turn.
+  de: |-
+    Spieler können in diesem Spielzug keine verdeckten Monsterkarten als Ziel eines Angriffs bestimmen.
+  es: |-
+    Un jugador no puede atacar monstruos boca abajo durante este turno.
+  fr:
+  it: |-
+    I Mostri coperti non possono essere attaccati durante questo turno.
+  pt:
+  ja: |-
+    このターン、お互いは裏側表示モンスターを攻撃できない。
+  ko: |-
+    이 턴에, 서로 뒷면 표시 몬스터를 공격할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    这个回合，双方不能向里侧表示怪兽攻击。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: AFeintPlan-SGX4-NA-C-1E.png
+sets:
+  en:
+  - set_number: LOD-EN032
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: LOD-032
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: SGX4-END18
+    set_name: 'Speed Duel GX: Midterm Destruction'
+    rarities:
+    - Common
+  ja:
+  - set_number: SC-32
+    set_name: Struggle of Chaos
+    rarities:
+    - Common
+  - set_number: DL5-030
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: AT04-JP008
+    set_name: Advanced Tournament Pack 2013 Vol.4
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR032
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: AE03-KR016
+    set_name: Advanced Event Pack 2014 Vol.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 6424
+master_duel_rarity: N

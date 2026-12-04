@@ -1,0 +1,246 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10862
+password: 97520701
+name:
+  en: Special Schedule
+  de: Sonderfahrplan
+  es: Horario Especial
+  fr: Programme Spécial
+  it: Orario Speciale
+  pt: Escala Especial
+  ja: <ruby>臨<rt>りん</rt></ruby><ruby>時<rt>じ</rt></ruby>ダイヤ
+  ja_romaji: Rinji Daiya
+  ko: 임시 다이어
+  ko_rr: Imsi Dai-eo
+  zh-TW: 臨時時刻表
+  zh-CN: 临时时刻表
+text:
+  en: |-
+    Target 1 Machine monster in your GY with 3000 or more ATK; Special Summon that target in Defense Position. If this Set card is sent from the field to the GY: You can target 1 Level 10 Machine monster in your GY; add that target to your hand. You can only activate 1 "Special Schedule" per turn.
+  de: |-
+    Wähle 1 Maschine-Monster mit 3000 oder mehr ATK in deinem Friedhof; beschwöre jenes gewählte Ziel als Spezialbeschwörung in die Verteidigungsposition. Falls diese gesetzte Karte vom Spielfeld auf den Friedhof gelegt wird: Du kannst 1 Maschine-Monster der Stufe 10 in deinem Friedhof wählen; füge jenes gewählte Ziel deiner Hand hinzu. Du kannst nur 1 „Sonderfahrplan“ pro Spielzug aktivieren.
+  es: |-
+    Selecciona 1 monstruo Máquina con 3000 ATK o más en tu Cementerio; Invoca ese objetivo de Modo Especial en Posición de Defensa. Si esta carta Colocada es mandada del Campo al Cementerio: puedes seleccionar 1 monstruo Máquina de Nivel 10 en tu Cementerio; añade ese objetivo a tu mano. Sólo puedes activar 1 "Horario Especial" por turno.
+  fr: |-
+    Ciblez 1 monstre Machine avec min. 3000 ATK dans votre Cimetière ; Invoquez Spécialement la cible en Position de Défense. Si cette carte Posée est envoyée depuis le Terrain au Cimetière : vous pouvez cibler 1 monstre Machine de Niveau 10 dans votre Cimetière ; ajoutez la cible à votre main. Vous ne pouvez activer qu'1 "Programme Spécial" par tour.
+  it: |-
+    Scegli come bersaglio 1 mostro Macchina nel tuo Cimitero con ATK di 3000 o superiore; Evoca Specialmente quel bersaglio in Posizione di Difesa. Se questa carta Posizionata viene mandata dal Terreno al Cimitero: puoi scegliere come bersaglio 1 mostro Macchina di Livello 10 nel tuo Cimitero; aggiungi quel bersaglio alla tua mano. Puoi attivare solo 1 "Orario Speciale" per turno.
+  pt: |-
+    Escolha 1 monstro Máquina no seu Cemitério com 3000 ou mais de ATK; Invoque o alvo por Invocação-Especial em Posição de Defesa. Se este card Baixado for enviado do campo para o Cemitério: você pode escolher 1 monstro Máquina de Nível 10 no seu Cemitério; adicione o alvo à sua mão. Você só pode ativar 1 "Escala Especial" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分の墓地の攻撃力３０００以上の機械族モンスター１体を対象として発動できる。その機械族モンスターを守備表示で特殊召喚する。②：セットされたこのカードが墓地へ送られた場合、自分の墓地の機械族・レベル１０モンスター１体を対象として発動できる。その機械族モンスターを手札に加える。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 묘지의 공격력 3000 이상의 기계족 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 기계족 몬스터를 수비 표시로 특수 소환한다. ②: 세트된 이 카드가 묘지로 보내졌을 경우, 자신 묘지의 기계족 / 레벨 10 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 기계족 몬스터를 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：以自己墓地1只攻击力3000以上的机械族怪兽为对象可以发动。将该机械族怪兽以守备表示特殊召唤。②：被放置的此卡被送至墓地的情况下，以自己墓地的1只机械族・等级10怪兽为对象可以发动。将该机械族怪兽加入手牌。
+card_type: Spell
+property: Normal
+series:
+- Train
+images:
+- index: 1
+  image: SpecialSchedule-RA05-EN-SR-1E.png
+sets:
+  en:
+  - set_number: DRL3-EN073
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: LED4-EN044
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-EN140
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: RA05-EN060
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: ZDC1-EN003
+    set_name: Yu-Gi-Oh! ZEXAL World Duel Carnival promotional cards
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: ZDC1-DE003
+    set_name: Yu-Gi-Oh! ZEXAL World Duel Carnival promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: DRL3-DE073
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: LED4-DE044
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-DE140
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: RA05-DE060
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  es:
+  - set_number: ZDC1-SP003
+    set_name: Yu-Gi-Oh! ZEXAL World Duel Carnival promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: DRL3-SP073
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: LED4-SP044
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-SP140
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: RA05-SP060
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  fr:
+  - set_number: ZDC1-FR003
+    set_name: Yu-Gi-Oh! ZEXAL World Duel Carnival promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: DRL3-FR073
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: LED4-FR044
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-FR140
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: RA05-FR060
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  it:
+  - set_number: ZDC1-IT003
+    set_name: Yu-Gi-Oh! ZEXAL World Duel Carnival promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: DRL3-IT073
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: LED4-IT044
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-IT140
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: RA05-IT060
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  pt:
+  - set_number: DRL3-PT073
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: LED4-PT044
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-PT140
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: RA05-PT060
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  ja:
+  - set_number: ZDC1-JP003
+    set_name: Yu-Gi-Oh! ZEXAL World Duel Carnival promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: DP21-JP044
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: SLF1-JP016
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: PP10-KR045
+    set_name: Premium Pack Vol.10
+    rarities:
+    - Super Rare
+  - set_number: DP21-KR044
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: SLF1-KR016
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: DP21-SC056
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: BLZD-SCS05
+    set_name: Blazing Dominion +1 Assist Pack
+    rarities:
+    - Ultra Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 189290
+master_duel_rarity: N

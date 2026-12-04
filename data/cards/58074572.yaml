@@ -1,0 +1,58 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4344
+password: 58074572
+name:
+  en: Mooyan Curry
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: モウヤンのカレー
+  ja_romaji: Mouyan no Karē
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN: 魔族的咖喱
+text:
+  en: |-
+    Choose 1 player; that player gains 200 Life Points.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    ライフポイントを２００ポイント回復する。
+  ko:
+  zh-TW:
+  zh-CN: |-
+    基本分回复200分。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: MooyanCurry-WP11-EN-SR-LE.jpg
+sets:
+  en:
+  - set_number: WCPP-EN020
+    set_name: World Championship 2010 Card Pack
+    rarities:
+    - Rare
+  - set_number: WP11-EN016
+    set_name: World Championship 2011 Card Pack
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: ''
+    set_name: 'Starter Box: Theatrical Release'
+    rarities:
+    - Common
+  - set_number: ''
+    set_name: Starter Box
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 4879

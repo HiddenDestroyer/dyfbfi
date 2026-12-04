@@ -1,0 +1,80 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23212
+name:
+  en: Lightclad Dragon - Llates
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>光<rt>こう</rt></ruby><ruby>纏<rt>てん</rt></ruby><ruby>竜<rt>りゅう</rt></ruby>－ラテス
+  ja_romaji: Kōtenryū - Ratesu
+  ko: 광전룡－라테스
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During the turn you Normal Summoned this card.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードを召喚したターンに発動できる。
+  ko: |-
+    이 카드를 일반 소환한 턴에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 1 "Stella the Clad Dragon Researcher" or 1 Level 9 Wyrm Type monster from your Graveyard to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地の「纏竜の探索者 ステラ」またはモンスター（レベル９／幻竜族）１体を選んで手札に加える。
+  ko: |-
+    자신 묘지의 "전룡의 탐색자 스텔라" 또는 몬스터(레벨 9 / 환룡족) 1장을 고르고 패에 넣는다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Wyrm / Effect
+attribute: LIGHT
+level: 1
+atk: 0
+def: 900
+series:
+- Clad Dragon
+images:
+- index: 1
+  image: LightcladDragonLlates-RDKP25-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP25-JP015
+    set_name: Rising of the Aurora
+    rarities:
+    - Common
+  - set_number: RD/B262-JP001
+    set_name: Battle Bonus Pack 2026 Vol.2
+    rarities:
+    - Super Parallel Rare
+  ko:
+  - set_number: RD/KP25-KR015
+    set_name: Rising of the Aurora
+    rarities:
+    - Common
+  - set_number: RD/EV10-KR004
+    set_name: Event Pack 2026 Vol.2
+    rarities:
+    - Common
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1185714

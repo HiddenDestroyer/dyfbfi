@@ -1,0 +1,234 @@
+konami_id: 4938
+password: 44656491
+name:
+  en: Messenger of Peace
+  de: Friedensbote
+  es: Mensajero de la Paz
+  fr: Messager de Paix
+  it: Messaggero di Pace
+  pt: Mensageiro da Paz
+  ja: <ruby>平<rt>へい</rt></ruby><ruby>和<rt>わ</rt></ruby>の<ruby>使<rt>し</rt></ruby><ruby>者<rt>しゃ</rt></ruby>
+  ja_romaji: Heiwa no Shisha
+  ko: 평화의 사자
+  ko_rr:
+  zh-TW: 和平使者
+  zh-CN: 和平使者
+text:
+  en: |-
+    Monsters with 1500 or more ATK cannot declare an attack. Once per turn, during your Standby Phase, pay 100 LP or destroy this card.
+  de: |-
+    Monster mit 1500 oder mehr ATK können keinen Angriff deklarieren. Einmal pro Spielzug, während deiner Standby Phase, zahle 100 LP oder zerstöre diese Karte.
+  es: |-
+    Los monstruos con 1500 ATK o más no pueden declarar un ataque. Una vez por turno durante tu Standby Phase, paga 100 LP o destruye esta carta.
+  fr: |-
+    Les monstres avec min. 1500 ATK ne peuvent pas déclarer d'attaque. Une fois par tour, durant votre Standby Phase, payez 100 LP ou détruisez cette carte.
+  it: |-
+    I mostri con ATK di 1500 o superiore non possono dichiarare un attacco. Una volta per turno, durante la tua Standby Phase, paga 100 LP oppure distruggi questa carta.
+  pt: |-
+    Monstros com 1500 ou mais de ATK não podem declarar um ataque. Uma vez por turno, durante sua Fase de Apoio, pague 100 PV ou destrua este card.
+  ja: |-
+    フィールド上に表側表示で存在する攻撃力１５００以上のモンスターは攻撃宣言をする事ができない。このカードのコントローラーは自分のスタンバイフェイズ毎に１００ライフポイントを払う。または、１００ライフポイント払わずにこのカードを破壊する。
+  ko: |-
+    서로에게 앞면 표시의 공격력 1500 이상의 몬스터는 공격 선언을 실행할 수 없다. 자신의 스텐바이 페이즈마다 100 라이프 포인트를 지불한다. 지불하지 않으면, 이 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的攻击力1500以上的怪兽不能攻击宣言。这张卡的控制者在每次自己的准备阶段支付100基本分。或者不支付100基本分让这张卡破坏。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: MessengerofPeace-SRL-EN-SR-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DB1-EN065
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-EN102
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: DL12-EN013
+    set_name: Duelist League 3 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-EN266
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LDK2-ENY30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SRL-EN102
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: MRL-102
+    set_name: Magic Ruler
+    rarities:
+    - Super Rare
+  - set_number: DLG1-EN083
+    set_name: Dark Legends
+    rarities:
+    - Rare
+  - set_number: SRL-102
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: MRL-E102
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: RP01-EN082
+    set_name: Retro Pack
+    rarities:
+    - Rare
+  de:
+  - set_number: SRL-G102
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: DB1-DE065
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: RP01-DE082
+    set_name: Retro Pack
+    rarities:
+    - Rare
+  - set_number: DL12-DE013
+    set_name: Duelist League 3 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-DE266
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LDK2-DEY30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SRL-DE102
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  es:
+  - set_number: SDH-S102
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: DB1-SP065
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: DL12-SP013
+    set_name: Duelist League 3 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-SP266
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LDK2-SPY30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SRL-SP102
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: MDM-F102
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: RP01-FR082
+    set_name: Retro Pack
+    rarities:
+    - Rare
+  - set_number: DL12-FR013
+    set_name: Duelist League 3 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-FR266
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LDK2-FRY30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SRL-FR102
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  it:
+  - set_number: SDM-I102
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: RP01-IT082
+    set_name: Retro Pack
+    rarities:
+    - Rare
+  - set_number: DL12-IT013
+    set_name: Duelist League 3 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-IT266
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LDK2-ITY30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SRL-IT102
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: LDK2-PTY30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SRL-PT102
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: PS-51
+    set_name: Pharaoh's Servant (Japanese)
+    rarities:
+    - Super Rare
+  - set_number: DL1-086
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: BE1-JP065
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP060
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Rare
+  ko:
+  - set_number: SRL-K102
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: BP1-KR065
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: ESP1-KR039
+    set_name: Expansion Pack Vol.1
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1877
+master_duel_rarity: SR

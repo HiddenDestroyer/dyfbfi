@@ -1,0 +1,147 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11662
+password: 18252559
+name:
+  en: Secret Blast
+  de: Verborgene Sprengladung
+  es: Explosión Secreta
+  fr: Explosion Secrète
+  it: Esplosione Segreta
+  pt: Explosão Secreta
+  ja: <ruby>仕込<rt>しこ</rt></ruby>み<ruby>爆弾<rt>ばくだん</rt></ruby>
+  ja_romaji: Shikomi Bakudan
+  ko: 비밀병기 폭탄
+  ko_rr:
+  zh-TW: 內藏式炸彈
+  zh-CN: 内置式爆弹
+text:
+  en: |-
+    Inflict 300 damage to your opponent for each card they control. If this card you control is destroyed by an opponent's card and sent to your Graveyard: Inflict 1000 damage to your opponent.
+  de: |-
+    Füge deinem Gegner 300 Schaden für jede Karte zu, die er kontrolliert. Falls diese Karte, die du kontrollierst, durch eine Karte deines Gegners zerstört und auf deinen Friedhof gelegt wird: Füge deinem Gegner 1000 Schaden zu.
+  es: |-
+    Inflige 300 puntos de daño a tu adversario por cada carta que controle. Si esta carta que controlas es destruida por una carta de tu adversario y mandada a tu Cementerio: inflige 1000 puntos de daño a tu adversario.
+  fr: |-
+    Infligez 300 points de dommages à votre adversaire pour chaque carte qu'il contrôle. Si cette carte que vous contrôlez est détruite par une carte de votre adversaire et envoyée à votre Cimetière : infligez 1000 points de dommages à votre adversaire.
+  it: |-
+    Infliggi 300 danni al tuo avversario per ogni carta che controlla. Se questa carta che controlli viene distrutta da una carta dell'avversario e mandata al tuo Cimitero: infliggi 1000 danni al tuo avversario.
+  pt: |-
+    Cause 300 de dano ao seu oponente para cada card que ele controla. Se este card que você controla for destruído por um card do oponente e enviado para o seu Cemitério: cause 1000 de dano ao seu oponente.
+  ja: |-
+    ①：相手フィールドのカードの数×３００ダメージを相手に与える。②：フィールドのこのカードが相手によって破壊され墓地へ送られた場合に発動する。相手に１０００ダメージを与える。
+  ko: |-
+    ①: 상대 필드의 카드의 수 × 300 데미지를 상대에게 준다. ②: 필드의 이 카드가 상대에 의해 파괴되어 묘지로 보내졌을 경우에 발동한다. 상대에게 1000 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    ①：给与对方为对方场上的卡数量×300伤害。②：场上的这张卡被对方破坏送去墓地的场合发动。给与对方1000伤害。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SecretBlast-SR04-EN-C-1E.png
+sets:
+  en:
+  - set_number: CORE-EN099
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-EN104
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-EN038
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  de:
+  - set_number: CORE-DE099
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-DE104
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-DE038
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: CORE-SP099
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-SP104
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-SP038
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: CORE-FR099
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-FR104
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-FR038
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: CORE-IT099
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-IT104
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-IT038
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  pt:
+  - set_number: CORE-PT099
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-PT104
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-PT038
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  ja:
+  - set_number: JF15-JP011
+    set_name: Jump Festa 2015 - Promotion Pack
+    rarities:
+    - Normal Parallel Rare
+  - set_number: DF16-JP006
+    set_name: Duelist Festival 2016 - Promotion Pack
+    rarities:
+    - Common
+  - set_number: SR04-JP038
+    set_name: "Structure Deck R: Tyranno's Rage"
+    rarities:
+    - Common
+  ko:
+  - set_number: AE07-KR023
+    set_name: Advanced Event Pack 2015 Vol.1
+    rarities:
+    - Common
+  - set_number: SR04-KR038
+    set_name: "Structure Deck R: Tyranno's Rage"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 379506
+master_duel_rarity: R

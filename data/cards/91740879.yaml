@@ -1,0 +1,105 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 14691
+password: 91740879
+name:
+  en: Cauldron of the Old Man
+  de: Kessel des Alten Mannes
+  es: Caldero del Hombre Viejo
+  fr: Chaudron du Vieillard
+  it: Calderone dell'Anziano
+  pt: Caldeirão do Homem Velho
+  ja: ご<ruby>隠<rt>いん</rt></ruby><ruby>居<rt>きょ</rt></ruby>の<ruby>大<rt>おお</rt></ruby><ruby>釜<rt>がま</rt></ruby>
+  ja_romaji: Goinkyo no Ōgama
+  ko: 은거의 대부
+  ko_rr: Eun-geo-ui Daebu
+  zh-TW: 隱居者的大釜
+  zh-CN: 隐居者的大釜
+text:
+  en: |-
+    When this card is activated: Place 1 counter on it. Once per turn, during your Standby Phase: Place 1 counter on this card. Once per turn: You can activate 1 of these effects;
+    ● Gain 500 LP for each counter on this card.
+    ● Inflict 300 damage to your opponent for each counter on this card.
+  de: |-
+    Wenn diese Karte aktiviert wird: Lege 1 Zählmarke darauf. Einmal pro Spielzug, während deiner Standby Phase: Lege 1 Zählmarke auf diese Karte. Einmal pro Spielzug: Du kannst 1 dieser Effekte aktivieren;
+    ● Du erhältst für jede Zählmarke auf dieser Karte 500 LP.
+    ● Füge deinem Gegner für jede Zählmarke auf dieser Karte 300 Schaden zu.
+  es: |-
+    Cuando esta carta es activada: pon 1 contador en ella. Una vez por turno, durante tu Standby Phase: pon 1 contador en esta carta. Una vez por turno: puedes activar 1 de estos efectos;
+    ● Gana 500 LP por cada contador en esta carta.
+    ● Inflige 300 puntos de daño a tu adversario por cada contador en esta carta.
+  fr: |-
+    Lorsque cette carte est activée : placez 1 Compteur sur elle. Une fois par tour, durant votre Standby Phase : placez 1 Compteur sur cette carte. Une fois par tour : vous pouvez activer 1 de ces effets ;
+    ● Gagnez 500 LP pour chaque Compteur sur cette carte.
+    ● Infligez 300 points de dommages à votre adversaire pour chaque Compteur sur cette carte.
+  it: |-
+    Quando questa carta viene attivata: metti 1 Segnalino su di essa. Una volta per turno, durante la tua Standby Phase: metti 1 Segnalino su questa carta. Una volta per turno: puoi attivare 1 di questi effetti;
+    ● Guadagni 500 LP per ogni Segnalino su questa carta.
+    ● Infliggi 300 danni al tuo avversario per ogni Segnalino su questa carta.
+  pt: |-
+    Quando este card for ativado: coloque 1 marcador nele. Uma vez por turno, durante sua Fase de Apoio: coloque 1 marcador neste card. Uma vez por turno: você pode ativar 1 desses efeitos;
+    ● Ganhe 500 PV para cada marcador neste card.
+    ● Cause 300 de dano ao seu oponente para cada marcador neste card.
+  ja: |-
+    ①：このカードの発動時の効果処理として、このカードにカウンターを１つ置く。②：自分スタンバイフェイズに発動する。このカードにカウンターを１つ置く。③：１ターンに１度、以下の効果から１つを選択して発動できる。●自分はこのカードのカウンターの数×５００ＬＰ回復する。●このカードのカウンターの数×３００ダメージを相手に与える。
+  ko: |-
+    ①: 이 카드의 발동시의 효과 처리로서, 이 카드에 카운터를 1개 놓는다. ②: 자신 스탠바이 페이즈에 발동한다. 이 카드에 카운터를 1개 놓는다. ③: 1턴에 1번, 이하의 효과에서 1개를 선택하고 발동할 수 있다.
+    ●자신은 이 카드의 카운터의 수 × 500 LP 회복한다.
+    ●이 카드의 카운터의 수 × 300 데미지를 상대에게 준다.
+  zh-TW:
+  zh-CN: |-
+    ①：作为这张卡的发动时的效果处理，给这张卡放置1个指示物。
+    ②：自己准备阶段发动。给这张卡放置1个指示物。
+    ③：1回合1次，可以从以下效果选择1个发动。
+    ●自己回复这张卡的指示物数量×500基本分。
+    ●给与对方这张卡的指示物数量×300伤害。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: CauldronoftheOldMan-CHIM-EN-C-1E.png
+sets:
+  en:
+  - set_number: CHIM-EN064
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  de:
+  - set_number: CHIM-DE064
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  es:
+  - set_number: CHIM-SP064
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  fr:
+  - set_number: CHIM-FR064
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  it:
+  - set_number: CHIM-IT064
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  pt:
+  - set_number: CHIM-PT064
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  ja:
+  - set_number: CHIM-JP064
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  ko:
+  - set_number: CHIM-KR064
+    set_name: Chaos Impact
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 641837
+master_duel_rarity: R

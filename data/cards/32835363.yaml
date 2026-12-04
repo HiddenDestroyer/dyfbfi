@@ -1,0 +1,81 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9669
+password: 32835363
+name:
+  en: Cracking
+  de: Hacken
+  es: Rompiendo
+  fr: Fracture
+  it: Decodificazione
+  pt: Rompimento
+  ja: クラッキング
+  ja_romaji: Kurakkingu
+  ko: 크래킹
+  ko_rr:
+  zh-TW: 惡意破解
+  zh-CN: 恶意破解
+text:
+  en: |-
+    Once per turn, when a monster(s) is sent from the field to the Graveyard by a card effect: Inflict 800 damage to the owner of the monster(s).
+  de: |-
+    Einmal pro Spielzug, wenn Monster durch einen Karteneffekt vom Spielfeld auf den Friedhof gelegt werden: Füge dem Besitzer der Monster 800 Schaden zu.
+  es: |-
+    Una vez por turno, cuando uno o más monstruos son mandados del Campo al Cementerio por el efecto de una carta: inflige 800 puntos de daño al dueño del monstruo.
+  fr: |-
+    Une fois par tour, lorsqu'un ou plusieurs monstres sont envoyés depuis le Terrain au Cimetière par un effet de carte : infligez 800 points de dommages aux propriétaires respectifs des monstres.
+  it: |-
+    Una volta per turno, quando uno o più mostri vengono mandati dal Terreno al Cimitero dall'effetto di una carta: infliggi 800 danni al possessore di quei mostri.
+  pt:
+  ja: |-
+    フィールド上に存在するモンスターがカードの効果によって墓地へ送られた時、そのモンスターの元々の持ち主に８００ポイントダメージを与える。この効果は１ターンに１度しか使用できない。
+  ko: |-
+    필드 위에 존재하는 몬스터가 카드의 효과에 의해서 묘지로 보내졌을 때, 그 몬스터의 원래 주인에게 800 포인트 데미지를 준다. 이 효과는 1턴에 1번밖에 사용할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    场上存在的怪兽被卡的效果送去墓地时，给与那些怪兽的原本持有者800分伤害。这个效果1回合只能使用1次。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: Cracking-GENF-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: GENF-EN052
+    set_name: Generation Force
+    rarities:
+    - Common
+  de:
+  - set_number: GENF-DE052
+    set_name: Generation Force
+    rarities:
+    - Common
+  es:
+  - set_number: GENF-SP052
+    set_name: Generation Force
+    rarities:
+    - Common
+  fr:
+  - set_number: GENF-FR052
+    set_name: Generation Force
+    rarities:
+    - Common
+  it:
+  - set_number: GENF-IT052
+    set_name: Generation Force
+    rarities:
+    - Common
+  ja:
+  - set_number: GENF-JP052
+    set_name: Generation Force
+    rarities:
+    - Common
+  ko:
+  - set_number: GENF-KR052
+    set_name: Generation Force
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 174839
+master_duel_rarity: N

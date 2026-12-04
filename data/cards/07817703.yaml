@@ -1,0 +1,83 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7908
+password: 7817703
+name:
+  en: Morphtronic Engine
+  de: Morphtronisches Triebwerk
+  es: Motor Morfotrónico
+  fr: Unité d'Énergie Morphtronique
+  it: Motore Morfotronico
+  pt: Motor Morfotrônico
+  ja: <ruby>Ｄ<rt>ディフォーマー</rt></ruby>・パワーユニット
+  ja_romaji: Difōmā Pawā Yunitto
+  ko: <ruby>D<rt>디포머</rt></ruby>·파워 유닛
+  ko_rr:
+  zh-TW: 變形鬥士・力量裝備
+  zh-CN: 变形斗士・力量装备
+text:
+  en: |-
+    Equip only to a Level 3 "Morphtronic" monster. Its ATK becomes double its original ATK. During your second Standby Phase after this card's activation, destroy this card, and take damage equal to the original ATK of the equipped monster.
+  de: |-
+    Rüste nur ein „Morphtronisch“-Monster der Stufe 3 mit dieser Karte aus. Seine ATK werden zum Doppelten seiner Grund-ATK. Während deiner zweiten Standby Phase nach der Aktivierung dieser Karte, zerstöre diese Karte und du erhältst Schaden in Höhe der Grund-ATK des ausgerüsteten Monsters.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo "Morfotrónico/a" de Nivel 3. Su ATK se convierte en el doble de su ATK original. Durante tu segunda Standby Phase después de la activación de esta carta, destrúyela y recibe daño igual al ATK original del monstruo equipado.
+  fr: |-
+    Équipable uniquement à un monstre "Morphtronique" de niveau 3. Son ATK devient le double de son ATK d'origine. Durant votre deuxième Standby Phase après l'activation de cette carte, détruisez-la et recevez des dommages égaux à l'ATK d'origine du monstre équipé.
+  it: |-
+    Equipaggia solo ad un mostro "Morfotronico" di Livello 3. Il suo ATK diventa il doppio dell'originale. Durante la seconda Standby Phase dopo l'attivazione di questa carta, distruggi questa carta, e subisci danni pari all'ATK originale del mostro equipaggiato.
+  pt:
+  ja: |-
+    「Ｄ」と名のついたレベル３のモンスターにのみ装備可能。装備モンスターの元々の攻撃力を倍にする。発動後２回目の自分のスタンバイフェイズ時にこのカードを破壊し、自分は装備モンスターの元々の攻撃力分のダメージを受ける。
+  ko: |-
+    "D(디포머)"라는 이름이 붙은 레벨 3의 몬스터에만 장착 가능. 장착 몬스터의 원래 공격력을 배로 한다. 발동 후 2회 째의 자신의 스텐바이 페이즈시에 이 카드를 파괴하고, 자신은 장착 몬스터의 원래 공격력만큼 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    名字带有「变形斗士」的3星的怪兽才能装备。装备怪兽的原本攻击力变成2倍。发动后第2次的自己的准备阶段时这张卡破坏，自己受到装备怪兽的原本攻击力数值的伤害。
+card_type: Spell
+property: Equip
+series:
+- Morphtronic
+images:
+- index: 1
+  image: MorphtronicEngine-CSOC-EN-C-1E.png
+sets:
+  en:
+  - set_number: CSOC-EN052
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: CSOC-DE052
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  es:
+  - set_number: CSOC-SP052
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  fr:
+  - set_number: CSOC-FR052
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  it:
+  - set_number: CSOC-IT052
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  ja:
+  - set_number: CSOC-JP052
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  ko:
+  - set_number: CSOC-KR052
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 46918
+master_duel_rarity: N

@@ -1,0 +1,900 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4836
+password: 4206964
+name:
+  en: Trap Hole
+  de: Fallgrube
+  es: Agujero Trampa
+  fr: Trappe
+  it: Buco Trappola
+  pt: Buraco Armadilha
+  ja: <ruby>落<rt>お</rt></ruby>とし<ruby>穴<rt>あな</rt></ruby>
+  ja_romaji: Otoshiana
+  ko: 함정 속으로
+  ko_rr: Hamjeong Sok-euro
+  zh-TW: 陷坑
+  zh-CN: 落穴
+text:
+  en: |-
+    When your opponent Normal or Flip Summons a monster with 1000 or more ATK: Target that monster; destroy that target.
+  de: |-
+    Wenn dein Gegner ein Monster mit 1000 oder mehr ATK als Normal- oder Flippbeschwörung beschwört: Wähle jenes Monster; zerstöre jenes gewählte Ziel.
+  es: |-
+    Cuando tu adversario Invoca de Modo Normal o por Volteo un monstruo con 1000 ATK o más: selecciona ese monstruo; destruye ese objetivo.
+  fr: |-
+    Lorsque votre adversaire Invoque Normalement ou par Flip un monstre avec min. 1000 ATK : ciblez le monstre ; détruisez la cible.
+  it: |-
+    Quando il tuo avversario Evoca Normalmente o per Scoperta un mostro con ATK 1000 o superiore: scegli come bersaglio quel mostro; distruggi quel bersaglio.
+  pt: |-
+    Quando seu oponente Invocar por Invocação-Normal ou Virar um monstro com 1000 ou mais de ATK: escolha o monstro; destrua o alvo.
+  ja: |-
+    ①：相手が攻撃力１０００以上のモンスターを召喚・反転召喚した時、そのモンスター１体を対象として発動できる。その攻撃力１０００以上のモンスターを破壊する。
+  ko: |-
+    ①: 상대가 공격력 1000 이상의 몬스터의 일반 소환 / 반전 소환에 성공했을 때, 그 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 공격력 1000 이상의 몬스터를 파괴한다.
+  zh-TW: |-
+    對手攻擊力1000或以上的怪獸召喚／反轉召喚成功時，可選擇1隻該怪獸發動。破壞該攻擊力1000或以上的怪獸。
+  zh-CN: |-
+    ①：对方对攻击力1000以上的怪兽的召唤·反转召唤成功时，以那1只怪兽为对象才能发动。那只攻击力1000以上的怪兽破坏。
+card_type: Trap
+property: Normal
+series:
+- Trap Hole
+images:
+- index: 1
+  image: TrapHole-RA03-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: SYE-041
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SKE-042
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-EN118
+    set_name: Dark Beginning 1
+    rarities:
+    - Rare
+  - set_number: LOB-EN058
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Rare
+  - set_number: HL03-EN003
+    set_name: Hobby League 3 participation card C
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: YSDJ-EN034
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: YSDS-EN032
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: 5DS1-EN036
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: DL09-EN017
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: 5DS3-EN030
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: YS11-EN034
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  - set_number: YS12-EN032
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: LCYW-EN177
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: LCJW-EN073
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YSYR-EN038
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: YSKR-EN042
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-EN031
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: SDBT-EN028
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: LOB-EN058
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-EN085
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: LOB-058
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Rare
+  - set_number: SDY-027
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-033
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDJ-043
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-041
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: DLG1-EN008
+    set_name: Dark Legends
+    rarities:
+    - Common
+  - set_number: DT02-EN100
+    set_name: Duel Terminal 2
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: YS15-ENF24
+    set_name: Saber Force Starter Deck
+    rarities:
+    - Common
+  - set_number: YS15-ENL24
+    set_name: Dark Legion Starter Deck
+    rarities:
+    - Common
+  - set_number: LOB-E046
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Rare
+  - set_number: SDY-E025
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-E030
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: RP01-EN007
+    set_name: Retro Pack
+    rarities:
+    - Common
+  - set_number: YS15-ENY17
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: 26DE-ENB17
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  - set_number: LOB-A058
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Rare
+  - set_number: SDY-A027
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-A033
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  de:
+  - set_number: LOB-G046
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Rare
+  - set_number: SDY-G025
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-G030
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDJ-G043
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-G041
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-DE041
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SKE-DE042
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-DE118
+    set_name: Dark Beginning 1
+    rarities:
+    - Rare
+  - set_number: YSDJ-DE034
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: YSDS-DE032
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: RP01-DE007
+    set_name: Retro Pack
+    rarities:
+    - Common
+  - set_number: 5DS1-DE036
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: 5DS3-DE030
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DL09-DE017
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: YS11-DE034
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  - set_number: YS12-DE032
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: LCYW-DE177
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: LCJW-DE073
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YSYR-DE038
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: YSKR-DE042
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-DE031
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: YS15-DEY17
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: SDBT-DE028
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: LOB-DE058
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-DE085
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-DEB17
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S058
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Rare
+  - set_number: BIY-S027
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: BIK-S033
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: BIJ-S043
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: BIP-S041
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-SP041
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SKE-SP042
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-SP118
+    set_name: Dark Beginning 1
+    rarities:
+    - Rare
+  - set_number: YSDJ-SP034
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: YSDS-SP032
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: 5DS1-SP036
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: 5DS3-SP030
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DL09-SP017
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: YS11-SP034
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  - set_number: YS12-SP032
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: LCYW-SP177
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: LCJW-SP073
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YSYR-SP038
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: YSKR-SP042
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-SP031
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: YS15-SPY17
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: SDBT-SP028
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: LOB-SP058
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-SP085
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-SPB17
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F046
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Rare
+  - set_number: DDY-F025
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DDK-F030
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: DDJ-F043
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DDP-F041
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-FR041
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SKE-FR042
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: YSDJ-FR034
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: YSDS-FR032
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: RP01-FR007
+    set_name: Retro Pack
+    rarities:
+    - Common
+  - set_number: 5DS1-FR036
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: 5DS3-FR030
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DL09-FR017
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: YS11-FR034
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  - set_number: YS12-FR032
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: LCYW-FR177
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: LCJW-FR073
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YSYR-FR038
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: YSKR-FR042
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-FR031
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: YS15-FRY17
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: SDBT-FR028
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: LOB-FR058
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-FR085
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-FRB17
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  - set_number: LDD-C058
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Rare
+  - set_number: DDY-C027
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DDK-C033
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  it:
+  - set_number: LDD-I046
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Rare
+  - set_number: MIY-I025
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: MIK-I030
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: MIJ-I043
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: MIP-I041
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-IT041
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SKE-IT042
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: YSDJ-IT034
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: YSDS-IT032
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: RP01-IT007
+    set_name: Retro Pack
+    rarities:
+    - Common
+  - set_number: 5DS1-IT036
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: 5DS3-IT030
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DL09-IT017
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: YS11-IT034
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  - set_number: YS12-IT032
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: LCYW-IT177
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: LCJW-IT073
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YSYR-IT038
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: YSKR-IT042
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-IT031
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: YS15-ITY17
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: SDBT-IT028
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: LOB-IT058
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-IT085
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-ITB17
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P058
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Rare
+  - set_number: DIY-P027
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DIK-P033
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: DIJ-P043
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DIP-P041
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-PT041
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SKE-PT042
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: LCJW-PT073
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YSYR-PT038
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: YSKR-PT042
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-PT031
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: YS15-PTY17
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: SDBT-PT028
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: LOB-PT058
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-PT085
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: ''
+    set_name: Vol.1
+    rarities:
+    - Super Rare
+  - set_number: ''
+    set_name: EX Starter Box
+    rarities:
+    - Common
+  - set_number: LB-57
+    set_name: Legend of Blue Eyes White Dragon (Japanese)
+    rarities:
+    - Super Rare
+  - set_number: EX-27
+    set_name: EX-R Starter Box
+    rarities:
+    - Common
+  - set_number: JY-30
+    set_name: 'Structure Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DL2-039
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Rare
+  - set_number: PC2-007
+    set_name: 'World Ranking Promos: Series 2'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SY2-052
+    set_name: 'Structure Deck: Yugi Volume 2'
+    rarities:
+    - Common
+  - set_number: BE1-JP118
+    set_name: Beginner's Edition 1
+    rarities:
+    - Rare
+  - set_number: YSD2-JP034
+    set_name: Starter Deck 2007
+    rarities:
+    - Common
+  - set_number: YSD3-JP036
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  - set_number: DT04-JP050
+    set_name: Duel Terminal - Demon Roar God Revival!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: YSD5-JP033
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  - set_number: GS03-JP018
+    set_name: Gold Series 2011
+    rarities:
+    - Common
+    - Gold Rare
+  - set_number: YSD6-JP034
+    set_name: Starter Deck 2011
+    rarities:
+    - Common
+  - set_number: BE01-JP101
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Rare
+  - set_number: ST12-JP032
+    set_name: Starter Deck 2012
+    rarities:
+    - Common
+  - set_number: GDB1-JP058
+    set_name: The Gold Box
+    rarities:
+    - Gold Rare
+  - set_number: HD13-JPL17
+    set_name: 'Half-Deck: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD13-JPD17
+    set_name: 'Half-Deck: DARK'
+    rarities:
+    - Common
+  - set_number: ST14-JP031
+    set_name: Starter Deck 2014
+    rarities:
+    - Common
+  - set_number: VS15-JPS23
+    set_name: Duelist Entry Deck VS
+    rarities:
+    - Common
+  - set_number: VS15-JPD24
+    set_name: Duelist Entry Deck VS
+    rarities:
+    - Common
+  - set_number: HD18-JPL17
+    set_name: 'Half Deck 2018: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD18-JPD17
+    set_name: 'Half Deck 2018: DARK'
+    rarities:
+    - Common
+  - set_number: SSD2-JP017
+    set_name: Speed Start Deck Synchro Edition
+    rarities:
+    - Common
+  - set_number: SD45-JP028
+    set_name: 'Structure Deck: Forest of the Traptrix'
+    rarities:
+    - Common
+  - set_number: TDS2-JP028
+    set_name: 'Structure Deck: Forest of the Traptrix - The Legend of Duelist Quarter Century Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: YAS2-JP030
+    set_name: 'Original Artwork Duel Set: Joey'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: LOB-K058
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Rare
+  - set_number: SDY-K027
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-K033
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDJ-KR043
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-KR041
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-KR041
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SKE-KR042
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: BP1-KR118
+    set_name: Beginner's Edition 1
+    rarities:
+    - Rare
+  - set_number: ESP1-KR005
+    set_name: Expansion Pack Vol.1
+    rarities:
+    - Common
+  - set_number: YSD3-KR036
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  - set_number: YSD5-KR033
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  - set_number: GS03-KR018
+    set_name: Gold Series 2011
+    rarities:
+    - Common
+    - Gold Rare
+  - set_number: YSD6-KR034
+    set_name: Starter Deck 2011
+    rarities:
+    - Common
+  - set_number: ST12-KR032
+    set_name: Starter Deck 2012
+    rarities:
+    - Common
+  - set_number: ST14-KR031
+    set_name: Starter Deck 2014
+    rarities:
+    - Common
+  - set_number: VS15-KRS23
+    set_name: 'Duelist Entry Deck VS: Saber Force'
+    rarities:
+    - Common
+  - set_number: VS15-KRD24
+    set_name: 'Duelist Entry Deck VS: Dark Legion'
+    rarities:
+    - Common
+  - set_number: SSD2-KR017
+    set_name: Speed Start Deck Synchro Edition
+    rarities:
+    - Common
+  - set_number: SD45-KR028
+    set_name: 'Structure Deck: Forest of the Traptrix'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: ST14-TC033
+    set_name: Duel Starter Deck
+    rarities:
+    - Common
+  - set_number: HD13-TCL17
+    set_name: 'Half-Deck: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD13-TCD17
+    set_name: 'Half-Deck: DARK'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 222
+master_duel_rarity: N

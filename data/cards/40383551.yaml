@@ -1,0 +1,87 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10195
+password: 40383551
+name:
+  en: Cold Feet
+  de: Kalte Füße
+  es: Pies Fríos
+  fr: Pieds Glacés
+  it: Rimorso Freddo
+  pt: Pés Gelados
+  ja: <ruby>大<rt>だい</rt></ruby><ruby>寒<rt>かん</rt></ruby><ruby>気<rt>き</rt></ruby>
+  ja_romaji: Daikanki
+  ko: 대 한기
+  ko_rr:
+  zh-TW: 大寒氣
+  zh-CN: 大寒气
+text:
+  en: |-
+    You cannot activate, Set, or use the effects of any Spell/Trap Cards this turn.
+  de: |-
+    Du kannst in diesem Spielzug weder Zauber-/Fallenkarten aktivieren oder setzen noch ihre Effekte verwenden.
+  es: |-
+    No puedes activar, Colocar, o utilizar los efectos de ninguna Carta Mágica/de Trampa este turno.
+  fr: |-
+    Ce tour, vous ne pouvez ni activer ou Poser de Cartes Magie/Piège ni utiliser d'effets de Carte Magie/Piège.
+  it: |-
+    Non puoi attivare, Posizionare o utilizzare gli effetti di nessuna Carta Magia/Trappola in questo turno.
+  pt:
+  ja: |-
+    このターン、自分は魔法・罠カードの効果の使用及び発動・セットはできない。
+  ko: |-
+    이 턴에, 자신은 마법 / 함정 카드 효과의 사용 및 발동 / 세트는 할 수 없다.
+  zh-TW: |-
+    此回合，我方不可使用魔法、陷阱卡的效果，也不可发动、盖牌。
+  zh-CN: |-
+    这个回合，自己不能作魔法·陷阱卡的效果使用以及发动·盖放。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: ColdFeet-REDU-EN-SP-1E.jpg
+sets:
+  en:
+  - set_number: REDU-EN065
+    set_name: Return of the Duelist
+    rarities:
+    - Short Print
+  de:
+  - set_number: REDU-DE065
+    set_name: Return of the Duelist
+    rarities:
+    - Short Print
+  es:
+  - set_number: REDU-SP065
+    set_name: Return of the Duelist
+    rarities:
+    - Short Print
+  fr:
+  - set_number: REDU-FR065
+    set_name: Return of the Duelist
+    rarities:
+    - Short Print
+  it:
+  - set_number: REDU-IT065
+    set_name: Return of the Duelist
+    rarities:
+    - Short Print
+  ja:
+  - set_number: REDU-JP065
+    set_name: Return of the Duelist
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: REDU-KR065
+    set_name: Return of the Duelist
+    rarities:
+    - Normal Rare
+  zh-TW:
+  - set_number: REDU-TC065
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 213788
+master_duel_rarity: N

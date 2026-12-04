@@ -1,0 +1,81 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8367
+password: 33323657
+name:
+  en: Psychic Soul
+  de: Psi-Seele
+  es: Alma Psíquica
+  fr: Âme Psychique
+  it: Anima Psichica
+  pt: Alma Psíquica
+  ja: サイコ・ソウル
+  ja_romaji: Saiko Sōru
+  ko: 사이코 소울
+  ko_rr:
+  zh-TW: 念力之魂
+  zh-CN: 念力之魂
+text:
+  en: |-
+    Tribute 1 Psychic-Type monster you control. Gain Life Points equal to the Level of the Tributed monster x 300.
+  de: |-
+    Biete 1 Monster vom Typ Psi, das du kontrollierst, als Tribut an. Du erhältst Life Points in Höhe der Stufe des als Tribut angebotenen Monsters x 300.
+  es: |-
+    Sacrifica 1 monstruo de Tipo Psíquico que controles. Gana tantos Life Points como el Nivel del monstruo Sacrificado x 300.
+  fr: |-
+    Sacrifiez 1 monstre de Type Psychique que vous contrôlez. Gagnez des Life Points équivalents au Niveau des monstres Sacrifiés x 300.
+  it: |-
+    Offri come Tributo 1 mostro di Tipo Psichico che controlli. Guadagni Life Points pari al Livello del mostro offerto come Tributo x 300.
+  pt:
+  ja: |-
+    自分フィールド上に存在するサイキック族モンスター１体をリリースして発動する。自分はリリースしたモンスターのレベル×３００ライフポイント回復する。
+  ko: |-
+    자신 필드 위에 존재하는 사이킥족 몬스터 1장을 릴리스하고 발동한다. 자신은 릴리스한 몬스터의 레벨 × 300 라이프 포인트를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上存在的1只念动力族怪兽解放发动。自己回复解放的怪兽的等级×300基本分。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: PsychicSoul-ANPR-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: ANPR-EN077
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  de:
+  - set_number: ANPR-DE077
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  es:
+  - set_number: ANPR-SP077
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  fr:
+  - set_number: ANPR-FR077
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  it:
+  - set_number: ANPR-IT077
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  ja:
+  - set_number: ANPR-JP077
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  ko:
+  - set_number: ANPR-KR077
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 102553
+master_duel_rarity: N

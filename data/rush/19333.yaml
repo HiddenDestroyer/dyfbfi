@@ -1,0 +1,79 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 19333
+name:
+  en: Psymprinting
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: サインプリンティング
+  ja_romaji: Sainpurintingu
+  ko: 사인프린팅
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    You have a face-up Level 7 or higher WIND Attribute monster on your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドに表側表示モンスター（レベル７以上／風属性）がいる場合に発動できる。
+  ko: |-
+    자신 필드에 앞면 표시 몬스터(레벨 7 이상 / 바람 속성)가 있을 경우에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Draw 1 card. Then, if you have "Handy Lady" face-up on your field, you can Special Summon 1 monster from your hand face-up to your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分は１枚ドローする。自分フィールドに表側表示の「ハンディーレディ」がいる場合、さらに手札のモンスター１体を自分フィールドに表側表示で特殊召喚できる。
+  ko: |-
+    자신은 1장 드로우한다. 자신 필드에 앞면 표시인 "핸디레이디"가 있을 경우, 추가로 패의 몬스터 1장을 자신 필드에 앞면 표시로 특수 소환할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Handy
+images:
+- index: 1
+  image: Psymprinting-RDAP01-JP-C.png
+- index: '1.1'
+  image: Psymprinting-RDKP14-KR-SR.png
+sets:
+  ja:
+  - set_number: RD/KP14-JP056
+    set_name: Phoenix of the Roaring Flame
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: RD/AP01-JP089
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP14-KR056
+    set_name: Phoenix of the Roaring Flame
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: RD/AP01-KR089
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 994466

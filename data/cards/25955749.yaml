@@ -1,0 +1,169 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 13673
+password: 25955749
+name:
+  en: Sky Striker Maneuver - Jamming Waves!
+  de: Himmelsjäger-Manöver - Störwellen!
+  es: Caza del Cielo Maniobra - ¡Ondas de Interferencia!
+  fr: Assaut de l'Air - Manœuvre - Ondes de Brouillage !
+  it: Assaltatrice del Cielo Manovra - Onde d'Interferenza!
+  pt: Força Celeste - Manobra - Bloqueio de Sinal!
+  ja: <ruby>閃<rt>せん</rt></ruby><ruby>刀<rt>とう</rt></ruby><ruby>術<rt>じゅつ</rt></ruby><ruby>式<rt>しき</rt></ruby>－ジャミングウェーブ
+  ja_romaji: Sentōjutsushiki - Jamingu Wēbu
+  ko: 섬도술식－재밍웨이브
+  ko_rr:
+  zh-TW: 閃刀術式－干擾波
+  zh-CN: 闪刀术式－干扰波
+text:
+  en: |-
+    If you control no monsters in your Main Monster Zone: Target 1 Set Spell/Trap on the field; destroy it, then, if you have 3 or more Spells in your GY, you can destroy 1 monster on the field.
+  de: |-
+    Falls du keine Monster in deiner Main-Monsterzone kontrollierst: Wähle 1 gesetzte/n Zauber/Falle auf dem Spielfeld; zerstöre ihn oder sie, dann, falls du 3 oder mehr Zauber in deinem Friedhof hast, kannst du 1 Monster auf dem Spielfeld zerstören.
+  es: |-
+    Si no controlas monstruos en tu Zona de Monstruos Principal: selecciona 1 Mágica/Trampa Colocada en el Campo; destrúyela, y después, si tienes 3 o más Mágicas en tu Cementerio, puedes destruir 1 monstruo en el Campo.
+  fr: |-
+    Si vous ne contrôlez aucun monstre dans votre Zone Monstre Main : ciblez 1 Magie/Piège Posé sur le Terrain ; détruisez-le, puis, si vous avez min. 3 Magies dans votre Cimetière, vous pouvez détruire 1 monstre sur le Terrain.
+  it: |-
+    Se non controlli nessun mostro nella tua Zona Mostri Main: scegli come bersaglio 1 Magia/Trappola Posizionata sul Terreno; distruggila, poi, se hai 3 o più Magie nel tuo Cimitero, puoi distruggere 1 mostro sul Terreno.
+  pt: |-
+    Se você não controlar nenhum monstro na sua Zona de Monstros Principal: escolha 1 Magia/Armadilha Baixada no campo; destrua-o e, depois, se você tiver 3 ou mais Magias no seu Cemitério, você pode destruir 1 monstro no campo.
+  ja: |-
+    ①：自分のメインモンスターゾーンにモンスターが存在しない場合、フィールドの裏側表示の魔法・罠カード１枚を対象として発動できる。そのカードを破壊する。その後、自分の墓地に魔法カードが３枚以上存在する場合、フィールドのモンスター１体を破壊できる。
+  ko: |-
+    ①: 자신 메인 몬스터 존에 몬스터가 존재하지 않을 경우, 필드의 뒷면 표시의 마법 / 함정 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드를 파괴한다. 그 후, 자신 묘지에 마법 카드가 3장 이상 존재할 경우, 필드의 몬스터 1장을 파괴할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己的主要怪兽区域不存在怪兽的情况下，以场上的1张里侧表示的魔法・陷阱卡为对象可以发动。将该卡破坏。然后，自己墓地存在3张以上的魔法卡的情况下，可将场上的1只怪兽破坏。
+card_type: Spell
+property: Normal
+series:
+- Sky Striker
+images:
+- index: 1
+  image: SkyStrikerManeuverJammingWaves-L26D-EN-C-1E.png
+sets:
+  en:
+  - set_number: DASA-EN032
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: MP19-EN262
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-ENS12
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: DASA-DE032
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: MP19-DE262
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-DES12
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: DASA-SP032
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: MP19-SP262
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-SPS12
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: DASA-FR032
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: MP19-FR262
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-FRS12
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: DASA-IT032
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: MP19-IT262
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-ITS12
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: DASA-PT032
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: MP19-PT262
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-PTS12
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  ja:
+  - set_number: DBDS-JP032
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SLF1-JP045
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  - set_number: DDS2-JP020
+    set_name: 'Deluxe Duel Set: Sky Striker Ace'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: DBDS-KR032
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SLF1-KR045
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  - set_number: DDS1-KR020
+    set_name: 'Deluxe Duel Set: Sky Striker Ace'
+    rarities:
+    - Ultra Rare
+  zh-CN:
+  - set_number: DBDS-SC032
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SGP1-SC047
+    set_name: Time Leap Pack
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 552511
+master_duel_rarity: N

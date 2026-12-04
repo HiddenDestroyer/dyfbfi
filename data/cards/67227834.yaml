@@ -1,0 +1,204 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5223
+password: 67227834
+name:
+  en: Magic Formula
+  de: Magische Formel
+  es: Fórmula Mágica
+  fr: Formule Magique
+  it: Formula Magica
+  pt: Fórmula Mágica
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>の<ruby>呪<rt>じゅ</rt></ruby><ruby>文<rt>もん</rt></ruby><ruby>書<rt>しょ</rt></ruby>
+  ja_romaji: Majutsu no Jumonsho
+  ko: 마술의 주문서
+  ko_rr: Masul-ui Jumunseo
+  zh-TW: 魔術的咒語書
+  zh-CN: 魔术的咒文书
+text:
+  en: |-
+    Equip only to "Dark Magician" or "Dark Magician Girl". It gains 700 ATK. If this card is sent from the field to the GY: Gain 1000 LP.
+  de: |-
+    Rüste nur „Dunkler Magier“ oder „Dunkles Magier-Mädchen“ mit dieser Karte aus. Er oder es erhält 700 ATK. Falls diese Karte vom Spielfeld auf den Friedhof gelegt wird: Du erhältst 1000 LP.
+  es: |-
+    Sólo puedes equipar esta carta a "Mago Oscuro" o a "Chica Maga Oscura". Éste/a gana 700 ATK. Si esta carta es mandada del Campo al Cementerio: gana 1000 LP.
+  fr: |-
+    Équipable uniquement à "Magicien Sombre" ou "Magicienne des Ténèbres". Il gagne 700 ATK. Si cette carte est envoyée depuis le Terrain au Cimetière : gagnez 1000 LP.
+  it: |-
+    Equipaggia solo a "Mago Nero" o "Ragazza Maga Nera". Esso guadagna 700 ATK. Se questa carta viene mandata dal Terreno al Cimitero: tu guadagni 1000 LP.
+  pt: |-
+    Só pode ser equipado a "Mago Negro" ou "Pequena Maga Negra". Ele ganha 700 de ATK. Se este card for enviado do campo para o Cemitério: ganhe 1000 PV.
+  ja: |-
+    「ブラック・マジシャン」「ブラック・マジシャン・ガール」にのみ装備可能。装備モンスターの攻撃力は７００ポイントアップする。このカードがフィールド上から墓地へ送られた時、自分は１０００ライフポイント回復する。
+  ko: |-
+    "블랙 매지션" "블랙 매지션 걸"에만 장착 가능. ①: 장착 몬스터의 공격력은 700 올린다. ②: 이 카드가 필드에서 묘지로 보내졌을 때에 발동한다. 자신은 1000 LP 회복한다.
+  zh-TW:
+  zh-CN: |-
+    「黑魔术师」「黑魔术少女」才能装备。装备怪兽的攻击力上升700。这张卡从场上送去墓地时，自己回复1000基本分。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: MagicFormula-SBCB-EN-C-1E.png
+sets:
+  en:
+  - set_number: GLAS-EN093
+    set_name: Gladiator's Assault
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-EN044
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  - set_number: LCYW-EN082
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-ENB20
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DUOV-EN087
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  - set_number: SBCB-EN188
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  de:
+  - set_number: GLAS-DE093
+    set_name: Gladiator's Assault
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-DE044
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  - set_number: LCYW-DE082
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-DEB20
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DUOV-DE087
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  - set_number: SBCB-DE188
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  es:
+  - set_number: GLAS-SP093
+    set_name: Gladiator's Assault
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-SP044
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  - set_number: LCYW-SP082
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-SPB20
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DUOV-SP087
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  - set_number: SBCB-SP188
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: GLAS-FR093
+    set_name: Gladiator's Assault
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-FR044
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  - set_number: LCYW-FR082
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-FRB20
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DUOV-FR087
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  - set_number: SBCB-FR188
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  it:
+  - set_number: GLAS-IT093
+    set_name: Gladiator's Assault
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-IT044
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  - set_number: LCYW-IT082
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-ITB20
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DUOV-IT087
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  - set_number: SBCB-IT188
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: YGLD-PTB20
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DUOV-PT087
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: LE5-004
+    set_name: 'Limited Edition 5: Yugi Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: TP06-JP010
+    set_name: Tournament Pack 2008 Vol.2
+    rarities:
+    - Common
+  - set_number: 15AY-JPB20
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Common
+  ko:
+  - set_number: TP06-KR010
+    set_name: Tournament Pack 2010 Vol.6
+    rarities:
+    - Common
+  - set_number: 15AY-KRB20
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 8447
+master_duel_rarity: R

@@ -1,0 +1,136 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6814
+password: 22147147
+name:
+  en: Cyclone Blade
+  de: Zyklonklinge
+  es: Hoja Ciclón
+  fr: Lame Cyclone
+  it: Lama Ciclone
+  pt: Lâmina Ciclone
+  ja: <ruby>旋風剣<rt>サイクロンブレード</rt></ruby>
+  ja_romaji: Saikuron Burēdo
+  ko: 싸이크론 블레이드
+  ko_rr:
+  zh-TW: 旋風劍
+  zh-CN: 旋风剑
+text:
+  en: |-
+    Equip only to a "Destiny HERO" monster. At the end of the Damage Step, if the equipped monster attacked: Target 1 Spell/Trap Card on the field; destroy that target.
+  de: |-
+    Rüste nur ein „Schicksals-HELD“-Monster mit dieser Karte aus. Am Ende des Damage Steps, falls das ausgerüstete Monster angegriffen hat: Wähle 1 Zauber-/Fallenkarte auf dem Spielfeld; zerstöre das gewählte Ziel.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo que incluya "HÉROE del Destino" en su nombre. Si el monstruo equipado ataca, destruye una Carta Mágica o de Trampa en el Campo al final del Damage Step.
+  fr: |-
+    Équipable uniquement à un monstre "HÉROS de la Destinée". S'il attaque, détruisez 1 Carte Magie ou Piège sur le Terrain à la fin de la Damage Step.
+  it: |-
+    Equipaggia solo ad un mostro "EROE del Destino". Alla fine del Damage Step, se il mostro equipaggiato ha attaccato: scegli come bersaglio 1 Carta Magia/Trappola sul Terreno; distruggi quel bersaglio.
+  pt:
+  ja: |-
+    「Ｄ－ＨＥＲＯ」と名のついたモンスターにのみ装備可能。装備モンスターが攻撃を行ったダメージステップ終了時、フィールド上の魔法・罠カード１枚を選択して破壊する。
+  ko: |-
+    "데스티니 히어로"라는 이름이 붙은 몬스터에만 장착 가능. 장착 몬스터가 공격을 실행한 데미지 스텝 종료시, 필드 위의 마법 / 함정 카드 1장을 선택하고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    名字带有「命运英雄」的怪兽才能装备。装备怪兽进行攻击的伤害步骤结束时，选择场上1张魔法·陷阱卡破坏。
+card_type: Spell
+property: Equip
+series:
+- Cyclone
+images:
+- index: 1
+  image: CycloneBlade-LCGX-EN-C-1E.png
+sets:
+  en:
+  - set_number: POTD-EN043
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-EN018
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: LCGX-EN143
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  de:
+  - set_number: POTD-DE043
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-DE018
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: LCGX-DE143
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  es:
+  - set_number: POTD-SP043
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-SP018
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  fr:
+  - set_number: POTD-FR043
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-FR018
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  it:
+  - set_number: POTD-IT043
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-IT018
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: LCGX-IT143
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  ja:
+  - set_number: POTD-JP043
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+  - set_number: DP05-JP018
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: DE01-JP032
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: POTD-KR043
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+  - set_number: DP05-KR018
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: PC01-KR033
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 11117
+master_duel_rarity: N

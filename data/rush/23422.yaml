@@ -1,0 +1,70 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23422
+name:
+  en: Command Knight
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: コマンド・ナイト
+  ja_romaji:
+  ko: 커맨드 나이트
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect_types:
+- Continuous
+effect:
+  en: |-
+    Face-up Warrior Type monsters on your field gain 400 ATK. If you have another face-up Warrior Type monster on your field, your opponent cannot attack this card.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドの表側表示モンスター（戦士族）の攻撃力は４００アップする。自分フィールドにこのカード以外の表側表示モンスター（戦士族）がいる場合、相手はこのカードに攻撃できない。
+  ko: |-
+    자신 필드의 앞면 표시 몬스터(전사족)의 공격력은 400 올린다. 자신 필드에 이 카드 이외의 앞면 표시 몬스터(전사족)가 있을 경우, 상대는 이 카드에 공격할 수 없다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Warrior / Effect
+attribute: FIRE
+level: 4
+atk: 1200
+def: 1900
+legend: true
+images:
+- index: 1
+  image: CommandKnight-RDSJMP-JP-NPR.png
+sets:
+  ja:
+  - set_number: RD/SJMP-JP065
+    set_name: Saikyō Jump August 2026 promotional card
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: RD/EV10-KR014
+    set_name: Event Pack 2026 Vol.2
+    rarities:
+    - Common
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1199615

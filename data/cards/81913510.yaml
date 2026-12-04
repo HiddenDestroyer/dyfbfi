@@ -1,0 +1,80 @@
+konami_id: 7162
+password: 81913510
+name:
+  en: NEX
+  de: NEX
+  es: NEX
+  fr: NEX
+  it: NEX
+  pt: NEX
+  ja: <ruby>ＮＥＸ<rt>ネオスペーシアンエクステント</rt></ruby>
+  ja_romaji: Neosupēshian Ekusutento
+  ko: NEX
+  ko_rr:
+  zh-TW: NEX
+  zh-CN: NEX
+text:
+  en: |-
+    Send 1 face-up "Neo-Spacian" monster you control to the Graveyard. Special Summon 1 Level 4 monster with the same name from your Extra Deck.
+  de: |-
+    Lege 1 offenes „Neo-Weltraum“-Monster, das du kontrollierst, auf den Friedhof. Beschwöre 1 Monster der Stufe 4 mit demselben Namen als Spezialbeschwörung aus deinem Extra Deck.
+  es: |-
+    Manda 1 monstruo "Neo Espacial" boca arriba que tú controles al Cementerio. Invoca de Modo Especial 1 monstruo Nivel 4 con el mismo nombre de tu Deck Extra.
+  fr: |-
+    Envoyez au Cimetière 1 monstre "Néo-Spacien" face recto que vous contrôlez. Invoquez Spécialement 1 monstre de Niveau 4 avec le même nom depuis votre Extra Deck.
+  it: |-
+    Manda 1 mostro "Neo-Spaziale" scoperto che controlli al Cimitero. Evoca tramite Evocazione Speciale 1 mostro di Livello 4 con lo stesso nome dal tuo Extra Deck.
+  pt:
+  ja: |-
+    自分フィールド上に表側表示で存在する「Ｎ」と名のついたモンスター１体を墓地へ送り、墓地へ送ったカードと同名カード扱いのレベル４モンスター１体を融合デッキから特殊召喚する。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "네오 스페이시언"이라는 이름이 붙은 몬스터 1장을 묘지로 보내고, 묘지로 보낸 카드와 같은 이름의 카드로 취급하는 레벨 4 몬스터 1장을 융합 덱에서 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的1只名字带有「新宇宙侠」的怪兽送去墓地，当作和送去墓地的卡同名卡使用的1只4星怪兽从融合卡组特殊召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: NEX-TAEV-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: TAEV-EN049
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  de:
+  - set_number: TAEV-DE049
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  es:
+  - set_number: TAEV-SP049
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  fr:
+  - set_number: TAEV-FR049
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  it:
+  - set_number: TAEV-IT049
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  ja:
+  - set_number: TAEV-JP049
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  ko:
+  - set_number: TAEV-KR049
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 18333
+master_duel_rarity: N

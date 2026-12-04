@@ -1,0 +1,116 @@
+konami_id: 7764
+password: 22201234
+name:
+  en: Lightsworn Barrier
+  de: Lichtverpflichtete Barriere
+  es: Barrera Luminosa
+  fr: Barrière Seigneur Lumière
+  it: Barriera Fedele della Luce
+  pt: Barreira Luminosa
+  ja: ライトロード・バリア
+  ja_romaji: Raitorōdo Baria
+  ko: 라이트로드 베리어
+  ko_rr: Raiteurodeu Berieo
+  zh-TW: 光道防護罩
+  zh-CN: 光道防护罩
+text:
+  en: |-
+    When a "Lightsworn" monster you control is targeted for an attack: You can send the top 2 cards of your Deck to the Graveyard, then target the attacking monster; negate the attack.
+  de: |-
+    Wenn ein „Lichtverpflichtet“-Monster, das du kontrollierst, als Angriffsziel gewählt wird: Du kannst die obersten 2 Karten deines Decks auf den Friedhof legen und dann das angreifende Monster wählen; annulliere den Angriff.
+  es: |-
+    Cuando un monstruo "Luminoso/a" que controles es seleccionado para un ataque: puedes mandar al Cementerio las 2 cartas de la parte superior de tu Deck, y después seleccionar al monstruo atacante; niega el ataque.
+  fr: |-
+    Lorsqu'un monstre "Seigneur Lumière" que vous contrôlez est ciblé par une attaque : vous pouvez envoyer les 2 cartes du dessus de votre Deck au Cimetière, puis ciblez le monstre attaquant ; annulez l'attaque.
+  it: |-
+    Quando un mostro "Fedele della Luce" che controlli viene scelto come bersaglio per un attacco: puoi mandare le prime 2 carte del tuo Deck al Cimitero, poi scegliere come bersaglio il mostro attaccante; annulla l'attacco.
+  pt: |-
+    Quando um monstro "Luminoso(a)" que você controla for escolhido como alvo de um ataque: você pode enviar os 2 cards do topo do seu Deck para o Cemitério e, depois, escolher o monstro atacante; negue o ataque.
+  ja: |-
+    自分フィールド上の「ライトロード」と名のついたモンスターが攻撃対象に選択された時、自分のデッキの上からカードを２枚墓地へ送る事で、攻撃モンスター１体を選択し、その攻撃を無効にする。
+  ko: |-
+    자신 필드 위의 "라이트로드"라는 이름이 붙은 몬스터가 공격 대상으로 선택되었을 때, 자신의 덱 위에서 카드를 2장 묘지로 보내는 것으로 공격 몬스터 1장을 선택하고 그 공격을 무효로 한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上的名字带有「光道」的怪兽被选择作为攻击对象时，可以通过从自己卡组上面把2张卡送去墓地，选择1只攻击怪兽，那次攻击无效。
+card_type: Trap
+property: Continuous
+series:
+- Lightsworn
+images:
+- index: 1
+  image: LightswornBarrier-SDLI-EN-C-1E.png
+sets:
+  en:
+  - set_number: TDGS-EN075
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: SDLI-EN031
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  de:
+  - set_number: TDGS-DE075
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: SDLI-DE031
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: TDGS-SP075
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: SDLI-SP031
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: TDGS-FR075
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: SDLI-FR031
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: TDGS-IT075
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: SDLI-IT031
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  pt:
+  - set_number: SDLI-PT031
+    set_name: Realm of Light Structure Deck
+    rarities:
+    - Common
+  ja:
+  - set_number: TDGS-JP075
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DS14-JPL28
+    set_name: 'Duelist Set: Version Lightsworn Judgment'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: TDGS-KR075
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DS14-KRL32
+    set_name: 'Duelist Set: Version Lightsworn Judgment'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 32635
+master_duel_rarity: N

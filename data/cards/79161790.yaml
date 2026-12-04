@@ -1,0 +1,141 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8691
+password: 79161790
+name:
+  en: Inverse Universe
+  de: Verdrehtes Universum
+  es: Universo Inverso
+  fr: Univers Inversé
+  it: Universo Invertito
+  pt: Inverter Universo
+  ja: <ruby>反転世界<rt>リバーサル・ワールド</rt></ruby>
+  ja_romaji: Ribāsaru Wārudo
+  ko: 반전 세계
+  ko_rr:
+  zh-TW: 反轉世界
+  zh-CN: 反转世界
+text:
+  en: |-
+    Switch the ATK/DEF of all face-up Effect Monsters on the field.
+  de: |-
+    Vertausche die ATK und DEF aller offenen Effektmonster auf dem Spielfeld.
+  es: |-
+    Intercambia el ATK y la DEF de todos los Monstruos de Efecto boca arriba en el Campo.
+  fr: |-
+    Échangez l'ATK et la DEF de tous les Monstres à Effet face recto sur le Terrain.
+  it: |-
+    Scambia l'ATK e il DEF di tutti i Mostri con Effetto scoperti sul Terreno.
+  pt: |-
+    Troque o ATK e a DEF de todos os Monstros de Efeito com a face para cima no campo.
+  ja: |-
+    フィールド上の全ての効果モンスターの攻撃力・守備力を入れ替える。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 모든 효과 몬스터의 공격력/수비력을 맞바꾼다.
+  zh-TW:
+  zh-CN: |-
+    场上的全部效果怪兽的攻击力·守备力交换。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: InverseUniverse-SGX4-NA-C-1E.png
+sets:
+  en:
+  - set_number: ABPF-EN080
+    set_name: Absolute Powerforce
+    rarities:
+    - Short Print
+  - set_number: BP01-EN106
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: OP04-EN026
+    set_name: OTS Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: SGX4-ENB20
+    set_name: 'Speed Duel GX: Midterm Destruction'
+    rarities:
+    - Common
+  de:
+  - set_number: ABPF-DE080
+    set_name: Absolute Powerforce
+    rarities:
+    - Short Print
+  - set_number: BP01-DE106
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: OP04-DE026
+    set_name: OTS Tournament Pack 4
+    rarities:
+    - Common
+  es:
+  - set_number: ABPF-SP080
+    set_name: Absolute Powerforce
+    rarities:
+    - Short Print
+  - set_number: BP01-SP106
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: OP04-SP026
+    set_name: OTS Tournament Pack 4
+    rarities:
+    - Common
+  fr:
+  - set_number: ABPF-FR080
+    set_name: Absolute Powerforce
+    rarities:
+    - Short Print
+  - set_number: BP01-FR106
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: OP04-FR026
+    set_name: OTS Tournament Pack 4
+    rarities:
+    - Common
+  it:
+  - set_number: ABPF-IT080
+    set_name: Absolute Powerforce
+    rarities:
+    - Short Print
+  - set_number: BP01-IT106
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: OP04-IT026
+    set_name: OTS Tournament Pack 4
+    rarities:
+    - Common
+  pt:
+  - set_number: OP04-PT026
+    set_name: OTS Tournament Pack 4
+    rarities:
+    - Common
+  ja:
+  - set_number: ABPF-JP080
+    set_name: Absolute Powerforce
+    rarities:
+    - Normal Rare
+  - set_number: DE04-JP122
+    set_name: Duelist Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: ABPF-KR080
+    set_name: Absolute Powerforce
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 109278
+master_duel_rarity: N

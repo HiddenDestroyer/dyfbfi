@@ -1,0 +1,270 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 16555
+password: 89558743
+name:
+  en: Small World
+  de: Miniaturwelt
+  es: Mundo Pequeño
+  fr: Petit Monde
+  it: Piccolo Mondo
+  pt: Mundo Pequeno
+  ja: スモール・ワールド
+  ja_romaji: Sumōru Wārudo
+  ko: 스몰 월드
+  ko_rr: Seumol Woldeu
+  zh-TW: 微小世界
+  zh-CN: 小世界
+text:
+  en: |-
+    Reveal 1 monster in your hand, choose 1 monster from your Deck that has exactly 1 of the same Type, Attribute, Level, ATK or DEF, and banish the revealed monster from your hand face-down. Then add, from the Deck to your hand, 1 monster that has exactly 1 of the same Type, Attribute, Level, ATK or DEF as the monster chosen from your Deck, and banish the card chosen from the Deck face-down. You can only activate 1 "Small World" per turn.
+  de: |-
+    Zeige 1 Monster in deiner Hand vor, bestimme 1 Monster von deinem Deck, das in genau 1 von Typ, Eigenschaft, Stufe, ATK oder DEF mit ihm übereinstimmt, und verbanne das vorgezeigte Monster von deiner Hand verdeckt. Dann füge deiner Hand 1 Monster, das in genau 1 von Typ, Eigenschaft, Stufe, ATK oder DEF mit dem von deinem Deck bestimmten Monster übereinstimmt, vom Deck hinzu und verbanne die vom Deck bestimmte Karte verdeckt. Du kannst nur 1 „Miniaturwelt“ pro Spielzug aktivieren.
+  es: |-
+    Muestra 1 monstruo en tu mano, elige 1 monstruo en tu Deck que tenga exactamente 1 de su mismo Tipo, Atributo, Nivel, ATK o DEF, y destierra el monstruo mostrado boca abajo en tu mano. Después, añade a tu mano 1 monstruo en el Deck que tenga exactamente 1 de su mismo Tipo, Atributo, Nivel, ATK o DEF que el monstruo elegido en tu Deck y destierra la carta elegida en el Deck boca abajo. Sólo puedes activar 1 "Mundo Pequeño" por turno.
+  fr: |-
+    Révélez 1 monstre dans votre main, choisissez 1 monstre depuis votre Deck qui a exactement soit le même Type, soit le même Attribut, soit le même Niveau, soit la même ATK ou soit la même DEF, et bannissez face verso le monstre révélé depuis votre main. Puis ajoutez, depuis le Deck à votre main, 1 monstre qui a exactement soit le même Type, soit le même Attribut, soit le même Niveau, soit la même ATK ou soit la même DEF que le monstre choisi depuis votre Deck, et bannissez face verso la carte choisie depuis le Deck. Vous ne pouvez activer qu'1 "Petit Monde" par tour.
+  it: |-
+    Rivela 1 mostro nella tua mano, seleziona dal tuo Deck 1 mostro che ha esattamente 1 tra lo stesso Tipo, Attributo, Livello, ATK o DEF, e bandisci il mostro rivelato dalla tua mano coperto. Poi aggiungi, dal Deck alla tua mano, 1 mostro che ha esattamente 1 tra lo stesso Tipo, Attributo, Livello, ATK o DEF del mostro selezionato dal tuo Deck, e bandisci la carta selezionata dal Deck coperta. Puoi attivare solo 1 "Piccolo Mondo" per turno.
+  pt: |-
+    Revele 1 monstro na sua mão, selecione 1 monstro do seu Deck que tenha exatamente 1 do mesmo Tipo, Atributo, Nível, ATK ou DEF e bana o monstro revelado da sua mão, com a face para baixo. Depois, adicione do Deck à sua mão, 1 monstro que tenha exatamente 1 do mesmo Tipo, Atributo, Nível, ATK ou DEF que o do monstro selecionado do seu Deck e bana o card selecionado do Deck, com a face para baixo. Você só pode ativar 1 "Mundo Pequeno" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：手札のモンスター１体を相手に見せる。種族・属性・レベル・攻撃力・守備力の内１つのみが見せたモンスターと同じとなるモンスター１体をデッキから選んで確認し、手札から見せたモンスターを裏側で除外する。さらに、種族・属性・レベル・攻撃力・守備力の内１つのみが確認したモンスターと同じとなるモンスター１体をデッキから手札に加え、デッキから確認したモンスターを裏側で除外する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 패의 몬스터 1장을 상대에게 보여준다. 종족 / 속성 / 레벨 / 공격력 / 수비력 중 1개만이 보여준 몬스터와 같아지는 몬스터 1장을 덱에서 골라 확인하고, 패에서 보여준 몬스터를 뒷면으로 제외한다. 추가로, 종족 / 속성 / 레벨 / 공격력 / 수비력 중 1개만이 확인한 몬스터와 같아지는 몬스터 1장을 덱에서 패에 넣고, 덱에서 확인한 몬스터를 뒷면으로 제외한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：向对手出示手牌的1只怪兽。从牌组挑选1只种族・属性・等级・攻击力・守备力中仅1项与出示的怪兽相同的怪兽来确认，从手牌将所出示的怪兽以里侧除外。进而从牌组将1只种族・属性・等级・攻击力・守备力中仅1项与确认的怪兽相同的怪兽加入手牌，从牌组将所确认的怪兽以里侧除外。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: SmallWorld-GLVI-EN-R-1E.png
+sets:
+  en:
+  - set_number: BODE-EN069
+    set_name: Burst of Destiny
+    rarities:
+    - Secret Rare
+  - set_number: MP22-EN225
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-EN067
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L26D-ENX23
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: GLVI-EN045
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  de:
+  - set_number: BODE-DE069
+    set_name: Burst of Destiny
+    rarities:
+    - Secret Rare
+  - set_number: MP22-DE225
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-DE067
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L26D-DEX23
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: GLVI-DE045
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  es:
+  - set_number: BODE-SP069
+    set_name: Burst of Destiny
+    rarities:
+    - Secret Rare
+  - set_number: MP22-SP225
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-SP067
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L26D-SPX23
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: GLVI-SP045
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  fr:
+  - set_number: BODE-FR069
+    set_name: Burst of Destiny
+    rarities:
+    - Secret Rare
+  - set_number: MP22-FR225
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-FR067
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L26D-FRX23
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: GLVI-FR045
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  it:
+  - set_number: BODE-IT069
+    set_name: Burst of Destiny
+    rarities:
+    - Secret Rare
+  - set_number: MP22-IT225
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-IT067
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L26D-ITX23
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: GLVI-IT045
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  pt:
+  - set_number: BODE-PT069
+    set_name: Burst of Destiny
+    rarities:
+    - Secret Rare
+  - set_number: MP22-PT225
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-PT067
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: L26D-PTX23
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: GLVI-PT045
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  ja:
+  - set_number: BODE-JP069
+    set_name: Burst of Destiny
+    rarities:
+    - Normal Rare
+  - set_number: RC04-JP068
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TT02-JPA18
+    set_name: 'Tactical-Try Deck: Rescue-ACE'
+    rarities:
+    - Common
+  - set_number: DBGV-JP045
+    set_name: 'Deck-Build Pack: Glorious Victors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: BODE-KR069
+    set_name: Burst of Destiny
+    rarities:
+    - Normal Rare
+  - set_number: RC04-KR068
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TT02-KRA18
+    set_name: 'Tactical-Try Deck: Rescue-ACE'
+    rarities:
+    - Common
+  - set_number: DBGV-KR045
+    set_name: 'Deck-Build Pack: Glorious Victors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: MGP6-SC158
+    set_name: Mega Pack 06
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  - set_number: TT02-SCA18
+    set_name: 'Tactical-Try Deck: Rescue-ACE'
+    rarities:
+    - Common
+  - set_number: DBGV-SC045
+    set_name: 'Deck-Build Pack: Glorious Victors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 716737
+master_duel_rarity: SR

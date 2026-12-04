@@ -1,0 +1,197 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5347
+password: 54178050
+name:
+  en: Dragon's Rage
+  de: Drachenzorn
+  es: La Furia del Dragón
+  fr: La Colère du Dragon
+  it: Rabbia del Drago
+  pt: Ira do Dragão
+  ja: <ruby>竜<rt>りゅう</rt></ruby>の<ruby>逆<rt>げき</rt></ruby><ruby>鱗<rt>りん</rt></ruby>
+  ja_romaji: Ryū no Gekirin
+  ko: 용의 분노
+  ko_rr:
+  zh-TW: 龍之逆鱗
+  zh-CN: 龙之逆鳞
+text:
+  en: |-
+    If your Dragon monster attacks a Defense Position monster, inflict piercing battle damage to your opponent.
+  de: |-
+    Falls dein Drache-Monster ein Monster in Verteidigungsposition angreift, füge deinem Gegner durchschlagenden Kampfschaden zu.
+  es: |-
+    Si tu monstruo Dragón ataca un monstruo en Posición de Defensa, inflige daño de batalla de penetración a tu adversario.
+  fr: |-
+    Si votre monstre Dragon attaque un monstre en Position de Défense, infligez des dommages de combat perçants à votre adversaire.
+  it: |-
+    Se un tuo mostro Drago attacca un mostro in Posizione di Difesa, infliggi danno da combattimento perforante al tuo avversario.
+  pt: |-
+    Se um monstro Dragão seu atacar um monstro em Posição de Defesa, cause dano de batalha perfurante ao seu oponente.
+  ja: |-
+    ①：このカードが魔法＆罠ゾーンに存在する限り、自分フィールドのドラゴン族モンスターが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。
+  ko: |-
+    자신 필드 위의 드래곤족 몬스터가 수비 표시 몬스터를 공격했을 때, 그 수비력을 공격력이 넘었으면, 그 수치만큼 상대에게 전투 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要这张卡在魔法与陷阱区域存在，自己场上的龙族怪兽向守备表示怪兽攻击的场合，给与对方攻击力超过那个守备力的数值的战斗伤害。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: DragonsRage-SGX3-EN-C-1E.png
+sets:
+  en:
+  - set_number: LOD-EN048
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: SD1-EN024
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DB2-EN163
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDDL-EN036
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX3-ENB17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: LOD-048
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: SD1-DE024
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DB2-DE163
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDDL-DE036
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX3-DEB17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  es:
+  - set_number: SD1-SP024
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DB2-SP163
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDDL-SP036
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX3-SPB17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  fr:
+  - set_number: SD1-FR024
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DB2-FR163
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDDL-FR036
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX3-FRB17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  it:
+  - set_number: SD1-IT024
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DB2-IT163
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDDL-IT036
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX3-ITB17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  pt:
+  - set_number: SD1-PT024
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: SGX3-PTB17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  ja:
+  - set_number: SC-48
+    set_name: Struggle of Chaos
+    rarities:
+    - Common
+  - set_number: DL5-044
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP163
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: SD1-JP024
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: SD19-JP035
+    set_name: 'Structure Deck: Dragunity Drive'
+    rarities:
+    - Common
+  - set_number: BE02-JP130
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: DC01-JP027
+    set_name: Deck Custom Pack 01
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: LOD-KR048
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: SD1-KR024
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: BP2-KR163
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: SD19-KR035
+    set_name: 'Structure Deck: Dragunity Drive'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 9842
+master_duel_rarity: N

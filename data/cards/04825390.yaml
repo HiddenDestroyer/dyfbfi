@@ -1,0 +1,116 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 17189
+password: 4825390
+name:
+  en: Ichiroku's Ledger Book
+  de: Ichirokus Hauptbuch
+  es: Libro de Cuentas de Ichiroku
+  fr: Livre de Comptes d'Ichiroku
+  it: Libro Mastro di Ichiroku
+  pt: Livro Razão de Ichiroku
+  ja: イチロクの<ruby>魔物台帳<rt>レジャーブック</rt></ruby>
+  ja_romaji: Ichiroku no Rejābukku
+  ko: 이치로쿠의 레저북
+  ko_rr: Ichirotu-ui Rejeobuk
+  zh-TW: 當鋪的魔物帳簿
+  zh-CN: 一六的魔物账本
+text:
+  en: |-
+    Target up to 2 monsters your opponent controls; banish them until the End Phase, then your opponent gains 1000 LP for each monster that left the field by this effect.
+  de: |-
+    Wähle bis zu 2 Monster, die dein Gegner kontrolliert; verbanne sie bis zur End Phase, dann erhält dein Gegner für jedes Monster, welches das Spielfeld durch diesen Effekt verlassen hat, 1000 LP.
+  es: |-
+    Selecciona hasta 2 monstruos que controle tu adversario; destiérralos hasta la End Phase, y después tu adversario gana 1000 LP por cada monstruo que dejó el Campo por este efecto.
+  fr: |-
+    Ciblez max. 2 monstres contrôlés par votre adversaire ; bannissez-les jusqu'à la End Phase, puis votre adversaire gagne 1000 LP pour chaque monstre qui a quitté le Terrain par cet effet.
+  it: |-
+    Scegli come bersaglio fino a 2 mostri controllati dal tuo avversario; bandiscili fino alla End Phase, poi il tuo avversario guadagna 1000 LP per ogni mostro che ha lasciato il Terreno per questo effetto.
+  pt: |-
+    Escolha até 2 monstros que seu oponente controla; bana-os até a Fase Final e, depois, seu oponente ganha 1000 PV para cada monstro que deixou o campo por este efeito.
+  ja: |-
+    ①：相手フィールドのモンスターを２体まで対象として発動できる。そのモンスターをエンドフェイズまで除外する。その後、相手はこの効果でフィールドから離れたモンスターの数×１０００ＬＰ回復する。
+  ko: |-
+    ①: 상대 필드의 몬스터를 2장까지 대상으로 하고 발동할 수 있다. 그 몬스터를 엔드 페이즈까지 제외한다. 그 후, 상대는 이 효과로 필드에서 벗어난 몬스터의 수 × 1000 LP 회복한다.
+  zh-TW:
+  zh-CN: |-
+    ①：以对手场上的最多２只怪兽为对象可以发动。将该怪兽直到结束阶段为止除外。然后，对手恢复相当于以此效果从场上离开的怪兽数量×１０００的LP。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: IchirokusLedgerBook-MP23-EN-C-1E.png
+sets:
+  en:
+  - set_number: DIFO-EN078
+    set_name: Dimension Force
+    rarities:
+    - Common
+  - set_number: MP23-EN108
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  de:
+  - set_number: DIFO-DE078
+    set_name: Dimension Force
+    rarities:
+    - Common
+  - set_number: MP23-DE108
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  es:
+  - set_number: DIFO-SP078
+    set_name: Dimension Force
+    rarities:
+    - Common
+  - set_number: MP23-SP108
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  fr:
+  - set_number: DIFO-FR078
+    set_name: Dimension Force
+    rarities:
+    - Common
+  - set_number: MP23-FR108
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  it:
+  - set_number: DIFO-IT078
+    set_name: Dimension Force
+    rarities:
+    - Common
+  - set_number: MP23-IT108
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  pt:
+  - set_number: DIFO-PT078
+    set_name: Dimension Force
+    rarities:
+    - Common
+  - set_number: MP23-PT108
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  ja:
+  - set_number: DIFO-JP078
+    set_name: Dimension Force
+    rarities:
+    - Common
+  ko:
+  - set_number: DIFO-KR078
+    set_name: Dimension Force
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP7-SC118
+    set_name: Mega Pack 07
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 715386
+master_duel_rarity: N

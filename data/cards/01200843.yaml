@@ -1,0 +1,81 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7682
+password: 1200843
+name:
+  en: Mirror of Yata
+  de: Spiegel von Yata
+  es: Espejo de Yata
+  fr: Miroir de Yata
+  it: Specchio di Yata
+  pt: Espelho de Yata
+  ja: <ruby>八汰鏡<rt>ヤタノカガミ</rt></ruby>
+  ja_romaji: Yata no Kagami
+  ko: 신기 － 거울
+  ko_rr: Singi - Geoul
+  zh-TW: 八汰鏡
+  zh-CN: 八咫镜
+text:
+  en: |-
+    Equip only to a Spirit monster. The equipped monster does not have to have its effect that returns it to the hand activated. If it would be destroyed by battle, destroy this card instead.
+  de: |-
+    Rüste nur ein Spirit-Monster mit dieser Karte aus. Der Effekt des ausgerüsteten Monsters, der es auf die Hand zurückgibt, muss nicht aktiviert werden. Falls es durch Kampf zerstört werden würde, zerstöre stattdessen diese Karte.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo Spirit. El monstruo equipado no necesita activar el efecto que lo regrese a la mano. Si fuera a ser destruido en batalla, destruye esta carta en su lugar.
+  fr: |-
+    Équipable uniquement à un Monstre Spirit. Vous n'êtes pas obligé d'activer l'effet qui renvoie le monstre équipé dans votre main. Si le monstre équipé doit être détruit au combat, détruisez cette carte à la place.
+  it: |-
+    Equipaggia solo ad un mostro Spirit. Il mostro equipaggiato non è obbligato ad attivare il suo effetto che lo fa ritornare in mano. Se verrebbe distrutto in battaglia, distruggi invece questa carta.
+  pt:
+  ja: |-
+    スピリットモンスターにのみ装備可能。装備モンスターはエンドフェイズ時に手札に戻る効果を発動しなくてもよい。装備モンスターが戦闘によって破壊される場合、代わりにこのカードを破壊する。
+  ko: |-
+    스피릿 몬스터에만 장착 가능. 장착 몬스터는 엔드 페이즈시에 패로 되돌아가는 효과를 발동하지 않아도 된다. 장착 몬스터가 전투에 의해서 파괴될 경우, 대신에 이 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    灵魂怪兽才能装备。装备怪兽在结束阶段时回到手卡的效果可以不发动。装备怪兽被战斗破坏的场合，作为代替把这张卡破坏。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: MirrorofYata-TDGS-EN-C-UE.png
+sets:
+  en:
+  - set_number: TDGS-EN056
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  de:
+  - set_number: TDGS-DE056
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  es:
+  - set_number: TDGS-SP056
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  fr:
+  - set_number: TDGS-FR056
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  it:
+  - set_number: TDGS-IT056
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  ja:
+  - set_number: TDGS-JP056
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  ko:
+  - set_number: TDGS-KR056
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 31133
+master_duel_rarity: N

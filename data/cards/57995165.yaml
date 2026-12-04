@@ -1,0 +1,156 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 13952
+password: 57995165
+name:
+  en: Extra-Foolish Burial
+  de: Extra-törichtes Begräbnis
+  es: Entierro Extra-Insensato
+  fr: Extra-Sacrifice Inutile
+  it: Sepoltura Sciocca Extra
+  pt: Enterro Extra-Tolo
+  ja: おろかな<ruby>重<rt>じゅう</rt></ruby><ruby>葬<rt>そう</rt></ruby>
+  ja_romaji: Orokana Jūsō
+  ko: 어리석은 중장
+  ko_rr: Eoriseon-eun Jungjang
+  zh-TW: 愚蠢的重葬
+  zh-CN: 愚蠢的重葬
+text:
+  en: |-
+    Pay half your LP; send 1 monster from your Extra Deck to the GY. You can only activate 1 "Extra-Foolish Burial" per turn. You cannot Set Spells/Traps during the turn you activate this card.
+  de: |-
+    Zahle die Hälfte deiner LP; lege 1 Monster von deinem Extra Deck auf den Friedhof. Du kannst nur 1 „Extra-törichtes Begräbnis“ pro Spielzug aktivieren. Du kannst während des Spielzugs, in dem du diese Karte aktivierst, keine Zauber/Fallen setzen.
+  es: |-
+    Paga la mitad de tus LP; manda al Cementerio 1 monstruo en tu Deck Extra. Sólo puedes activar 1 "Entierro Extra-Insensato" por turno. No puedes Colocar Mágicas/Trampas durante el turno en el que activas esta carta.
+  fr: |-
+    Payez la moitié de vos LP ; envoyez 1 monstre depuis votre Extra Deck au Cimetière. Vous ne pouvez activer qu'1 "Extra-Sacrifice Inutile" par tour. Vous ne pouvez pas Poser de Magies/Pièges durant le tour où vous activez cette carte.
+  it: |-
+    Paga la metà dei tuoi LP; manda 1 mostro dal tuo Extra Deck al Cimitero. Puoi attivare solo 1 "Sepoltura Sciocca Extra" per turno. Non puoi Posizionare Magie/Trappole durante il turno in cui attivi questa carta.
+  pt: |-
+    Pague metade dos seus PV; envie 1 monstro do seu Deck Adicional para o Cemitério. Você só pode ativar 1 "Enterro Extra-Tolo" por turno. Você não pode Baixar Magias/Armadilhas durante o turno em que ativar este card.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できず、このカードを発動するターン、自分は魔法・罠カードをセットできない。①：ＬＰを半分払って発動できる。ＥＸデッキからモンスター１体を墓地へ送る。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없으며, 이 카드를 발동하는 턴에 자신은 마법 / 함정 카드를 세트할 수 없다. ①: LP를 절반 지불하고 발동할 수 있다. 엑스트라 덱에서 몬스터 1장을 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张，发动此卡的回合中，自己不可放置魔法・陷阱卡。①：支付一半LP可以发动。从额外牌组将1只怪兽送至墓地。
+card_type: Spell
+property: Normal
+series:
+- Foolish
+images:
+- index: 1
+  image: ExtraFoolishBurial-GEIM-EN-R-1E.png
+sets:
+  en:
+  - set_number: SOFU-EN065
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MAGO-EN055
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: GEIM-EN043
+    set_name: Genesis Impact
+    rarities:
+    - Rare
+  de:
+  - set_number: SOFU-DE065
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MAGO-DE055
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: GEIM-DE043
+    set_name: Genesis Impact
+    rarities:
+    - Rare
+  es:
+  - set_number: SOFU-SP065
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MAGO-SP055
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: GEIM-SP043
+    set_name: Genesis Impact
+    rarities:
+    - Rare
+  fr:
+  - set_number: SOFU-FR065
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MAGO-FR055
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: GEIM-FR043
+    set_name: Genesis Impact
+    rarities:
+    - Rare
+  it:
+  - set_number: SOFU-IT065
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MAGO-IT055
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: GEIM-IT043
+    set_name: Genesis Impact
+    rarities:
+    - Rare
+  pt:
+  - set_number: SOFU-PT065
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MAGO-PT055
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: GEIM-PT043
+    set_name: Genesis Impact
+    rarities:
+    - Rare
+  ja:
+  - set_number: SOFU-JP065
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - 20th Secret Rare
+  - set_number: DBGI-JP043
+    set_name: 'Deck-Build Pack: Genesis Impactors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: SOFU-KR065
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: DBGI-KR043
+    set_name: 'Deck-Build Pack: Genesis Impactors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DBGI-SC043
+    set_name: 'Deck-Build Pack: Genesis Impactors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 565645
+master_duel_rarity: SR

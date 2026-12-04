@@ -1,0 +1,212 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4727
+password: 76792184
+name:
+  en: Black Magic Ritual
+  de: Schwarzes magisches Ritual
+  es: Ritual de Magia Negra
+  fr: Rituel de Magie Noire
+  it: Rito Magia Oscura
+  pt: Ritual de Magia Negra
+  ja: カオス－<ruby>黒<rt>くろ</rt></ruby><ruby>魔<rt>ま</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>の<ruby>儀<rt>ぎ</rt></ruby><ruby>式<rt>しき</rt></ruby>
+  ja_romaji: Kaosu - Kuromajutsu no Gishiki
+  ko: 카오스－흑마술의 의식
+  ko_rr: Kaoseu - Heungmasul-ui Uisik
+  zh-TW: 混沌－黑魔術儀式
+  zh-CN: 混沌－黑魔术仪式
+text:
+  en: |-
+    This card is used to Ritual Summon "Magician of Black Chaos". You must also Tribute monsters from your hand or field whose total Levels equal 8 or more.
+  de: |-
+    Diese Karte wird verwendet, um „Magier des Schwarzen Chaos“ als Ritualbeschwörung zu beschwören. Du musst zusätzlich Monster von deiner Hand oder Spielfeldseite als Tribut anbieten, deren gemeinsame Stufe 8 oder mehr entspricht.
+  es: |-
+    Esta carta se usa para la Invocación por Ritual de "Mago del Caos Negro". También debes Sacrificar monstruos en tu mano o Campo cuyos Niveles totales sean iguales a 8 o más.
+  fr: |-
+    Cette carte est utilisée pour Invoquer Rituellement "Magicien du Chaos Sombre". Vous devez aussi Sacrifier des monstres depuis votre main ou Terrain dont le Niveau total est égal à min. 8.
+  it: |-
+    Questa carta viene utilizzata per Evocare tramite Rituale "Mago del Chaos Oscuro". Devi anche offrire come Tributo, dalla tua mano o Terreno, mostri il cui Livello totale sia pari o superiore a 8.
+  pt: |-
+    Este card é usado para a Invocação-Ritual de "Mago do Caos das Trevas". Você também deve oferecer como Tributo monstros da sua mão ou do campo cuja soma dos Níveis seja igual a 8 ou mais.
+  ja: |-
+    「マジシャン・オブ・ブラックカオス」の降臨に必要。自分の手札・フィールド上から、レベルの合計が８以上になるようにモンスターをリリースしなければならない。
+  ko: |-
+    "매지션 오브 블랙 카오스"의 의식 소환에 필요. ①: 자신의 패 / 필드에서, 레벨의 합계가 8 이상이 되도록 몬스터를 릴리스하고, 패에서 "매지션 오브 블랙 카오스"를 의식 소환한다.
+  zh-TW:
+  zh-CN: |-
+    “黑混沌之魔导”降临所必须。①：为使合计等级为8以上，解放自己手牌・场上的怪兽，从手牌将“黑混沌之魔导”仪式召唤。
+card_type: Spell
+property: Ritual
+series:
+- Chaos
+images:
+- index: 1
+  image: BlackMagicRitual-15AY-JP-C-RP.png
+  illustration: BlackMagicRitual-TF05-JP-VG-artwork.png
+- index: '1.1'
+  image: BlackMagicRitual-STP6-EN-C-UE.png
+  illustration: BlackMagicRitual-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: PP01-EN002
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Secret Rare
+  - set_number: LCYW-EN078
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-ENC32
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBTK-EN002
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP6-EN024
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  de:
+  - set_number: PP01-DE002
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Secret Rare
+  - set_number: LCYW-DE078
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-DEC32
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBTK-DE002
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP6-DE024
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  es:
+  - set_number: LCYW-SP078
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-SPC32
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBTK-SP002
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP6-SP024
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  fr:
+  - set_number: PP01-FR002
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Secret Rare
+  - set_number: LCYW-FR078
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-FRC32
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBTK-FR002
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP6-FR024
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  it:
+  - set_number: PP01-IT002
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Secret Rare
+  - set_number: LCYW-IT078
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-ITC32
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBTK-IT002
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP6-IT024
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  pt:
+  - set_number: YGLD-PTC32
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBTK-PT002
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP6-PT024
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: 'Yu-Gi-Oh! True Duel Monsters: Sealed Memories Game Guide promotional card'
+    rarities:
+    - Ultra Rare
+  - set_number: P3-10
+    set_name: Premium Pack 3
+    rarities:
+    - Super Rare
+    - Super Parallel Rare
+  - set_number: YU-42
+    set_name: 'Structure Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: TP10-JP010
+    set_name: Tournament Pack 2009 Vol.2
+    rarities:
+    - Common
+  - set_number: 15AY-JPC32
+    set_name: 'Memories of the Duel King: Ceremonial Battle Arc'
+    rarities:
+    - Common
+  - set_number: YAS1-JP041
+    set_name: 'Original Artwork Duel Set: Yugi'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: PP01-KR014
+    set_name: Premium Pack Vol.1
+    rarities:
+    - Ultra Rare
+  - set_number: TP10-KR010
+    set_name: Tournament Pack 2011 Vol.10
+    rarities:
+    - Common
+  - set_number: 15AY-KRC32
+    set_name: 'Memories of the Duel King: Ceremonial Battle Arc'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL01-SC015
+    set_name: Classic Pack 01
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 4687
+master_duel_rarity: N

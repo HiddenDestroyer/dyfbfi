@@ -1,0 +1,139 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8060
+password: 42079445
+name:
+  en: Descending Lost Star
+  de: Herabfallender Stern
+  es: Estrella Perdida Descendente
+  fr: Descente de l'Étoile Oubliée
+  it: Caduta della Stella Dispersa
+  pt: Estrela Perdida Descendente
+  ja: ロスト・スター・ディセント
+  ja_romaji: Rosuto Sutā Disento
+  ko: 로스트 스타 디센트
+  ko_rr:
+  zh-TW: 隕星墜落
+  zh-CN: 陨星坠落
+text:
+  en: |-
+    Target 1 Synchro Monster in your Graveyard; Special Summon that target in Defense Position, but its effects are negated, its Level is reduced by 1, its DEF becomes 0, also its battle position cannot be changed.
+  de: |-
+    Wähle 1 Synchromonster in deinem Friedhof; beschwöre das gewählte Ziel als Spezialbeschwörung in die Verteidigungsposition, aber seine Effekte werden annulliert, seine Stufe wird um 1 reduziert, seine DEF werden zu 0, zusätzlich kann seine Kampfposition nicht geändert werden.
+  es: |-
+    Selecciona 1 Monstruo de Sincronía en tu Cementerio; Invoca ese objetivo de Modo Especial en Posición de Defensa, pero sus efectos son negados, su Nivel se reduce en 1, su DEF se convierte en 0, y además su posición de batalla no puede ser cambiada.
+  fr: |-
+    Ciblez 1 Monstre Synchro dans votre Cimetière ; Invoquez Spécialement la cible en Position de Défense, mais ses effets sont annulés, son Niveau est réduit de 1, sa DEF devient 0, et aussi, sa position de combat ne peut pas être changée.
+  it: |-
+    Scegli come bersaglio 1 Mostro Synchro nel tuo Cimitero; Evoca Specialmente quel bersaglio in Posizione di Difesa, ma i suoi effetti sono annullati, il suo Livello è ridotto di 1, il suo DEF diventa 0, inoltre la sua posizione non può essere cambiata.
+  pt: |-
+    Escolha 1 Monstro Sincro no seu Cemitério; Invoque o alvo por Invocação-Especial em Posição de Defesa, mas seus efeitos são negados, seu Nível é reduzido em 1, sua DEF se torna 0 e, além disso, sua posição de batalha não pode ser mudada.
+  ja: |-
+    ①：自分の墓地のＳモンスター１体を対象として発動できる。そのモンスターのレベルを１つ下げ、守備力を０にして守備表示で特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化され、表示形式を変更できない。
+  ko: |-
+    자신의 묘지에 존재하는 싱크로 몬스터 1장을 선택하고, 자신 필드 위에 앞면 수비 표시로 특수 소환한다. 이 효과로 특수 소환한 몬스터의 효과는 무효화되어, 레벨이 1개 내려가고 수비력은 0 이 된다. 또한 표시 형식을 변경할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己墓地1只同调怪兽为对象才能发动。那只怪兽的等级下降1星，守备力变成0守备表示特殊召唤。这个效果特殊召唤的怪兽的效果无效化，不能把表示形式变更。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DescendingLostStar-LC5D-EN-C-1E.png
+sets:
+  en:
+  - set_number: CRMS-EN065
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: DP09-EN024
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Common
+  - set_number: LC5D-EN055
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: CRMS-DE065
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: DP09-DE024
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Common
+  - set_number: LC5D-DE055
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: CRMS-SP065
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: DP09-SP024
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Common
+  - set_number: LC5D-SP055
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: CRMS-FR065
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: DP09-FR024
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Common
+  - set_number: LC5D-FR055
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: CRMS-IT065
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: DP09-IT024
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Common
+  - set_number: LC5D-IT055
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT055
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: CRMS-JP065
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: DP09-JP024
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Common
+  - set_number: AT12-JP008
+    set_name: Advanced Tournament Pack 2015 Vol.4
+    rarities:
+    - Common
+  ko:
+  - set_number: CRMS-KR065
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: DP09-KR024
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 48945
+master_duel_rarity: N

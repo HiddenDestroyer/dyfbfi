@@ -1,0 +1,174 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5620
+password: 27053506
+name:
+  en: Secret Barrel
+  de: Verborgenes Geschütz
+  es: Arma Secreta
+  fr: Tonneau Secret
+  it: Arma Segreta
+  pt: Barril Secreto
+  ja: <ruby>仕<rt>し</rt></ruby><ruby>込<rt>こ</rt></ruby>みマシンガン
+  ja_romaji: Shikomi Mashingan
+  ko: 비밀병기 머신건
+  ko_rr:
+  zh-TW: 內置式機槍
+  zh-CN: 内置式机枪
+text:
+  en: |-
+    Inflict 200 damage to your opponent for each card in their hand and for each card they control.
+  de: |-
+    Füge deinem Gegner für jede Karte in seiner Hand und für jede Karte, die er kontrolliert, 200 Schaden zu.
+  es: |-
+    Inflige 200 puntos de daño a tu adversario por cada carta en su mano y cada carta que controle.
+  fr: |-
+    Infligez 200 points de dommages à votre adversaire pour chaque carte dans sa main et chaque carte qu'il contrôle.
+  it: |-
+    Infliggi 200 danni al tuo avversario per ogni carta nella sua mano e per ogni carta che controlla.
+  pt: |-
+    Cause 200 de dano ao seu oponente para cada card na mão dele e para cada card que ele controla.
+  ja: |-
+    ①：相手の手札・フィールドのカードの数×２００ダメージを相手に与える。
+  ko: |-
+    상대 필드 위의 카드와 상대의 패를 합계한 수 × 200 포인트 데미지를 상대 라이프에 준다.
+  zh-TW: |-
+    给对手生命造成其手牌、场上卡牌的合计总数×200点的伤害。
+  zh-CN: |-
+    ①：给与对方为对方的手卡·场上的卡数量×200伤害。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SecretBarrel-DEM1-EU-C-UE.png
+sets:
+  en:
+  - set_number: DR1-EN101
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: 5DS3-EN034
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DEM1-EN017
+    set_name: Demo Pack
+    rarities:
+    - Common
+  - set_number: MFC-046
+    set_name: Magician's Force
+    rarities:
+    - Super Short Print
+  - set_number: DEM1-EN017
+    set_name: Demo Pack
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE101
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: 5DS3-DE034
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DEM1-DE017
+    set_name: Demo Pack
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP101
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: 5DS3-SP034
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DEM1-SP017
+    set_name: Demo Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR101
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: 5DS3-FR034
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DEM1-FR017
+    set_name: Demo Pack
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT101
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: 5DS3-IT034
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DEM1-IT017
+    set_name: Demo Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT101
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DEM1-PT017
+    set_name: Demo Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: 302-046
+    set_name: Advent of Union
+    rarities:
+    - Common
+  - set_number: EE1-JP101
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: YSD5-JP036
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  - set_number: DC01-JP030
+    set_name: Deck Custom Pack 01
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: DR02-JPA26
+    set_name: Duel Royale Deck Set EX Round 2
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR046
+    set_name: Magician's Force
+    rarities:
+    - Super Short Print
+  - set_number: ESP2-KR057
+    set_name: Expansion Pack Vol.2
+    rarities:
+    - Common
+  - set_number: HGP1-KR101
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: YSD5-KR036
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SP01-TC053
+    set_name: Starter Pack Volume 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 8640
+master_duel_rarity: R

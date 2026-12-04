@@ -1,0 +1,126 @@
+konami_id: 4912
+password: 596051
+name:
+  en: Snake Fang
+  de: Schlangenzahn
+  es: Colmillo de Serpiente
+  fr: Crochet de Serpent
+  it: Zanna del Serpente
+  pt: Presa de Serpente
+  ja: <ruby>毒<rt>どく</rt></ruby><ruby>蛇<rt>へび</rt></ruby>の<ruby>牙<rt>きば</rt></ruby>
+  ja_romaji: Dokuhebi no Kiba
+  ko: 독사의 이
+  ko_rr:
+  zh-TW: 毒蛇之牙
+  zh-CN: 毒蛇之牙
+text:
+  en: |-
+    Decrease 1 selected monster's DEF by 500 points during the turn this card is activated.
+  de: |-
+    Verringere im Spielzug, in dem die Karte aktiviert wird, die DEF eines ausgewählten Monsters um 500 Punkte.
+  es: |-
+    Reduce en 500 puntos la DEF de 1 monstruo seleccionado durante el turno en el que esta carta es activada.
+  fr: |-
+    Diminuez la DEF du monstre sélectionné de 500 points durant le tour où cette carte est Activée.
+  it: |-
+    Diminuisce il DEF del mostro selezionato di 500 punti durante il turno in cui questa carta viene attivata.
+  pt: |-
+    Diminua em 500 a DEF de 1 monstro selecionado durante o turno em que este card for ativado.
+  ja: |-
+    フィールド上に表側表示で存在するモンスター１体を選択して発動する。選択したモンスターの守備力はエンドフェイズ時まで５００ポイントダウンする。
+  ko: |-
+    지정한 몬스터 1장의 수비력을 턴 종료시까지 500 포인트 내린다.
+  zh-TW:
+  zh-CN: |-
+    选择场上表侧表示存在的1只怪兽发动。选择的怪兽的守备力直到结束阶段时下降500。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SnakeFang-SRL-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: SRL-EN050
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-EN050
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRL-050
+    set_name: Magic Ruler
+    rarities:
+    - Common
+  - set_number: SRL-050
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: MRL-E050
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  de:
+  - set_number: SRL-G050
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-DE050
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: SDH-S050
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-SP050
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F050
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-FR050
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I050
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-IT050
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: SRL-PT050
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: MR-50
+    set_name: Magic Ruler (Japanese)
+    rarities:
+    - Common
+  - set_number: DL1-039
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: TP13-JP012
+    set_name: Tournament Pack 2010 Vol.1
+    rarities:
+    - Common
+  ko:
+  - set_number: SRL-K050
+    set_name: Spell Ruler
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 3536
+master_duel_rarity: N

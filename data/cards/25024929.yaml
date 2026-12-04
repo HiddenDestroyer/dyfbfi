@@ -1,0 +1,91 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23515
+password: 25024929
+name:
+  en: Just Flip a Coin
+  de: Wirf einfach eine Münze
+  es: Sólo Lanza una Moneda
+  fr: Pile ou Face ?
+  it: Semplicemente Lancia una Moneta
+  pt: Apenas Lance uma Moeda
+  ja:
+  ja_romaji:
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    If a face-up card(s) you control is destroyed by an opponent's card effect: You can toss a coin and call it. If you call it right, Special Summon 1 monster from your GY. If you call it wrong, Set 1 Trap from your GY. If this card in your possession is destroyed by an opponent's card effect: You can activate 1 of these effects;
+    ● Special Summon 1 monster from your GY.
+    ● Set 1 Trap from your GY.
+    You can only use each effect of "Just Flip a Coin" once per turn.
+  de: |-
+    Falls eine oder mehr offene Karten, die du kontrollierst, durch einen Karteneffekt eines Gegners zerstört werden: Du kannst eine Münze werfen und das Ergebnis voraussagen. Falls du richtig vorausgesagt hast, beschwöre 1 Monster als Spezialbeschwörung von deinem Friedhof. Falls du falsch vorausgesagt hast, setze 1 Falle von deinem Friedhof. Falls diese Karte, die dir gehört, durch einen Karteneffekt eines Gegners zerstört wird: Du kannst 1 dieser Effekte aktivieren;
+    ● Beschwöre 1 Monster als Spezialbeschwörung von deinem Friedhof.
+    ● Setze 1 Falle von deinem Friedhof.
+    Du kannst jeden Effekt von „Wirf einfach eine Münze“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Si una o más cartas boca arriba que controlas son destruidas por el efecto de una carta del adversario: puedes lanzar una moneda y elegir Cara o Cruz. Si aciertas, Invoca de Modo Especial 1 monstruo desde tu Cementerio. Si fallas, Coloca 1 Trampa desde tu Cementerio. Si esta carta en tu posesión es destruida por el efecto de una carta del adversario: puedes activar 1 de estos efectos;
+    ● Invoca de Modo Especial 1 monstruo desde tu Cementerio.
+    ● Coloca 1 Trampa desde tu Cementerio.
+    Sólo puedes usar cada efecto de "Sólo Lanza una Moneda" una vez por turno.
+  fr: |-
+    Si une ou plusieurs cartes face recto que vous contrôlez sont détruites par un effet de carte de l'adversaire : vous pouvez jouer à pile ou face. Si vous gagnez, Invoquez Spécialement 1 monstre depuis votre Cimetière. Si vous perdez, Posez 1 Piège depuis votre Cimetière. Si cette carte en votre possession est détruite par un effet de carte de l'adversaire : vous pouvez activer 1 de ces effets ;
+    ● Invoquez Spécialement 1 monstre depuis votre Cimetière.
+    ● Posez 1 Piège depuis votre Cimetière.
+    Vous ne pouvez utiliser chaque effet de "Pile ou Face ?" qu'une fois par tour.
+  it: |-
+    Se una o più carte scoperte che controlli vengono distrutte dall'effetto di una carta dell'avversario: puoi lanciare una moneta e scegliere testa o croce. Se indovini, Evoca Specialmente 1 mostro dal tuo Cimitero. Se sbagli, Posiziona 1 Trappola dal tuo Cimitero. Se questa carta sotto il tuo comando viene distrutta dall'effetto di una carta dell'avversario: puoi attivare 1 di questi effetti;
+    ● Evoca Specialmente 1 mostro dal tuo Cimitero.
+    ● Posiziona 1 Trappola dal tuo Cimitero.
+    Puoi utilizzare ogni effetto di "Semplicemente Lancia una Moneta" una sola volta per turno.
+  pt: |-
+    Se um ou mais cards com a face para cima que você controla forem destruídos por um efeito de card do oponente: você pode lançar uma moeda e escolher cara ou coroa. Se você ganhar, Invoque por Invocação-Especial 1 monstro do seu Cemitério. Se você perder, Baixe 1 Armadilha do seu Cemitério. Se este card em sua posse for destruído por um efeito de card do oponente: você pode ativar 1 desses efeitos;
+    ● Invoque por Invocação-Especial 1 monstro do seu Cemitério.
+    ● Baixe 1 Armadilha do seu Cemitério.
+    Você só pode usar cada efeito de "Apenas Lance uma Moeda" uma vez por turno.
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: JustFlipaCoin-BETB-EN-C-1E.png
+sets:
+  en:
+  - set_number: BETB-EN083
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  de:
+  - set_number: BETB-DE083
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  es:
+  - set_number: BETB-SP083
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  fr:
+  - set_number: BETB-FR083
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  it:
+  - set_number: BETB-IT083
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  pt:
+  - set_number: BETB-PT083
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg:
+yugipedia_page_id: 1228937

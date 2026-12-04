@@ -1,0 +1,105 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4694
+password: 40633297
+name:
+  en: Bad Reaction to Simochi
+  de: Simochi-Allergie
+  es: Mala Reacción de Simochi
+  fr: Effets Secondaires
+  it: Brutta Reazione a Simochi
+  pt: Alergia ao Simochi
+  ja: シモッチによる<ruby>副<rt>ふく</rt></ruby><ruby>作<rt>さ</rt></ruby><ruby>用<rt>よう</rt></ruby>
+  ja_romaji: Shimotchi ni yoru Fukusayō
+  ko: 시모치의 부작용
+  ko_rr:
+  zh-TW: 藥物的副作用
+  zh-CN: 药物的副作用
+text:
+  en: |-
+    As long as this card remains face-up on the field, any effect of increasing your opponent's Life Points is changed to inflict the same amount of points in damage to your opponent's Life Points.
+  de: |-
+    Effekte, die die Life Points deines Gegners erhöhen, fügen statt dessen den Life Points deines Gegners Schaden zu.
+  es: |-
+    El efecto de aumentar los Life Points de tu adversario es cambiado a infligir la misma cantidad de daño a los Life Points de tu adversario.
+  fr: |-
+    Les effets qui augmentent les Life Points de votre adversaire deviennent des effets qui infligent des dommages à ses Life Points.
+  it: |-
+    Gli effetti che aumentano i Life Points del tuo avversario diventano effetti che infliggono danno ai Life Points del tuo avversario.
+  pt:
+  ja: |-
+    このカードがフィールド上に存在する限り、相手ライフを回復する効果は、相手ライフにダメージを与える効果になる。
+  ko: |-
+    상대의 라이프 포인트를 회복하는 효과는 라이프 포인트에 데미지를 주는 효과가 된다.
+  zh-TW:
+  zh-CN: |-
+    只要这张卡在场上存在，让对方基本分回复效果变成给与对方基本分伤害效果。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: BadReactiontoSimochi-DB2-EN-C-UE.png
+sets:
+  en:
+  - set_number: LOD-EN093
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: DB2-EN202
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LOD-093
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: DB2-DE202
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP202
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR202
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT202
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  ja:
+  - set_number: MA-45
+    set_name: Mythological Age
+    rarities:
+    - Common
+  - set_number: DL5-084
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP202
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP164
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR093
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: BP2-KR202
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 722
+master_duel_rarity: R

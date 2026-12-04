@@ -1,0 +1,385 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4324
+password: 90219263
+name:
+  en: Elegant Egotist
+  de: Vornehmer Egotist
+  es: Egotista Elegante
+  fr: Égotiste Élégant
+  it: Egotista Elegante
+  pt: Egotista Elegante
+  ja: <ruby>万<rt>まん</rt></ruby><ruby>華<rt>げ</rt></ruby><ruby>鏡<rt>きょう</rt></ruby>－<ruby>華<rt>か</rt></ruby><ruby>麗<rt>れい</rt></ruby>なる<ruby>分<rt>ぶん</rt></ruby><ruby>身<rt>しん</rt></ruby>－
+  ja_romaji: Mangekyō -Kareinaru Bunshin-
+  ko: 만화경 －화려한 분신－
+  ko_rr: Manhwagyeong -Hwaryeohan Bunsin-
+  zh-TW: 萬花筒－華麗分身－
+  zh-CN: 万华镜－华丽的分身－
+text:
+  en: |-
+    If "Harpie Lady" is on the field: Special Summon 1 "Harpie Lady" or "Harpie Lady Sisters" from your hand or Deck.
+  de: |-
+    Falls sich „Harpyie“ auf dem Spielfeld befindet: Beschwöre 1 „Harpyie“ oder „Harpyien-Schwestern“ als Spezialbeschwörung von deiner Hand oder deinem Deck.
+  es: |-
+    Si "Dama Arpía" está en el Campo: Invoca de Modo Especial, desde tu mano o Deck, 1 "Dama Arpía" o "Hermanas de la Dama Arpía".
+  fr: |-
+    Si "Dame Harpie" est sur le Terrain : Invoquez Spécialement 1 "Dame Harpie" ou "Sœurs de Harpie" depuis votre main ou Deck.
+  it: |-
+    Se "Lady Arpia" è sul Terreno: Evoca Specialmente 1 "Lady Arpia" o "Sorelle Arpie" dalla tua mano o Deck.
+  pt: |-
+    Se "Lady Harpia" estiver no campo: Invoque por Invocação-Especial 1 "Lady Harpia" ou "Irmãs de Lady Harpia" da sua mão ou do Deck.
+  ja: |-
+    ①：フィールドに「ハーピィ・レディ」が存在する場合に発動できる。手札・デッキから「ハーピィ・レディ」か「ハーピィ・レディ三姉妹」１体を特殊召喚する。
+  ko: |-
+    ①: 필드에 "해피 레이디"가 존재할 경우에 발동할 수 있다. 패 / 덱에서 "해피 레이디"나 "해피 레이디 세자매" 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：场上有“神鹰女郎”存在的情况下可以发动。从手牌・牌组将１只“神鹰女郎”或“神鹰女郎三姐妹”特殊召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: ElegantEgotist-SBC2-NA-C-1E.png
+sets:
+  en:
+  - set_number: DB1-EN156
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: MRD-EN024
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: SD8-EN021
+    set_name: 'Structure Deck: Lord of the Storm'
+    rarities:
+    - Common
+  - set_number: LCJW-EN098
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DPBC-EN039
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: LED4-EN008
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: SS02-ENC10
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP1-EN015
+    set_name: Speed Duel Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: LDS2-EN080
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MRD-EN024
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: MRD-024
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: TP3-017
+    set_name: 'Tournament Pack: 3rd Season'
+    rarities:
+    - Common
+  - set_number: DLG1-EN030
+    set_name: Dark Legends
+    rarities:
+    - Common
+  - set_number: SBC2-ENH14
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  - set_number: MRD-E024
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: RP01-EN029
+    set_name: Retro Pack
+    rarities:
+    - Common
+  de:
+  - set_number: MRD-G024
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: DB1-DE156
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SD8-DE021
+    set_name: 'Structure Deck: Lord of the Storm'
+    rarities:
+    - Common
+  - set_number: RP01-DE029
+    set_name: Retro Pack
+    rarities:
+    - Common
+  - set_number: LCJW-DE098
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DPBC-DE039
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: LED4-DE008
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: SS02-DEC10
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP1-DE015
+    set_name: Speed Duel Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: LDS2-DE080
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MRD-DE024
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  es:
+  - set_number: PMT-S024
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: DB1-SP156
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LCJW-SP098
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DPBC-SP039
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: LED4-SP008
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: SS02-SPC10
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP1-SP015
+    set_name: Speed Duel Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: LDS2-SP080
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MRD-SP024
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  fr:
+  - set_number: MRD-F024
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: SD8-FR021
+    set_name: 'Structure Deck: Lord of the Storm'
+    rarities:
+    - Common
+  - set_number: RP01-FR029
+    set_name: Retro Pack
+    rarities:
+    - Common
+  - set_number: LCJW-FR098
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DPBC-FR039
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: LED4-FR008
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: SS02-FRC10
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP1-FR015
+    set_name: Speed Duel Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: LDS2-FR080
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MRD-FR024
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  it:
+  - set_number: PMT-I024
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: SD8-IT021
+    set_name: 'Structure Deck: Lord of the Storm'
+    rarities:
+    - Common
+  - set_number: RP01-IT029
+    set_name: Retro Pack
+    rarities:
+    - Common
+  - set_number: LCJW-IT098
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DPBC-IT039
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: LED4-IT008
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: SS02-ITC10
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP1-IT015
+    set_name: Speed Duel Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: LDS2-IT080
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MRD-IT024
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  pt:
+  - set_number: PMT-P024
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: LCJW-PT098
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DPBC-PT039
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: LED4-PT008
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: SS02-PTC10
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP1-PT015
+    set_name: Speed Duel Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: LDS2-PT080
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MRD-PT024
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  ja:
+  - set_number: ''
+    set_name: Vol.4
+    rarities:
+    - Ultra Rare
+  - set_number: RB-24
+    set_name: Revival of Black Demons Dragon
+    rarities:
+    - Rare
+  - set_number: DL2-112
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  - set_number: BE1-JP156
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: SD8-JP021
+    set_name: 'Structure Deck: Lord of the Storm'
+    rarities:
+    - Common
+  - set_number: BE01-JP132
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  - set_number: DP16-JP037
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: DP21-JP008
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: QCCP-JP126
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: MRD-K024
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: TP3-KR017
+    set_name: 'Tournament Pack: 3rd Season'
+    rarities:
+    - Common
+  - set_number: BP1-KR156
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: SD8-KR021
+    set_name: 'Structure Deck: Lord of the Storm'
+    rarities:
+    - Common
+  - set_number: DP16-KR037
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: DP21-KR008
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: QCCP-KR126
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  zh-CN:
+  - set_number: DP21-SC011
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 3236
+master_duel_rarity: N

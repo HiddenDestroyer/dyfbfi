@@ -1,0 +1,115 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6056
+password: 66926224
+name:
+  en: The Law of the Normal
+  de: Das Recht der Normalen
+  es: La Ley de lo Normal
+  fr: La Loi de la Normale
+  it: La Legge della Normalità
+  pt: A Lei do Normal
+  ja: <ruby>弱<rt>じゃく</rt></ruby><ruby>肉<rt>にく</rt></ruby><ruby>一<rt>いっ</rt></ruby><ruby>色<rt>しょく</rt></ruby>
+  ja_romaji: Jakuniku Isshoku
+  ko: 약육일색
+  ko_rr:
+  zh-TW: 弱肉一色
+  zh-CN: 弱肉一色
+text:
+  en: |-
+    You can only activate this card while there are 5 face-up Level 2 or lower Normal Monsters on your side of the field. Both players discard all cards in their hands, and destroy all cards on the field except Level 2 or lower Normal Monsters.
+  de: |-
+    Du kannst diese Karte nur aktivieren, wenn sich 5 offene normale Monster der Stufe 2 oder niedriger auf deiner Spielfeldseite befinden. Beide Spieler werfen alle Karten aus ihrer Hand ab und zerstören alle Karten auf dem Spielfeld, ausgenommen normale Monster der Stufe 2 oder niedriger.
+  es: |-
+    Sólo puedes activar esta carta cuando hay 5 Monstruos Normales de Nivel 2 o inferior en tu Campo. Ambos jugadores descartan todas las cartas en sus manos, y destruyen todas las cartas en el Campo excepto los Monstruos Normales de Nivel 2 o inferior.
+  fr: |-
+    Vous ne pouvez activer cette carte que s'il y a 5 Monstres Normaux de Niveau 2 ou moins face recto sur votre Terrain. Chaque joueur défausse toutes les cartes dans sa main, et détruit toutes les cartes sur le Terrain excepté les Monstres Normaux de Niveau 2 ou moins.
+  it: |-
+    Puoi attivare questa carta solo quando ci sono 5 Mostri Normali di Livello 2 o inferiore scoperti sul tuo Terreno. Entrambi i giocatori scartano tutte le carte in mano, e distruggono tutte le carte sul Terreno eccetto i Mostri Normali di Livello 2 o inferiore.
+  pt: |-
+    Você pode activar este card apenas quando estiverem 5 Monstros Normais de Nível 2 ou menos no seu Campo com a face para cima. Ambos os jogadores descartam todos os cards nas suas mãos, e destróiem todos os cards no Campo exceto os Monstros Normais de Nível 2 ou menos.
+  ja: |-
+    自分フィールド上にレベル２以下の通常モンスターが表側表示で５体存在する時に発動する事ができる。お互いのプレイヤーは手札を全て捨て、レベル２以下の通常モンスターを除くフィールド上に存在するカードを全て破壊する。
+  ko: |-
+    자신 필드 위에 레벨 2 이하의 일반 몬스터가 앞면 표시로 5장 존재할 때 발동할 수 있다. 양쪽 플레이어는 패를 전부 버리고, 레벨 2 이하의 일반 몬스터 이외의 필드 위에 존재하는 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有2星以下的通常怪兽表侧表示5只存在时才能发动。双方玩家把手卡全部丢弃，除2星以下的通常怪兽外的场上存在的卡全部破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: TheLawoftheNormal-DR2-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR2-EN207
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: AST-094
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  de:
+  - set_number: AST-DE094
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-DE207
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP094
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-SP207
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR094
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-FR207
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT094
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-IT207
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT094
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  ja:
+  - set_number: 309-039
+    set_name: Pharaoh's Inheritance
+    rarities:
+    - Common
+  - set_number: EE2-JP207
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR094
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: HGP2-KR207
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 11019
+master_duel_rarity: SR

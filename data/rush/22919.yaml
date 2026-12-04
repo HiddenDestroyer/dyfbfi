@@ -1,0 +1,63 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 22919
+name:
+  en: Jar of Greed
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>強<rt>ごう</rt></ruby><ruby>欲<rt>よく</rt></ruby>な<ruby>瓶<rt>かめ</rt></ruby>
+  ja_romaji:
+  ko: 욕망의 단지
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    When a player Normal Summons a monster, or when you draw a card during your turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分または相手がモンスターを召喚した時、または自分ターンに自分がドローした時に発動できる。
+  ko: |-
+    자신 또는 상대가 몬스터를 일반 소환했을 때, 또는 자신 턴에 자신이 드로우했을 때에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Draw 1 card.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分は１枚ドローする。
+  ko: |-
+    자신은 1장 드로우한다.
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: JarofGreed-RDSJMP-JP-NPR.png
+sets:
+  ja:
+  - set_number: RD/SJMP-JP061
+    set_name: Saikyō Jump April 2026 promotional card
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: RD/KP24-KRS02
+    set_name: Overforce of the Abyss
+    rarities:
+    - Super Rare
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1173253

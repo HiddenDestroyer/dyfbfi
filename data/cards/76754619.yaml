@@ -1,0 +1,121 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5437
+password: 76754619
+name:
+  en: Pyramid Energy
+  de: Energie der Pyramide
+  es: Energía de Pirámide
+  fr: Énergie de la Pyramide
+  it: Energia Piramide
+  pt: Energia da Pirâmide
+  ja: ピラミッドパワー
+  ja_romaji: Piramiddo Pawā
+  ko: 피라미드 파워
+  ko_rr:
+  zh-TW: 金字塔力量
+  zh-CN: 金字塔力量
+text:
+  en: |-
+    You can select and activate 1 of the following effects:
+    ● Increase the ATK of all face-up monsters on your side of the field by 200 points until the End Phase of the turn this card is activated.
+    ● Increase the DEF of all face-up monsters on your side of the field by 500 points until the End Phase of the turn this card is activated.
+  de: |-
+    Du kannst 1 der folgenden Effekte wählen und aktivieren:
+    ● Erhöhe die ATK aller offenen Monster auf deiner Spielfeldseite um 200 Punkte bis zur End Phase dieses Spielzugs.
+    ● Erhöhe die DEF aller offenen Monster auf deiner Spielfeldseite um 500 Punkte bis zur End Phase dieses Spielzugs.
+  es: |-
+    Puedes seleccionar y activar 1 de los siguientes efectos:
+    ● Aumenta el ATK de todos los monstruos boca arriba en tu Campo en 200 puntos hasta la End Phase.
+    ● Aumenta la DEF de todos los monstruos boca arriba en tu Campo en 500 puntos hasta la End Phase.
+  fr: |-
+    Vous pouvez sélectionner et activer 1 des effets suivants :
+    ● Augmentez l'ATK de tous les monstres face recto sur votre Terrain de 200 points jusqu'à la End Phase de ce tour.
+    ● Augmentez la DEF de tous les monstres face recto sur votre Terrain de 500 points jusqu'à la End Phase de ce tour.
+  it: |-
+    Puoi scegliere e attivare 1 dei seguenti effetti:
+    ● Aumentare l'ATK di tutti i mostri scoperti sul tuo Terreno di 200 punti fino alla End Phase di questo turno.
+    ● Aumentare il DEF di tutti i mostri scoperti sul tuo Terreno di 500 punti fino alla End Phase di questo turno.
+  pt:
+  ja: |-
+    次の効果から１つを選択して発動する事ができる。
+    ● 自分フィールド上に表側表示で存在する全てのモンスターの攻撃力は、エンドフェイズ時まで２００ポイントアップする。
+    ● 自分フィールド上に表側表示で存在する全てのモンスターの守備力は、エンドフェイズ時まで５００ポイントアップする。
+  ko: |-
+    다음 효과에서 1개를 선택하고 발동할 수 있다.
+    ●앞면 표시로 자신 필드 위에 존재하는 모든 몬스터의 공격력은 엔드 페이즈까지 200 포인트 올린다.
+    ●앞면 표시로 자신 필드 위에 존재하는 모든 몬스터의 수비력은 엔드 페이즈까지 500 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    从下面效果选择1个发动。
+    ●自己场上表侧表示存在的全部怪兽的攻击力直到结束阶段时上升200。
+    ●自己场上表侧表示存在的全部怪兽的守备力直到结束阶段时上升500。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: PyramidEnergy-DB2-EN-C-UE.jpg
+sets:
+  en:
+  - set_number: DB2-EN237
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: PGD-040
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  de:
+  - set_number: DB2-DE237
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP237
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR237
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT237
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  ja:
+  - set_number: PH-39
+    set_name: Pharaonic Guardian (Japanese)
+    rarities:
+    - Common
+  - set_number: SDM-050
+    set_name: 'Structure Deck: Marik (OCG)'
+    rarities:
+    - Common
+  - set_number: DL5-124
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP237
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP193
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR040
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  - set_number: BP2-KR237
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 14833
+master_duel_rarity: N

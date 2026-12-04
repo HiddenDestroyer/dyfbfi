@@ -1,0 +1,163 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7755
+password: 24268052
+name:
+  en: Defense Draw
+  de: Verteidigungsziehen
+  es: Robo Defensivo
+  fr: Pioche de Défense
+  it: Pescata Difensiva
+  pt: Compra Defensiva
+  ja: ガード・ブロック
+  ja_romaji: Gādo Burokku
+  ko: 가드 블록
+  ko_rr:
+  zh-TW: 護衛防壁
+  zh-CN: 护卫防壁
+text:
+  en: |-
+    During your opponent's turn, at damage calculation: Make the battle damage you take from this battle 0, and if you do, draw 1 card.
+  de: |-
+    Aktiviere diese Karte während der Schadensberechnung im Spielzug deines Gegners. Der Kampfschaden, den du erhalten würdest, wird zu 0. Ziehe eine Karte.
+  es: |-
+    Sólo puedes activar esta carta durante un cálculo de daño del turno de tu adversario. El daño de batalla que fueras a recibir se transforma en 0. Roba 1 carta.
+  fr: |-
+    Activable uniquement durant le calcul des dommages pendant le tour de votre adversaire. Les dommages de combat que vous auriez reçus deviennent 0. Piochez 1 carte.
+  it: |-
+    Attiva solo durante il calcolo dei danni durante il turno del tuo avversario. Il danno da combattimento che subiresti diventa 0. Pesca 1 carta.
+  pt:
+  ja: |-
+    相手ターンの戦闘ダメージ計算時に発動する事ができる。その戦闘によって発生する自分への戦闘ダメージは０になり、自分のデッキからカードを１枚ドローする。
+  ko: |-
+    상대 턴의 전투 데미지 계산시에 발동할 수 있다. 그 전투에 의해서 발생하는 자신에게로의 전투 데미지는 0 이 되고, 자신의 덱에서 카드를 1장 드로우한다.
+  zh-TW: |-
+    于对手回合的战斗伤害计算时可发动。因该战斗对我方产生的伤害变为0，从我方牌组抽取1张卡牌。
+  zh-CN: |-
+    对方回合的战斗伤害计算时才能发动。那次战斗发生的对自己的战斗伤害变成0，从自己卡组抽1张卡。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DefenseDraw-YSD5-JP-C.png
+  illustration: DefenseDraw-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: DefenseDraw-DEM3-EU-C-UE.png
+  illustration: DefenseDraw-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: TDGS-EN065
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: DP08-EN023
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: 5DS3-EN038
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DEM3-EN019
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  de:
+  - set_number: TDGS-DE065
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: DP08-DE023
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: 5DS3-DE038
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DEM3-DE019
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  es:
+  - set_number: TDGS-SP065
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: DP08-SP023
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: 5DS3-SP038
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  fr:
+  - set_number: TDGS-FR065
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: DP08-FR023
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: 5DS3-FR038
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DEM3-FR019
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  it:
+  - set_number: TDGS-IT065
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: DP08-IT023
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: 5DS3-IT038
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: DEM3-IT019
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  ja:
+  - set_number: TDGS-JP065
+    set_name: The Duelist Genesis
+    rarities:
+    - Super Rare
+  - set_number: DP08-JP023
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Rare
+  - set_number: YSD5-JP039
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  ko:
+  - set_number: TDGS-KR065
+    set_name: The Duelist Genesis
+    rarities:
+    - Super Rare
+  - set_number: DP08-KR023
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Rare
+  - set_number: YSD5-KR039
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SP02-TC056
+    set_name: Starter Pack Volume 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 29506
+master_duel_rarity: R

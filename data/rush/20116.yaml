@@ -1,0 +1,69 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 20116
+name:
+  en: Magnet Thunder Charge
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: マグネット・サンダーチャージ
+  ja_romaji: Magunetto Sandāchāji
+  ko: 마그넷 썬더차지
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Send 1 Rock Type monster from your hand to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    手札のモンスター（岩石族）１体を墓地へ送って発動できる。
+  ko: |-
+    패의 몬스터(암석족) 1장을 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Draw 2 cards. Then, if you have a face-up Rock Type monster with 3500 original ATK on your field, you can destroy 1 monster on your opponent's field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分は２枚ドローする。自分フィールドに元々の攻撃力が３５００の表側表示モンスター（岩石族）がいる場合、さらに相手フィールドのモンスター１体を選んで破壊できる。
+  ko: |-
+    자신은 2장 드로우한다. 자신 필드에 원래 공격력이 3500 인 앞면 표시 몬스터(암석족)가 있을 경우, 추가로 상대 필드의 몬스터 1장을 고르고 파괴할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Magnet Warrior
+images:
+- index: 1
+  image: MagnetThunderCharge-RDORP2-JP-UR.png
+sets:
+  ja:
+  - set_number: RD/ORP2-JP035
+    set_name: Over Rush Pack 2
+    rarities:
+    - Ultra Rare
+    - Over Rush Rare
+  ko:
+  - set_number: RD/ORP2-KR035
+    set_name: Over Rush Pack 2
+    rarities:
+    - Ultra Rare
+    - Over Rush Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1052839

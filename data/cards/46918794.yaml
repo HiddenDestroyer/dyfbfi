@@ -1,0 +1,174 @@
+konami_id: 4353
+password: 46918794
+name:
+  en: Tremendous Fire
+  de: Schreckliches Feuer
+  es: Fuego Tremendo
+  fr: Feu Foudroyant
+  it: Fuoco Tremendo
+  pt: Fogo Medonho
+  ja: <ruby>火<rt>か</rt></ruby><ruby>炎<rt>えん</rt></ruby><ruby>地<rt>じ</rt></ruby><ruby>獄<rt>ごく</rt></ruby>
+  ja_romaji: Kaen Jigoku
+  ko: 화염 지옥
+  ko_rr:
+  zh-TW: 火炎地獄
+  zh-CN: 火炎地狱
+text:
+  en: |-
+    Inflict 1000 points of damage to your opponent's Life Points and 500 points of damage to your Life Points.
+  de: |-
+    Fügt den Life Points deines Gegners 1000 Punkte und deinen eigenen Life Points 500 Punkte direkten Schaden zu.
+  es: |-
+    Inflige 1000 puntos de daño a los Life Points de tu adversario y 500 puntos de daño a tus Life Points.
+  fr: |-
+    Infligez 1000 points de dommages aux Life Points de votre adversaire et 500 points de dommages aux vôtres.
+  it: |-
+    Infligge 1000 punti di danno al tuo avversario e 500 punti di danno a te.
+  pt: |-
+    Inflija 1000 ponts de dano aos Life Points do seu adversário e 500 pontos de dano aos seus Life Points.
+  ja: |-
+    相手ライフに１０００ポイントダメージを与え、自分は５００ポイントダメージを受ける。
+  ko: |-
+    상대 라이프에 1000 포인트의 데미지를 주고, 자신은 500 포인트의 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    给与对方基本分1000分伤害，自己受到500分伤害。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: TremendousFire-BE02-JP-R.png
+  illustration: TremendousFire-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: TremendousFire-MRD-EN-C-UE-25thAnniversaryEdition.png
+  illustration: TremendousFire-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: MRD-EN088
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: DB2-EN053
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: MRD-EN088
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRD-088
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-E088
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  de:
+  - set_number: MRD-G088
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: DB2-DE053
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: MRD-DE088
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: PMT-S088
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: DB2-SP053
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: MRD-SP088
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MRD-F088
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: DB2-FR053
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: MRD-FR088
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: PMT-I088
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: DB2-IT053
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: MRD-IT088
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: PMT-P088
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-PT088
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.7
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Booster 7
+    rarities:
+    - Rare
+  - set_number: ME-28
+    set_name: Metal Raiders (Japanese)
+    rarities:
+    - Rare
+  - set_number: DL4-025
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+  - set_number: BE2-JP053
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: YSD3-JP024
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  - set_number: BE02-JP042
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Rare
+  ko:
+  - set_number: MRD-K088
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: BP2-KR053
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: YSD3-KR024
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 5108
+master_duel_rarity: R

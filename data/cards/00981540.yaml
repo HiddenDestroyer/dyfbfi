@@ -1,0 +1,111 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10839
+password: 981540
+name:
+  en: Half Unbreak
+  de: Halb verhindertes Zerbrechen
+  es: Mitad Inquebrantable
+  fr: Quasi-Continuité
+  it: Bollascudo
+  pt: Semi-invencível
+  ja: ハーフ・アンブレイク
+  ja_romaji: Hāfu Anbureiku
+  ko: 하프 언브레이크
+  ko_rr:
+  zh-TW: 半不可破
+  zh-CN: 半不可破
+text:
+  en: |-
+    Target 1 monster on the field; this turn, that monster cannot be destroyed by battle, also any battle damage you take from attacks involving that monster is halved.
+  de: |-
+    Wähle 1 Monster auf dem Spielfeld; in diesem Spielzug kann das Monster nicht durch Kampf zerstört werden, zusätzlich wird Kampfschaden halbiert, den du aus Angriffen erhältst, an denen das Monster beteiligt ist.
+  es: |-
+    Selecciona 1 monstruo en el Campo; este turno, ese monstruo no puede ser destruido en batalla, y además cualquier daño de batalla que recibas de ataques que involucren a ese monstruo se divide a la mitad.
+  fr: |-
+    Ciblez 1 monstre sur le Terrain ; ce tour, le monstre ne peut pas être détruit au combat, et aussi, les dommages de combat que vous recevez d'attaques impliquant le monstre sont divisés par deux.
+  it: |-
+    Scegli come bersaglio 1 mostro sul Terreno; in questo turno, quel mostro non può essere distrutto in battaglia, inoltre qualsiasi danno da combattimento che subisci da attacchi che coinvolgono quel mostro viene dimezzato.
+  pt: |-
+    Escolha 1 monstro no campo; neste turno, esse monstro não pode ser destruído em batalha e, além disso, qualquer dano de batalha que você sofra de ataques envolvendo esse monstro são diminuídos pela metade.
+  ja: |-
+    フィールド上のモンスター１体を選択して発動できる。このターン、選択したモンスターは戦闘では破壊されず、そのモンスターの戦闘によって発生する自分への戦闘ダメージは半分になる。
+  ko: |-
+    필드 위의 몬스터 1장을 선택하고 발동할 수 있다. 이 턴에, 선택한 몬스터는 전투로는 파괴되지 않고, 그 몬스터의 전투에 의해서 발생하는 자신에게로의 데미지는 절반이 된다.
+  zh-TW:
+  zh-CN: |-
+    选择场上1只怪兽才能发动。这个回合，选择的怪兽不会被战斗破坏，那只怪兽的战斗发生的对自己的战斗伤害变成一半。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: HalfUnbreak-MP16-EN-C-1E.png
+sets:
+  en:
+  - set_number: CROS-EN090
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-EN040
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: CROS-DE090
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-DE040
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: CROS-SP090
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-SP040
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: CROS-FR090
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-FR040
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: CROS-IT090
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-IT040
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: CROS-PT090
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-PT040
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: DP14-JP029
+    set_name: 'Duelist Pack: Yuma 2: Gogogo & Dododo'
+    rarities:
+    - Rare
+  ko:
+  - set_number: DP14-KR029
+    set_name: 'Duelist Pack: Yuma 2: Gogogo & Dododo'
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 163142
+master_duel_rarity: R

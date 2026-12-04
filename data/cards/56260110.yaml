@@ -1,0 +1,105 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4841
+password: 56260110
+name:
+  en: Raimei
+  de: Raimei
+  es: Trueno
+  fr: Raimei
+  it: Raimei
+  pt: Raimei
+  ja: <ruby>雷<rt>らい</rt></ruby><ruby>鳴<rt>めい</rt></ruby>
+  ja_romaji: Raimei
+  ko: 뇌명
+  ko_rr:
+  zh-TW: 雷鳴
+  zh-CN: 雷鸣
+text:
+  en: |-
+    Decrease your opponent's Life Points by 300 points.
+  de: |-
+    Fügt den Life Points deines Gegners 300 Punkte Schaden zu.
+  es: |-
+    Inflige 300 puntos de daño a los Life Points de tu adversario.
+  fr: |-
+    Inflige 300 points de dommages aux Life Points de votre adversaire.
+  it: |-
+    Infliggi 300 punti di danno ai Life Points del tuo avversario.
+  pt:
+  ja: |-
+    相手ライフに３００ポイントダメージを与える。
+  ko: |-
+    상대의 라이프 포인트에 300 포인트의 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    给与对方基本分300分伤害。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Raimei-TP1-EU-R-UE.png
+sets:
+  en:
+  - set_number: TP1-009
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  - set_number: TP1-E009
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  de:
+  - set_number: TP1-G009
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  es:
+  - set_number: TP1-S009
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  fr:
+  - set_number: TP1-F009
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  it:
+  - set_number: TP1-I009
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  ja:
+  - set_number: ''
+    set_name: Booster 1
+    rarities:
+    - Common
+  - set_number: B1-47
+    set_name: Booster R1
+    rarities:
+    - Common
+  - set_number: BC-15
+    set_name: Booster Chronicle
+    rarities:
+    - Common
+  - set_number: DL4-081
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+  - set_number: TP04-JP011
+    set_name: Tournament Pack 2007 Vol.4
+    rarities:
+    - Common
+  ko:
+  - set_number: TP1-K009
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  - set_number: TP04-KR011
+    set_name: Tournament Pack 2009 Vol.4 (Korean)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 7230
+master_duel_rarity: N

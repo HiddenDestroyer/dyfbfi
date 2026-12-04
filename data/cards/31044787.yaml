@@ -1,0 +1,151 @@
+konami_id: 11861
+password: 31044787
+name:
+  en: Ferret Flames
+  de: Frettchenflammen
+  es: Llamas de Hurones
+  fr: Flammes de Furet
+  it: Fiamme del Furetto
+  pt: Furão de Chamas
+  ja: イタチの<ruby>大<rt>だい</rt></ruby><ruby>暴<rt>ぼう</rt></ruby><ruby>発<rt>はつ</rt></ruby>
+  ja_romaji: Itachi no Daibōhatsu
+  ko: 족제비의 대폭발
+  ko_rr: Jokjebi-ui Daepokbal
+  zh-TW: 鼬鼠大爆發
+  zh-CN: 太刀鼬的大爆发
+text:
+  en: |-
+    If the combined ATK of all face-up monsters your opponent controls is higher than your LP: Make your opponent shuffle face-up monsters they control into the Deck (their choice), except monsters with 0 ATK, so that the combined ATK of the remaining monsters they control becomes less than or equal to your LP.
+  de: |-
+    Falls die kombinierten ATK aller offenen Monster, die dein Gegner kontrolliert, höher sind als deine LP: Lass deinen Gegner offene Monster, die er kontrolliert, außer Monstern mit 0 ATK, ins Deck mischen (er bestimmt), sodass die kombinierten ATK der verbleibenden Monster, die er kontrolliert, kleiner oder gleich deinen LP werden.
+  es: |-
+    Si el ATK combinado de todos los monstruos boca arriba que controle tu adversario es mayor que tus LP: haz que tu adversario baraje a su Deck monstruos boca arriba que controle (a su elección), excepto monstruos con 0 ATK, de modo que el ATK combinado de los monstruos que queden bajo su control sea igual o menor que tus LP.
+  fr: |-
+    Si la somme des ATK de tous les monstres face recto contrôlés par votre adversaire est supérieure à vos LP : faites mélanger votre adversaire des monstres face recto qu'il contrôle (monstres avec 0 ATK exclus) dans le Deck (son choix) de façon à ce que la somme des ATK des monstres restants qu'il contrôle devienne inférieure ou égale à vos LP.
+  it: |-
+    Se la somma degli ATK di tutti i mostri scoperti controllati dal tuo avversario è superiore ai tuoi LP: fai mescolare al tuo avversario nel Deck mostri scoperti che lui controlla (a sua scelta), eccetto mostri con ATK 0, fino a quando la somma degli ATK dei mostri rimanenti che controlla diventa pari o inferiore ai tuoi LP.
+  pt: |-
+    Se o ATK combinado de todos os monstros com a face para cima que seu oponente controla for maior que seus PV: faça com que seu oponente embaralhe no Deck os monstros com a face para cima que ele controla (ele seleciona), exceto monstros com 0 de ATK, de forma que o ATK combinado dos monstros restantes que ele controla se torne igual ou menor que os seus PV.
+  ja: |-
+    ①：相手フィールドの表側表示モンスターの攻撃力を合計した数値が自分のＬＰよりも高い場合に発動できる。相手フィールドの表側表示モンスターの攻撃力を合計した数値が自分のＬＰ以下になるように、相手は自身のフィールドの攻撃力が０以外の表側表示モンスターを選んで持ち主のデッキに戻さなければならない。
+  ko: |-
+    ①: 상대 필드의 앞면 표시 몬스터의 공격력을 합계한 수치가 자신의 LP보다도 높을 경우에 발동할 수 있다. 상대 필드의 앞면 표시 몬스터의 공격력을 합계한 수치가 자신의 LP 이하가 되도록, 상대는 자신 필드의 공격력이 0 이외인 앞면 표시 몬스터를 고르고 주인의 덱으로 되돌려야 한다.
+  zh-TW:
+  zh-CN: |-
+    ①：对手场上表侧表示怪兽的攻击力的合计数值高于自己LP的情况下可以发动。为使对手场上表侧表示怪兽的攻击力合计数值为自己的LP以下，对手必须挑选自身场上攻击力０以外的表侧表示怪兽放回持有者的牌组。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: FerretFlames-SD44-JP-C.png
+  illustration: FerretFlames-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: FerretFlames-SDCB-EN-C-1E.png
+  illustration: FerretFlames-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: CORE-EN077
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-EN093
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDCB-EN039
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  de:
+  - set_number: CORE-DE077
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-DE093
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDCB-DE039
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  es:
+  - set_number: CORE-SP077
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-SP093
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDCB-SP039
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  fr:
+  - set_number: CORE-FR077
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-FR093
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDCB-FR039
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  it:
+  - set_number: CORE-IT077
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-IT093
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDCB-IT039
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  pt:
+  - set_number: CORE-PT077
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-PT093
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDCB-PT039
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  ja:
+  - set_number: CORE-JP077
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: SD44-JP039
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+  ko:
+  - set_number: CORE-KR077
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: SD44-KR039
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP7-SC200
+    set_name: Mega Pack 07
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 352483
+master_duel_rarity: N

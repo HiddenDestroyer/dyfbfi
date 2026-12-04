@@ -1,0 +1,162 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4659
+password: 90873992
+name:
+  en: Warrior Elimination
+  de: Krieger-Eliminierung
+  es: Eliminación de Guerreros
+  fr: Élimination Guerrière
+  it: Eliminazione del Guerriero
+  pt: Eliminação de Guerreiros
+  ja: <ruby>戦<rt>せん</rt></ruby><ruby>士<rt>し</rt></ruby><ruby>抹<rt>まっ</rt></ruby><ruby>殺<rt>さつ</rt></ruby>
+  ja_romaji: Senshi Massatsu
+  ko: 전사 말살
+  ko_rr:
+  zh-TW: 戰士抹殺
+  zh-CN: 战士抹杀
+text:
+  en: |-
+    Destroy all Warrior monsters on the field.
+  de: |-
+    Zerstöre alle Krieger-Monster auf dem Spielfeld.
+  es: |-
+    Destruye todos los monstruos Guerrero en el Campo.
+  fr: |-
+    Détruisez tous les monstres Guerrier sur le Terrain.
+  it: |-
+    Distruggi tutti i mostri Guerriero sul Terreno.
+  pt: |-
+    Destrua todos os monstros Guerreiro no campo.
+  ja: |-
+    フィールド上に表側表示で存在する戦士族モンスターを全て破壊する。
+  ko: |-
+    필드 위의 전사족 몬스터는 전부 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的战士族怪兽全部破坏。
+card_type: Spell
+property: Normal
+series:
+- Type Destroyer
+images:
+- index: 1
+  image: WarriorElimination-SBAD-EN-C-1E.png
+sets:
+  en:
+  - set_number: TP7-EN002
+    set_name: Tournament Pack 7
+    rarities:
+    - Super Rare
+  - set_number: GLD2-EN035
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCKC-EN099
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBAD-EN041
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  de:
+  - set_number: TP7-DE002
+    set_name: Tournament Pack 7
+    rarities:
+    - Super Rare
+  - set_number: GLD2-DE035
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCKC-DE099
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBAD-DE041
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  es:
+  - set_number: TP7-SP002
+    set_name: Tournament Pack 7
+    rarities:
+    - Super Rare
+  - set_number: GLD2-SP035
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCKC-SP099
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBAD-SP041
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  fr:
+  - set_number: TP7-FR002
+    set_name: Tournament Pack 7
+    rarities:
+    - Super Rare
+  - set_number: GLD2-FR035
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCKC-FR099
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBAD-FR041
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  it:
+  - set_number: TP7-IT002
+    set_name: Tournament Pack 7
+    rarities:
+    - Super Rare
+  - set_number: GLD2-IT035
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCKC-IT099
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBAD-IT041
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  pt:
+  - set_number: LCKC-PT099
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBAD-PT041
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.4
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Booster 4
+    rarities:
+    - Rare
+  - set_number: TP02-JP009
+    set_name: Tournament Pack 2007 Vol.2
+    rarities:
+    - Common
+  ko:
+  - set_number: TP02-KR009
+    set_name: Tournament Pack 2008 Vol.2 (Korean)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 8942
+master_duel_rarity: R

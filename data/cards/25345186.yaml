@@ -1,0 +1,100 @@
+konami_id: 5394
+password: 25345186
+name:
+  en: After the Struggle
+  de: Nach der großen Schlacht
+  es: Después de la Batalla
+  fr: Après la Bataille
+  it: Dopo la Battaglia
+  pt: Depois da Batalha
+  ja: ジェノサイド・ウォー
+  ja_romaji: Jenosaido Wō
+  ko: 제노사이드 워
+  ko_rr:
+  zh-TW: 屠殺戰爭
+  zh-CN: 屠杀战争
+text:
+  en: |-
+    This card can only be activated during Main Phase 1. All monsters on both sides of the field that have been involved in damage calculation are destroyed during the End Step of the turn.
+  de: |-
+    Diese Karte kann nur in Main Phase 1 aktiviert werden. Alle Monster auf dem Spielfeld, die in diesem Spielzug an Schadensberechnungen beteiligt sind, werden im End Step zerstört.
+  es: |-
+    Esta carta sólo puede ser activada durante la Main Phase 1. Todos los monstruos en el Campos que hayan ejecutado cálculo de daño son destruidos durante el End Step del turno.
+  fr: |-
+    Cette carte ne peut être activée que durant la Main Phase 1. Tous vos monstres et ceux de votre adversaire impliqués dans le calcul des dommages en combat dans ce tour sont détruits durant la End Step.
+  it: |-
+    Questa carta può essere attivata solamente durante la Main Phase 1. Tutti i mostri sul Terreno che sono stati coinvolti nel calcolo dei danni in questo turno sono distrutti durante l'End Step.
+  pt:
+  ja: |-
+    メインフェイズ１でのみ発動する事ができる。このターン戦闘によってダメージ計算をした自分・相手モンスターは、エンドステップ時に全て破壊される。
+  ko: |-
+    메인 페이즈 1에만 발동할 수 있다. 이 턴에 전투에 의해서 데미지 계산을 한 자신/상대 몬스터는 엔드 스텝시에 전부 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    主要阶段1才能发动。这个回合因战斗进行伤害计算的自己·对方怪兽在结束步骤时全部破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: AftertheStruggle-DB2-EN-C-UE.jpg
+sets:
+  en:
+  - set_number: LOD-EN086
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  - set_number: DB2-EN195
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LOD-086
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  de:
+  - set_number: DB2-DE195
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP195
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR195
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT195
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  ja:
+  - set_number: MA-38
+    set_name: Mythological Age
+    rarities:
+    - Rare
+  - set_number: DL5-077
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP195
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR086
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  - set_number: BP2-KR195
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10354
+master_duel_rarity: N

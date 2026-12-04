@@ -1,0 +1,81 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10076
+password: 26099457
+name:
+  en: Falling Current
+  de: Überlaufender See
+  es: Corriente Fallida
+  fr: Courant en Chute
+  it: Corrente Cadente
+  pt: Corrente Cadente
+  ja: <ruby>下<rt>か</rt></ruby><ruby>降<rt>こう</rt></ruby><ruby>潮<rt>ちょう</rt></ruby><ruby>流<rt>りゅう</rt></ruby>
+  ja_romaji: Kakōchōryū
+  ko: 하강조류
+  ko_rr:
+  zh-TW: 下降潮流
+  zh-CN: 下降潮流
+text:
+  en: |-
+    Target 1 face-up monster you control and declare a Level between 1 and 3; it becomes that Level.
+  de: |-
+    Wähle 1 offenes Monster, das du kontrollierst, und benenne eine Stufe zwischen 1 und 3; es wird zu der Stufe.
+  es: |-
+    Selecciona 1 monstruo boca arriba que controles y declara un Nivel entre 1 y 3; el Nivel del monstruo se convierte en ese Nivel.
+  fr: |-
+    Ciblez 1 monstre face recto que vous contrôlez et déclarez un Niveau entre 1 et 3 ; il devient de ce Niveau.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto che controlli e dichiara un Livello tra 1 e 3; esso diventa di quel Livello.
+  pt:
+  ja: |-
+    自分フィールド上に表側表示で存在するモンスター１体を選択し、１から３までの任意のレベルを宣言して発動できる。選択したモンスターのレベルは宣言したレベルとなる。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 몬스터 1장을 선택하고, 1에서 3까지 임의의 레벨을 선언하고 발동할 수 있다. 선택한 몬스터의 레벨은 선언한 레벨이 된다.
+  zh-TW:
+  zh-CN: |-
+    选择自己场上表侧表示存在的1只怪兽，宣言从1到3的任意等级才能发动。选择的怪兽的等级变成宣言的等级。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: FallingCurrent-GAOV-EN-C-1E.png
+sets:
+  en:
+  - set_number: GAOV-EN053
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  de:
+  - set_number: GAOV-DE053
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  es:
+  - set_number: GAOV-SP053
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  fr:
+  - set_number: GAOV-FR053
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  it:
+  - set_number: GAOV-IT053
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  ja:
+  - set_number: GAOV-JP053
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  ko:
+  - set_number: GAOV-KR053
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 185690
+master_duel_rarity: N

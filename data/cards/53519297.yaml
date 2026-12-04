@@ -1,0 +1,106 @@
+konami_id: 9356
+password: 53519297
+name:
+  en: Blackboost
+  de: Schwarzauftrieb
+  es: Aumentonegro
+  fr: Assistance Noire
+  it: Potenziamento Nero
+  pt: Intensificação Negra
+  ja: ブラック・ブースト
+  ja_romaji: Burakku Būsuto
+  ko: 블랙 부스트
+  ko_rr:
+  zh-TW: 黑色推進
+  zh-CN: 黑色推进
+text:
+  en: |-
+    Banish 2 face-up "Blackwing" Tuner monsters you control; draw 2 cards.
+  de: |-
+    Verbanne 2 offene „Schwarzflügel“-Empfänger-Monster, die du kontrollierst; ziehe 2 Karten.
+  es: |-
+    Destierra 2 monstruos "Alanegra" Cantantes boca arriba que controles; roba 2 cartas.
+  fr: |-
+    Bannissez 2 monstres Syntoniseur "Aile Noire" face recto que vous contrôlez ; piochez 2 cartes.
+  it: |-
+    Bandisci 2 mostri Tuner "Alanera" scoperti che controlli; pesca 2 carte.
+  pt: |-
+    Bana 2 monstros Reguladores "Asanegra" com a face para cima que você controla; compre 2 cards.
+  ja: |-
+    自分フィールド上に表側表示で存在する「ＢＦ」と名のついたチューナー２体をゲームから除外して発動する。自分のデッキからカードを２枚ドローする。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "BF(블랙 페더)"라는 이름이 붙은 튜너 2장을 게임에서 제외하고 발동한다. 자신의 덱에서 카드를 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上表侧表示存在的2只名字带有「黑羽」的调整从游戏中除外发动。从自己卡组抽2张卡。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: Blackboost-LC5D-EN-C-1E.png
+sets:
+  en:
+  - set_number: STOR-EN065
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: LC5D-EN144
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: STOR-DE065
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: LC5D-DE144
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: STOR-SP065
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: LC5D-SP144
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: STOR-FR065
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: LC5D-FR144
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: STOR-IT065
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: LC5D-IT144
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT144
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: STOR-JP065
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  ko:
+  - set_number: STOR-KR065
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 143635
+master_duel_rarity: N

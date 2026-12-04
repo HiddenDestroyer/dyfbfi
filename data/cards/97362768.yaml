@@ -1,0 +1,149 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6409
+password: 97362768
+name:
+  en: Spark Blaster
+  de: Spark Pistole
+  es: Pistola Spark
+  fr: Canon Spark
+  it: Pistola Spark
+  pt: Arma Spark
+  ja: スパークガン
+  ja_romaji: Supāku Gan
+  ko: 스파크 건
+  ko_rr:
+  zh-TW: 電光槍
+  zh-CN: 电光枪
+text:
+  en: |-
+    Equip only to "Elemental HERO Sparkman". During your Main Phase: You can target 1 face-up monster; change the battle position of that target. After you use this effect 3 times, destroy this card.
+  de: |-
+    Rüste nur „Elementar-HELD Sparkman“ mit dieser Karte aus. Während deiner Main Phase: Du kannst 1 offenes Monster wählen; ändere die Kampfposition des gewählten Ziels. Nachdem du diesen Effekt 3 Mal benutzt hast, zerstöre diese Karte.
+  es: |-
+    Sólo puedes equipar esta carta a "HÉROE Elemental Sparkman". Durante la Main Phase de tu turno, puedes cambiar la posición de batalla de 1 monstruo boca arriba. Después de usar este efecto 3 veces, destruye esta carta.
+  fr: |-
+    Vous ne pouvez équiper cette carte qu'à 1 "Sparkman, HÉROS Élémentaire". Durant la Main Phase de votre tour, vous pouvez changer la position de combat d'1 monstre face recto. Après avoir utilisé cet effet 3 fois, détruisez cette carte.
+  it: |-
+    Equipaggia solo a "Sparkman EROE Elementale". Durante la tua Main Phase: puoi scegliere come bersaglio 1 mostro scoperto; cambia la posizione di quel bersaglio. Dopo aver usato questo effetto 3 volte, distruggi questa carta.
+  pt: |-
+    Você só pode equipar este card no "Sparkman, o HERÓI do Elemento". Durante a Main Phase do seu turno, você pode mudar a posição de batalha de um monstro com a face para cima. Após utilizar este efeito 3 vezes, destrua este card.
+  ja: |-
+    「Ｅ・ＨＥＲＯ スパークマン」にのみ装備可能。自分のターンのメインフェイズ時に表側表示モンスター１体の表示形式を変更する事ができる。この効果を３回使用した後、このカードを破壊する。
+  ko: |-
+    "엘리멘틀 히어로 스파크맨"에만 장착 가능. 자신 턴의 메인 페이즈시에 앞면 표시 몬스터 1장의 표시 형식을 변경할 수 있다. 이 효과를 3회 사용한 후, 이 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    「元素英雄 电光侠」才能装备。自己回合的主要阶段时可以把1只表侧表示怪兽的表示形式变更。这个效果使用3次后，这张卡破坏。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: SparkBlaster-EE04-JP-C.jpg
+  illustration: SparkBlaster-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: SparkBlaster-LCGX-EN-C-1E.png
+  illustration: SparkBlaster-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: CRV-EN047
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-EN020
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-EN081
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: DR04-EN047
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: CRV-DE047
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-DE020
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-DE081
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  es:
+  - set_number: CRV-SP047
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-SP020
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  fr:
+  - set_number: CRV-FR047
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-FR020
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  it:
+  - set_number: CRV-IT047
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-IT020
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-IT081
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  pt:
+  - set_number: CRV-PT047
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  ja:
+  - set_number: CRV-JP047
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+  - set_number: DP1-JP020
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: EE04-JP047
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: CRV-KR047
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+  - set_number: DP1-KR020
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: HGP4-KR047
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 2555
+master_duel_rarity: N

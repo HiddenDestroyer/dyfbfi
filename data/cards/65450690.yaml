@@ -1,0 +1,124 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6900
+password: 65450690
+name:
+  en: Ritual Foregone
+  de: Vorherbestimmtes Ritual
+  es: Ritual Previsto
+  fr: Rituel de Renoncement
+  it: Rituale Dimenticato
+  pt: Ritual Prenunciado
+  ja: <ruby>限<rt>げん</rt></ruby><ruby>定<rt>てい</rt></ruby><ruby>解<rt>かい</rt></ruby><ruby>除<rt>じょ</rt></ruby>
+  ja_romaji: Gentei Kaijo
+  ko: 한정해제
+  ko_rr:
+  zh-TW: 限定解除
+  zh-CN: 限定解除
+text:
+  en: |-
+    Pay 1000 LP; Special Summon 1 Ritual Monster from your hand, but it cannot attack, also destroy it during the End Phase. You can only activate 1 "Ritual Foregone" per turn.
+  de: |-
+    Zahle 1000 LP; beschwöre 1 Ritualmonster als Spezialbeschwörung von deiner Hand, aber es kann nicht angreifen, zusätzlich zerstöre es während der End Phase. Du kannst nur 1 „Vorherbestimmtes Ritual“ pro Spielzug aktivieren.
+  es: |-
+    Paga 1000 LP; Invoca de Modo Especial 1 Monstruo de Ritual en tu mano, pero no puede atacar, y además destrúyelo durante la End Phase. Sólo puedes activar 1 "Ritual Previsto" por turno.
+  fr: |-
+    Payez 1000 LP ; Invoquez Spécialement 1 Monstre Rituel depuis votre main, mais il ne peut pas attaquer, et aussi, détruisez-le durant la End Phase. Vous ne pouvez activer qu'1 "Rituel de Renoncement" par tour.
+  it: |-
+    Paga 1000 LP; Evoca Specialmente 1 Mostro Rituale dalla tua mano, ma esso non può attaccare, inoltre distruggilo durante la End Phase. Puoi attivare solo 1 "Rituale Dimenticato" per turno.
+  pt: |-
+    Pague 1000 PV; Invoque por Invocação-Especial 1 Monstro de Ritual da sua mão, mas ele não pode atacar e, além disso, destrua-o durante a Fase Final. Você só pode ativar 1 "Ritual Prenunciado" por turno.
+  ja: |-
+    １０００ライフポイントを払って発動できる。手札から儀式モンスター１体を特殊召喚する。この効果で特殊召喚したモンスターは攻撃できず、エンドフェイズ時に破壊される。「限定解除」は１ターンに１枚しか発動できない。
+  ko: |-
+    1000 라이프 포인트를 지불하고 발동할 수 있다. 패에서 의식 몬스터 1장을 특수 소환한다. 이 효과로 특수 소환한 몬스터는 공격할 수 없으며, 엔드 페이즈시에 파괴된다. "한정해제"는 1턴에 1장밖에 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：支付1000LP可以发动。从手牌将1只仪式怪兽特殊召唤。以此效果特殊召唤的怪兽不可攻击，将在结束阶段被破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: RitualForegone-HISU-EN-SR-1E.png
+sets:
+  en:
+  - set_number: CDIP-EN039
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: HISU-EN054
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  de:
+  - set_number: CDIP-DE039
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: HISU-DE054
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  es:
+  - set_number: CDIP-SP039
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: HISU-SP054
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: CDIP-FR039
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: HISU-FR054
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  it:
+  - set_number: CDIP-IT039
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: HISU-IT054
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: HISU-PT054
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: CDIP-JP039
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: TP18-JP008
+    set_name: Tournament Pack 2011 Vol.2
+    rarities:
+    - Common
+  - set_number: DE01-JP061
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: CDIP-KR039
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: PC01-KR063
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26SP-SC116
+    set_name: Tournament Pack 2026 Vol.1 (Simplified Chinese)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12941
+master_duel_rarity: N

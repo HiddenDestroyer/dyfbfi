@@ -1,0 +1,201 @@
+konami_id: 12650
+password: 92353449
+name:
+  en: Red-Eyes Insight
+  de: Rotäugiger Einblick
+  es: Perspicacia de Ojos Rojos
+  fr: Vision aux Yeux Rouges
+  it: Intuizione Occhi Rossi
+  pt: Intuição dos Olhos Vermelhos
+  ja: レッドアイズ・インサイト
+  ja_romaji: Reddoaizu Insaito
+  ko: 붉은 눈 인사이트
+  ko_rr: Bulk-eun Nun Insaiteu
+  zh-TW: 真紅眼洞悉
+  zh-CN: 真红眼洞悉
+text:
+  en: |-
+    Send 1 "Red-Eyes" monster from your hand or Deck to the GY; add 1 "Red-Eyes" Spell/Trap from your Deck to your hand, except "Red-Eyes Insight". You can only activate 1 "Red-Eyes Insight" per turn.
+  de: |-
+    Lege 1 „Rotäugig“-Monster von deiner Hand oder deinem Deck auf den Friedhof; füge deiner Hand 1 „Rotäugig“-Zauber/Falle von deinem Deck hinzu, außer „Rotäugiger Einblick“. Du kannst nur 1 „Rotäugiger Einblick“ pro Spielzug aktivieren.
+  es: |-
+    Manda al Cementerio 1 monstruo "Ojos Rojos" en tu mano o Deck; añade a tu mano 1 Mágica/Trampa "Ojos Rojos" en tu Deck, excepto "Perspicacia de Ojos Rojos". Sólo puedes activar 1 "Perspicacia de Ojos Rojos" por turno.
+  fr: |-
+    Envoyez 1 monstre "Yeux Rouges" depuis votre main ou Deck au Cimetière ; ajoutez 1 Magie/Piège "Yeux Rouges" ("Vision aux Yeux Rouges" exclu) depuis votre Deck à votre main. Vous ne pouvez activer qu'1 "Vision aux Yeux Rouges" par tour.
+  it: |-
+    Manda 1 mostro "Occhi Rossi" dalla tua mano o Deck al Cimitero; aggiungi 1 Magia/Trappola "Occhi Rossi" dal tuo Deck alla tua mano, eccetto "Intuizione Occhi Rossi". Puoi attivare solo 1 "Intuizione Occhi Rossi" per turno.
+  pt: |-
+    Envie 1 monstro "Olhos Vermelhos" da sua mão ou do Deck para o Cemitério; adicione 1 Magia/Armadilha "Olhos Vermelhos" do seu Deck à sua mão, exceto "Intuição dos Olhos Vermelhos". Você só pode ativar 1 "Intuição dos Olhos Vermelhos" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：手札・デッキから「レッドアイズ」モンスター１体を墓地へ送って発動できる。デッキから「レッドアイズ・インサイト」以外の「レッドアイズ」魔法・罠カード１枚を手札に加える。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 패 / 덱에서 "붉은 눈" 몬스터 1장을 묘지로 보내고 발동할 수 있다. 덱에서 "붉은 눈 인사이트" 이외의 "붉은 눈" 마법 / 함정 카드 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。①：从手牌・牌组将１只“真红眼”怪兽送至墓地可以发动。从牌组将“真红眼洞悉”以外的１张“真红眼”魔法・陷阱卡加入手牌。
+card_type: Spell
+property: Normal
+series:
+- Red-Eyes
+images:
+- index: 1
+  image: RedEyesInsight-RA03-EN-SR-1E.png
+sets:
+  en:
+  - set_number: INOV-EN060
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Rare
+  - set_number: LDS1-EN019
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: RA03-EN061
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  de:
+  - set_number: INOV-DE060
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Rare
+  - set_number: LDS1-DE019
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: RA03-DE061
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  es:
+  - set_number: INOV-SP060
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Rare
+  - set_number: LDS1-SP019
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: RA03-SP061
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  fr:
+  - set_number: INOV-FR060
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Rare
+  - set_number: LDS1-FR019
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: RA03-FR061
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  it:
+  - set_number: INOV-IT060
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Rare
+  - set_number: LDS1-IT019
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: RA03-IT061
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  pt:
+  - set_number: INOV-PT060
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Rare
+  - set_number: LDS1-PT019
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: RA03-PT061
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  ja:
+  - set_number: INOV-JP060
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Rare
+  - set_number: HC01-JP010
+    set_name: History Archive Collection
+    rarities:
+    - Normal Parallel Rare
+    - Secret Rare
+    - Ultimate Rare
+  - set_number: QCCP-JP117
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: INOV-KR060
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Rare
+  - set_number: HC01-KR010
+    set_name: History Archive Collection
+    rarities:
+    - Normal Parallel Rare
+    - Secret Rare
+    - Ultimate Rare
+  - set_number: QCCP-KR117
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  zh-CN:
+  - set_number: CL04-SC023
+    set_name: Classic Pack 04
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 448165
+master_duel_rarity: SR

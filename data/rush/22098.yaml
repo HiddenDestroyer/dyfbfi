@@ -1,0 +1,75 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 22098
+name:
+  en: Invasion of the Monarchs
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>越<rt>えっ</rt></ruby><ruby>境<rt>きょう</rt></ruby>の<ruby>帝<rt>てい</rt></ruby><ruby>王<rt>おう</rt></ruby>
+  ja_romaji: Ekkyō no Teiō
+  ko: 월역의 제왕
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 1 monster with 2000 or 2400 ATK/1000 DEF from your Graveyard to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地のモンスター（攻撃力２０００または２４００／守備力１０００）１体を選んで手札に加える。
+  ko: |-
+    자신 묘지의 몬스터(공격력 2000 또는 2400 / 수비력 1000) 1장을 고르고 패에 넣는다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Monarch
+images:
+- index: 1
+  image: InvasionoftheMonarchs-RDSD0F-JP-C.png
+sets:
+  ja:
+  - set_number: RD/SD0F-JP023
+    set_name: 'Structure Deck: Triumphant Return of the Monarchs'
+    rarities:
+    - Common
+  - set_number: RD/SD0F-JPS05
+    set_name: 'Structure Deck: Triumphant Return of the Monarchs'
+    rarities:
+    - Super Rare
+  ko:
+  - set_number: RD/SD0F-KR023
+    set_name: 'Structure Deck: Triumphant Return of the Monarchs'
+    rarities:
+    - Common
+  - set_number: RD/SD0F-KRS05
+    set_name: 'Structure Deck: Triumphant Return of the Monarchs'
+    rarities:
+    - Super Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1140979

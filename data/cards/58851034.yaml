@@ -1,0 +1,288 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5853
+password: 58851034
+name:
+  en: Cursed Seal of the Forbidden Spell
+  de: Verfluchtes Siegel des verbotenen Zaubers
+  es: Sello Maldito del Hechizo Prohibido
+  fr: Sceau Maudit de la Magie Interdite
+  it: Sigillo Maledetto della Magia Proibita
+  pt: Selo Amaldiçoado da Magia Proibida
+  ja: <ruby>封<rt>ふう</rt></ruby><ruby>魔<rt>ま</rt></ruby>の<ruby>呪<rt>じゅ</rt></ruby><ruby>印<rt>いん</rt></ruby>
+  ja_romaji: Fūma no Juin
+  ko: 봉인 마법의 저주
+  ko_rr:
+  zh-TW: 封魔的咒印
+  zh-CN: 封魔的咒印
+text:
+  en: |-
+    When a Spell Card is activated: Discard 1 Spell; negate the activation, and if you do, destroy it, and if you do that, your opponent cannot activate Spell Cards with that name for the rest of this Duel.
+  de: |-
+    Wenn eine Zauberkarte aktiviert wird: Wirf 1 Zauber ab; annulliere die Aktivierung und falls du dies tust, zerstöre sie und falls du dies tust, kann dein Gegner für den Rest dieses Duells keine Zauberkarten mit jenem Namen aktivieren.
+  es: |-
+    Cuando es activada una Carta Mágica: descarta 1 Mágica; niega la activación y, si lo haces, destrúyela y, si haces eso, por el resto de este Duelo tu adversario no puede activar Cartas Mágicas con ese nombre.
+  fr: |-
+    Lorsqu'une Carte Magie est activée : défaussez 1 Magie ; annulez l'activation, et si vous le faites, détruisez-la, et si vous faites ça, votre adversaire ne peut pas activer des Cartes Magie de ce nom le reste de ce Duel.
+  it: |-
+    Quando viene attivata una Carta Magia: scarta 1 Magia; annulla l'attivazione e, se lo fai, distruggila e, se fai quello, il tuo avversario non può attivare Carte Magia con quel nome per il resto di questo Duello.
+  pt: |-
+    Quando um Card de Magia for ativado: descarte 1 Magia; negue a ativação e, se isso acontecer, destrua-o e, se isso acontecer, seu oponente não pode ativar Cards de Magia com esse nome pelo resto deste Duelo.
+  ja: |-
+    手札から魔法カードを１枚捨てる。魔法カードの発動と効果を無効にし、それを破壊する。相手はこのデュエル中、この効果で破壊された魔法カード及び同名カードを発動する事ができない。
+  ko: |-
+    패에서 마법 카드를 1장 버린다. 마법 카드의 발동과 효과를 무효로 하여, 그것을 파괴한다. 상대는 이 듀얼 중, 이 효과로 파괴된 마법 카드 및 같은 이름의 카드를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    从手卡把1张魔法卡丢弃。魔法卡的发动和效果无效，并把那破坏。对方在这次决斗中，不能把这个效果破坏的魔法卡以及同名卡发动。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: CursedSealoftheForbiddenSpell-RA03-EN-SR-1E.png
+sets:
+  en:
+  - set_number: DR2-EN049
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN049
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: CP05-EN019
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: AP06-EN028
+    set_name: Astral Pack Six
+    rarities:
+    - Common
+  - set_number: OP08-EN025
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: SGX2-ENC17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: IOC-EN049
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-EN076
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: IOC-049
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE049
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE049
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: CP05-DE019
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: AP06-DE028
+    set_name: Astral Pack Six
+    rarities:
+    - Common
+  - set_number: OP08-DE025
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: SGX2-DEC17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: IOC-DE049
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-DE076
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  es:
+  - set_number: DR2-SP049
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP049
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: AP06-SP028
+    set_name: Astral Pack Six
+    rarities:
+    - Common
+  - set_number: OP08-SP025
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: SGX2-SPC17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: IOC-SP049
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-SP076
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  fr:
+  - set_number: DR2-FR049
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR049
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: CP05-FR019
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: AP06-FR028
+    set_name: Astral Pack Six
+    rarities:
+    - Common
+  - set_number: OP08-FR025
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: SGX2-FRC17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: IOC-FR049
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-FR076
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  it:
+  - set_number: DR2-IT049
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT049
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: CP05-IT019
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: AP06-IT028
+    set_name: Astral Pack Six
+    rarities:
+    - Common
+  - set_number: OP08-IT025
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: SGX2-ITC17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: IOC-IT049
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-IT076
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  pt:
+  - set_number: AP06-PT028
+    set_name: Astral Pack Six
+    rarities:
+    - Common
+  - set_number: OP08-PT025
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: SGX2-PTC17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: IOC-PT049
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-PT076
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  ja:
+  - set_number: 306-049
+    set_name: Controller of Chaos
+    rarities:
+    - Common
+  - set_number: EE2-JP049
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR049
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR049
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 15705
+master_duel_rarity: R

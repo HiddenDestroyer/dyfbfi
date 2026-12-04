@@ -1,0 +1,113 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7761
+password: 23323812
+name:
+  en: Telepathic Power
+  de: Telepathische Kraft
+  es: Poder Telepático
+  fr: Pouvoir Télépathique
+  it: Potere Telepatico
+  pt: Poder Telepático
+  ja: <ruby>念<rt>ねん</rt></ruby><ruby>導<rt>どう</rt></ruby><ruby>力<rt>りょく</rt></ruby>
+  ja_romaji: Nendōryoku
+  ko: 염도력
+  ko_rr:
+  zh-TW: 念導力
+  zh-CN: 念导力
+text:
+  en: |-
+    When a Psychic-Type monster you control is destroyed by battle with an opponent's attacking monster: Target the opponent's monster; destroy that target, and if you do, gain LP equal to the destroyed monster's ATK on the field.
+  de: |-
+    Wenn ein Monster vom Typ Psi, das du kontrollierst, durch Kampf mit einem angreifenden Monster deines Gegners zerstört wird: Wähle das Monster deines Gegners; zerstöre das gewählte Ziel und falls du dies tust, erhältst du LP in Höhe der ATK des zerstörten Monsters auf dem Spielfeld.
+  es: |-
+    Cuando un monstruo de Tipo Psíquico que controlas es destruido en batalla con un monstruo atacante de tu adversario: selecciona al monstruo de tu adversario; destruye ese objetivo y, si lo haces, gana LP iguales al ATK en el Campo del monstruo destruido.
+  fr: |-
+    Lorsqu'un monstre de Type Psychique que vous contrôlez est détruit au combat avec un monstre attaquant de votre adversaire : ciblez le monstre de votre adversaire ; détruisez la cible, et si vous le faites, gagnez des LP égaux à l'ATK du monstre détruit sur le Terrain.
+  it: |-
+    Quando un mostro di Tipo Psichico che controlli viene distrutto in battaglia con un mostro attaccante dell'avversario: scegli come bersaglio il mostro dell'avversario; distruggi quel bersaglio e, se lo fai, guadagni LP pari all'ATK sul Terreno del mostro distrutto.
+  pt: |-
+    Quando um monstro do Tipo Psíquico que você controla for destruído em batalha com um monstro atacante do oponente: escolha o monstro do oponente; destrua o alvo e, se isso acontecer, ganhe PV igual ao ATK que o monstro destruído tinha no campo.
+  ja: |-
+    自分フィールド上に表側表示で存在するサイキック族モンスターが、相手モンスターの攻撃によって破壊された場合に発動する事ができる。その時に攻撃を行った相手モンスター１体を破壊し、その攻撃力分だけ自分のライフポイントを回復する。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 사이킥족 몬스터가, 상대 몬스터의 공격에 의해서 파괴되었을 경우에 발동할 수 있다. 그때 공격을 실행한 상대 몬스터 1장을 파괴하고, 그 공격력만큼 자신의 라이프 포인트를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的念动力族怪兽被对方怪兽的攻击破坏的场合才能发动。那个时候进行攻击的1只对方怪兽破坏，自己基本分回复那个攻击力的数值。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: TelepathicPower-BP03-EN-C-1E.png
+sets:
+  en:
+  - set_number: TDGS-EN072
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: BP03-EN208
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  de:
+  - set_number: TDGS-DE072
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: BP03-DE208
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  es:
+  - set_number: TDGS-SP072
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: BP03-SP208
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  fr:
+  - set_number: TDGS-FR072
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: BP03-FR208
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  it:
+  - set_number: TDGS-IT072
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: BP03-IT208
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  pt:
+  - set_number: BP03-PT208
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  ja:
+  - set_number: TDGS-JP072
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  ko:
+  - set_number: TDGS-KR072
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 32534
+master_duel_rarity: N

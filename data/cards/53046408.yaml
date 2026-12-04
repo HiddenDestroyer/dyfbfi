@@ -1,0 +1,246 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5350
+password: 53046408
+name:
+  en: Emergency Provisions
+  de: Notvorräte
+  es: Provisiones de Emergencia
+  fr: Provisions de Secours
+  it: Rifornimenti d'Emergenza
+  pt: Provisões de Emergência
+  ja: <ruby>非<rt>ひ</rt></ruby><ruby>常<rt>じょう</rt></ruby><ruby>食<rt>しょく</rt></ruby>
+  ja_romaji: Hijōshoku
+  ko: 비상 식량
+  ko_rr:
+  zh-TW: 應急食品
+  zh-CN: 应急食品
+text:
+  en: |-
+    Send any number of other Spells/Traps you control to the GY; gain 1000 LP for each card sent to the GY this way.
+  de: |-
+    Lege eine beliebige Anzahl anderer Zauber/Fallen, die du kontrollierst, auf den Friedhof; du erhältst für jede Karte, die auf diese Art auf den Friedhof gelegt wird, 1000 LP.
+  es: |-
+    Manda al Cementerio cualquier número de otras Mágicas/Trampas que controles; gana 1000 LP por cada carta mandada al Cementerio de esta forma.
+  fr: |-
+    Envoyez un nombre de votre choix d'autres Magies/Pièges que vous contrôlez au Cimetière ; gagnez 1000 LP pour chaque carte envoyée au Cimetière de cette façon.
+  it: |-
+    Manda un qualsiasi numero di altre Magie/Trappole che controlli al Cimitero; guadagni 1000 LP per ogni carta mandata al Cimitero in questo modo.
+  pt: |-
+    Envie qualquer número de outras Magias/Armadilhas que você controla para o Cemitério; ganhe 1000 PV para cada card enviado para o Cemitério desta forma.
+  ja: |-
+    ①：このカード以外の自分フィールドの魔法・罠カードを任意の数だけ墓地へ送って発動できる。自分はこのカードを発動するために墓地へ送ったカードの数×１０００ＬＰ回復する。
+  ko: |-
+    ①: 이 카드 이외의 자신 필드의 마법 / 함정 카드를 임의의 수만큼 묘지로 보내고 발동할 수 있다. 자신은 이 카드를 발동하기 위해 묘지로 보낸 카드의 수 × 1000 LP 회복한다.
+  zh-TW: |-
+    可以将此卡以外存在于我方场上的的魔法、陷阱卡以任意数量送入墓地进行发动。每送入墓地1张，我方就恢复1000点生命点数。
+  zh-CN: |-
+    ①：把这张卡以外的自己场上的魔法·陷阱卡任意数量送去墓地才能发动。自己回复因为这张卡发动而送去墓地的卡数量×1000基本分。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: EmergencyProvisions-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: LOD-EN033
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: TP6-EN012
+    set_name: Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: DB2-EN150
+    set_name: Dark Beginning 2
+    rarities:
+    - Rare
+  - set_number: 5DS2-EN026
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: RP02-EN055
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SDPD-EN031
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  - set_number: SBC1-ENH12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: LOD-033
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: TP6-DE012
+    set_name: Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: DB2-DE150
+    set_name: Dark Beginning 2
+    rarities:
+    - Rare
+  - set_number: 5DS2-DE026
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: RP02-DE055
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SDPD-DE031
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  - set_number: SBC1-DEH12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: TP6-SP012
+    set_name: Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: DB2-SP150
+    set_name: Dark Beginning 2
+    rarities:
+    - Rare
+  - set_number: 5DS2-SP026
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: RP02-SP055
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SDPD-SP031
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  - set_number: SBC1-SPH12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: TP6-FR012
+    set_name: Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: DB2-FR150
+    set_name: Dark Beginning 2
+    rarities:
+    - Rare
+  - set_number: 5DS2-FR026
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: RP02-FR055
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SDPD-FR031
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  - set_number: SBC1-FRH12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: TP6-IT012
+    set_name: Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: DB2-IT150
+    set_name: Dark Beginning 2
+    rarities:
+    - Rare
+  - set_number: 5DS2-IT026
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: RP02-IT055
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SDPD-IT031
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  - set_number: SBC1-ITH12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: TP6-PT012
+    set_name: Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: SDPD-PT031
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  - set_number: SBC1-PTH12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: SC-33
+    set_name: Struggle of Chaos
+    rarities:
+    - Common
+  - set_number: DL5-031
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Rare
+  - set_number: BE2-JP150
+    set_name: Beginner's Edition 2
+    rarities:
+    - Rare
+  - set_number: YSD4-JP026
+    set_name: Starter Deck 2009
+    rarities:
+    - Common
+  - set_number: BE02-JP119
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: SD30-JP032
+    set_name: 'Structure Deck: Pendulum Domination'
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR033
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: BP2-KR150
+    set_name: Beginner's Edition 2
+    rarities:
+    - Rare
+  - set_number: TP6-KR012
+    set_name: Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: YSD4-KR026
+    set_name: Starter Deck 2009
+    rarities:
+    - Common
+  - set_number: SD30-KR032
+    set_name: 'Structure Deck: Pendulum Domination'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SP01-TC040
+    set_name: Starter Pack Volume 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 328
+master_duel_rarity: R

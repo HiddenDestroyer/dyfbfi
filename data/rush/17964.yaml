@@ -1,0 +1,62 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 17964
+name:
+  en: Scale of Flames
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>炎<rt>ほのお</rt></ruby>の<ruby>天<rt>てん</rt></ruby><ruby>秤<rt>びん</rt></ruby>
+  ja_romaji: Honō no Tenbin
+  ko: 화염의 천평칭
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Shuffle 1 Pyro Type monster from your Graveyard into the Deck.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地のモンスター（炎族）１体をデッキに戻して発動できる。
+  ko: |-
+    자신 묘지의 몬스터(화염족) 1장을 덱으로 되돌리고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    1 face-up Pyro Type monster on your field gains 500 ATK until the end of this turn. Then, you can make 1 face-up monster on your opponent's field lose 500 ATK until the end of this turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドの表側表示モンスター（炎族）１体を選び、その攻撃力をターン終了時まで５００アップする。その後、相手フィールドの表側表示モンスター１体を選んでその攻撃力をターン終了時まで５００ダウンできる。
+  ko: |-
+    자신 필드의 앞면 표시 몬스터(화염족) 1장을 고르고, 그 공격력을 턴 종료시까지 500 올린다. 그 후, 상대 필드의 앞면 표시 몬스터 1장을 고르고 그 공격력을 턴 종료시까지 500 내릴 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Chemistry
+images:
+- index: 1
+  image: ScaleofFlames-RDSD04-JP-C.png
+sets:
+  ja:
+  - set_number: RD/SD04-JP028
+    set_name: Strongest Battle Deck Maddox - Chemist-Meow Draw of Flames!
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/SD04-KR028
+    set_name: Strongest Battle Deck Maddox - Chemist-Meow Draw of Flames!
+    rarities:
+    - Common
+yugipedia_page_id: 716585

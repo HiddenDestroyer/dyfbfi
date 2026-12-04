@@ -1,0 +1,152 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4858
+password: 41142615
+name:
+  en: The Cheerful Coffin
+  de: Fröhlicher Sarg
+  es: El Ataúd Risueño
+  fr: Le Cercueil Joyeux
+  it: La Bara Ridente
+  pt: Caixão da Jovialidade
+  ja: <ruby>陽<rt>よう</rt></ruby><ruby>気<rt>き</rt></ruby>な<ruby>葬<rt>そう</rt></ruby><ruby>儀<rt>ぎ</rt></ruby><ruby>屋<rt>や</rt></ruby>
+  ja_romaji: Yōki na Sōgiya
+  ko: 유쾌한 장의사
+  ko_rr:
+  zh-TW: 爽朗埋葬者
+  zh-CN: 爽朗埋葬者
+text:
+  en: |-
+    Discard up to 3 Monster Cards from your hand to the Graveyard.
+  de: |-
+    Wirf bis zu 3 Monsterkarten aus deiner Hand auf den Friedhof ab.
+  es: |-
+    Descarta hasta 3 Cartas de Monstruo de tu mano al Cementerio.
+  fr: |-
+    Défaussez jusqu'à 3 Cartes Monstre de votre main.
+  it: |-
+    Puoi scartare fino a 3 Carte Mostro dalla tua mano al Cimitero.
+  pt: |-
+    Você pode descartar até 3 Cards de Monstro da sua mão.
+  ja: |-
+    自分の手札から３枚までのモンスターカードを墓地へ捨てる。
+  ko: |-
+    자신의 패에서 3장까지 몬스터 카드를 묘지에 버린다.
+  zh-TW:
+  zh-CN: |-
+    从自己手卡把最多3张怪兽卡丢弃去墓地。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: TheCheerfulCoffin-BE1-JP-C.jpg
+  illustration: TheCheerfulCoffin-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: TheCheerfulCoffin-MRD-EN-C-UE-25thAnniversaryEdition.png
+  illustration: TheCheerfulCoffin-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DB1-EN167
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: MRD-EN059
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-EN059
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRD-059
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-E059
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  de:
+  - set_number: MRD-G059
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: DB1-DE167
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: MRD-DE059
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: PMT-S059
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: DB1-SP167
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: MRD-SP059
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MRD-F059
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-FR059
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: PMT-I059
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-IT059
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: PMT-P059
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-PT059
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.5
+    rarities:
+    - Ultra Rare
+    - Ultra Parallel Rare
+  - set_number: RB-59
+    set_name: Revival of Black Demons Dragon
+    rarities:
+    - Rare
+  - set_number: DL2-134
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Rare
+  - set_number: BE1-JP167
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  ko:
+  - set_number: MRD-K059
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: BP1-KR167
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 5050
+master_duel_rarity: N

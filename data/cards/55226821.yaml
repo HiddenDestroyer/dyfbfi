@@ -1,0 +1,224 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5110
+password: 55226821
+name:
+  en: Lightning Blade
+  de: Blitzklinge
+  es: Hoja de Rayos
+  fr: Lame Foudroyante
+  it: Lama Accecante
+  pt: Lâmina Relâmpago
+  ja: <ruby>稲<rt>いな</rt></ruby><ruby>妻<rt>ずま</rt></ruby>の<ruby>剣<rt>けん</rt></ruby>
+  ja_romaji: Inazuma no Ken
+  ko: 번개검
+  ko_rr:
+  zh-TW: 閃電之劍
+  zh-CN: 闪电之剑
+text:
+  en: |-
+    Equip only to a Warrior monster. It gains 800 ATK. All WATER monsters on the field lose 500 ATK.
+  de: |-
+    Rüste nur ein Krieger-Monster mit dieser Karte aus. Es erhält 800 ATK. Alle WASSER Monster auf dem Spielfeld verlieren 500 ATK.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo Guerrero. Éste gana 800 ATK. Todos los monstruos de AGUA en el Campo pierden 500 ATK.
+  fr: |-
+    Équipable uniquement à un monstre Guerrier. Il gagne 800 ATK. Tous les monstres EAU sur le Terrain perdent 500 ATK.
+  it: |-
+    Equipaggia solo a un mostro Guerriero. Esso guadagna 800 ATK. Tutti i mostri ACQUA sul Terreno perdono 500 ATK.
+  pt: |-
+    Só pode ser equipado a um monstro Guerreiro. Ele ganha 800 de ATK. Todos os monstros de ÁGUA no campo perdem 500 de ATK.
+  ja: |-
+    戦士族モンスターにのみ装備可能。装備モンスターの攻撃力は８００ポイントアップし、フィールド上に表側表示で存在する全ての水属性モンスターの攻撃力は５００ポイントダウンする。
+  ko: |-
+    전사족만 장착가능. 장착 몬스터의 공격력을 800 포인트 올리고, 필드 위의 물 속성 몬스터 전부의 공격력을 500 포인트 내린다.
+  zh-TW:
+  zh-CN: |-
+    战士族怪兽才能装备。装备怪兽的攻击力上升800，场上表侧表示存在的全部水属性怪兽的攻击力下降500。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: LightningBlade-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: DB1-EN225
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LON-EN022
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: SD5-EN022
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: YSDJ-EN023
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: RP02-EN032
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SBCB-EN158
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SBC1-ENB15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: LON-022
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: LON-E022
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  de:
+  - set_number: LON-G022
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: DB1-DE225
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SD5-DE022
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: YSDJ-DE023
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: RP02-DE032
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SBCB-DE158
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SBC1-DEB15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: DB1-SP225
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: YSDJ-SP023
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: RP02-SP032
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SBCB-SP158
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SBC1-SPB15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: LDC-F022
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: SD5-FR022
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: YSDJ-FR023
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: RP02-FR032
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SBCB-FR158
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SBC1-FRB15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: LDI-I022
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: SD5-IT022
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: YSDJ-IT023
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: RP02-IT032
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SBCB-IT158
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SBC1-ITB15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SBC1-PTB15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: SM-21
+    set_name: Spell of Mask
+    rarities:
+    - Common
+  - set_number: DL3-060
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Common
+  - set_number: BE1-JP225
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: SD5-JP022
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: BE01-JP185
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LON-KR022
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: BP1-KR225
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: SD5-KR022
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 5275
+master_duel_rarity: N

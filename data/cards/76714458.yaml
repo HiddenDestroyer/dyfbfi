@@ -1,0 +1,125 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5486
+password: 76714458
+name:
+  en: Spell of Pain
+  de: Zauber der Schmerzen
+  es: Conjuro de Dolor
+  fr: Sort de la Douleur
+  it: Magia del Dolore
+  pt: Feitiço da Dor
+  ja: <ruby>痛<rt>つう</rt></ruby><ruby>魂<rt>こん</rt></ruby>の<ruby>呪<rt>じゅ</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>
+  ja_romaji: Tsūkon no Jujutsu
+  ko: 통혼의 주술
+  ko_rr: Tonghan-ui Jusul
+  zh-TW: 痛魂咒術
+  zh-CN: 痛魂咒术
+text:
+  en: |-
+    When your opponent activates a card or effect that would inflict effect damage to you: Your opponent takes the effect damage from that card or effect, instead.
+  de: |-
+    Wenn dein Gegner eine Karte oder einen Effekt aktiviert, die oder der dir Effektschaden zufügen würde: Stattdessen erhält dein Gegner den Effektschaden von der Karte oder dem Effekt.
+  es: |-
+    Cuando tu adversario activa una carta o efecto que fuera a infligirte daño de efecto: tu adversario recibe el daño de efecto de esa carta o efecto en tu lugar.
+  fr: |-
+    Lorsque votre adversaire active une carte ou un effet qui va vous infliger des dommages d'effet : votre adversaire reçoit les dommages d'effet de la carte ou de l'effet à la place.
+  it: |-
+    Quando il tuo avversario attiva una carta o effetto che sta per infliggerti danno da effetto: il tuo avversario subisce il danno da effetto da quella carta o effetto al posto tuo.
+  pt: |-
+    Quando seu oponente ativar um card ou efeito que causaria dano de efeito a você: em vez disso, seu oponente sofre o dano de efeito desse card ou efeito.
+  ja: |-
+    ①：自分にダメージを与える効果を相手が発動した時に発動できる。その効果で発生する自分への効果ダメージは代わりに相手が受ける。
+  ko: |-
+    ①: 자신에게 데미지를 주는 효과를 상대가 발동했을 때에 발동할 수 있다. 그 효과로 발생하는 자신에게로의 효과 데미지는 대신에 상대가 받는다.
+  zh-TW:
+  zh-CN: |-
+    ①：给与自己伤害的效果由对方发动时才能发动。那个效果发生的对自己的效果伤害由对方代受。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: SpellofPain-LCJW-EN-C-1E.png
+sets:
+  en:
+  - set_number: RGBT-EN090
+    set_name: Raging Battle
+    rarities:
+    - Rare
+  - set_number: LCJW-EN128
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DT03-EN045
+    set_name: Duel Terminal 3
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: RGBT-DE090
+    set_name: Raging Battle
+    rarities:
+    - Rare
+  - set_number: LCJW-DE128
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: RGBT-SP090
+    set_name: Raging Battle
+    rarities:
+    - Rare
+  - set_number: LCJW-SP128
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: RGBT-FR090
+    set_name: Raging Battle
+    rarities:
+    - Rare
+  - set_number: LCJW-FR128
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: RGBT-IT090
+    set_name: Raging Battle
+    rarities:
+    - Rare
+  - set_number: LCJW-IT128
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT128
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  ja:
+  - set_number: GB7-B01
+    set_name: 'Yu-Gi-Oh! Duel Monsters 7: The Duelcity Legend Game Guide 1 promotional card'
+    rarities:
+    - Ultra Rare
+  - set_number: SDM-030
+    set_name: 'Structure Deck: Marik (OCG)'
+    rarities:
+    - Common
+  - set_number: DT05-JP045
+    set_name: Duel Terminal - Champion of Chaos!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: 15AX-JPY46
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+  ko:
+  - set_number: 15AX-KRY46
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16352
+master_duel_rarity: SR

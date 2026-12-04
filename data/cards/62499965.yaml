@@ -1,0 +1,132 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9447
+password: 62499965
+name:
+  en: Z-ONE
+  de: Z-ONE
+  es: Z-ONE
+  fr: Z-ONE
+  it: Z-ONE
+  pt: Z-ONE
+  ja: <ruby>Ｚ－ＯＮＥ<rt>ゼット・ワン</rt></ruby>
+  ja_romaji: Zetto - Wan
+  ko: Z－ONE
+  ko_rr:
+  zh-TW: Z－ONE
+  zh-CN: Z－ONE
+text:
+  en: |-
+    If this Set card is destroyed and sent to the GY: Target 1 Continuous Spell or Field Spell in your GY; add it to your hand.
+  de: |-
+    Falls diese gesetzte Karte zerstört und auf den Friedhof gelegt wird: Wähle 1 Permanenten oder Spielfeldzauber in deinem Friedhof; füge ihn deiner Hand hinzu.
+  es: |-
+    Si esta carta Colocada es destruida y mandada al Cementerio: selecciona 1 Mágica Continua o Mágica de Campo en tu Cementerio; añádela a tu mano.
+  fr: |-
+    Si cette carte Posée est détruite et envoyée au Cimetière : ciblez 1 Magie Continue ou Magie de Terrain dans votre Cimetière ; ajoutez-la à votre main.
+  it: |-
+    Se questa carta Posizionata viene distrutta e mandata al Cimitero: scegli come bersaglio 1 Magia Continua o Magia Terreno nel tuo Cimitero; aggiungila alla tua mano.
+  pt: |-
+    Se este card Baixado for destruído e enviado para o Cemitério: escolha 1 Magia Contínua ou Magia de Campo no seu Cemitério; adicione-a à sua mão.
+  ja: |-
+    ①：セットされたこのカードが破壊され墓地へ送られた場合、自分の墓地の永続魔法カードまたはフィールド魔法カード１枚を対象として発動する。そのカードを手札に加える。
+  ko: |-
+    ①: 세트된 이 카드가 파괴되어 묘지로 보내졌을 경우, 자신 묘지의 지속 마법 카드 또는 필드 마법 카드 1장을 대상으로 하고 발동한다. 그 카드를 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    ①：被放置的此卡被破坏并被送至墓地的情况下，以自己墓地的1张永续魔法卡或场地魔法卡为对象发动。将该卡加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: ZONE-LED8-EN-C-1E.png
+sets:
+  en:
+  - set_number: LED8-EN033
+    set_name: 'Legendary Duelists: Synchro Storm'
+    rarities:
+    - Common
+  - set_number: WC11-EN003
+    set_name: "Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus promotional cards"
+    rarities:
+    - Ultra Rare
+  - set_number: WC11-EN003
+    set_name: "Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus promotional cards"
+    rarities:
+    - Super Rare
+  de:
+  - set_number: WC11-DE003
+    set_name: "Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus promotional cards"
+    rarities:
+    - Super Rare
+  - set_number: LED8-DE033
+    set_name: 'Legendary Duelists: Synchro Storm'
+    rarities:
+    - Common
+  es:
+  - set_number: WC11-SP003
+    set_name: "Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus promotional cards"
+    rarities:
+    - Super Rare
+  - set_number: LED8-SP033
+    set_name: 'Legendary Duelists: Synchro Storm'
+    rarities:
+    - Common
+  fr:
+  - set_number: WC11-FR003
+    set_name: "Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus promotional cards"
+    rarities:
+    - Super Rare
+  - set_number: LED8-FR033
+    set_name: 'Legendary Duelists: Synchro Storm'
+    rarities:
+    - Common
+  it:
+  - set_number: WC11-IT003
+    set_name: "Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus promotional cards"
+    rarities:
+    - Super Rare
+  - set_number: LED8-IT033
+    set_name: 'Legendary Duelists: Synchro Storm'
+    rarities:
+    - Common
+  pt:
+  - set_number: LED8-PT033
+    set_name: 'Legendary Duelists: Synchro Storm'
+    rarities:
+    - Common
+  ja:
+  - set_number: WC11-JP003
+    set_name: "Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus promotional cards"
+    rarities:
+    - Ultra Rare
+  - set_number: DS14-JPL25
+    set_name: 'Duelist Set: Version Lightsworn Judgment'
+    rarities:
+    - Ultra Rare
+  - set_number: DP25-JP032
+    set_name: 'Duelist Pack: Duelists of Whirlwind'
+    rarities:
+    - Common
+  ko:
+  - set_number: WC11-KR003
+    set_name: "Yu-Gi-Oh! 5D's World Championship 2011: Over the Nexus promotional cards"
+    rarities:
+    - Ultra Rare
+  - set_number: DS14-KRL27
+    set_name: 'Duelist Set: Version Lightsworn Judgment'
+    rarities:
+    - Ultra Rare
+  - set_number: DP25-KR032
+    set_name: 'Duelist Pack: Duelists of Whirlwind'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DP25-SC042
+    set_name: 'Duelist Pack: Duelists of Whirlwind'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 128016
+master_duel_rarity: N

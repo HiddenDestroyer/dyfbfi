@@ -1,0 +1,107 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 9540
+password: 40253382
+name:
+  en: TG-SX1
+  de: TG-SX1
+  es: TG-SX1
+  fr: TG-SX1
+  it: TG-SX1
+  pt: TG-SX1
+  ja: ＴＧ－ＳＸ１
+  ja_romaji: Tī Jī - Esu Ekkusu Wan
+  ko: TG－SX1
+  ko_rr:
+  zh-TW: TG－SX1
+  zh-CN: TG－SX1
+text:
+  en: |-
+    When a "T.G." monster you control destroys an opponent's monster by battle and sends it to the Graveyard: Target 1 "T.G." Synchro Monster in your Graveyard; Special Summon that target.
+  de: |-
+    Wenn ein „T.G.“-Monster, das du kontrollierst, ein Monster deines Gegners durch Kampf zerstört und auf den Friedhof legt: Wähle 1 „T.G.“-Synchromonster in deinem Friedhof; beschwöre das gewählte Ziel als Spezialbeschwörung.
+  es: |-
+    Cuando un monstruo "T.G." que controlas destruye un monstruo de tu adversario en batalla y lo manda al Cementerio: selecciona 1 Monstruo de Sincronía "T.G." en tu Cementerio; Invoca ese objetivo de Modo Especial.
+  fr: |-
+    Lorsqu'un monstre "T.G." que vous contrôlez détruit un monstre de votre adversaire au combat et l'envoie au Cimetière : ciblez 1 Monstre Synchro "T.G." dans votre Cimetière ; Invoquez Spécialement la cible.
+  it: |-
+    Quando un mostro "T.G." che controlli distrugge un mostro dell'avversario in battaglia e lo manda al Cimitero: scegli come bersaglio 1 Mostro Synchro "T.G." nel tuo Cimitero; Evoca Specialmente quel bersaglio.
+  pt: |-
+    Quando um monstro "T.G." que você controla destruir um monstro do oponente em batalha e enviá-lo para o Cemitério: escolha 1 Monstro Sincro "T.G." no seu Cemitério; Invoque o alvo por Invocação-Especial.
+  ja: |-
+    自分フィールド上に存在する「ＴＧ」と名のついたモンスターが戦闘によって相手モンスターを破壊し墓地へ送った時に発動する事ができる。自分の墓地に存在する「ＴＧ」と名のついたシンクロモンスター１体を選択して特殊召喚する。
+  ko: |-
+    자신 필드 위에 존재하는 "TG(테크지너스)"라는 이름이 붙은 몬스터가 전투에 의해서 상대 몬스터를 파괴하고 묘지로 보냈을 때 발동할 수 있다. 자신의 묘지에 존재하는 "TG(테크지너스)"라는 이름이 붙은 싱크로 몬스터 1장을 선택하고 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上存在的名字带有「科技属」的怪兽战斗破坏对方怪兽送去墓地时才能发动。选择自己墓地存在的1只名字带有「科技属」的同调怪兽特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: TGSX1-LC5D-EN-C-1E.png
+sets:
+  en:
+  - set_number: EXVC-EN069
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-EN220
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: EXVC-DE069
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-DE220
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: EXVC-SP069
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-SP220
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: EXVC-FR069
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-FR220
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: EXVC-IT069
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-IT220
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT220
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: EXVC-JP069
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  ko:
+  - set_number: EXVC-KR069
+    set_name: Extreme Victory
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 147075
+master_duel_rarity: N

@@ -1,0 +1,129 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5358
+password: 54591086
+name:
+  en: Virus Cannon
+  de: Viruskanone
+  es: Cañón de Virus
+  fr: Canon Virus Anti-Magie
+  it: Cannone Virus
+  pt: Canhão Vírus
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>法<rt>ほう</rt></ruby><ruby>除<rt>じょ</rt></ruby><ruby>去<rt>きょ</rt></ruby><ruby>細<rt>さい</rt></ruby><ruby>菌<rt>きん</rt></ruby><ruby>兵<rt>へい</rt></ruby><ruby>器<rt>き</rt></ruby>
+  ja_romaji: Mahō Jokyo Saikinheiki
+  ko: 마법 제거 세균 병기
+  ko_rr: Mabeop Jegeo Segyun Byeonggi
+  zh-TW: 魔法去除細菌兵器
+  zh-CN: 魔法去除细菌兵器
+text:
+  en: |-
+    Tribute any number of monsters, except Tokens; your opponent sends an equal number of Spells from their Deck to the GY (or all their Spells, if lower than the number of Tributes).
+  de: |-
+    Biete eine beliebige Anzahl Monster, außer Spielmarken, als Tribut an; dein Gegner legt dieselbe Anzahl Zauber von seinem Deck auf den Friedhof (oder alle seine Zauber, falls ihre Anzahl kleiner ist als die der Tribute).
+  es: |-
+    Sacrifica cualquier cantidad de monstruos, excepto Fichas; tu adversario manda al Cementerio la misma cantidad de Mágicas en su Deck (o todas sus Mágicas, si son menos que la cantidad de Sacrificios).
+  fr: |-
+    Sacrifiez un nombre de votre choix de monstres (Jetons exclus) ; votre adversaire envoie un nombre égal de Magies depuis son Deck au Cimetière (ou toutes ses Magies, si inférieur au nombre de Sacrifices).
+  it: |-
+    Offri come Tributo un qualsiasi numero di mostri, eccetto i Segna-Mostro; il tuo avversario manda un pari numero di Magie dal suo Deck al Cimitero (o tutte le sue Magie, se inferiori al numero di Tributi).
+  pt: |-
+    Ofereça como Tributo qualquer número de monstros, exceto Fichas; seu oponente envia um número igual de Magias do Deck dele para o Cemitério (ou todas as Magias dele, se forem menos que o número de Tributos).
+  ja: |-
+    ①：トークン以外の自分フィールドのモンスターを任意の数だけリリースして発動できる。リリースしたモンスターの数だけ、相手はデッキから魔法カードを選んで墓地へ送る。
+  ko: |-
+    ①: 토큰 이외의 자신 필드의 몬스터를 임의의 수만큼 릴리스하고 발동할 수 있다. 릴리스한 몬스터의 수만큼, 상대는 덱에서 마법 카드를 고르고 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    ①：把衍生物以外的自己场上的怪兽任意数量解放才能发动。对方从卡组选解放的怪兽数量的魔法卡送去墓地。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: VirusCannon-KC01-EN-UR-UE.png
+sets:
+  en:
+  - set_number: CSOC-EN092
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: LCKC-EN056
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: KC01-EN056
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: CSOC-DE092
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: LCKC-DE056
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: CSOC-SP092
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: LCKC-SP056
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: CSOC-FR092
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: LCKC-FR056
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: CSOC-IT092
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: LCKC-IT056
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: LCKC-PT056
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: S2-B1
+    set_name: 'Yu-Gi-Oh! True Duel Monsters II: Succeeded Memories Game Guide promotional card'
+    rarities:
+    - Ultra Rare
+  - set_number: TP22-JP010
+    set_name: Tournament Pack 2012 Vol.2
+    rarities:
+    - Common
+  - set_number: 15AX-JPY54
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+  - set_number: KC01-JP056
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: TP15-KR010
+    set_name: Tournament Pack 2013 Vol.15
+    rarities:
+    - Common
+  - set_number: 15AX-KRY54
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 18414
+master_duel_rarity: R

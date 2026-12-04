@@ -1,0 +1,230 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9959
+password: 20638610
+name:
+  en: Dragon's Rebirth
+  de: Drachenseelenwanderung
+  es: Renacimiento del Dragón
+  fr: Transmigration de Dragon
+  it: Rinascita del Drago
+  pt: Renascimento do Dragão
+  ja: <ruby>竜<rt>りゅう</rt></ruby>の<ruby>転<rt>てん</rt></ruby><ruby>生<rt>せい</rt></ruby>
+  ja_romaji: Ryū no Tensei
+  ko: 용의 환생
+  ko_rr:
+  zh-TW: 龍之轉生
+  zh-CN: 龙之转生
+text:
+  en: |-
+    Target 1 Dragon monster you control; banish that target, and if you do, Special Summon 1 Dragon monster from your hand or GY.
+  de: |-
+    Wähle 1 Drache-Monster, das du kontrollierst; verbanne jenes gewählte Ziel und falls du dies tust, beschwöre 1 Drache-Monster als Spezialbeschwörung von deiner Hand oder deinem Friedhof.
+  es: |-
+    Selecciona 1 monstruo Dragón que controles; destierra ese objetivo y, si lo haces, Invoca de Modo Especial, desde tu mano o Cementerio, 1 monstruo Dragón.
+  fr: |-
+    Ciblez 1 monstre Dragon que vous contrôlez ; bannissez la cible, et si vous le faites, Invoquez Spécialement 1 monstre Dragon depuis votre main ou Cimetière.
+  it: |-
+    Scegli come bersaglio 1 mostro Drago che controlli; bandisci quel bersaglio e, se lo fai, Evoca Specialmente 1 mostro Drago dalla tua mano o Cimitero.
+  pt: |-
+    Escolha 1 monstro Dragão que você controla; bana o alvo e, se isso acontecer, Invoque por Invocação-Especial 1 monstro Dragão da sua mão ou do Cemitério.
+  ja: |-
+    ①：自分フィールドのドラゴン族モンスター１体を対象として発動できる。その自分のドラゴン族モンスターを除外し、自分の手札・墓地からドラゴン族モンスター１体を選んで特殊召喚する。
+  ko: |-
+    ①: 자신 필드의 드래곤족 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 자신의 드래곤족 몬스터를 제외하고, 자신의 패 / 묘지에서 드래곤족 몬스터 1장을 골라 특수 소환한다.
+  zh-TW: |-
+    选择我方场上以表侧表示存在的1只龙族怪兽从游戏中除外，从我方手牌、墓地选择1只龙族怪兽特殊召唤。
+  zh-CN: |-
+    ①：以自己场上1只龙族怪兽为对象才能发动。那只自己的龙族怪兽除外，从自己的手卡·墓地选1只龙族怪兽特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DragonsRebirth-RA05-EN-SR-1E.png
+sets:
+  en:
+  - set_number: SDDC-EN036
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SR02-EN035
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: SS02-ENA16
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP5-EN034
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA05-EN078
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  de:
+  - set_number: SDDC-DE036
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SR02-DE035
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: SS02-DEA16
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP5-DE034
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA05-DE078
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  es:
+  - set_number: SDDC-SP036
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SR02-SP035
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: SS02-SPA16
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP5-SP034
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA05-SP078
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  fr:
+  - set_number: SDDC-FR036
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SR02-FR035
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: SS02-FRA16
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP5-FR034
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA05-FR078
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  it:
+  - set_number: SDDC-IT036
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SR02-IT035
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: SS02-ITA16
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP5-IT034
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA05-IT078
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  pt:
+  - set_number: SR02-PT035
+    set_name: Rise of the True Dragons Structure Deck
+    rarities:
+    - Common
+  - set_number: SS02-PTA16
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: STP5-PT034
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA05-PT078
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  ja:
+  - set_number: SD22-JP035
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  - set_number: SR02-JP036
+    set_name: 'Structure Deck R: Revival of the Great Divine Dragon'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD22-KR035
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  - set_number: SR02-KR036
+    set_name: 'Structure Deck R: Revival of the Great Divine Dragon'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD22-TC035
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 178240
+master_duel_rarity: N

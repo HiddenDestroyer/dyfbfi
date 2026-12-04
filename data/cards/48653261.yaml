@@ -1,0 +1,126 @@
+konami_id: 6667
+password: 48653261
+name:
+  en: Guard Penalty
+  de: Strafe des Wächters
+  es: Penalizar la Guardia
+  fr: Rançon du Garde
+  it: Penalità di Difesa
+  pt: Penalidade da Guarda
+  ja: ガードペナルティ
+  ja_romaji: Gādo Penaruti
+  ko: 가드 페널티
+  ko_rr:
+  zh-TW: 守衛罰則
+  zh-CN: 守卫罚则
+text:
+  en: |-
+    Select 1 monster on the field. If it is changed to Defense Position this turn, draw 1 card.
+  de: |-
+    Wähle 1 Monster auf dem Spielfeld. Falls die Kampfposition des gewählten Monsters in diesem Spielzug in Verteidigungsposition geändert wird, ziehe 1 Karte von deinem Deck.
+  es: |-
+    Selecciona 1 monstruo en el Campo. Si el monstruo seleccionado es cambiado a Posición de Defensa este turno, roba 1 carta de tu Deck.
+  fr: |-
+    Sélectionnez 1 monstre sur le Terrain. S'il est changé en Position de Défense ce tour, piochez 1 carte.
+  it: |-
+    Scegli 1 mostro sul Terreno. Se il mostro scelto viene messo in Posizione di Difesa durante questo turno, pesca 1 carta dal tuo Deck.
+  pt:
+  ja: |-
+    フィールド上のモンスター１体を選択する。このターン選択したモンスターが守備表示になった場合、自分のデッキからカードを１枚ドローする。
+  ko: |-
+    필드 위의 몬스터 1장을 선택한다. 이 턴에 선택한 몬스터가 수비 표시가 되었을 경우, 자신의 덱에서 카드를 1장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    选择场上1只怪兽。这个回合选择的怪兽变成守备表示的场合，从自己卡组抽1张卡。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: GuardPenalty-DR04-NA-R-UE.png
+sets:
+  en:
+  - set_number: EOJ-EN045
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-EN015
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: DR04-EN225
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Rare
+  de:
+  - set_number: EOJ-DE045
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-DE015
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  es:
+  - set_number: EOJ-SP045
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-SP015
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  fr:
+  - set_number: EOJ-FR045
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-FR015
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  it:
+  - set_number: EOJ-IT045
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-IT015
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  ja:
+  - set_number: EOJ-JP045
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+  - set_number: DP05-JP015
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: EE04-JP225
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Rare
+  ko:
+  - set_number: EOJ-KR045
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-KR015
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: HGP4-KR225
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 13042
+master_duel_rarity: N

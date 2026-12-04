@@ -1,0 +1,66 @@
+konami_id: 19432
+name:
+  en: Sanctum of Legend
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: サンクタム・オブ・レジェンド
+  ja_romaji: Sankutamu Obu Rejendo
+  ko: 생텀 오브 레전드
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    While this card is face-up in the Field Zone, face-up Level 8 or higher Dragon Type monsters on the field gain 500 ATK, and face-up Dragon Type Legend monsters on the field cannot be destroyed by card effects.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードがフィールドゾーンに表側表示である限り、お互いのフィールドの表側表示モンスター（レベル８以上／ドラゴン族）の攻撃力は５００アップし、お互いのフィールドの表側表示のレジェンドモンスター（ドラゴン族）は効果では破壊されない。
+  ko: |-
+    이 카드가 필드 존에 앞면 표시인 한, 서로의 필드의 앞면 표시 몬스터(레벨 8 이상 / 드래곤족)의 공격력은 500 올리고, 서로의 필드의 앞면 표시의 레전드 몬스터(드래곤족)는 효과로는 파괴되지 않는다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Field
+series:
+- Blue-Eyes
+images:
+- index: 1
+  image: SanctumofLegend-RDSD0A-JP-C.png
+sets:
+  ja:
+  - set_number: RD/SD0A-JP028
+    set_name: 'Structure Deck: The Ultimate Blue-Eyed Legend'
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/SD0A-KR028
+    set_name: 'Structure Deck: The Ultimate Blue-Eyed Legend'
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1004535

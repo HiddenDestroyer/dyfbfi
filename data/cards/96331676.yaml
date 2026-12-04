@@ -1,0 +1,186 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7130
+password: 96331676
+name:
+  en: Crystal Raigeki
+  de: Kristall Raigeki
+  es: Raigeki de Cristal
+  fr: Cristal Raigeki
+  it: Raigeki Cristallo
+  pt: Raigeki Cristalino
+  ja: <ruby>宝<rt>ほう</rt></ruby><ruby>玉<rt>ぎょく</rt></ruby>の<ruby>祈<rt>いの</rt></ruby>り
+  ja_romaji: Hōgyoku no Inori
+  ko: 보옥의 기도
+  ko_rr:
+  zh-TW: 寶玉的祈禱
+  zh-CN: 宝玉的祈祷
+text:
+  en: |-
+    Send 1 "Crystal Beast" card from your Spell & Trap Zone to the GY, then target 1 card your opponent controls; destroy that target.
+  de: |-
+    Lege 1 „Kristallungeheuer“-Karte von deiner Zauber- & Fallenzone auf den Friedhof und wähle dann 1 Karte, die dein Gegner kontrolliert; zerstöre das gewählte Ziel.
+  es: |-
+    Manda al Cementerio 1 carta "Bestia de Cristal" en tu Zona de Magia y Trampas, y después selecciona 1 carta que controle tu adversario; destruye ese objetivo.
+  fr: |-
+    Envoyez 1 carte "Bête Cristalline" depuis votre Zone Magie & Piège au Cimetière, puis ciblez 1 carte contrôlée par votre adversaire ; détruisez la cible.
+  it: |-
+    Manda 1 carta "Bestia Cristallo" dalla tua Zona Magie & Trappole al Cimitero, poi scegli come bersaglio 1 carta controllata dal tuo avversario; distruggi quel bersaglio.
+  pt: |-
+    Envie 1 card "Fera Cristalina" da sua Zona de Magias & Armadilhas para o Cemitério e, depois, escolha 1 card que seu oponente controla; destrua o alvo.
+  ja: |-
+    自分の魔法＆罠カードゾーンの「宝玉獣」と名のついたカード１枚を墓地へ送って発動できる。相手フィールド上のカード１枚を選択して破壊する。
+  ko: |-
+    자신의 마법 & 함정 카드 존의 "보옥수"라는 이름이 붙은 카드 1장을 묘지로 보내고 발동할 수 있다. 상대 필드 위의 카드 1장을 선택하고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    把自己的魔法与陷阱卡区域的1张名字带有「宝玉兽」的卡送去墓地才能发动。选择对方场上1张卡破坏。
+card_type: Trap
+property: Normal
+series:
+- Crystal
+images:
+- index: 1
+  image: CrystalRaigeki-SGX1-EN-C-1E.png
+sets:
+  en:
+  - set_number: FOTB-EN048
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-EN023
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: LCGX-EN171
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-EN055
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: SGX1-ENF16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: DT01-EN099
+    set_name: Duel Terminal 1
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: FOTB-DE048
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-DE023
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: LCGX-DE171
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-DE055
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: SGX1-DEF16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  es:
+  - set_number: FOTB-SP048
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-SP023
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: RYMP-SP055
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: SGX1-SPF16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: FOTB-FR048
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-FR023
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: RYMP-FR055
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: SGX1-FRF16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  it:
+  - set_number: FOTB-IT048
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-IT023
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: LCGX-IT171
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-IT055
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: SGX1-ITF16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: SGX1-PTF16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: FOTB-JP048
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-JP028
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: DT02-JP049
+    set_name: Duel Terminal - Invasion of Worms!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DE01-JP151
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: FOTB-KR048
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-KR028
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: PC02-KR074
+    set_name: Precious Pack Volume 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 20362
+master_duel_rarity: N

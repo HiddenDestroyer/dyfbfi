@@ -1,0 +1,183 @@
+konami_id: 12479
+password: 94861297
+name:
+  en: The Forceful Checkpoint
+  de: Starker Kontrollpunkt
+  es: El Puesto de Control Enérgico
+  fr: Le Point de Contrôle Inflexible
+  it: Posto di Blocco Potente
+  pt: A Inspeção Forçada
+  ja: <ruby>検<rt>けん</rt></ruby><ruby>問<rt>もん</rt></ruby>
+  ja_romaji: Kenmon
+  ko: 검문
+  ko_rr:
+  zh-TW: 盤查
+  zh-CN: 盘查
+text:
+  en: |-
+    When an opponent's monster declares an attack: Look at your opponent's hand, and if there is a Monster Card, negate the attack, then discard 1 monster from their hand (your choice).
+  de: |-
+    Wenn ein Monster eines Gegners einen Angriff deklariert: Sieh dir die Hand deines Gegners an und falls sie eine Monsterkarte enthält, annulliere den Angriff, dann wirf 1 Monster von seiner Hand ab (du bestimmst).
+  es: |-
+    Cuando un monstruo del adversario declara un ataque: mira la mano de tu adversario y, si tiene una Carta de Monstruo, niega el ataque, y después descarta 1 monstruo en su mano (tu elección).
+  fr: |-
+    Lorsqu'un monstre de l'adversaire déclare une attaque : regardez la main de votre adversaire, et s'il y a une Carte Monstre, annulez l'attaque, puis défaussez-lui 1 monstre (vous choisissez).
+  it: |-
+    Quando un mostro dell'avversario dichiara un attacco: guarda la mano del tuo avversario e, se c'è una Carta Mostro, annulla l'attacco, poi scarta 1 mostro dalla sua mano (a tua scelta).
+  pt: |-
+    Quando um monstro do oponente declarar um ataque: olhe a mão do seu oponente e, se houver um Card de Monstro, negue o ataque e, depois, descarte 1 monstro da mão dele (você seleciona).
+  ja: |-
+    ①：相手モンスターの攻撃宣言時に発動できる。相手の手札を全て確認し、その中にモンスターカードがあった場合、その攻撃を無効にする。その後、自分は相手の手札からモンスター１体を選んで捨てる。
+  ko: |-
+    ①: 상대 몬스터의 공격 선언시에 발동할 수 있다. 상대의 패를 전부 확인하고, 그 중에 몬스터 카드가 있을 경우, 그 공격을 무효로 한다. 그 후, 자신은 상대의 패에서 몬스터 1장을 고르고 버린다.
+  zh-TW:
+  zh-CN: |-
+    ①：对方怪兽的攻击宣言时才能发动。对方手卡全部确认，那之中有怪兽卡的场合，那次攻击无效。那之后，自己从对方手卡选1只怪兽丢弃。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: TheForcefulCheckpoint-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: TDIL-EN080
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: SBAD-EN045
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Ultra Rare
+  - set_number: SS05-ENA30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX3-ENC19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-ENF19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: TDIL-DE080
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: SBAD-DE045
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Ultra Rare
+  - set_number: SS05-DEA30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX3-DEC19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-DEF19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: TDIL-SP080
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: SBAD-SP045
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Ultra Rare
+  - set_number: SS05-SPA30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX3-SPC19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-SPF19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: TDIL-FR080
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: SBAD-FR045
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Ultra Rare
+  - set_number: SS05-FRA30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX3-FRC19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-FRF19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: TDIL-IT080
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: SBAD-IT045
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Ultra Rare
+  - set_number: SS05-ITA30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX3-ITC19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-ITF19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: TDIL-PT080
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: SBAD-PT045
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Ultra Rare
+  - set_number: SS05-PTA30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX3-PTC19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-PTF19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: TDIL-JP080
+    set_name: The Dark Illusion
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: TDIL-KR080
+    set_name: The Dark Illusion
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 387322
+master_duel_rarity: SR

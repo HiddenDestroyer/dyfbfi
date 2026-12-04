@@ -1,0 +1,102 @@
+konami_id: 7152
+password: 17589298
+name:
+  en: Sword of Dark Rites
+  de: Schwert der finsteren Riten
+  es: Espada de Rituales Oscuros
+  fr: Épée des Rites Ténébreux
+  it: Spada dei Riti Oscuri
+  pt: Espada dos Rituais Sombrios
+  ja: サクリファイス・ソード
+  ja_romaji: Sakurifaisu Sōdo
+  ko: 새크리파이스 스워드
+  ko_rr:
+  zh-TW: 納祭魔之劍
+  zh-CN: 生祭之剑
+text:
+  en: |-
+    Equip only to a DARK monster. It gains 400 ATK. When the equipped monster is Tributed and this card is sent to the Graveyard, return this card to your hand.
+  de: |-
+    Rüste nur ein FINSTERNIS Monster mit dieser Karte aus. Es erhält 400 ATK. Wenn das ausgerüstete Monster als Tribut angeboten und diese Karte auf den Friedhof gelegt wird, gib diese Karte auf deine Hand zurück.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo de OSCURIDAD. El monstruo gana 400 ATK. Cuando el monstruo equipado es Sacrificado y esta carta mandada al Cementerio, regresa esta carta a tu mano.
+  fr: |-
+    Équipable uniquement à un monstre TÉNÈBRES. Il gagne 400 ATK. Lorsque le monstre équipé est Sacrifié et cette carte est envoyée au Cimetière, renvoyez cette carte à votre main.
+  it: |-
+    Equipaggia solo ad un mostro OSCURITÀ. Esso guadagna 400 ATK. Quando il mostro equipaggiato viene offerto come Tributo e questa carta viene mandata al Cimitero, fai ritornare questa carta nella tua mano.
+  pt:
+  ja: |-
+    闇属性モンスターのみ装備可能。装備モンスターの攻撃力は４００ポイントアップする。装備モンスターが生け贄に捧げられる事によってこのカードが墓地に送られた場合、このカードを手札に戻す。
+  ko: |-
+    어둠 속성 몬스터만 장착 가능. 장착 몬스터의 공격력은 400 포인트 올린다. 장착 몬스터가 제물로 바쳐지는 것에 의해서 이 카드가 묘지로 보내졌을 경우, 이 카드를 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    暗属性怪兽才能装备。装备怪兽的攻击力上升400。装备怪兽作为祭品让这张卡被送去墓地的场合，这张卡回到手卡。
+card_type: Spell
+property: Equip
+series:
+- Relinquished
+images:
+- index: 1
+  image: SwordofDarkRites-GLD4-EN-C-LE.png
+sets:
+  en:
+  - set_number: FOTB-EN067
+    set_name: Force of the Breaker
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-EN042
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  de:
+  - set_number: FOTB-DE067
+    set_name: Force of the Breaker
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-DE042
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  es:
+  - set_number: FOTB-SP067
+    set_name: Force of the Breaker
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-SP042
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  fr:
+  - set_number: FOTB-FR067
+    set_name: Force of the Breaker
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-FR042
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  it:
+  - set_number: FOTB-IT067
+    set_name: Force of the Breaker
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-IT042
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  ja:
+  - set_number: SD12-JP015
+    set_name: 'Structure Deck: Curse of Darkness'
+    rarities:
+    - Common
+  ko:
+  - set_number: ESP2-KR069
+    set_name: Expansion Pack Vol.2
+    rarities:
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 20404
+master_duel_rarity: R

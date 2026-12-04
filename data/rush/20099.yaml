@@ -1,0 +1,69 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 20099
+name:
+  en: Space Call
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: スペース・コール
+  ja_romaji: Supēsu Kōru
+  ko: 스페이스 콜
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Reveal 1 Cyberse Type monster in your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    手札のモンスター（サイバース族）１体を相手に見せて発動できる。
+  ko: |-
+    패의 몬스터(사이버스족) 1장을 상대에게 보여주고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Send the top 3 cards of your Deck to the Graveyard. Then, you can Special Summon face-up to your field 1 Level 7 or higher Cyberse Type monster from among the cards sent. If you Special Summoned "Space Yggdrago" by this effect, you can draw 1 card.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分のデッキの上からカード３枚を墓地へ送る。その後、その中からモンスター（レベル７以上／サイバース族）１体を選んで自分フィールドに表側表示で特殊召喚できる。この効果で「スペース・ユグドラゴ」を選んだ場合、さらに自分は１枚ドローできる。
+  ko: |-
+    자신의 덱 위에서 카드 3장을 묘지로 보낸다. 그 후, 그 중에서 몬스터(레벨 7 이상 / 사이버스족) 1장을 고르고 자신 필드에 앞면 표시로 특수 소환할 수 있다. 이 효과로 "스페이스 위그드라고"를 고른 경우, 추가로 자신은 1장 드로우할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Space
+images:
+- index: 1
+  image: SpaceCall-RDORP2-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/ORP2-JP018
+    set_name: Over Rush Pack 2
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/ORP2-KR018
+    set_name: Over Rush Pack 2
+    rarities:
+    - Super Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1046000

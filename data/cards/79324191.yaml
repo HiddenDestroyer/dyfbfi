@@ -1,0 +1,160 @@
+konami_id: 12683
+password: 79324191
+name:
+  en: Ninjitsu Art Notebook
+  de: Ninjitsu-Kunst-Schriftrolle
+  es: Cuaderno Ninjitsu Arte
+  fr: Cahier Art Ninjitsu
+  it: Appunti Arte Ninjitsu
+  pt: Livro da Arte Ninjitsu
+  ja: <ruby>隠<rt>おん</rt></ruby><ruby>密<rt>みつ</rt></ruby><ruby>忍<rt>にん</rt></ruby><ruby>法<rt>ぽう</rt></ruby><ruby>帖<rt>ちょう</rt></ruby>
+  ja_romaji: Onmitsu Ninpōchō
+  ko: 은밀인법첩
+  ko_rr:
+  zh-TW: 隱密忍法帖
+  zh-CN: 隐密忍法帖
+text:
+  en: |-
+    Once per turn: You can send 1 "Ninja" monster from your hand to the GY; Set 1 "Ninjitsu Art" Spell/Trap directly from your Deck, except "Ninjitsu Art Notebook".
+  de: |-
+    Einmal pro Spielzug: Du kannst 1 „Ninja“-Monster von deiner Hand auf den Friedhof legen; setze 1 „Ninjitsu-Kunst“-Zauber/Falle direkt von deinem Deck, außer „Ninjitsu-Kunst-Schriftrolle“.
+  es: |-
+    Una vez por turno: puedes mandar al Cementerio 1 monstruo "Ninja" en tu mano; Coloca 1 Mágica/Trampa "Ninjitsu Arte" directamente desde tu Deck, excepto "Cuaderno Ninjitsu Arte".
+  fr: |-
+    Une fois par tour : vous pouvez envoyer 1 monstre "Ninja" depuis votre main au Cimetière ; Posez 1 Magie/Piège "Ninjitsu" ou "Nin-Jitsu" ("Cahier Art Ninjitsu" exclu) directement depuis votre Deck.
+  it: |-
+    Una volta per turno: puoi mandare 1 mostro "Ninja" dalla tua mano al Cimitero; Posiziona 1 Magia/Trappola "Ninjitsu" direttamente dal tuo Deck, eccetto "Appunti Arte Ninjitsu".
+  pt: |-
+    Uma vez por turno: você pode enviar 1 monstro "Ninja" da sua mão para o Cemitério; Baixe 1 Magia/Armadilha "Ninjitsu" diretamente do seu Deck, exceto "Livro da Arte Ninjitsu".
+  ja: |-
+    ①：１ターンに１度、手札から「忍者」モンスター１体を墓地へ送って発動できる。デッキから「隠密忍法帖」以外の「忍法」魔法・罠カード１枚を選んで自分フィールドにセットする。
+  ko: |-
+    ①: 1턴에 1번, 패에서 "첩자" 몬스터 1장을 묘지로 보내고 발동할 수 있다. 덱에서 "은밀인법첩" 이외의 "인법" 마법 / 함정 카드 1장을 고르고 자신 필드에 세트한다.
+  zh-TW:
+  zh-CN: |-
+    1回合1次：可以从手卡把1只“忍者”怪兽送去墓地；从卡组选“忍法帖”以外的1张“忍法帖”魔法·陷阱卡在自己场上盖放。
+card_type: Spell
+property: Continuous
+series:
+- Ninjitsu Art
+images:
+- index: 1
+  image: NinjitsuArtNotebook-OP20-EN-SR-UE.png
+sets:
+  en:
+  - set_number: TDIL-EN081
+    set_name: The Dark Illusion
+    rarities:
+    - Common
+  - set_number: MP17-EN117
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: OP08-EN023
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: OP20-EN011
+    set_name: OTS Tournament Pack 20
+    rarities:
+    - Super Rare
+  de:
+  - set_number: TDIL-DE081
+    set_name: The Dark Illusion
+    rarities:
+    - Common
+  - set_number: MP17-DE117
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: OP08-DE023
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: OP20-DE011
+    set_name: OTS Tournament Pack 20
+    rarities:
+    - Super Rare
+  es:
+  - set_number: TDIL-SP081
+    set_name: The Dark Illusion
+    rarities:
+    - Common
+  - set_number: MP17-SP117
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: OP08-SP023
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: OP20-SP011
+    set_name: OTS Tournament Pack 20
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: TDIL-FR081
+    set_name: The Dark Illusion
+    rarities:
+    - Common
+  - set_number: MP17-FR117
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: OP08-FR023
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: OP20-FR011
+    set_name: OTS Tournament Pack 20
+    rarities:
+    - Super Rare
+  it:
+  - set_number: TDIL-IT081
+    set_name: The Dark Illusion
+    rarities:
+    - Common
+  - set_number: MP17-IT117
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: OP08-IT023
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: OP20-IT011
+    set_name: OTS Tournament Pack 20
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: TDIL-PT081
+    set_name: The Dark Illusion
+    rarities:
+    - Common
+  - set_number: MP17-PT117
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: OP08-PT023
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: OP20-PT011
+    set_name: OTS Tournament Pack 20
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: EP17-JP045
+    set_name: Extra Pack 2017
+    rarities:
+    - Common
+  ko:
+  - set_number: EP17-KR045
+    set_name: Extra Pack 2017
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 470499
+master_duel_rarity: R

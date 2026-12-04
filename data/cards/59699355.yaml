@@ -1,0 +1,89 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 9001
+password: 59699355
+name:
+  en: Scrap Rage
+  de: Schrottzorn
+  es: Furia de la Chatarra
+  fr: Rage de Ferraille
+  it: Rabbia del Frammento
+  pt: Ira de Restolhos
+  ja: スクラップ・カウンター
+  ja_romaji: Sukurappu Kauntā
+  ko: 스크랩 카운터
+  ko_rr:
+  zh-TW: 廢鐵反制
+  zh-CN: 废铁反击
+text:
+  en: |-
+    Activate only during damage calculation, if a Defense Position "Scrap" monster on the field is being attacked. It gains 2000 DEF and is destroyed at the end of the Battle Phase.
+  de: |-
+    Aktiviere diese Karte nur während der Schadensberechnung, falls ein „Schrott“-Monster in Verteidigungsposition auf dem Spielfeld angegriffen wird. Es erhält 2000 DEF und wird am Ende der Battle Phase zerstört.
+  es: |-
+    Sólo puedes activar esta carta durante el cálculo de daño, si está siendo atacado un monstruo "Chatarra" en Posición de Defensa. El monstruo gana 2000 DEF y es destruido al final de la Battle Phase.
+  fr: |-
+    Activable uniquement durant le calcul des dommages, si un monstre "Ferraille" en Position de Défense sur le Terrain est attaqué. Il gagne 2000 points de DEF et est détruit à la fin de la Battle Phase.
+  it: |-
+    Attiva solo durante il calcolo dei danni, se un mostro "Frammento" in Posizione di Difesa è stato attaccato. Esso guadagna 2000 DEF e viene distrutto alla fine della Battle Phase.
+  pt:
+  ja: |-
+    フィールド上に守備表示で存在する「スクラップ」と名のついたモンスターが攻撃された場合、そのダメージ計算時に発動する事ができる。攻撃された「スクラップ」と名のついたモンスターの守備力は２０００ポイントアップし、バトルフェイズ終了時に破壊される。
+  ko: |-
+    필드 위에 수비 표시로 존재하는 "스크랩"이라는 이름이 붙은 몬스터가 공격받았을 경우, 그 데미지 계산시에 발동할 수 있다. 공격받은 "스크랩"이라는 이름이 붙은 몬스터의 수비력은 2000 포인트 올리고, 배틀 페이즈 종료시에 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    ①：守备表示的“废铁”怪兽被攻击的伤害计算时可以发动。该“废铁”怪兽的守备力直至战斗阶段结束时为止上升２０００，将在该战斗阶段结束时被破坏。
+card_type: Trap
+property: Normal
+series:
+- Counter
+- Scrap
+images:
+- index: 1
+  image: ScrapRage-DREV-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: DREV-EN070
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  de:
+  - set_number: DREV-DE070
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  es:
+  - set_number: DREV-SP070
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  fr:
+  - set_number: DREV-FR070
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  it:
+  - set_number: DREV-IT070
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  ja:
+  - set_number: DREV-JP070
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  ko:
+  - set_number: DREV-KR070
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL03-SC175
+    set_name: Classic Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 129456
+master_duel_rarity: N

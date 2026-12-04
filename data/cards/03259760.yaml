@@ -1,0 +1,113 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 18033
+password: 3259760
+name:
+  en: Spellbound
+  de: Verzaubert
+  es: Atahechizo
+  fr: Envoûtement
+  it: Affascinato
+  pt: Enfeitiçado
+  ja: <ruby>呪<rt>じゅ</rt></ruby><ruby>縛<rt>ばく</rt></ruby><ruby>衆<rt>しゅう</rt></ruby>
+  ja_romaji: Jubakushū
+  ko: 저주받은 무리
+  ko_rr:
+  zh-TW: 咒縛眾
+  zh-CN: 咒缚众
+text:
+  en: |-
+    All face-up monsters your opponent currently controls cannot be Tributed, or used as material for a Fusion, Synchro, Xyz, or Link Summon, until the end of this turn.
+  de: |-
+    Alle offenen Monster, die dein Gegner derzeit kontrolliert, können bis zum Ende dieses Spielzugs weder als Tribut angeboten noch als Material für eine Fusions-, Synchro-, Xyz- oder Linkbeschwörung verwendet werden.
+  es: |-
+    Todos los monstruos boca arriba que controle tu adversario en este momento no pueden ser Sacrificados, o ser usados como material para una Invocación por Fusión, Sincronía, Xyz o Enlace, hasta el final de este turno.
+  fr: |-
+    Jusqu'à la fin de ce tour, tous les monstres face recto actuellement contrôlés par votre adversaire ne peuvent être ni Sacrifiés ni utilisés comme Matériel pour une Invocation Fusion, Synchro, Xyz ou Lien.
+  it: |-
+    Tutti i mostri scoperti attualmente controllati dal tuo avversario non possono essere offerti come Tributo, o utilizzati come materiale per un'Evocazione tramite Fusione, Synchro, Xyz o Link, fino alla fine di questo turno.
+  pt: |-
+    Todos os monstros com a face para cima que seu oponente controla atualmente não podem ser oferecidos como Tributo ou usados como matéria para uma Invocação-Fusão, Sincro, Xyz ou Link até o final deste turno.
+  ja: |-
+    ①：相手フィールドの全ての表側表示モンスターはターン終了時まで、リリースできず、融合・Ｓ・Ｘ・Ｌ召喚の素材にもできない。
+  ko: |-
+    ①: 상대 필드의 모든 앞면 표시 몬스터는 턴 종료시까지, 릴리스할 수 없으며, 융합 / 싱크로 / 엑시즈 / 링크 소환의 소재로도 할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    对方场上的全部表侧表示怪兽直到回合结束时不能解放，不能作为融合·同调·超量·连接召唤的素材。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: Spellbound-MP23-EN-UR-1E.png
+sets:
+  en:
+  - set_number: DABL-EN000
+    set_name: Darkwing Blast
+    rarities:
+    - Secret Rare
+  - set_number: MP23-EN151
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: DABL-DE000
+    set_name: Darkwing Blast
+    rarities:
+    - Secret Rare
+  - set_number: MP23-DE151
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: DABL-SP000
+    set_name: Darkwing Blast
+    rarities:
+    - Secret Rare
+  - set_number: MP23-SP151
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: DABL-FR000
+    set_name: Darkwing Blast
+    rarities:
+    - Secret Rare
+  - set_number: MP23-FR151
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: DABL-IT000
+    set_name: Darkwing Blast
+    rarities:
+    - Secret Rare
+  - set_number: MP23-IT151
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: DABL-PT000
+    set_name: Darkwing Blast
+    rarities:
+    - Secret Rare
+  - set_number: MP23-PT151
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: WPP4-JP055
+    set_name: World Premiere Pack 2023
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: WPP4-KR055
+    set_name: World Premiere Pack 2023
+    rarities:
+    - Super Rare
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 716786
+master_duel_rarity: UR

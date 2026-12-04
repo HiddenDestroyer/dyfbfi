@@ -1,0 +1,154 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 13956
+password: 82162616
+name:
+  en: Eternal Galaxy
+  de: Ewige Galaxie
+  es: Galaxia Eterna
+  fr: Éternité Galactique
+  it: Eternità Galattica
+  pt: Galáxia Eterna
+  ja: <ruby>永遠なる銀河<rt>エターナル・ギャラクシー</rt></ruby>
+  ja_romaji: Etānaru Gyarakushī
+  ko: 이터널 갤럭시
+  ko_rr: Iteoneol Gaelleoksi
+  zh-TW: 永恆銀河
+  zh-CN: 永远之银河
+text:
+  en: |-
+    If you control a "Photon" or "Galaxy" monster: Target 1 Xyz Monster you control; Special Summon from your Extra Deck, 1 "Photon" or "Galaxy" Xyz Monster that is 4 Ranks higher than that target, by using that target as material. (This is treated as an Xyz Summon. Transfer its materials to the Summoned monster.) You can only activate 1 "Eternal Galaxy" per turn.
+  de: |-
+    Falls du ein „Photon“- oder „Galaxie“-Monster kontrollierst: Wähle 1 Xyz-Monster, das du kontrollierst; beschwöre 1 „Photon“- oder „Galaxie“-Xyz-Monster, dessen Rang 4 höher ist als der des gewählten Ziels, als Spezialbeschwörung von deinem Extra Deck, indem du das gewählte Ziel als das Material verwendest. (Dies wird als Xyz-Beschwörung behandelt. Transferiere sein Material an das beschworene Monster.) Du kannst nur 1 „Ewige Galaxie“ pro Spielzug aktivieren.
+  es: |-
+    Si controlas un monstruo "Fotónico/a", "Galaxia" o "Galáctico/a": selecciona 1 Monstruo Xyz que controles; Invoca de Modo Especial, desde tu Deck Extra, 1 Monstruo Xyz "Fotónico/a", "Galaxia" o "Galáctico/a" que sea 4 Rangos mayor que ese objetivo, usando ese objetivo como material. (Esto se trata como una Invocación Xyz. Transfiere sus materiales al monstruo Invocado). Sólo puedes activar 1 "Galaxia Eterna" por turno.
+  fr: |-
+    Si vous contrôlez un monstre "Photon" ou "Galactique" : ciblez 1 Monstre Xyz que vous contrôlez ; Invoquez Spécialement 1 Monstre Xyz "Photon" ou "Galactique" qui a 4 Rangs de plus que la cible depuis votre Extra Deck, en utilisant la cible comme Matériel. (Ceci est traité comme une Invocation Xyz. Transférez ses Matériels au monstre Invoqué.) Vous ne pouvez activer qu'1 "Éternité Galactique" par tour.
+  it: |-
+    Se controlli un mostro "Fotonico" o "Galattico": scegli come bersaglio 1 Mostro Xyz che controlli; Evoca Specialmente, dal tuo Extra Deck, 1 Mostro Xyz "Fotonico" o "Galattico" che è di 4 Ranghi superiore a quel bersaglio, utilizzando quel bersaglio come materiale. (Questa viene considerata come un'Evocazione Xyz. Trasferisci i suoi materiali sul mostro Evocato.) Puoi attivare solo 1 "Eternità Galattica" per turno.
+  pt: |-
+    Se você controlar um monstro "Fóton" ou "Galáxia": escolha 1 Monstro Xyz que você controla; Invoque por Invocação-Especial do seu Deck Adicional, 1 Monstro Xyz "Fóton" ou "Galáxia" que seja 4 Classes maior que o alvo, usando o alvo como matéria. (Isso é considerado uma Invocação-Xyz. Transfira as matérias dele para o monstro Invocado.) Você só pode ativar 1 "Galáxia Eterna" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドに「フォトン」モンスターか「ギャラクシー」モンスターが存在する場合、自分フィールドのＸモンスター１体を対象として発動できる。その自分のモンスターよりランクが４つ高い、「フォトン」Ｘモンスターか「ギャラクシー」Ｘモンスター１体を、対象のモンスターの上に重ねてＸ召喚扱いでＥＸデッキから特殊召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드에 "포톤" 몬스터나 "갤럭시" 몬스터가 존재할 경우, 자신 필드의 엑시즈 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 자신 몬스터보다 랭크가 4개 높은, "포톤" 엑시즈 몬스터나 "갤럭시" 엑시즈 몬스터 1장을, 대상 몬스터 위에 겹쳐 엑시즈 소환으로 취급하고 엑스트라 덱에서 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：自己场上有“光子”怪兽或“银河”怪兽存在的情况下，以自己场上的1只超量怪兽为对象可以发动。将1只比自己的该怪兽阶级高4的“光子”超量怪兽或“银河”超量怪兽重叠在对象怪兽上面，从额外牌组特殊召唤，且视为超量召唤。
+card_type: Trap
+property: Normal
+series:
+- Galaxy
+images:
+- index: 1
+  image: EternalGalaxy-MP19-EN-C-1E.png
+sets:
+  en:
+  - set_number: CYHO-ENSE3
+    set_name: Cybernetic Horizon Special Edition
+    rarities:
+    - Super Rare
+  - set_number: SOFU-EN069
+    set_name: Soul Fusion
+    rarities:
+    - Common
+  - set_number: MP19-EN206
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: CYHO-DESE3
+    set_name: Cybernetic Horizon Special Edition
+    rarities:
+    - Super Rare
+  - set_number: SOFU-DE069
+    set_name: Soul Fusion
+    rarities:
+    - Common
+  - set_number: MP19-DE206
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: CYHO-SPSE3
+    set_name: Cybernetic Horizon Special Edition
+    rarities:
+    - Super Rare
+  - set_number: SOFU-SP069
+    set_name: Soul Fusion
+    rarities:
+    - Common
+  - set_number: MP19-SP206
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: CYHO-FRSE3
+    set_name: Cybernetic Horizon Special Edition
+    rarities:
+    - Super Rare
+  - set_number: SOFU-FR069
+    set_name: Soul Fusion
+    rarities:
+    - Common
+  - set_number: MP19-FR206
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: CYHO-ITSE3
+    set_name: Cybernetic Horizon Special Edition
+    rarities:
+    - Super Rare
+  - set_number: SOFU-IT069
+    set_name: Soul Fusion
+    rarities:
+    - Common
+  - set_number: MP19-IT206
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: CYHO-PTSE3
+    set_name: Cybernetic Horizon Special Edition
+    rarities:
+    - Super Rare
+  - set_number: SOFU-PT069
+    set_name: Soul Fusion
+    rarities:
+    - Common
+  - set_number: MP19-PT206
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: SOFU-JP069
+    set_name: Soul Fusion
+    rarities:
+    - Common
+  - set_number: QCCP-JP067
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: SOFU-KR069
+    set_name: Soul Fusion
+    rarities:
+    - Common
+  - set_number: QCCP-KR067
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  zh-CN:
+  - set_number: MGP2-SC149
+    set_name: Mega Pack 02
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 565643
+master_duel_rarity: N

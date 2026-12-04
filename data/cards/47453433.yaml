@@ -1,0 +1,166 @@
+konami_id: 6212
+password: 47453433
+name:
+  en: Back to Square One
+  de: Zurück zum Anfang
+  es: Atrás a la Casilla Uno
+  fr: Retour à la Case Départ
+  it: Torna all'Inizio
+  pt: Regresso ao Início
+  ja: <ruby>振<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>し
+  ja_romaji: Furidashi
+  ko: 원위치
+  ko_rr:
+  zh-TW: 回到起點
+  zh-CN: 振出
+text:
+  en: |-
+    Discard 1 card, then target 1 monster on the field; place that target on the top of the Deck.
+  de: |-
+    Wirf 1 Karte ab und wähle dann 1 Monster auf dem Spielfeld; lege das gewählte Ziel auf das Deck.
+  es: |-
+    Descarta 1 carta, y después selecciona 1 monstruo en el Campo; pon ese objetivo en la parte superior del Deck.
+  fr: |-
+    Défaussez 1 carte, puis ciblez 1 monstre sur le Terrain ; placez la cible au-dessus du Deck.
+  it: |-
+    Scarta 1 carta, poi scegli come bersaglio 1 mostro sul Terreno; metti quel bersaglio in cima al Deck.
+  pt: |-
+    Descarte 1 card e, depois, escolha 1 monstro no campo; coloque o alvo no topo do Deck.
+  ja: |-
+    手札を１枚捨てる。フィールド上のモンスター１体を持ち主のデッキの一番上に戻す。
+  ko: |-
+    패를 1장 버린다. 필드 위의 몬스터 1장을 주인의 덱의 맨 위로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    丢弃1张手卡。场上1只怪兽回到持有者卡组最上面。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: BacktoSquareOne-EE3-JP-C.jpg
+  illustration: BacktoSquareOne-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: BacktoSquareOne-BPW2-NA-SR-1E.png
+  illustration: BacktoSquareOne-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: RDS-EN044
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-EN104
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: BPW2-EN072
+    set_name: 'War of the Giants: Round 2'
+    rarities:
+    - Super Rare
+  - set_number: WGRT-EN072
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  - set_number: 26DE-ENB15
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: RDS-DE044
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-DE104
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: WGRT-DE072
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  - set_number: 26DE-DEB15
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: RDS-SP044
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-SP104
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: WGRT-SP072
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  - set_number: 26DE-SPB15
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: RDS-FR044
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-FR104
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: WGRT-FR072
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  - set_number: 26DE-FRB15
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: RDS-IT044
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-IT104
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: WGRT-IT072
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  - set_number: 26DE-ITB15
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: RDS-PT044
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: WGRT-PT072
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: RDS-JP044
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: EE3-JP104
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: RDS-KR044
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: HGP3-KR104
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12020
+master_duel_rarity: N

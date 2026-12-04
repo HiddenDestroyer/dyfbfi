@@ -1,0 +1,292 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 15313
+password: 20899496
+name:
+  en: Ice Dragon's Prison
+  de: Gefängnis des Eisdrachen
+  es: Prisión de Dragón de Hielo
+  fr: Prison du Dragon de Glace
+  it: Prigione del Drago di Ghiaccio
+  pt: Prisão do Dragão de Gelo
+  ja: <ruby>天<rt>てん</rt></ruby><ruby>龍<rt>ろう</rt></ruby><ruby>雪<rt>せつ</rt></ruby><ruby>獄<rt>ごく</rt></ruby>
+  ja_romaji: Tenrōsetsugoku
+  ko: 천룡설옥
+  ko_rr: Cheonnyongseol-euk
+  zh-TW: 天龍雪獄
+  zh-CN: 天龙雪狱
+text:
+  en: |-
+    Target 1 monster in your opponent's GY; Special Summon it to your field, but its effects are negated, then, you can banish 1 monster from both players' fields that have the same Type as each other. You can only activate 1 "Ice Dragon's Prison" per turn.
+  de: |-
+    Wähle 1 Monster im Friedhof deines Gegners; beschwöre es als Spezialbeschwörung auf deine Spielfeldseite, aber seine Effekte werden annulliert, dann kannst du je 1 Monster von den Spielfeldseiten beider Spieler verbannen, die beide denselben Typ haben. Du kannst nur 1 „Gefängnis des Eisdrachen“ pro Spielzug aktivieren.
+  es: |-
+    Selecciona 1 monstruo en el Cementerio de tu adversario; Invócalo de Modo Especial a tu Campo, pero sus efectos son negados, y después puedes desterrar 1 monstruo del Campo de cada jugador que tengan el mismo Tipo entre sí. Sólo puedes activar 1 "Prisión de Dragón de Hielo" por turno.
+  fr: |-
+    Ciblez 1 monstre dans le Cimetière de votre adversaire ; Invoquez-le Spécialement sur votre Terrain, mais ses effets sont annulés, puis, vous pouvez bannir 1 monstre depuis chaque Terrain qui ont chacun le même Type. Vous ne pouvez activer qu'1 "Prison du Dragon de Glace" par tour.
+  it: |-
+    Scegli come bersaglio 1 mostro nel Cimitero del tuo avversario; Evocalo Specialmente sul tuo Terreno, ma i suoi effetti sono annullati, poi puoi bandire dal Terreno di entrambi i giocatori 1 mostro con lo stesso Tipo l'uno dell'altro. Puoi attivare solo 1 "Prigione del Drago di Ghiaccio" per turno.
+  pt: |-
+    Escolha 1 monstro no Cemitério do seu oponente; Invoque-o por Invocação-Especial no seu campo, mas seus efeitos são negados e, depois, você pode banir 1 monstro do campo de cada duelista que tenham o mesmo Tipo um do outro. Você só pode ativar 1 "Prisão do Dragão de Gelo" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：相手の墓地のモンスター１体を対象として発動できる。そのモンスターを効果を無効にして自分フィールドに特殊召喚する。その後、自分及び相手フィールドから、種族が同じとなるモンスターを１体ずつ除外できる。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 상대 묘지의 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 효과를 무효로 하고 자신 필드에 특수 소환한다. 그 후, 자신 및 상대 필드에서, 종족이 같아지는 몬스터를 1장씩 제외할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。
+    ①：以对手墓地的１只怪兽为对象可以发动。将该怪兽效果无效并特殊召唤至自己场上。然后可从自己及对手场上，将种族相同的怪兽各１只除外。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: IceDragonsPrison-OP30-EN-C-UE.png
+sets:
+  en:
+  - set_number: ROTD-EN079
+    set_name: Rise of the Duelist
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-EN155
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: MAMA-EN101
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA01-EN078
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-EN025
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  de:
+  - set_number: ROTD-DE079
+    set_name: Rise of the Duelist
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-DE155
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: MAMA-DE101
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA01-DE078
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-DE025
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  es:
+  - set_number: ROTD-SP079
+    set_name: Rise of the Duelist
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-SP155
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: MAMA-SP101
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA01-SP078
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-SP025
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  fr:
+  - set_number: ROTD-FR079
+    set_name: Rise of the Duelist
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-FR155
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: MAMA-FR101
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA01-FR078
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-FR025
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  it:
+  - set_number: ROTD-IT079
+    set_name: Rise of the Duelist
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-IT155
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: MAMA-IT101
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA01-IT078
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-IT025
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  pt:
+  - set_number: ROTD-PT079
+    set_name: Rise of the Duelist
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-PT155
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: MAMA-PT101
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA01-PT078
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-PT025
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  ja:
+  - set_number: ROTD-JP079
+    set_name: Rise of the Duelist
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  - set_number: ROTD-JP079
+    set_name: Rise of the Duelist +1 Bonus Pack
+    rarities:
+    - Super Rare
+    - Prismatic Secret Rare
+  - set_number: SD43-JP037
+    set_name: 'Structure Deck: Alba Strike'
+    rarities:
+    - Common
+  - set_number: RC04-JP079
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TW01-JP049
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: ROTD-KR079
+    set_name: Rise of the Duelist
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  - set_number: ROTD-KR079
+    set_name: Rise of the Duelist +1 Bonus Pack
+    rarities:
+    - Super Rare
+    - Prismatic Secret Rare
+  - set_number: SD43-KR037
+    set_name: 'Structure Deck: Alba Strike'
+    rarities:
+    - Common
+  - set_number: RC04-KR079
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TW01-KR049
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: MGP5-SC062
+    set_name: Mega Pack 05
+    rarities:
+    - Super Rare
+  - set_number: SD43-SC037
+    set_name: 'Structure Deck: Alba Strike'
+    rarities:
+    - Common
+  - set_number: 23RC-SC078
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TW01-SC049
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 715367
+master_duel_rarity: SR

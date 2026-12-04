@@ -1,0 +1,107 @@
+konami_id: 7221
+password: 15305240
+name:
+  en: Creature Seizure
+  de: Beschlagnahme der Kreaturen
+  es: Incautador de Criatura
+  fr: Échangeur de Créatures
+  it: Inverti Creatura
+  pt: Captura da Criatura
+  ja: <ruby>鹵<rt>ろ</rt></ruby><ruby>獲<rt>かく</rt></ruby><ruby>装<rt>そう</rt></ruby><ruby>置<rt>ち</rt></ruby>
+  ja_romaji: Rokaku Sōchi
+  ko: 노획장치
+  ko_rr:
+  zh-TW: 擄獲裝置
+  zh-CN: 虏获装置
+text:
+  en: |-
+    Each player gives their opponent control of 1 of their monsters (controller's choice). You must choose a face-up Normal Monster.
+  de: |-
+    Jeder Spieler übergibt seinem Gegner die Kontrolle über 1 seiner Monster (der Beherrscher bestimmt). Du musst ein offenes Normales Monster wählen.
+  es: |-
+    Cada jugador le da a su adversario el control de 1 de sus monstruos (a elección del controlador). Tú debes elegir un Monstruo Normal boca arriba.
+  fr: |-
+    Chaque joueur donne le contrôle d'1 de ses monstres (au choix du contrôleur) à son adversaire. Vous devez choisir un Monstre Normal face recto.
+  it: |-
+    Ogni giocatore cede all'avversario il controllo di 1 mostro (a scelta del controllore). Tu devi scegliere un Mostro Normale scoperto.
+  pt: |-
+    Cada duelista concede ao seu oponente o controle de 1 dos seus monstros (o controlador seleciona). Você deve selecionar um Monstro Normal com a face para cima.
+  ja: |-
+    お互いが自分フィールド上モンスターを１体ずつ選択し、そのモンスターのコントロールを入れ替える。ただしこのカードのコントローラーは自分フィールド上に表側表示で存在する通常モンスターを選択しなければならない。
+  ko: |-
+    서로가 자신 필드 위 몬스터를 1장씩 선택하고, 그 몬스터의 컨트롤을 맞바꾼다. 단, 이 카드의 컨트롤러는 자신 필드 위에 앞면 표시로 존재하는 일반 몬스터를 선택해야 한다.
+  zh-TW:
+  zh-CN: |-
+    双方选择自己场上怪兽各1只，那些怪兽的控制权交换。但是这张卡的控制者必须选择自己场上表侧表示存在的通常怪兽。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: CreatureSeizure-SS05-EN-C-1E.png
+sets:
+  en:
+  - set_number: TAEV-EN058
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SS05-ENB23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  de:
+  - set_number: TAEV-DE058
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SS05-DEB23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  es:
+  - set_number: TAEV-SP058
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SS05-SPB23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  fr:
+  - set_number: TAEV-FR058
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SS05-FRB23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  it:
+  - set_number: TAEV-IT058
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SS05-ITB23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  pt:
+  - set_number: SS05-PTB23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  ja:
+  - set_number: TAEV-JP058
+    set_name: Tactical Evolution
+    rarities:
+    - Rare
+  ko:
+  - set_number: TAEV-KR058
+    set_name: Tactical Evolution
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 512611
+master_duel_rarity: N

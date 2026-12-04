@@ -1,0 +1,92 @@
+konami_id: 6518
+password: 92219931
+name:
+  en: Simultaneous Loss
+  de: Gleichzeitiger Verlust
+  es: Pérdida Simultánea
+  fr: Perte Simultanée
+  it: Perdita Simultanea
+  pt: Perda Simultânea
+  ja: <ruby>二<rt>に</rt></ruby><ruby>者<rt>しゃ</rt></ruby><ruby>一<rt>いち</rt></ruby><ruby>両<rt>りょう</rt></ruby><ruby>損<rt>ぞん</rt></ruby>
+  ja_romaji: Nisha Ichiryōzon
+  ko: 양자손실
+  ko_rr:
+  zh-TW: 二者一兩損
+  zh-CN: 二者一两损
+text:
+  en: |-
+    Each player sends the top card of their Deck to the Graveyard.
+  de: |-
+    Jeder Spieler legt die oberste Karte seines Decks auf den Friedhof.
+  es: |-
+    Cada jugador manda la carta superior de su Deck a su respectivo Cementerio.
+  fr: |-
+    Chaque joueur envoie la carte du dessus de son Deck au Cimetière.
+  it: |-
+    Ogni giocatore manda la prima carta in cima al proprio Deck al Cimitero.
+  pt:
+  ja: |-
+    お互いに自分のデッキの一番上のカード１枚を墓地に送る。
+  ko: |-
+    서로 자신 덱의 맨 위 카드 1장을 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    双方把自己卡组最上面的1张卡送去墓地。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SimultaneousLoss-DR04-NA-C-UE.png
+sets:
+  en:
+  - set_number: EEN-EN053
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  - set_number: DR04-EN113
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: EEN-DE053
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  es:
+  - set_number: EEN-SP053
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  fr:
+  - set_number: EEN-FR053
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  it:
+  - set_number: EEN-IT053
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  ja:
+  - set_number: EEN-JP053
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  - set_number: EE04-JP113
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: EEN-KR053
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  - set_number: HGP4-KR113
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 11404
+master_duel_rarity: N

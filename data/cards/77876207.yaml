@@ -1,0 +1,97 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5434
+password: 77876207
+name:
+  en: Secret Pass to the Treasures
+  de: Geheime Passage zum Schatz
+  es: Pasaje Secreto a los Tesoros
+  fr: Passage Secret vers les Trésors
+  it: Passaggio Segreto per il Tesoro
+  pt: Passagem Secreta para os Tesouros
+  ja: <ruby>財<rt>ざい</rt></ruby><ruby>宝<rt>ほう</rt></ruby>への<ruby>隠<rt>かく</rt></ruby>し<ruby>通<rt>つう</rt></ruby><ruby>路<rt>ろ</rt></ruby>
+  ja_romaji: Zaihō he no Kakushi Tsūro
+  ko: 보물로 가는 비밀통로
+  ko_rr:
+  zh-TW: 通往寶藏的隱秘通道
+  zh-CN: 通往宝藏的隐秘通道
+text:
+  en: |-
+    Select 1 face-up monster with an ATK equal to 1000 points or less on your side of the field. During the turn this card is activated, the selected monster can attack your opponent's Life Points directly.
+  de: |-
+    Wähle 1 offenes Monster mit einer ATK von 1000 oder weniger auf deiner Spielfeldseite. In diesem Spielzug kann das gewählte Monster die Life Points deines Gegners direkt angreifen.
+  es: |-
+    Selecciona 1 monstruo boca arriba en tu Campo con un ATK de 1000 puntos o inferior. Durante este turno, el monstruo seleccionado puede atacar los Life Points de tu adversario directamente.
+  fr: |-
+    Sélectionnez 1 monstre face recto avec une ATK de 1000 points ou moins sur votre Terrain. Durant ce tour le monstre sélectionné peut attaquer directement les Life Points de votre adversaire.
+  it: |-
+    Scegli 1 carta scoperta con ATK 1000 o inferiore sul tuo Terreno. Durante questo turno, il mostro scelto può attaccare direttamente i Life Points del tuo avversario.
+  pt:
+  ja: |-
+    表側表示で自分フィールド上に存在する攻撃力１０００以下のモンスター１体を選択する。このターン、選択したモンスターは相手プレイヤーを直接攻撃する事ができる。
+  ko: |-
+    앞면 표시로 자신 필드 위에 존재하는 공격력 1000 이하의 몬스터 1장을 선택한다. 이 턴, 선택한 몬스터는 상대 플레이어를 직접 공격할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    选择表侧表示在自己场上存在的1只攻击力1000以下的怪兽。这个回合，选择的怪兽可以直接攻击对方玩家。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: SecretPasstotheTreasures-DB2-EN-C-UE.png
+sets:
+  en:
+  - set_number: DB2-EN234
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: PGD-037
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  de:
+  - set_number: DB2-DE234
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP234
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR234
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT234
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  ja:
+  - set_number: PH-36
+    set_name: Pharaonic Guardian (Japanese)
+    rarities:
+    - Common
+  - set_number: DL5-121
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP234
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR037
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  - set_number: BP2-KR234
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10671
+master_duel_rarity: N

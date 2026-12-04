@@ -1,0 +1,101 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 17748
+password: 73244186
+name:
+  en: Moray of Avarice
+  de: Muräne der Trägheit
+  es: Morena de la Avaricia
+  fr: Murène d'Avarice
+  it: Murena dell'Avarizia
+  pt: Moreia da Avareza
+  ja: <ruby>貪<rt>どん</rt></ruby><ruby>欲<rt>よく</rt></ruby>なウツボ
+  ja_romaji: Don'yoku na Utsubo
+  ko: 탐욕의 곰치
+  ko_rr:
+  zh-TW: 貪欲海鰻
+  zh-CN: 贪欲之海鳝
+text:
+  en: |-
+    Banish 1 face-up Fish, Sea Serpent, or Aqua monster you control; draw 2 cards. You can only activate 1 "Moray of Avarice" per turn.
+  de: |-
+    Verbanne 1 offenes Fisch-, Seeschlange- oder Aqua-Monster, das du kontrollierst; ziehe 2 Karten. Du kannst nur 1 „Muräne der Trägheit“ pro Spielzug aktivieren.
+  es: |-
+    Destierra 1 monstruo Pez, Serpiente Marina o Aqua boca arriba que controles; roba 2 cartas. Sólo puedes activar 1 "Morena de la Avaricia" por turno.
+  fr: |-
+    Bannissez 1 monstre Poisson, Serpent de Mer ou Aqua face recto que vous contrôlez ; piochez 2 cartes. Vous ne pouvez activer qu'1 "Murène d'Avarice" par tour.
+  it: |-
+    Bandisci 1 mostro Pesce, Serpente Marino o Acqua scoperto che controlli; pesca 2 carte. Puoi attivare solo 1 "Murena dell'Avarizia" per turno.
+  pt: |-
+    Bana 1 monstro Peixe, Serpente Marinha ou Aqua com a face para cima que você controla; compre 2 cards. Você só pode ativar 1 "Moreia da Avareza" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドの表側表示の魚族・海竜族・水族モンスター１体を除外して発動できる。自分は２枚ドローする。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드의 앞면 표시의 어류족 / 해룡족 / 물족 몬스터 1장을 제외하고 발동할 수 있다. 자신은 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。
+    ①：将自己场上１只表侧表示的鱼族・海龙族・水族怪兽除外可以发动。自己抽２张。
+card_type: Spell
+property: Normal
+series:
+- Greed
+images:
+- index: 1
+  image: MorayofAvarice-WPP4-JP-C.png
+  illustration: MorayofAvarice-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: MorayofAvarice-POTE-EN-UR-1E.png
+  illustration: MorayofAvarice-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: POTE-EN084
+    set_name: Power of the Elements
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: POTE-DE084
+    set_name: Power of the Elements
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: POTE-SP084
+    set_name: Power of the Elements
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: POTE-FR084
+    set_name: Power of the Elements
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: POTE-IT084
+    set_name: Power of the Elements
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: POTE-PT084
+    set_name: Power of the Elements
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: WPP4-JP059
+    set_name: World Premiere Pack 2023
+    rarities:
+    - Common
+    - Secret Rare
+  ko:
+  - set_number: WPP4-KR059
+    set_name: World Premiere Pack 2023
+    rarities:
+    - Common
+    - Secret Rare
+  zh-CN:
+  - set_number: NE01-SC064
+    set_name: 'Nature Pack: Blazing Heroes'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 715946
+master_duel_rarity: UR

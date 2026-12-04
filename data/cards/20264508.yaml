@@ -1,0 +1,89 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 9664
+password: 20264508
+name:
+  en: Thunder Short
+  de: Donner-Kurzschluss
+  es: Cortocircuito de Relámpago
+  fr: Court-Circuit de Tonnerre
+  it: Tuono Cortocircuito
+  pt: Curto-Circuito do Trovão
+  ja: サンダー・ショート
+  ja_romaji: Sandā Shōto
+  ko: 썬더 쇼트
+  ko_rr:
+  zh-TW: 漏雷
+  zh-CN: 漏雷
+text:
+  en: |-
+    Inflict 400 damage to your opponent for each monster they control.
+  de: |-
+    Füge deinem Gegner 400 Schaden für jedes Monster zu, das er kontrolliert.
+  es: |-
+    Inflige 400 puntos de daño a tu adversario por cada monstruo que controla.
+  fr: |-
+    Infligez 400 points de dommages à votre adversaire pour chaque monstre qu'il contrôle.
+  it: |-
+    Infliggi 400 danni al tuo avversario per ogni mostro che controlla.
+  pt:
+  ja: |-
+    相手フィールド上に存在するモンスター１体につき、相手ライフに４００ポイントダメージを与える。
+  ko: |-
+    상대 필드 위에 존재하는 몬스터 1장당, 상대 라이프에 400 포인트 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    对方场上存在的怪兽每有1只，给与对方基本分400分伤害。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: ThunderShort-GENF-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: GENF-EN047
+    set_name: Generation Force
+    rarities:
+    - Common
+  de:
+  - set_number: GENF-DE047
+    set_name: Generation Force
+    rarities:
+    - Common
+  es:
+  - set_number: GENF-SP047
+    set_name: Generation Force
+    rarities:
+    - Common
+  fr:
+  - set_number: GENF-FR047
+    set_name: Generation Force
+    rarities:
+    - Common
+  it:
+  - set_number: GENF-IT047
+    set_name: Generation Force
+    rarities:
+    - Common
+  ja:
+  - set_number: GENF-JP047
+    set_name: Generation Force
+    rarities:
+    - Common
+  - set_number: DP12-JP020
+    set_name: 'Duelist Pack: Yuma'
+    rarities:
+    - Common
+  ko:
+  - set_number: GENF-KR047
+    set_name: Generation Force
+    rarities:
+    - Common
+  - set_number: DP12-KR020
+    set_name: 'Duelist Pack: Yuma'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 163416
+master_duel_rarity: N

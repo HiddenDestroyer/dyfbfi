@@ -1,0 +1,105 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5164
+password: 94425169
+name:
+  en: Spring of Rebirth
+  de: Quell der Wiedergeburt
+  es: Primavera del Renacimiento
+  fr: Printemps de la Renaissance
+  it: Primavera di Rinascita
+  pt: Fonte de Renascimento
+  ja: エレメントの<ruby>泉<rt>いずみ</rt></ruby>
+  ja_romaji: Eremento no Izumi
+  ko: 엘리멘트의 샘
+  ko_rr:
+  zh-TW: 元素之泉
+  zh-CN: 元素之泉
+text:
+  en: |-
+    Increase your Life Points by 500 points every time monsters return from the field to the owner's hand.
+  de: |-
+    Erhöhe deine Life Points um 500 Punkte, jedesmal, wenn Monster vom Spielfeld auf die Hand ihrer Besitzer zurückgegeben werden.
+  es: |-
+    Cada vez que un monstruo vuelve del Campo a la mano de su propietario, aumenta tus Life Points en 500 puntos.
+  fr: |-
+    À chaque fois que des monstres sont renvoyés du Terrain dans la main de leur propriétaire, augmentez vos Life Points de 500 points.
+  it: |-
+    Ogni volta che dei mostri vengono fatti ritornare dal Terreno in mano al proprietario, aumenta i tuoi Life Points di 500 punti.
+  pt:
+  ja: |-
+    フィールド上に存在するモンスターが持ち主の手札に戻った時、自分は５００ライフポイント回復する。
+  ko: |-
+    필드 위의 몬스터가 주인의 패로 되돌아갈 경우, 1회당 자신은 500 라이프 포인트를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    场上存在的怪兽回到持有者手卡时，自己回复500基本分。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: SpringofRebirth-DB2-EN-C-UE.png
+sets:
+  en:
+  - set_number: LOD-EN076
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: DB2-EN185
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LOD-076
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: DB2-DE185
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP185
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR185
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT185
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  ja:
+  - set_number: MA-28
+    set_name: Mythological Age
+    rarities:
+    - Common
+  - set_number: DL5-067
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP185
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP151
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR076
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: BP2-KR185
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 7767
+master_duel_rarity: N

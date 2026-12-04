@@ -1,0 +1,121 @@
+konami_id: 4679
+password: 54539105
+name:
+  en: War-Lion Ritual
+  de: Kriegslöwenritual
+  es: Ritual del León de Guerra
+  fr: Rituel du Lion de Guerre
+  it: Rituale del Leone da Guerra
+  pt: Ritual do Leão-de-Guerra
+  ja: ライオンの<ruby>儀<rt>ぎ</rt></ruby><ruby>式<rt>しき</rt></ruby>
+  ja_romaji: Raion no Gishiki
+  ko: 라이온의 의식
+  ko_rr: Raion-ui Uisik
+  zh-TW: 獅子的儀式
+  zh-CN: 狮子的仪式
+text:
+  en: |-
+    This card is used to Ritual Summon "Super War-Lion". You must also Tribute monsters from your hand or field whose total Levels equal 7 or more.
+  de: |-
+    Diese Karte wird verwendet, um „Superkriegslöwe“ als Ritualbeschwörung zu beschwören. Du musst zusätzlich Monster von deiner Hand oder Spielfeldseite als Tribut anbieten, deren gemeinsame Stufe 7 oder mehr beträgt.
+  es: |-
+    Esta carta se usa para la Invocación por Ritual a "Súper León de Guerra". Además, debes Sacrificar monstruos en tu mano o Campo cuyos Niveles totales sumen 7 o más.
+  fr: |-
+    Cette carte est utilisée pour Invoquer Rituellement "Super Lion de Guerre". Vous devez aussi Sacrifier des monstres depuis votre Terrain ou main dont le Niveau total est égal à min. 7.
+  it: |-
+    Questa carta viene utilizzata per Evocare tramite Rituale "Super Leone da Guerra". Devi anche offrire come Tributo, dalla tua mano o Terreno, mostri il cui Livello totale sia pari o superiore a 7.
+  pt: |-
+    Este card é usado para a Invocação-Ritual de "Super Leão-de-Guerra". Você também deve oferecer como Tributo monstros da sua mão ou do campo cuja soma dos Níveis seja 7 ou mais.
+  ja: |-
+    「スーパー・ウォー・ライオン」の降臨に必要。手札・自分フィールド上から、レベルの合計が７以上になるようにモンスターをリリースしなければならない。
+  ko: |-
+    "슈퍼 워 라이온"의 의식 소환에 필요. ①: 자신의 패 / 필드에서, 레벨의 합계가 7 이상이 되도록 몬스터를 릴리스하고, 패에서 "슈퍼 워 라이온"을 의식 소환한다.
+  zh-TW:
+  zh-CN: |-
+    「超级战狮」的降临必需。必须从手卡·自己场上把等级合计直到7以上的怪兽解放。
+card_type: Spell
+property: Ritual
+images:
+- index: 1
+  image: WarLionRitual-SBTK-EN-C-1E.png
+sets:
+  en:
+  - set_number: PP02-EN002
+    set_name: Premium Pack 2 (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SBTK-EN031
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  de:
+  - set_number: PP02-DE002
+    set_name: Premium Pack 2 (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SBTK-DE031
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  es:
+  - set_number: PP02-SP002
+    set_name: Premium Pack 2 (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SBTK-SP031
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  fr:
+  - set_number: PP02-FR002
+    set_name: Premium Pack 2 (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SBTK-FR031
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  it:
+  - set_number: PP02-IT002
+    set_name: Premium Pack 2 (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SBTK-IT031
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  pt:
+  - set_number: SBTK-PT031
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Premium Pack 2 (Japanese)
+    rarities:
+    - Ultra Rare
+  - set_number: ''
+    set_name: Dark Ceremony Edition
+    rarities:
+    - Super Rare
+  - set_number: TP14-JP010
+    set_name: Tournament Pack 2010 Vol.2
+    rarities:
+    - Common
+  ko:
+  - set_number: PP15-KR023
+    set_name: Premium Pack Vol.15
+    rarities:
+    - Normal Parallel Rare
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 10052
+master_duel_rarity: R

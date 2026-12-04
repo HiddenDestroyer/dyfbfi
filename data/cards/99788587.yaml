@@ -1,0 +1,104 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6910
+password: 99788587
+name:
+  en: Blasting Fuse
+  de: Sprengsicherung
+  es: Fusible Explosivo
+  fr: Disjonction
+  it: Fusibile Esplosivo
+  pt: Fusível Destruidor
+  ja: <ruby>爆<rt>ばく</rt></ruby><ruby>導<rt>どう</rt></ruby><ruby>索<rt>さく</rt></ruby>
+  ja_romaji: Bakudōsaku
+  ko: 폭파 도화선
+  ko_rr:
+  zh-TW: 爆導索
+  zh-CN: 爆导索
+text:
+  en: |-
+    If all zones of this card's column are occupied, while this card is Set: Destroy all cards in this column.
+  de: |-
+    Aktiviere nur, wenn alle (4) Zonen der Spalte dieser Karte belegt sind. Zerstöre alle Karten in dieser Spalte.
+  es: |-
+    Activa esta carta sólo cuando todas las zonas de la columna de esta carta (4 en total) estén ocupadas. Destruye todas las cartas en esta columna.
+  fr: |-
+    Activable uniquement lorsque toutes les zones (4) de la colonne de cette carte sont occupées. Détruisez toutes les cartes de cette colonne.
+  it: |-
+    Attiva questa carta solo quando tutte e 4 le zone della colonna di questa carta sono occupate. Distruggi tutte le carte in questa colonna.
+  pt:
+  ja: |-
+    ①：このカードと同じ縦列全てにカードが存在する場合、セットされたこのカードを発動できる。その縦列のカードを全て破壊する。
+  ko: |-
+    이 카드가 세트된 자신 / 상대 필드 위의 세로열 전부에 카드가 존재할 경우에 발동할 수 있다. 이 세로열에 존재하는 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：和这张卡相同纵列全部有卡存在的场合才能把盖放的这张卡发动。那个纵列的卡全部破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: BlastingFuse-SGX4-NA-C-1E.png
+sets:
+  en:
+  - set_number: CDIP-EN049
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SGX4-END19
+    set_name: 'Speed Duel GX: Midterm Destruction'
+    rarities:
+    - Common
+  de:
+  - set_number: CDIP-DE049
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+    - Ultimate Rare
+  es:
+  - set_number: CDIP-SP049
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+    - Ultimate Rare
+  fr:
+  - set_number: CDIP-FR049
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+    - Ultimate Rare
+  it:
+  - set_number: CDIP-IT049
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+    - Ultimate Rare
+  ja:
+  - set_number: CDIP-JP049
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+  - set_number: DE01-JP067
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  - set_number: 17TP-JP312
+    set_name: Tournament Pack 2017 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: CDIP-KR049
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: PC01-KR069
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 16990
+master_duel_rarity: R

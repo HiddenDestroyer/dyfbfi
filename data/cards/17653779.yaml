@@ -1,0 +1,175 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4903
+password: 17653779
+name:
+  en: Fairy's Hand Mirror
+  de: Elfenhandspiegel
+  es: Espejo de Mano de Hada
+  fr: Miroir de Fée
+  it: Specchio Mano di Fata
+  pt: Espelho de Mão do Anjo
+  ja: <ruby>天<rt>てん</rt></ruby><ruby>使<rt>し</rt></ruby>の<ruby>手<rt>て</rt></ruby><ruby>鏡<rt>かがみ</rt></ruby>
+  ja_romaji: Tenshi no Tekagami
+  ko: 천사의 손거울
+  ko_rr:
+  zh-TW: 天使的手鏡
+  zh-CN: 天使的手镜
+text:
+  en: |-
+    When your opponent activates a Spell Card that targets exactly 1 monster (and no other cards) on the field: Target another card that would be an appropriate target; that Spell now targets the new target.
+  de: |-
+    Wenn dein Gegner eine Zauberkarte aktiviert, die genau 1 Monster (und keine anderen Karten) auf dem Spielfeld als Ziel wählt: Wähle eine andere Karte, die ein geeignetes Ziel wäre; der Zauber wählt jetzt das neue Ziel.
+  es: |-
+    Cuando tu adversario activa una Carta Mágica que selecciona exactamente 1 monstruo en el Campo (y ninguna otra carta) con una Carta Mágica o efecto de Carta Mágica: selecciona otra carta que pueda ser un objetivo apropiado; la Carta Mágica ahora selecciona al nuevo objetivo.
+  fr: |-
+    Lorsque votre adversaire active une Carte Magie qui cible exactement 1 monstre (et aucune autre carte) sur le Terrain : ciblez une autre carte qui serait une cible appropriée ; la Magie cible maintenant la nouvelle cible.
+  it: |-
+    Quando il tuo avversario attiva una Carta Magia che sceglie come bersaglio esattamente 1 mostro (e nessun'altra carta) sul Terreno: scegli come bersaglio un'altra carta che sarebbe un bersaglio appropriato; quella Magia sceglie ora come bersaglio il nuovo bersaglio.
+  pt: |-
+    Quando seu oponente ativar um Card de Magia que escolhe como alvo exatamente 1 monstro (e nenhum outro card) no campo: escolha outro card que seria um alvo apropriado; essa Magia agora escolhe o novo alvo.
+  ja: |-
+    フィールド上のモンスター１体を対象に発動した相手の魔法を、別の正しい対象に移し替える。
+  ko: |-
+    필드 위의 몬스터 1장을 대상으로 발동한 상대의 마법을 다른 적절한 대상에게 옮긴다.
+  zh-TW:
+  zh-CN: |-
+    以场上的怪兽1只为对象发动的对方的魔法转移给别的正确对象。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: FairysHandMirror-SRL-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DB1-EN025
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-EN041
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: LCJW-EN106
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-EN041
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRL-041
+    set_name: Magic Ruler
+    rarities:
+    - Short Print
+  - set_number: SRL-041
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: MRL-E041
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  de:
+  - set_number: SRL-G041
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: DB1-DE025
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LCJW-DE106
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-DE041
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: SDH-S041
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: DB1-SP025
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LCJW-SP106
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-SP041
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F041
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: LCJW-FR106
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-FR041
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I041
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: LCJW-IT106
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-IT041
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT106
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SRL-PT041
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: MR-41
+    set_name: Magic Ruler (Japanese)
+    rarities:
+    - Common
+  - set_number: JY-35
+    set_name: 'Structure Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DL1-030
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: BE1-JP025
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: YAS2-JP035
+    set_name: 'Original Artwork Duel Set: Joey'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: SRL-K041
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: BP1-KR025
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 3461
+master_duel_rarity: N

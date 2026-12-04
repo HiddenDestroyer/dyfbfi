@@ -1,0 +1,85 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23759
+name:
+  en: Star Protector Awakening
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>救<rt>きゅう</rt></ruby><ruby>惺<rt>せい</rt></ruby><ruby>覚<rt>かく</rt></ruby><ruby>醒<rt>せい</rt></ruby>
+  ja_romaji: Kyūsei Kakusei
+  ko: 구성각성
+  ko_rr:
+  zh-TW:
+  zh-CN:
+summoning_condition:
+  en: |-
+    This card's name becomes "Fusion" while in the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    墓地にあるこのカードのカード名は「フュージョン」になる。
+  ko: |-
+    묘지에 있는 이 카드의 카드명은 "퓨전"이 된다.
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Place this card from your field on top of the owner's Deck.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドのこのカードを持ち主のデッキの上に戻す。
+  ko: |-
+    자신 필드의 이 카드를 주인의 덱 위로 되돌린다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Star Protector
+images:
+- index: 1
+  image: StarProtectorAwakening-RDKP26-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP26-JP047
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
+  - set_number: RD/B263-JP007
+    set_name: Battle Bonus Pack 2026 Vol.3
+    rarities:
+    - Super Parallel Rare
+  ko:
+  - set_number: RD/KP26-KR047
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1204266

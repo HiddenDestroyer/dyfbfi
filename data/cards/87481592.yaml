@@ -1,0 +1,121 @@
+konami_id: 15533
+password: 87481592
+name:
+  en: Dogmatikacism
+  de: Dogmatikazismus
+  es: Dogmátiksmo
+  fr: Dogmatikacisme
+  it: Dogmatikacismo
+  pt: Dogmatikacismo
+  ja: <ruby>教導神理<rt>ドラグマティズム</rt></ruby>
+  ja_romaji: Doragumatizumu
+  ko: 드래그마티즘
+  ko_rr:
+  zh-TW: 教導神理
+  zh-CN: 教导神理
+text:
+  en: |-
+    If the equipped monster is a "Dogmatika" monster, it gains ATK equal to its Level x 100. If not, it loses 200 ATK for each "Dogmatika" monster you control. If this card is sent to the GY because the equipped monster is destroyed: You can send 1 monster from your Extra Deck to the GY. You can only use this effect of "Dogmatikacism" once per turn.
+  de: |-
+    Falls das ausgerüstete Monster ein „Dogmatika“-Monster ist, erhält es ATK in Höhe seiner Stufe x 100. Falls nicht, verliert es für jedes „Dogmatika“-Monster, das du kontrollierst, 200 ATK. Falls diese Karte auf den Friedhof gelegt wird, weil das ausgerüstete Monster zerstört wird: Du kannst 1 Monster von deinem Extra Deck auf den Friedhof legen. Du kannst diesen Effekt von „Dogmatikazismus“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Si el monstruo equipado es un monstruo "Dogmátik", éste gana ATK igual a su Nivel x 100. Si no, éste pierde 200 ATK por cada monstruo "Dogmátik" que controles. Si esta carta es mandada al Cementerio porque el monstruo equipado es destruido: puedes mandar al Cementerio 1 monstruo en tu Deck Extra. Sólo puedes usar este efecto de "Dogmátiksmo" una vez por turno.
+  fr: |-
+    Si le monstre équipé est un monstre "Dogmatika", il gagne une ATK égale à son Niveau x 100. Sinon, il perd 200 ATK pour chaque monstre "Dogmatika" que vous contrôlez. Si cette carte est envoyée au Cimetière parce que le monstre équipé est détruit : vous pouvez envoyer 1 monstre depuis votre Extra Deck au Cimetière. Vous ne pouvez utiliser cet effet de "Dogmatikacisme" qu'une fois par tour.
+  it: |-
+    Se il mostro equipaggiato è un mostro "Dogmatika", esso guadagna ATK pari al suo Livello x 100. Se non lo è, esso perde 200 ATK per ogni mostro "Dogmatika" che controlli. Se questa carta viene mandata al Cimitero perché il mostro equipaggiato viene distrutto: puoi mandare 1 mostro dal tuo Extra Deck al Cimitero. Puoi utilizzare questo effetto di "Dogmatikacismo" una sola volta per turno.
+  pt: |-
+    Se o monstro equipado for um monstro "Dogmatika", ele ganha ATK igual ao seu Nível x 100. Se não, ele perde 200 de ATK para cada monstro "Dogmatika" que você controla. Se este card for enviado para o Cemitério devido ao monstro equipado ser destruído: você pode enviar 1 monstro do seu Deck Adicional para o Cemitério. Você só pode usar este efeito de "Dogmatikacismo" uma vez por turno.
+  ja: |-
+    このカード名の②の効果は１ターンに１度しか使用できない。①：装備モンスターの攻撃力は、装備モンスターが「ドラグマ」モンスターの場合は自身のレベル×１００アップし、それ以外の場合は自分フィールドの「ドラグマ」モンスターの数×２００ダウンする。②：装備モンスターが破壊された事でこのカードが墓地へ送られた場合に発動できる。ＥＸデッキからモンスター１体を墓地へ送る。
+  ko: |-
+    이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 장착 몬스터가 "드래그마" 몬스터일 경우, 장착 몬스터의 공격력은 자신의 레벨 × 100 올린다. "드래그마" 몬스터 이외일 경우, 장착 몬스터의 공격력은 자신 필드의 "드래그마" 몬스터의 수 × 200 내린다. ②: 장착 몬스터가 파괴된 것으로 이 카드가 묘지로 보내졌을 경우에 발동할 수 있다. 엑스트라 덱에서 몬스터 1장을 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的②效果１回合仅可使用１次。①：装备怪兽为“教导”怪兽的情况下，装备怪兽的攻击力上升相当于自身等级×１００的数值。为“教导”怪兽以外的情况下，装备怪兽的攻击力下降相当于自己场上“教导”怪兽数量×２００的数值。②：因装备怪兽被破坏导致此卡被送至墓地的情况下可以发动。从额外牌组将１只怪兽送至墓地。
+card_type: Spell
+property: Equip
+series:
+- Dogmatika
+images:
+- index: 1
+  image: Dogmatikacism-MP21-EN-C-1E.png
+sets:
+  en:
+  - set_number: PHRA-EN054
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-EN203
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  de:
+  - set_number: PHRA-DE054
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-DE203
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  es:
+  - set_number: PHRA-SP054
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-SP203
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  fr:
+  - set_number: PHRA-FR054
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-FR203
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  it:
+  - set_number: PHRA-IT054
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-IT203
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  pt:
+  - set_number: PHRA-PT054
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-PT203
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  ja:
+  - set_number: PHRA-JP054
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: CF01-JP022
+    set_name: 'Complete File: Story of White'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: PHRA-KR054
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP5-SC100
+    set_name: Mega Pack 05
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 714602
+master_duel_rarity: N

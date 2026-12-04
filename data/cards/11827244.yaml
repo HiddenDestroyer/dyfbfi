@@ -1,0 +1,258 @@
+konami_id: 13691
+password: 11827244
+name:
+  en: Magicalized Fusion
+  de: Magiegeladene Fusion
+  es: Fusión Magicalizada
+  fr: Fusion Magiqualisée
+  it: Fusione Magicalizzata
+  pt: Fusão Magicalizada
+  ja: <ruby>円融魔術<rt>マジカライズ・フュージョン</rt></ruby>
+  ja_romaji: Majikaraizu Fyūjon
+  ko: 매지컬라이즈 퓨전
+  ko_rr: Maejikeollaijeu Pyujeon
+  zh-TW: 魔術化結合
+  zh-CN: 圆融结合魔术
+text:
+  en: |-
+    Fusion Summon 1 Spellcaster Fusion Monster from your Extra Deck, by banishing its materials from your field or GY. You can only activate 1 "Magicalized Fusion" per turn.
+  de: |-
+    Beschwöre 1 Hexer-Fusionsmonster als Fusionsbeschwörung von deinem Extra Deck, indem du sein Material von deiner Spielfeldseite oder deinem Friedhof verbannst. Du kannst nur 1 „Magiegeladene Fusion“ pro Spielzug aktivieren.
+  es: |-
+    Invoca por Fusión 1 Monstruo de Fusión Lanzador de Conjuros desde tu Deck Extra, desterrando sus materiales en tu Campo o Cementerio. Sólo puedes activar 1 "Fusión Magicalizada" por turno.
+  fr: |-
+    Invoquez par Fusion 1 Monstre Fusion Magicien depuis votre Extra Deck, en bannissant ses Matériels depuis votre Terrain ou Cimetière. Vous ne pouvez activer qu'1 "Fusion Magiqualisée" par tour.
+  it: |-
+    Evoca tramite Fusione 1 Mostro Fusione Incantatore dal tuo Extra Deck, bandendo i suoi materiali dal tuo Terreno o Cimitero. Puoi attivare solo 1 "Fusione Magicalizzata" per turno.
+  pt: |-
+    Invoque por Invocação-Fusão 1 Monstro de Fusão Mago do seu Deck Adicional, ao banir suas matérias do seu campo ou Cemitério. Você só pode ativar 1 "Fusão Magicalizada" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分のフィールド・墓地のモンスターを融合素材として除外し、魔法使い族の融合モンスター１体を融合召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신의 필드 / 묘지의 몬스터를 융합 소재로서 제외하고, 마법사족 융합 몬스터 1장을 융합 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：将自己场上・墓地的怪兽作为融合素材除外，将1只魔法师族融合怪兽融合召唤。
+card_type: Spell
+property: Normal
+series:
+- Fusion
+images:
+- index: 1
+  image: MagicalizedFusion-CH02-EN-UR-1E.png
+sets:
+  en:
+  - set_number: DANE-ENSE4
+    set_name: Dark Neostorm Special Edition
+    rarities:
+    - Super Rare
+  - set_number: MP20-EN245
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-EN058
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH02-EN034
+    set_name: 'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+  - set_number: 26DE-ENG03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  de:
+  - set_number: DANE-DESE4
+    set_name: Dark Neostorm Special Edition
+    rarities:
+    - Super Rare
+  - set_number: MP20-DE245
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-DE058
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH02-DE034
+    set_name: 'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+  - set_number: 26DE-DEG03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  es:
+  - set_number: DANE-SPSE4
+    set_name: Dark Neostorm Special Edition
+    rarities:
+    - Super Rare
+  - set_number: MP20-SP245
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-SP058
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH02-SP034
+    set_name: 'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+  - set_number: 26DE-SPG03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: DANE-FRSE4
+    set_name: Dark Neostorm Special Edition
+    rarities:
+    - Super Rare
+  - set_number: MP20-FR245
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-FR058
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH02-FR034
+    set_name: 'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+  - set_number: 26DE-FRG03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  it:
+  - set_number: DANE-ITSE4
+    set_name: Dark Neostorm Special Edition
+    rarities:
+    - Super Rare
+  - set_number: MP20-IT245
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-IT058
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH02-IT034
+    set_name: 'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+  - set_number: 26DE-ITG03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: DANE-PTSE4
+    set_name: Dark Neostorm Special Edition
+    rarities:
+    - Super Rare
+  - set_number: MP20-PT245
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA01-PT058
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH02-PT034
+    set_name: 'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: VB20-JP002
+    set_name: The Valuable Book 20 promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: RC04-JP059
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: CH02-JP034
+    set_name: 'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)'
+    rarities:
+    - Common
+  ko:
+  - set_number: PP13-KR048
+    set_name: Premium Pack Vol.13
+    rarities:
+    - Normal Parallel Rare
+    - Ultra Rare
+    - Secret Rare
+  - set_number: RC04-KR059
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: CH02-KR034
+    set_name: 'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 23RC-SC063
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: CH02-SC034
+    set_name: 'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition)'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 548823
+master_duel_rarity: SR

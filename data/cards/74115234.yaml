@@ -1,0 +1,81 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7681
+password: 74115234
+name:
+  en: Orb of Yasaka
+  de: Kugel von Yasaka
+  es: Orbe de Yasaka
+  fr: Orbe de Yasaka
+  it: Sfera di Yasaka
+  pt: Esfera de Yasaka
+  ja: <ruby>八尺勾玉<rt>ヤサカノマガタマ</rt></ruby>
+  ja_romaji: Yasaka no Magatama
+  ko: 신기 － 구슬
+  ko_rr: Singi - Guseul
+  zh-TW: 八尺勾玉
+  zh-CN: 八尺勾玉
+text:
+  en: |-
+    Equip only to a Spirit monster. When it destroys an opponent's monster by battle and sends it to the Graveyard, gain Life Points equal to that monster's original ATK. When the equipped monster you control is returned to the hand and this card is sent to the Graveyard, return this card to your hand.
+  de: |-
+    Rüste nur ein Spirit-Monster mit dieser Karte aus. Wenn es ein Monster deines Gegners durch Kampf zerstört und auf den Friedhof legt, erhältst du Life Points in Höhe der Grund-ATK des Monsters. Wenn das ausgerüstete Monster, das du kontrollierst, auf die Hand zurückgegeben und diese Karte auf den Friedhof gelegt wird, gib diese Karte auf deine Hand zurück.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo Spirit. Cuando destruye a un monstruo de tu adversario en batalla y lo manda al Cementerio, ganas Life Points iguales al ATK original de ese monstruo. Cuando el monstruo equipado que controlas es devuelto a la mano y esta carta es mandada al Cementerio, devuelve esta carta a tu mano.
+  fr: |-
+    Équipable uniquement à un Monstre Spirit. Lorsqu'il détruit un monstre de l'adversaire au combat et l'envoie au Cimetière, gagnez des Life Points équivalents à l'ATK d'origine de ce monstre. Lorsque le monstre équipé que vous contrôlez est renvoyé dans la main et que cette carte est envoyée au Cimetière, renvoyez cette carte dans votre main.
+  it: |-
+    Equipaggia solo ad un mostro Spirit. Quando esso distrugge un mostro di un avversario in battaglia e lo manda al Cimitero, guadagni Life Points pari all'ATK originale di quel mostro. Quando il mostro equipaggiato che controlli viene fatto ritornare in mano e questa carta mandata al Cimitero, fai ritornare questa carta nella tua mano.
+  pt:
+  ja: |-
+    スピリットモンスターにのみ装備可能。装備モンスターが戦闘によって相手モンスターを破壊し墓地へ送った時、破壊したモンスターの元々の攻撃力分だけ自分のライフポイントを回復する。装備モンスターが自分フィールド上から手札に戻る事によってこのカードが墓地へ送られた時、このカードを手札に戻す。
+  ko: |-
+    스피릿 몬스터에만 장착 가능. 장착 몬스터가 전투에 의해서 상대 몬스터를 파괴하고 묘지로 보냈을 때, 파괴한 몬스터의 원래 공격력만큼 자신의 라이프 포인트를 회복한다. 장착 몬스터가 자신 필드 위에서 패로 되돌아가는 것에 의해서 이 카드가 묘지로 보내졌을 때, 이 카드를 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    灵魂怪兽才能装备。装备怪兽战斗破坏对方怪兽送去墓地时，自己基本分回复破坏的怪兽的原本攻击力的数值。装备怪兽从自己场上回到手卡让这张卡被送去墓地时，这张卡回到手卡。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: OrbofYasaka-TDGS-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: TDGS-EN055
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  de:
+  - set_number: TDGS-DE055
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  es:
+  - set_number: TDGS-SP055
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  fr:
+  - set_number: TDGS-FR055
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  it:
+  - set_number: TDGS-IT055
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  ja:
+  - set_number: TDGS-JP055
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  ko:
+  - set_number: TDGS-KR055
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 32298
+master_duel_rarity: N

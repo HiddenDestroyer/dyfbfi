@@ -1,0 +1,277 @@
+konami_id: 11588
+password: 58169731
+name:
+  en: Wall of Disruption
+  de: Mauer der Störung
+  es: Pared de Disrupción
+  fr: Mur de l'Interruption
+  it: Muro di Disturbo
+  pt: Parede da Disrupção
+  ja: <ruby>分<rt>ぶん</rt></ruby><ruby>断<rt>だん</rt></ruby>の<ruby>壁<rt>かべ</rt></ruby>
+  ja_romaji: Bundan no Kabe
+  ko: 분단의 벽
+  ko_rr:
+  zh-TW: 分斷之壁
+  zh-CN: 分断之壁
+text:
+  en: |-
+    When an opponent's monster declares an attack: All Attack Position monsters your opponent currently controls lose 800 ATK for each monster they control.
+  de: |-
+    Wenn ein Monster eines Gegners einen Angriff deklariert: Alle Monster in Angriffsposition, die dein Gegner derzeit kontrolliert, verlieren für jedes Monster, das er kontrolliert, 800 ATK.
+  es: |-
+    Cuando un monstruo del adversario declara un ataque: todos los monstruos en Posición de Ataque que controle tu adversario en este momento pierden 800 ATK por cada monstruo que controle.
+  fr: |-
+    Lorsqu'un monstre de l'adversaire déclare une attaque : tous les monstres en Position d'Attaque actuellement contrôlés par votre adversaire perdent 800 ATK pour chaque monstre qu'il contrôle.
+  it: |-
+    Quando un mostro dell'avversario dichiara un attacco: tutti i mostri in Posizione di Attacco attualmente controllati dal tuo avversario perdono 800 ATK per ogni mostro che controlla.
+  pt: |-
+    Quando um monstro do oponente declarar um ataque: todos os monstros em Posição de Ataque que seu oponente controla atualmente perdem 800 de ATK para cada monstro que ele controla.
+  ja: |-
+    ①：相手モンスターの攻撃宣言時に発動できる。相手フィールドの全ての攻撃表示モンスターの攻撃力は、相手フィールドのモンスターの数×８００ダウンする。
+  ko: |-
+    ①: 상대 몬스터의 공격 선언시에 발동할 수 있다. 상대 필드의 모든 공격 표시 몬스터의 공격력은, 상대 필드의 몬스터 수 × 800 내린다.
+  zh-TW:
+  zh-CN: |-
+    ①：对方怪兽的攻击宣言时才能发动。对方场上的全部攻击表示怪兽的攻击力下降对方场上的怪兽数量×800。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: WallofDisruption-ST16-JP-C.png
+  illustration: WallofDisruption-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: WallofDisruption-SBC2-NA-C-1E.png
+  illustration: WallofDisruption-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: SECE-EN068
+    set_name: Secrets of Eternity
+    rarities:
+    - Common
+  - set_number: SP15-EN049
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-EN237
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: YS16-EN033
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: SGX1-ENC20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-EN005
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Ultra Rare
+  - set_number: SGX3-ENH20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-ENI33
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: SBC2-ENF19
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  de:
+  - set_number: SECE-DE068
+    set_name: Secrets of Eternity
+    rarities:
+    - Common
+  - set_number: SP15-DE049
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-DE237
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: YS16-DE033
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: SGX1-DEC20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-DE005
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Ultra Rare
+  - set_number: SGX3-DEH20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-DEI33
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: SECE-SP068
+    set_name: Secrets of Eternity
+    rarities:
+    - Common
+  - set_number: SP15-SP049
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-SP237
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: YS16-SP033
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: SGX1-SPC20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-SP005
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Ultra Rare
+  - set_number: SGX3-SPH20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-SPI33
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: SECE-FR068
+    set_name: Secrets of Eternity
+    rarities:
+    - Common
+  - set_number: SP15-FR049
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-FR237
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: YS16-FR033
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: SGX1-FRC20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-FR005
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Ultra Rare
+  - set_number: SGX3-FRH20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-FRI33
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: SECE-IT068
+    set_name: Secrets of Eternity
+    rarities:
+    - Common
+  - set_number: SP15-IT049
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-IT237
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: YS16-IT033
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: SGX1-ITC20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-IT005
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Ultra Rare
+  - set_number: SGX3-ITH20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-ITI33
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SECE-PT068
+    set_name: Secrets of Eternity
+    rarities:
+    - Common
+  - set_number: SP15-PT049
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-PT237
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: YS16-PT033
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  - set_number: SGX1-PTC20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-PT005
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Ultra Rare
+  - set_number: SGX3-PTH20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC1-PTI33
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: SECE-JP068
+    set_name: Secrets of Eternity
+    rarities:
+    - Common
+  - set_number: ST16-JP033
+    set_name: Starter Deck 2016
+    rarities:
+    - Common
+  ko:
+  - set_number: SECE-KR068
+    set_name: Secrets of Eternity
+    rarities:
+    - Common
+  - set_number: ST16-KR033
+    set_name: Starter Deck 2016
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Limited 3
+yugipedia_page_id: 319184
+master_duel_rarity: N

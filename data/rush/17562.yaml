@@ -1,0 +1,72 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 17562
+name:
+  en: Dark Factory of Mass Production
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>闇<rt>やみ</rt></ruby>の<ruby>量<rt>りょう</rt></ruby><ruby>産<rt>さん</rt></ruby><ruby>工<rt>こう</rt></ruby><ruby>場<rt>じょう</rt></ruby>
+  ja_romaji:
+  ko: 어둠의 양산공장
+  ko_rr: Eodeum-ui Yangsan-gongjang
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 2 Normal Monsters from your Graveyard to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地の通常モンスター２体を選んで手札に加える。
+  ko: |-
+    자신 묘지의 일반 몬스터 2장을 고르고 패에 넣는다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+legend: true
+images:
+- index: 1
+  image: DarkFactoryofMassProduction-RD5TH1-JP-SPR.png
+sets:
+  ja:
+  - set_number: RD/GRD0-JP003
+    set_name: Go Rush Deck Bonus Cards
+    rarities:
+    - Normal Parallel Rare
+  - set_number: RD/5TH1-JP082
+    set_name: 5th Anniversary Pack
+    rarities:
+    - Super Parallel Rare
+  ko:
+  - set_number: RD/GRD0-KR003
+    set_name: Go Rush Deck Bonus Cards
+    rarities:
+    - Normal Parallel Rare
+  - set_number: RD/5TH1-KR082
+    set_name: 5th Anniversary Pack
+    rarities:
+    - Super Parallel Rare
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 714457

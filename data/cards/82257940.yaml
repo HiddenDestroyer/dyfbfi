@@ -1,0 +1,105 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11661
+password: 82257940
+name:
+  en: Gift Exchange
+  de: Geschenkaustausch
+  es: Intercambio de Regalos
+  fr: Échange de Cadeaux
+  it: Scambio di Doni
+  pt: Troca de Presentes
+  ja: プレゼント<ruby>交<rt>こう</rt></ruby><ruby>換<rt>かん</rt></ruby>
+  ja_romaji: Purezento Kōkan
+  ko: 선물교환
+  ko_rr:
+  zh-TW: 禮物交換
+  zh-CN: 礼物交换
+text:
+  en: |-
+    Both players banish 1 card from their Decks, face-down, and if they do, during the End Phase of this turn, both players add to their hands the card their opponent banished by this effect.
+  de: |-
+    Beide Spieler verbannen 1 Karte von ihren Decks verdeckt und falls sie dies tun, fügen beide Spieler ihren Händen während der End Phase dieses Spielzugs die Karte hinzu, die ihr Gegner durch diesen Effekt verbannt hat.
+  es: |-
+    Ambos jugadores destierran 1 carta en sus Decks, boca abajo y, si lo hacen, durante la End Phase de este turno, ambos jugadores añaden a su mano la carta que su adversario desterró por este efecto.
+  fr: |-
+    Chaque joueur bannit face verso 1 carte depuis son Deck, et s'ils le font, durant la End Phase de ce tour, chaque joueur ajoute la carte bannie par son adversaire par cet effet à sa main.
+  it: |-
+    Entrambi i giocatori bandiscono 1 carta dal loro Deck, coperta, e, se lo fanno, durante la End Phase di questo turno, entrambi i giocatori aggiungono alla loro mano la carta che il loro avversario ha bandito con questo effetto.
+  pt: |-
+    Os dois duelistas banem 1 card de seus Decks, com a face para baixo, e se isso acontecer, durante a Fase Final deste turno, os dois duelistas adicionam às suas mãos o card banido pelo seu oponente por este efeito.
+  ja: |-
+    ①：お互いのプレイヤーは、それぞれ自分のデッキからカード１枚を選んで裏側表示で除外する。このターンのエンドフェイズに、お互いはそれぞれ相手となるプレイヤーが除外したそのカードを自分の手札に加える。
+  ko: |-
+    ①: 양쪽 플레이어는, 각각 자신의 덱에서 카드 1장을 고르고 뒷면 표시로 제외한다. 이 턴의 엔드 페이즈에, 서로는 각각 상대 플레이어가 제외한 그 카드를 자신의 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    ①：双方各自从自身牌组挑选1张卡以里侧除外。在此回合的结束阶段，双方各自将对手除外的该卡加入自己手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: GiftExchange-AC18-EN-SR-1E.png
+sets:
+  en:
+  - set_number: MACR-EN090
+    set_name: Maximum Crisis
+    rarities:
+    - Common
+  - set_number: AC18-EN016
+    set_name: Yu-Gi-Oh! Advent Calendar (2018)
+    rarities:
+    - Super Rare
+  de:
+  - set_number: MACR-DE090
+    set_name: Maximum Crisis
+    rarities:
+    - Common
+  - set_number: AC18-DE016
+    set_name: Yu-Gi-Oh! Advent Calendar (2018)
+    rarities:
+    - Super Rare
+  es:
+  - set_number: MACR-SP090
+    set_name: Maximum Crisis
+    rarities:
+    - Common
+  fr:
+  - set_number: MACR-FR090
+    set_name: Maximum Crisis
+    rarities:
+    - Common
+  it:
+  - set_number: MACR-IT090
+    set_name: Maximum Crisis
+    rarities:
+    - Common
+  pt:
+  - set_number: MACR-PT090
+    set_name: Maximum Crisis
+    rarities:
+    - Common
+  ja:
+  - set_number: JF15-JP010
+    set_name: Jump Festa 2015 - Promotion Pack
+    rarities:
+    - Normal Parallel Rare
+  - set_number: DF16-JP005
+    set_name: Duelist Festival 2016 - Promotion Pack
+    rarities:
+    - Common
+  ko:
+  - set_number: AE07-KR021
+    set_name: Advanced Event Pack 2015 Vol.1
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DBGV-SC054
+    set_name: 'Deck-Build Pack: Glorious Victors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 379610
+master_duel_rarity: SR

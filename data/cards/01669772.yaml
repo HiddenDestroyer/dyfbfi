@@ -1,0 +1,135 @@
+konami_id: 6225
+password: 1669772
+name:
+  en: Spell Purification
+  de: Zauber-Reinigung
+  es: Purificación de Hechizo
+  fr: Purification de Magie
+  it: Purificazione Magica
+  pt: Purificação de Magia
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>力<rt>りょく</rt></ruby><ruby>浄<rt>じょう</rt></ruby><ruby>化<rt>か</rt></ruby>
+  ja_romaji: Maryoku Jōka
+  ko: 마력정화
+  ko_rr:
+  zh-TW: 魔力淨化
+  zh-CN: 魔力净化
+text:
+  en: |-
+    Discard 1 card; destroy all face-up Continuous Spells on the field.
+  de: |-
+    Wirf 1 Karte ab; zerstöre alle offenen Permanenten Zauber auf dem Spielfeld.
+  es: |-
+    Descarta 1 carta; destruye todas las Mágicas Continuas boca arriba en el Campo.
+  fr: |-
+    Défaussez 1 carte ; détruisez toutes les Magies Continues face recto sur le Terrain.
+  it: |-
+    Scarta 1 carta; distruggi tutte le Magie Continue scoperte sul Terreno.
+  pt: |-
+    Descarte 1 card da sua mão. Destrúa todos os Cards de Magia Contínua no Campo com a face para cima.
+  ja: |-
+    手札を１枚捨てる。フィールド上に表側表示で存在する永続魔法カードを全て破壊する。
+  ko: |-
+    패를 1장 버린다. 필드 위에 앞면 표시로 존재하는 지속 마법 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    丢弃1张手卡。场上表侧表示存在的永续魔法卡全部破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SpellPurification-SBCB-EN-C-1E.png
+sets:
+  en:
+  - set_number: RDS-EN058
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-EN118
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBCB-EN196
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  de:
+  - set_number: RDS-DE058
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-DE118
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBCB-DE196
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  es:
+  - set_number: RDS-SP058
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-SP118
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBCB-SP196
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: RDS-FR058
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-FR118
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBCB-FR196
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  it:
+  - set_number: RDS-IT058
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-IT118
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBCB-IT196
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: RDS-PT058
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  ja:
+  - set_number: RDS-JP058
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: EE3-JP118
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: RDS-KR058
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: HGP3-KR118
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 12905
+master_duel_rarity: N

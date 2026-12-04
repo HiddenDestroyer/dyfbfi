@@ -1,0 +1,83 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8853
+password: 49600724
+name:
+  en: Crevice Into the Different Dimension
+  de: Mauerspalt in die andere Dimension
+  es: Grieta a una Dimensión Diferente
+  fr: Brèche Interdimensionnelle
+  it: Fessura Verso l'Altra Dimensione
+  pt: Fissura para Diversas Dimensões
+  ja: <ruby>異<rt>い</rt></ruby><ruby>次<rt>じ</rt></ruby><ruby>元<rt>げん</rt></ruby>への<ruby>隙<rt>すき</rt></ruby><ruby>間<rt>ま</rt></ruby>
+  ja_romaji: Ijigen eno Sukima
+  ko: 이차원으로의 극간
+  ko_rr:
+  zh-TW: 通往異次元的縫隙
+  zh-CN: 通往异次元的缝隙
+text:
+  en: |-
+    Declare 1 Attribute and select a total of 2 monsters with that Attribute from the Graveyards. Remove those monsters from play.
+  de: |-
+    Nenne 1 Eigenschaft und wähle insgesamt 2 Monster mit der genannten Eigenschaft in den Friedhöfen. Entferne die gewählten Monster aus dem Spiel.
+  es: |-
+    Declara 1 Atributo y selecciona 2 monstruos con ese Atributo en los Cementerios. Retira del juego a esos monstruos.
+  fr: |-
+    Déclarez 1 Attribut et sélectionnez un total de 2 monstres avec cet Attribut depuis les Cimetières. Retirez ces monstres du jeu.
+  it: |-
+    Dichiara 1 Attributo e scegli un totale di 2 mostri con quell'Attributo dai Cimiteri. Rimuovi dal gioco quei mostri.
+  pt:
+  ja: |-
+    属性を１つ宣言し、お互いの墓地に存在する宣言した属性のモンスターを合計２体選択して発動する。選択したモンスターをゲームから除外する。
+  ko: |-
+    속성을 1개 선언하고, 서로의 묘지에 존재하는 선언한 속성의 몬스터를 합계 2장 선택하고 발동한다. 선택한 몬스터를 게임에서 제외한다.
+  zh-TW:
+  zh-CN: |-
+    宣言1个属性，选择双方墓地存在的宣言的属性的怪兽合计2只发动。选择的怪兽从游戏中除外。
+card_type: Trap
+property: Normal
+series:
+- D.D.
+images:
+- index: 1
+  image: CreviceIntotheDifferentDimension-TSHD-EN-C-1E.png
+sets:
+  en:
+  - set_number: TSHD-EN078
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: TSHD-DE078
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  es:
+  - set_number: TSHD-SP078
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  fr:
+  - set_number: TSHD-FR078
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  it:
+  - set_number: TSHD-IT078
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  ja:
+  - set_number: TSHD-JP078
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  ko:
+  - set_number: TSHD-KR078
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 127196
+master_duel_rarity: R

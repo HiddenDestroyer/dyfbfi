@@ -1,0 +1,159 @@
+konami_id: 8515
+password: 43262273
+name:
+  en: Appointer of the Red Lotus
+  de: Ernenner des roten Lotus
+  es: Encargado del Loto Rojo
+  fr: Émissaire du Lotus Écarlate
+  it: Designatore del Loto Rosso
+  pt: Designador da Lotus Vermelha
+  ja: <ruby>紅<rt>ぐ</rt></ruby><ruby>蓮<rt>れん</rt></ruby>の<ruby>指<rt>し</rt></ruby><ruby>名<rt>めい</rt></ruby><ruby>者<rt>しゃ</rt></ruby>
+  ja_romaji: Guren no Shimeisha
+  ko: 홍연의 지명자
+  ko_rr: Hong-yeon-ui Jimyeongja
+  zh-TW: 紅蓮的指名者
+  zh-CN: 红莲指名者
+text:
+  en: |-
+    Pay 2000 LP and reveal your entire hand; look at your opponent's hand and banish 1 card from their hand, until your opponent's next End Phase.
+  de: |-
+    Zahle 2000 LP und zeige deine gesamte Hand vor; sieh dir die Hand deines Gegners an und verbanne bis zur nächsten End Phase deines Gegners 1 Karte von seiner Hand.
+  es: |-
+    Paga 2000 LP y muestra toda tu mano; mira la mano de tu adversario y, hasta la próxima End Phase de tu adversario, destierra 1 carta de su mano.
+  fr: |-
+    Payez 2000 LP et révélez toute votre main ; regardez la main de votre adversaire, et bannissez 1 carte depuis sa main jusqu'à la prochaine End Phase de votre adversaire.
+  it: |-
+    Paga 2000 LP e rivela tutta la tua mano; guarda la mano del tuo avversario e bandisci 1 carta dalla sua mano, fino alla prossima End Phase del tuo avversario.
+  pt: |-
+    Pague 2000 PV e revele toda a sua mão; olhe a mão do seu oponente e bana 1 card da mão dele até a próxima Fase Final do seu oponente.
+  ja: |-
+    ①：２０００ＬＰを払い、手札を全て相手に見せて発動できる。相手の手札を確認し、その中から１枚を選んで、次の相手エンドフェイズまで除外する。
+  ko: |-
+    ①: 2000 LP를 지불하여, 패를 전부 상대에게 보여주고 발동할 수 있다. 상대의 패를 확인하고, 그 중에서 1장을 골라, 다음 상대 엔드 페이즈까지 제외한다.
+  zh-TW:
+  zh-CN: |-
+    ①：支付2000LP，向对手出示所有手牌可以发动。确认对手的手牌，挑选其中1张，直至下个对手的结束阶段为止以表侧除外。
+card_type: Trap
+property: Normal
+series:
+- Designator
+images:
+- index: 1
+  image: AppointeroftheRedLotus-SDFC-EN-C-1E.png
+sets:
+  en:
+  - set_number: SOVR-EN080
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: OP14-EN011
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Super Rare
+  - set_number: SDFC-EN035
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  de:
+  - set_number: SOVR-DE080
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: OP14-DE011
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Super Rare
+  - set_number: SDFC-DE035
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  es:
+  - set_number: SOVR-SP080
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: OP14-SP011
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Super Rare
+  - set_number: SDFC-SP035
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  fr:
+  - set_number: SOVR-FR080
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: OP14-FR011
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Super Rare
+  - set_number: SDFC-FR035
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  it:
+  - set_number: SOVR-IT080
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: OP14-IT011
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Super Rare
+  - set_number: SDFC-IT035
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  pt:
+  - set_number: OP14-PT011
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Super Rare
+  - set_number: SDFC-PT035
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  ja:
+  - set_number: SOVR-JP080
+    set_name: Stardust Overdrive
+    rarities:
+    - Normal Rare
+  - set_number: SD40-JP035
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  - set_number: SR14-JP038
+    set_name: 'Structure Deck R: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  ko:
+  - set_number: SOVR-KR080
+    set_name: Stardust Overdrive
+    rarities:
+    - Normal Rare
+  - set_number: SD40-KR035
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  - set_number: SR14-KR038
+    set_name: 'Structure Deck R: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: HB01-SCP02
+    set_name: 'Hundred Battles Deck: Glamour of Traptrix Deck Enhancement Pack'
+    rarities:
+    - Secret Rare
+  - set_number: LOCR-SC076
+    set_name: 'Limit Over Collection: The Rivals'
+    rarities:
+    - Super Rare
+    - Collector's Rare
+    - Prismatic Secret Rare
+limit_regulation:
+  tcg: Forbidden
+  ocg: Limited
+yugipedia_page_id: 102337
+master_duel_rarity: N

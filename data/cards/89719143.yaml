@@ -1,0 +1,114 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11163
+password: 89719143
+name:
+  en: Final Fusion
+  de: Finale Fusion
+  es: Fusión Final
+  fr: Ultime Fusion
+  it: Fusione Finale
+  pt: Fusão Final
+  ja: <ruby>決<rt>けっ</rt></ruby><ruby>戦<rt>せん</rt></ruby><ruby>融<rt>ゆう</rt></ruby><ruby>合<rt>ごう</rt></ruby>－ファイナル・フュージョン
+  ja_romaji: Kessen Yūgō - Fainaru Fyūjon
+  ko: 결전융합－파이널 퓨전
+  ko_rr:
+  zh-TW: 決戰融合－最終結合
+  zh-CN: 决战融合－最终结合
+text:
+  en: |-
+    During either player's Battle Step, when a Fusion Monster you control battles an opponent's Fusion Monster: Target both those Fusion Monsters; negate the attack, and if you do, each player takes damage equal to the combined ATK of both those Fusion Monsters.
+  de: |-
+    Während des Battle Steps eines beliebigen Spielers, wenn ein Fusionsmonster, das du kontrollierst, gegen ein Fusionsmonster eines Gegners kämpft: Wähle die beiden Fusionsmonster; annulliere den Angriff und falls du dies tust, erhält jeder Spieler Schaden in Höhe der kombinierten ATK der beiden Fusionsmonster.
+  es: |-
+    Durante el Battle Step de cualquier jugador, cuando un Monstruo de Fusión que controles batalla con un Monstruo de Fusión del adversario: selecciona ambos Monstruos de Fusión; niega el ataque y, si lo haces, cada jugador recibe daño igual al ATK combinado de ambos Monstruos de Fusión.
+  fr: |-
+    Durant la Battle Step de chaque joueur, lorsqu'un Monstre Fusion que vous contrôlez combat un Monstre Fusion de l'adversaire : ciblez les deux Monstres Fusion ; annulez l'attaque, et si vous le faites, chaque joueur reçoit des dommages égaux à la somme des ATK des deux Monstres Fusion.
+  it: |-
+    Durante il Battle Step di qualsiasi giocatore, quando un Mostro Fusione che controlli combatte con un Mostro Fusione dell'avversario: scegli come bersaglio entrambi quei Mostri Fusione; annulla l'attacco e, se lo fai, ogni giocatore subisce danno pari alla somma degli ATK di entrambi quei Mostri Fusione.
+  pt: |-
+    Durante a Etapa de Batalha de cada duelista, quando um Monstro de Fusão que você controla batalhar um Monstro de Fusão do oponente: escolha os dois Monstros de Fusão; negue o ataque e, se isso acontecer, cada duelista sofre dano igual ao ATK combinado dos dois Monstros de Fusão.
+  ja: |-
+    ①：自分フィールドの融合モンスターが相手フィールドの融合モンスターと戦闘を行うバトルステップに、その融合モンスター２体を対象として発動できる。その攻撃を無効にし、お互いのプレイヤーはその融合モンスター２体の攻撃力の合計分のダメージを受ける。
+  ko: |-
+    ①: 자신 필드의 융합 몬스터가 상대 필드의 융합 몬스터와 전투를 실행하는 배틀 스텝에, 그 융합 몬스터 2장을 대상으로 하고 발동할 수 있다. 그 공격을 무효로 하고, 양쪽 플레이어는 그 융합 몬스터 2장의 공격력 합계만큼의 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上的融合怪兽和对方场上的融合怪兽进行战斗的战斗步骤，以那2只融合怪兽为对象才能发动。那次攻击无效，双方玩家受到那2只融合怪兽的攻击力合计数值的伤害。
+card_type: Trap
+property: Normal
+series:
+- Polymerization
+- Fusion
+images:
+- index: 1
+  image: FinalFusion-DLCS-EN-C-1E.png
+sets:
+  en:
+  - set_number: DRLG-EN018
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DLCS-EN020
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  de:
+  - set_number: DRLG-DE018
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DLCS-DE020
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  es:
+  - set_number: DRLG-SP018
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DLCS-SP020
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  fr:
+  - set_number: DRLG-FR018
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DLCS-FR020
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  it:
+  - set_number: DRLG-IT018
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DLCS-IT020
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  pt:
+  - set_number: DRLG-PT018
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DLCS-PT020
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  ja:
+  - set_number: CPL1-JP018
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Common
+  ko:
+  - set_number: CPL1-KR018
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 20593
+master_duel_rarity: SR

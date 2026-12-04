@@ -1,0 +1,200 @@
+konami_id: 4329
+password: 91595718
+name:
+  en: Book of Secret Arts
+  de: Buch der geheimen Künste
+  es: Libro de Artes Secretas
+  fr: Livre d'Arts Secrets
+  it: Libro delle Arti Segrete
+  pt: Livro das Artes Secretas
+  ja: <ruby>秘<rt>ひ</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>の<ruby>書<rt>しょ</rt></ruby>
+  ja_romaji: Hijutsu no Sho
+  ko: 비술서
+  ko_rr:
+  zh-TW: 秘術之書
+  zh-CN: 秘术之书
+text:
+  en: |-
+    A Spellcaster-Type monster equipped with this card increases its ATK and DEF by 300 points.
+  de: |-
+    Ein Monster vom Typ Hexer, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.
+  es: |-
+    Un monstruo de Tipo Lanzador de Conjuros equipado con esta carta aumenta su ATK y su DEF en 300 puntos.
+  fr: |-
+    Un monstre de Type Magicien équipé de cette carte augmente son ATK et sa DEF de 300 points.
+  it: |-
+    Un mostro di Tipo Incantatore equipaggiato con questa carta aumenta i propri ATK e DEF di 300 punti.
+  pt: |-
+    Um monstro do Tipo Mago equipado com este card aumenta o seu ATK e DEF em 300 pontos.
+  ja: |-
+    <ruby>魔<rt>ま</rt></ruby><ruby>法<rt>ほう</rt></ruby><ruby>使<rt>つか</rt></ruby>い<ruby>族<rt>ぞく</rt></ruby>モンスターにのみ<ruby>装<rt>そう</rt></ruby><ruby>備<rt>び</rt></ruby><ruby>可<rt>か</rt></ruby><ruby>能<rt>のう</rt></ruby>。<ruby>装<rt>そう</rt></ruby><ruby>備<rt>び</rt></ruby>モンスターの<ruby>攻<rt>こう</rt></ruby><ruby>撃<rt>げき</rt></ruby><ruby>力<rt>りょく</rt></ruby>・<ruby>守<rt>しゅ</rt></ruby><ruby>備<rt>び</rt></ruby><ruby>力<rt>りょく</rt></ruby>は３００ポイントアップする。
+  ko: |-
+    마법사족 몬스터에만 장착 가능. 장착 몬스터의 공격력 / 수비력은 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    魔法师族怪兽才能装备。装备怪兽的攻击力·守备力上升300。
+card_type: Spell
+property: Equip
+series:
+- Type Booster
+images:
+- index: 1
+  image: BookofSecretArts-SDY-NA-C-1E.jpg
+  illustration: BookofSecretArts-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: BookofSecretArts-LOB-EN-C-UE-25thAnniversaryEdition.png
+  illustration: BookofSecretArts-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: LOB-EN043
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-EN043
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-043
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SDY-021
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: LOB-E034
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SDY-E019
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: LOB-A043
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SDY-A021
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  de:
+  - set_number: LOB-G034
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SDY-G019
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: LOB-DE043
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S043
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: BIY-S021
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: LOB-SP043
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F034
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: DDY-F019
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: LOB-FR043
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C043
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: DDY-C021
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  it:
+  - set_number: LDD-I034
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: MIY-I019
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: LOB-IT043
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P043
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: DIY-P021
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: LOB-PT043
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.1
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Booster 1
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: EX Starter Box
+    rarities:
+    - Common
+  - set_number: LB-42
+    set_name: Legend of Blue Eyes White Dragon (Japanese)
+    rarities:
+    - Common
+  - set_number: EX-21
+    set_name: EX-R Starter Box
+    rarities:
+    - Common
+  - set_number: DL2-024
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  - set_number: TP21-JP008
+    set_name: Tournament Pack 2012 Vol.1
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K043
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SDY-K021
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: TP14-KR008
+    set_name: Tournament Pack 2012 Vol.14
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 506147
+master_duel_rarity: N

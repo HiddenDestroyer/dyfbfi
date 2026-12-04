@@ -1,0 +1,81 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8847
+password: 40555959
+name:
+  en: Phantom Hand
+  de: Phantomhand
+  es: Mano Fantasma
+  fr: Main Fantôme
+  it: Mano Fantasma
+  pt: Mão Fantasma
+  ja: ハンドレス・フェイク
+  ja_romaji: Handoresu Feiku
+  ko: 핸드리스 페이크
+  ko_rr:
+  zh-TW: 空手假像
+  zh-CN: 空手假象
+text:
+  en: |-
+    Once per turn, if you control a face-up "Infernity" monster(s), you can remove from play all cards in your hand (face-down) until your next Standby Phase.
+  de: |-
+    Einmal pro Spielzug, falls du offene „Ewig infernal“-Monster kontrollierst, kannst du alle Karten in deiner Hand bis zu deiner nächsten Standby Phase verdeckt aus dem Spiel entfernen.
+  es: |-
+    Una vez por turno, si controlas por lo menos 1 monstruo "Inférnico/a" boca arriba, puedes retirar del juego todas las cartas en tu mano (boca abajo) hasta tu próxima Standby Phase.
+  fr: |-
+    Une fois par tour, si vous contrôlez un monstre "Enfernité" face recto, vous pouvez retirer du jeu toutes les cartes dans votre main (face verso) jusqu'à votre prochaine Standby Phase.
+  it: |-
+    Una volta per turno, se controlli uno o più mostri "Demoneterno" scoperti, puoi rimuovere dal gioco coperte tutte le carte nella tua mano, fino alla tua prossima Standby Phase.
+  pt:
+  ja: |-
+    自分フィールド上に「インフェルニティ」と名のついたモンスターが表側表示で存在する場合、１ターンに１度だけ、次の自分のスタンバイフェイズ時まで自分の手札を全て裏側表示でゲームから除外する事ができる。
+  ko: |-
+    자신 필드 위에 "인페르니티"라는 이름이 붙은 몬스터가 앞면 표시로 존재할 경우, 1턴에 1번만 다음 자신의 스텐바이 페이즈시까지 자신의 패를 전부 뒷면 표시로 게임에서 제외할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有名字带有「永火」的怪兽表侧表示存在的场合，1回合只有1次，可以直到下次的自己的准备阶段时把自己手卡全部里侧表示从游戏中除外。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: PhantomHand-TSHD-EN-C-1E.png
+sets:
+  en:
+  - set_number: TSHD-EN072
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: TSHD-DE072
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  es:
+  - set_number: TSHD-SP072
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  fr:
+  - set_number: TSHD-FR072
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  it:
+  - set_number: TSHD-IT072
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  ja:
+  - set_number: TSHD-JP072
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  ko:
+  - set_number: TSHD-KR072
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 514557
+master_duel_rarity: N

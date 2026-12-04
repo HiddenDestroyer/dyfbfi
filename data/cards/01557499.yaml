@@ -1,0 +1,141 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4318
+password: 1557499
+name:
+  en: Silver Bow and Arrow
+  de: Silberpfeil & Bogen
+  es: Arco y Flecha de Plateados
+  fr: Arc et Flèches d'Argent
+  it: Arco d'Argento
+  pt: Arco e Flecha de Prata
+  ja: <ruby>銀<rt>ぎん</rt></ruby>の<ruby>弓<rt>ゆみ</rt></ruby><ruby>矢<rt>や</rt></ruby>
+  ja_romaji: Gin no Yumiya
+  ko: 은화살
+  ko_rr:
+  zh-TW: 銀色弓箭
+  zh-CN: 银色弓箭
+text:
+  en: |-
+    A Fairy-Type monster equipped with this card increases its ATK and DEF by 300 points.
+  de: |-
+    Ein Monster vom Typ Fee, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.
+  es: |-
+    Un monstruo de Tipo Hada equipado con esta carta aumenta su ATK y su DEF en 300 puntos.
+  fr: |-
+    Un monstre de Type Elfe équipé de cette carte augmente son ATK et sa DEF de 300 points.
+  it: |-
+    Un mostro di Tipo Fata equipaggiato con questa carta aumenta i propri ATK e DEF di 300 punti.
+  pt: |-
+    Um monstro do Tipo Anjo equipado com este card aumenta o seu ATK e DEF em 300 pontos.
+  ja: |-
+    天使族モンスターにのみ装備可能。装備モンスターの攻撃力・守備力は３００ポイントアップする。
+  ko: |-
+    천사족만 장착 가능. 장착 몬스터 1장의 공격력과 수비력은 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    天使族怪兽才能装备。装备怪兽的攻击力·守备力上升300。
+card_type: Spell
+property: Equip
+series:
+- Type Booster
+images:
+- index: 1
+  image: SilverBowandArrow-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: LOB-EN091
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-EN091
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-091
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-E071
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-A091
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  de:
+  - set_number: LOB-G071
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-DE091
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S091
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-SP091
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F071
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-FR091
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C091
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  it:
+  - set_number: LDD-I071
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-IT091
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P091
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-PT091
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.3
+    rarities:
+    - Common
+  - set_number: PG-30
+    set_name: Phantom God
+    rarities:
+    - Rare
+  - set_number: DL2-060
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  - set_number: TP15-JP011
+    set_name: Tournament Pack 2010 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K091
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 506365
+master_duel_rarity: N

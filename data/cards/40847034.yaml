@@ -1,0 +1,127 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 21963
+password: 40847034
+name:
+  en: Kewl Tune Playlist
+  de: Kewl-Empfang-Playlist
+  es: Canción Kewl Playlist
+  fr: Playlist du Son Kewl
+  it: Playlist Tune Figo
+  pt: Kewl Tune Playlist
+  ja: キラーチューン・プレイリスト
+  ja_romaji: Kirā Chūn Pureirisuto
+  ko: 킬러튠 플레이리스트
+  ko_rr:
+  zh-TW: 殺手旋律・歌單
+  zh-CN: 杀手旋律・歌单
+text:
+  en: |-
+    Target 1 "Kewl Tune" monster in your field or GY; apply these effects in sequence, also for the rest of this turn after this card resolves, you cannot Special Summon, except Tuners.
+    ● Apply that target's effect that activates when it is sent to the GY as Synchro Material.
+    ● Return that target to the hand.
+    You can activate up to 2 "Kewl Tune Playlist" per turn.
+  de: |-
+    Wähle 1 „Kewl-Empfang“-Monster auf deiner Spielfeldseite oder in deinem Friedhof; führe nacheinander diese Effekte aus, zusätzlich kannst du für den Rest dieses Spielzugs, nachdem diese Karte aufgelöst wurde, keine Spezialbeschwörungen durchführen, außer von Empfängern.
+    ● Führe den Effekt jenes gewählten Ziels aus, der aktiviert wird, wenn es als Synchromaterial auf den Friedhof gelegt wird.
+    ● Gib jenes gewählte Ziel auf die Hand zurück.
+    Du kannst bis zu 2 „Kewl-Empfang-Playlist“ pro Spielzug aktivieren.
+  es: |-
+    Selecciona 1 monstruo "Canción Kewl" en tu Campo o Cementerio; aplica estos efectos en secuencia, y además por el resto de este turno después de que esta carta se resuelva, no puedes Invocar de Modo Especial, excepto Cantantes.
+    ● Aplica el efecto de ese objetivo que se activa cuando es mandado al Cementerio como Material de Sincronía.
+    ● Devuelve a la mano ese objetivo.
+    Puedes activar hasta 2 "Canción Kewl Playlist" por turno.
+  fr: |-
+    Ciblez 1 monstre "Son Kewl" dans votre Terrain ou Cimetière ; appliquez ces effets dans l'ordre, et aussi, le reste de ce tour après la résolution de cette carte, vous ne pouvez pas Invoquer Spécialement (Syntoniseurs exclus).
+    ● Appliquez l'effet de la cible qui s'active lorsqu'elle est envoyée au Cimetière comme Matériel Synchro.
+    ● Renvoyez la cible à la main.
+    Vous pouvez activer max. 2 "Playlist du Son Kewl" par tour.
+  it: |-
+    Scegli come bersaglio 1 mostro "Tune Figo" nel tuo Terreno o Cimitero; applica questi effetti in ordine, inoltre per il resto di questo turno dopo che questa carta si è risolta, non puoi Evocare Specialmente, eccetto Tuner.
+    ● Applica l'effetto di quel bersaglio che si attiva quando viene mandato al Cimitero come Materiale Synchro.
+    ● Fai ritornare quel bersaglio nella mano.
+    Puoi attivare fino a 2 "Playlist Tune Figo" per turno.
+  pt: |-
+    Escolha 1 monstro "Kewl Tune" no seu campo ou Cemitério; aplique esses efeitos em sequência e, além disso, pelo resto deste turno depois que este card resolver, você não pode Invocar por Invocação-Especial, exceto Reguladores.
+    ● Aplique o efeito desse alvo que ativa quando ele é enviado para o Cemitério como Matéria Sincro.
+    ● Devolva o alvo para a mão.
+    Você pode ativar até 2 "Kewl Tune Playlist" por turno.
+  ja: |-
+    このカード名のカードは１ターンに２枚まで発動できる。①：自分のフィールド・墓地の「キラーチューン」モンスター１体を対象として発動できる。以下の効果をそれぞれ適用する。このカードの発動後、ターン終了時まで自分はチューナーしか特殊召喚できない。
+    ●対象のモンスターの、自身がＳ素材として墓地へ送られた場合に発動する効果を適用する。
+    ●対象のモンスターを手札に戻す。
+  ko: |-
+    이 카드명의 카드는 1턴에 2장까지 발동할 수 있다. ①: 자신의 필드 / 묘지의 "킬러튠" 몬스터 1장을 대상으로 하고 발동할 수 있다. 이하의 효과를 각각 적용한다. 이 카드의 발동 후, 턴 종료시까지 자신은 튜너밖에 특수 소환할 수 없다.
+    ●대상 몬스터의, 자신이 싱크로 소재로서 묘지로 보내졌을 경우에 발동하는 효과를 적용한다.
+    ●대상 몬스터를 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合最多可以发动2张。①：以自己场上・墓地的1只“杀手旋律”怪兽为对象可以发动。分别适用以下效果。此卡发动后，直至回合结束时为止，自己仅可特殊召唤协调。
+    ●适用对象怪兽的、自身作为同步素材被送至墓地的情况下发动的效果。
+    ●将对象怪兽放回手牌。
+card_type: Trap
+property: Normal
+series:
+- Kewl Tune
+images:
+- index: 1
+  image: KewlTunePlaylist-PHRE-EN-R-1E.png
+sets:
+  en:
+  - set_number: PHRE-EN041
+    set_name: Phantom Revenge
+    rarities:
+    - Rare
+    - Super Rare
+  de:
+  - set_number: PHRE-DE041
+    set_name: Phantom Revenge
+    rarities:
+    - Rare
+    - Super Rare
+  es:
+  - set_number: PHRE-SP041
+    set_name: Phantom Revenge
+    rarities:
+    - Rare
+    - Super Rare
+  fr:
+  - set_number: PHRE-FR041
+    set_name: Phantom Revenge
+    rarities:
+    - Rare
+    - Super Rare
+  it:
+  - set_number: PHRE-IT041
+    set_name: Phantom Revenge
+    rarities:
+    - Rare
+    - Super Rare
+  pt:
+  - set_number: PHRE-PT041
+    set_name: Phantom Revenge
+    rarities:
+    - Rare
+    - Super Rare
+  ja:
+  - set_number: DBPR-JP041
+    set_name: 'Deck-Build Pack: Phantom Revengers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: DBPR-KR041
+    set_name: 'Deck-Build Pack: Phantom Revengers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DBPR-SC041
+    set_name: 'Deck-Build Pack: Phantom Revengers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1140897
+master_duel_rarity: N

@@ -1,0 +1,112 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 16952
+password: 48784854
+name:
+  en: Heritage of the Light
+  de: Erbe des Lichts
+  es: Herencia de la Luz
+  fr: Héritage de la Lumière
+  it: Retaggio della Luce
+  pt: Herança da Luz
+  ja: <ruby>光<rt>ひかり</rt></ruby>の<ruby>継<rt>けい</rt></ruby><ruby>承<rt>しょう</rt></ruby>
+  ja_romaji: Hikari no Keishō
+  ko: 빛의 계승
+  ko_rr: Bit-ui Gyeseung
+  zh-TW: 光的繼承
+  zh-CN: 光的继承
+text:
+  en: |-
+    If a monster is Ritual, Fusion, Synchro, or Xyz Summoned, while a monster with the same card type (Ritual, Fusion, Synchro, or Xyz) is on the field: You can draw 1 card. You can only use this effect of "Heritage of the Light" once per turn.
+  de: |-
+    Falls ein Monster als Ritual-, Fusions-, Synchro- oder Xyz-Beschwörung beschworen wird, solange ein Monster mit demselben Kartentyp (Ritual, Fusion, Synchro oder Xyz) auf dem Spielfeld liegt: Du kannst 1 Karte ziehen. Du kannst diesen Effekt von „Erbe des Lichts“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Si un monstruo es Invocado por Ritual, Fusión, Sincronía o Xyz, mientras un monstruo con el mismo tipo de carta (Ritual, Fusión, Sincronía o Xyz) está en el Campo: puedes robar 1 carta. Sólo puedes usar este efecto de "Herencia de la Luz" una vez por turno.
+  fr: |-
+    Si un monstre est Invoqué Rituellement, par Fusion, par Synchronisation ou par Xyz, tant qu'un monstre du même type de carte (Rituel, Fusion, Synchro ou Xyz) est sur le Terrain : vous pouvez piocher 1 carte. Vous ne pouvez utiliser cet effet de "Héritage de la Lumière" qu'une fois par tour.
+  it: |-
+    Se un mostro viene Evocato tramite Rituale, Fusione, Synchro o Xyz mentre un mostro con lo stesso tipo di carta (Rituale, Fusione, Synchro o Xyz) è sul Terreno: puoi pescare 1 carta. Puoi utilizzare questo effetto di "Retaggio della Luce" una sola volta per turno.
+  pt: |-
+    Se um monstro for Invocado por Invocação-Ritual, Fusão, Sincro ou Xyz, enquanto um monstro com o mesmo tipo de card (Ritual, Fusão, Sincro ou Xyz) estiver no campo: você pode comprar 1 card. Você só pode usar este efeito de "Herança da Luz" uma vez por turno.
+  ja: |-
+    このカード名の①の効果は１ターンに１度しか使用できない。①：既にフィールドに存在するモンスターと同じ種類（儀式・融合・Ｓ・Ｘ）のモンスターが儀式・融合・Ｓ・Ｘ召喚された場合に発動できる。自分はデッキから１枚ドローする。
+  ko: |-
+    이 카드명의 ①의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 이미 필드에 존재하는 몬스터와 같은 종류(의식 / 융합 / 싱크로 / 엑시즈)의 몬스터가 의식 / 융합 / 싱크로 / 엑시즈 소환되었을 경우에 발동할 수 있다. 자신은 덱에서 1장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    与场上的怪兽相同种类（仪式·融合·同调·多维）的怪兽被仪式、融合、同调或多维召唤的场合可以发动。自己从卡组抽1张。
+    这个卡名的效果1回合只能使用1次。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: HeritageoftheLight-MP22-EN-UR-1E.png
+sets:
+  en:
+  - set_number: BODE-EN000
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  - set_number: MP22-EN186
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: BODE-DE000
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  - set_number: MP22-DE186
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: BODE-SP000
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  - set_number: MP22-SP186
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: BODE-FR000
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  - set_number: MP22-FR186
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: BODE-IT000
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  - set_number: MP22-IT186
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: BODE-PT000
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  - set_number: MP22-PT186
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: WPP3-JP043
+    set_name: World Premiere Pack 2022
+    rarities:
+    - Common
+  ko:
+  - set_number: WPP3-KR043
+    set_name: World Premiere Pack 2022
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 715290
+master_duel_rarity: N

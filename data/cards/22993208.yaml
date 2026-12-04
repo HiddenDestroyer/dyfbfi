@@ -1,0 +1,156 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10348
+password: 22993208
+name:
+  en: Onslaught of the Fire Kings
+  de: Ansturm der Feuerkönige
+  es: Embestida de los Reyes de Fuego
+  fr: Assaut des Rois du Feu
+  it: Assalto dei Re del Fuoco
+  pt: Investida dos Reis de Fogo
+  ja: <ruby>炎<rt>えん</rt></ruby><ruby>王<rt>おう</rt></ruby>の<ruby>急<rt>きゅう</rt></ruby><ruby>襲<rt>しゅう</rt></ruby>
+  ja_romaji: En'ō no Kyūshū
+  ko: 염왕의 급습
+  ko_rr:
+  zh-TW: 炎王急襲
+  zh-CN: 炎王的急袭
+text:
+  en: |-
+    If only your opponent controls a monster: Special Summon 1 FIRE Beast, Beast-Warrior, or Winged Beast monster from your Deck, but its effects are negated, also destroy it during the End Phase. You can only activate 1 "Onslaught of the Fire Kings" per turn.
+  de: |-
+    Falls nur dein Gegner ein Monster kontrolliert: Beschwöre 1 FEUER Ungeheuer-, Ungeheuer-Krieger- oder Geflügeltes Ungeheuer-Monster als Spezialbeschwörung von deinem Deck, aber seine Effekte werden annulliert, zusätzlich zerstöre es während der End Phase. Du kannst nur 1 „Ansturm der Feuerkönige“ pro Spielzug aktivieren.
+  es: |-
+    Si sólo tu adversario controla un monstruo: Invoca de Modo Especial, desde tu Deck, 1 monstruo Bestia, Guerrero-Bestia o Bestia Alada de FUEGO, pero sus efectos son negados, y además destrúyelo durante la End Phase. Sólo puedes activar 1 "Embestida de los Reyes de Fuego" por turno.
+  fr: |-
+    Si uniquement votre adversaire contrôle un monstre : Invoquez Spécialement 1 monstre FEU Bête, Bête-Guerrier ou Bête Ailée depuis votre Deck, mais ses effets sont annulés, et aussi, détruisez-le durant la End Phase. Vous ne pouvez activer qu'1 "Assaut des Rois du Feu" par tour.
+  it: |-
+    Se solo il tuo avversario controlla un mostro: Evoca Specialmente 1 mostro FUOCO Bestia, Guerriero-Bestia o Bestia Alata dal tuo Deck, ma i suoi effetti sono annullati, inoltre distruggilo durante la End Phase. Puoi attivare solo 1 "Assalto dei Re del Fuoco" per turno.
+  pt: |-
+    Se somente seu oponente controlar um monstro: Invoque por Invocação-Especial 1 monstro Besta, Besta-Guerreira ou Besta Alada de FOGO do seu Deck, mas seus efeitos são negados e, além disso, destrua-o durante a Fase Final. Você só pode ativar 1 "Investida dos Reis de Fogo" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：相手フィールドにのみモンスターが存在する場合に発動できる。デッキから獣族・獣戦士族・鳥獣族の炎属性モンスター１体を特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化され、エンドフェイズに破壊される。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 상대 필드에만 몬스터가 존재할 경우에 발동할 수 있다. 덱에서 야수족 / 야수전사족 / 비행야수족의 화염 속성 몬스터 1장을 특수 소환한다. 이 효과로 특수 소환한 몬스터의 효과는 무효화되고, 엔드 페이즈에 파괴된다.
+  zh-TW: |-
+    对手场上存在怪兽，并且我方场上不存在怪兽的场合可发动。从牌组特殊召唤1只炎属性的兽族、兽战士族、鸟兽族怪兽。以此效果特殊召唤的怪兽的效果被无效化，结束阶段时被破坏。「炎王急襲」1回合只可发动1张。
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。①：仅有对手场上才存在怪兽的情况下可以发动。从牌组将１只兽族・兽战士族・鸟兽族的炎属性怪兽特殊召唤。以此效果特殊召唤的怪兽的效果无效化，将在结束阶段被破坏。
+card_type: Spell
+property: Normal
+series:
+- Fire King
+images:
+- index: 1
+  image: OnslaughtoftheFireKings-SR14-EN-C-1E.png
+sets:
+  en:
+  - set_number: SDOK-EN022
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-EN055
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SR14-EN026
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  de:
+  - set_number: SDOK-DE022
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-DE055
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SR14-DE026
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  es:
+  - set_number: SDOK-SP022
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-SP055
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SR14-SP026
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  fr:
+  - set_number: SDOK-FR022
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-FR055
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SR14-FR026
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  it:
+  - set_number: SDOK-IT022
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-IT055
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SR14-IT026
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  pt:
+  - set_number: SDOK-PT022
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-PT055
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SR14-PT026
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  ja:
+  - set_number: SD24-JP022
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Super Rare
+  - set_number: SR14-JP026
+    set_name: 'Structure Deck R: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD24-KR022
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Super Rare
+  - set_number: SR14-KR026
+    set_name: 'Structure Deck R: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD24-TC022
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Super Rare
+  zh-CN:
+  - set_number: BB01-SC021
+    set_name: Secret Treasures Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 249276
+master_duel_rarity: UR

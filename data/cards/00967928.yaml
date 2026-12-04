@@ -1,0 +1,160 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6277
+password: 967928
+name:
+  en: Penalty Game!
+  de: Strafspiel!
+  es: ¡Partida de Penalización!
+  fr: Pénalité !
+  it: Penalità
+  pt: Jogo Penalty
+  ja: <ruby>罰<rt>ばつ</rt></ruby>ゲーム！
+  ja_romaji: Batsu Gēmu!
+  ko: 페널티 게임!
+  ko_rr:
+  zh-TW: 懲罰遊戲！
+  zh-CN: 惩罚游戏！
+text:
+  en: |-
+    When your opponent has 4 cards in their hand: Activate 1 of these effects.
+    ● Your opponent cannot draw during their next Draw Phase.
+    ● Your opponent cannot activate Spell/Trap Cards this turn.
+  de: |-
+    Wenn dein Gegner 4 Karten in seiner Hand hat: Aktiviere 1 dieser Effekte.
+    ● Dein Gegner kann während seiner nächsten Draw Phase keine Karten ziehen.
+    ● Dein Gegner kann in diesem Spielzug keine Zauber-/Fallenkarten aktivieren.
+  es: |-
+    Cuando tu adversario tiene 4 cartas en su mano: activa 1 de estos efectos.
+    ● Tu adversario no puede robar durante su próxima Draw Phase.
+    ● Tu adversario no puede activar Cartas Mágicas/de Trampa durante este turno.
+  fr: |-
+    Lorsque votre adversaire a 4 cartes dans sa main : activez 1 de ces effets.
+    ● Votre adversaire ne peut pas piocher durant sa prochaine Draw Phase.
+    ● Votre adversaire ne peut activer aucune Carte Magie/Piège ce tour.
+  it: |-
+    Quando il tuo avversario ha 4 carte nella sua mano: attiva 1 di questi effetti.
+    ● Il tuo avversario non può pescare durante la sua prossima Draw Phase.
+    ● Il tuo avversario non può attivare Carte Magia/Trappola durante questo turno.
+  pt: |-
+    Quando o seu adversário tem 4 cards na sua mão, escolha e active 1 dos seguintes efeitos:
+    ● O seu adversário não pode comprar durante a sua própria próxima Draw Phase.
+    ● O seu adversário não pode activar qualquer Card de Magia e/ou Armadilha durante este turno.
+  ja: |-
+    相手の手札が４枚の時、次の効果から１つを選択して発動する。
+    ● 相手は次のドローフェイズにカードをドローできない。
+    ●このターン相手は魔法・罠カードを発動できない。
+  ko: |-
+    상대의 패가 4장일 때, 다음 효과에서 1개를 선택하고 발동한다.
+    ●상대는 다음 드로우 페이즈에 카드를 드로우할 수 없다.
+    ●이 턴, 상대는 마법/함정 카드를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    对方手卡是4张的时候，从下面效果选择1个发动。
+    ●对方在下次的抽卡阶段不能抽卡。
+    ●这个回合对方不能把魔法·陷阱卡发动。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: PenaltyGame-LCYW-EN-C-1E.png
+sets:
+  en:
+  - set_number: FET-EN051
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-EN171
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: LCYW-EN296
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  de:
+  - set_number: FET-DE051
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-DE171
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: LCYW-DE296
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: FET-SP051
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-SP171
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: LCYW-SP296
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: FET-FR051
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-FR171
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: LCYW-FR296
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: FET-IT051
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-IT171
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: LCYW-IT296
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  pt:
+  - set_number: FET-PT051
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  ja:
+  - set_number: FET-JP051
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+  - set_number: EE3-JP171
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+  ko:
+  - set_number: FET-KR051
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: HGP3-KR171
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 13171
+master_duel_rarity: N

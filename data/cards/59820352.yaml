@@ -1,0 +1,187 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5910
+password: 59820352
+name:
+  en: Earth Chant
+  de: Erdgesang
+  es: Canto de la Tierra
+  fr: Chant de la Terre
+  it: Inno alla Terra
+  pt: Cântico da Terra
+  ja: <ruby>大<rt>だい</rt></ruby><ruby>地<rt>ち</rt></ruby><ruby>讃<rt>さん</rt></ruby><ruby>頌<rt>しょう</rt></ruby>
+  ja_romaji: Daichi Sanshō
+  ko: 대지 찬송
+  ko_rr:
+  zh-TW: 大地讚頌
+  zh-CN: 大地赞颂
+text:
+  en: |-
+    This card can be used to Ritual Summon any EARTH Ritual Monster. You must also Tribute monsters from your hand or field whose total Levels exactly equal the Level of the Ritual Monster you Ritual Summon.
+  de: |-
+    Diese Karte kann verwendet werden, um ein beliebiges ERDE Ritualmonster als Ritualbeschwörung zu beschwören. Du musst zusätzlich Monster von deiner Hand oder deiner Spielfeldseite als Tribut anbieten, deren gemeinsame Stufe genau der Stufe des Ritualmonsters entspricht, das du als Ritualbeschwörung beschwörst.
+  es: |-
+    Esta carta puede ser utilizada en la Invocación por Ritual de cualquier Monstruo de Ritual de TIERRA. También debes Sacrificar monstruos en tu mano o Campo cuyos Niveles totales sean exactamente iguales al Nivel del Monstruo de Ritual que estés Invocando por Ritual.
+  fr: |-
+    Cette carte peut être utilisée pour Invoquer Rituellement un Monstre Rituel TERRE. Vous devez aussi Sacrifier des monstres depuis votre main ou Terrain dont le Niveau total est exactement égal au Niveau du Monstre Rituel que vous Invoquez Rituellement.
+  it: |-
+    Questa carta può essere utilizzata per Evocare tramite Rituale qualsiasi Mostro Rituale TERRA. Devi anche offrire come Tributo, dalla tua mano o Terreno, mostri il cui Livello totale sia esattamente pari al Livello del Mostro Rituale che stai Evocando tramite Rituale.
+  pt: |-
+    Este card pode ser usado para a Invocação-Ritual de qualquer Monstro de Ritual de TERRA. Você também deve oferecer como Tributo monstros da sua mão ou do campo cuja soma dos Níveis seja exatamente igual ao Nível do Monstro de Ritual que você Invocar por Invocação-Ritual.
+  ja: |-
+    地属性の儀式モンスターの降臨に使用する事ができる。フィールドか手札から、儀式召喚する地属性モンスターと同じレベルになるように生け贄を捧げなければならない。
+  ko: |-
+    땅 속성 의식 몬스터의 의식 소환에 사용할 수 있다. 필드나 패에서 의식 소환하는 땅 속성 몬스터와 같은 레벨이 되도록 제물을 바쳐야 한다.
+  zh-TW:
+  zh-CN: |-
+    地属性的仪式怪兽降临可以使用。必须从场上或手卡直到让等级变成和仪式召唤的地属性怪兽相同作为祭品。
+card_type: Spell
+property: Ritual
+images:
+- index: 1
+  image: EarthChant-EE2-JP-C.jpg
+  illustration: EarthChant-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: EarthChant-IOC-EN-C-UE-25thAnniversaryEdition.png
+  illustration: EarthChant-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DR2-EN100
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN099
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: LCYW-EN277
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: MP22-EN251
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-EN099
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-099
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  de:
+  - set_number: DR2-DE100
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE099
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: LCYW-DE277
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: MP22-DE251
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-DE099
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP100
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP099
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: LCYW-SP277
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: MP22-SP251
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-SP099
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR100
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR099
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: LCYW-FR277
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: MP22-FR251
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-FR099
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT100
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT099
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: LCYW-IT277
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: MP22-IT251
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-IT099
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: MP22-PT251
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-PT099
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 307-044
+    set_name: Invader of Darkness (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP100
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR099
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR100
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 15005
+master_duel_rarity: R

@@ -1,0 +1,97 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 14782
+password: 720147
+name:
+  en: Generaider Boss Bite
+  de: Generaider-Bossbiss
+  es: Mordisco del Jefe Geneincursor
+  fr: Morsure Boss Genèraideur
+  it: Morso Boss Generaider
+  pt: Mordida do Chefe Generaidor
+  ja: <ruby>王の憤激<rt>ジェネレイド・バイト</rt></ruby>
+  ja_romaji: Jenereido Baito
+  ko: 제너레이드 바이트
+  ko_rr: Jenereideu Baiteu
+  zh-TW: 創王的激憤
+  zh-CN: 创王愤激
+text:
+  en: |-
+    Tribute any number of "Generaider" monsters, then target 1 face-up Xyz Monster you control; attach exactly that many "Generaider" monsters from your hand, field, and/or GY to it, except the monsters Tributed to activate this effect. You can only activate 1 "Generaider Boss Bite" per turn.
+  de: |-
+    Biete eine beliebige Anzahl „Generaider“-Monster als Tribut an und wähle dann 1 offenes Xyz-Monster, das du kontrollierst; hänge genau so viele „Generaider“-Monster von deiner Hand, deiner Spielfeldseite und/oder deinem Friedhof daran an, außer den Monstern, die als Tribut angeboten wurden, um diesen Effekt zu aktivieren. Du kannst nur 1 „Generaider-Bossbiss“ pro Spielzug aktivieren.
+  es: |-
+    Sacrifica cualquier cantidad de monstruos "Geneincursor/a", y después selecciona 1 Monstruo Xyz boca arriba que controles; acóplale exactamente esa cantidad de monstruos "Geneincursor/a" en tu mano, Campo y/o Cementerio, excepto los monstruos Sacrificados para activar este efecto. Sólo puedes activar 1 "Mordisco del Jefe Geneincursor" por turno.
+  fr: |-
+    Sacrifiez un nombre de votre choix de monstres "Genèraideur", puis ciblez 1 Monstre Xyz face recto que vous contrôlez ; attachez-lui exactement autant de monstres "Genèraideur" (monstres Sacrifiés pour activer cet effet exclus) depuis votre main, Terrain et/ou Cimetière. Vous ne pouvez activer qu'1 "Morsure Boss Genèraideur" par tour.
+  it: |-
+    Offri come Tributo un qualsiasi numero di mostri "Generaider", poi scegli come bersaglio 1 Mostro Xyz scoperto che controlli; attacca esattamente quel numero di mostri "Generaider" dalla tua mano, Terreno e/o Cimitero a esso, eccetto i mostri offerti come Tributo per attivare questo effetto. Puoi attivare solo 1 "Morso Boss Generaider" per turno.
+  pt: |-
+    Ofereça como Tributo qualquer número de monstros "Generaidor" e, depois, escolha 1 Monstro Xyz com a face para cima que você controla; associe a ele exatamente esse número de monstros "Generaidor" da sua mão, do campo e/ou do Cemitério, exceto os monstros oferecidos como Tributo para ativar este efeito. Você só pode ativar 1 "Mordida do Chefe Generaidor" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドの「ジェネレイド」モンスターを任意の数だけリリースし、自分フィールドのＸモンスター１体を対象として発動できる。リリースした数だけ自分の手札・フィールド・墓地から、リリースしたモンスター以外の「ジェネレイド」モンスターを選び、対象のモンスターの下に重ねてＸ素材とする。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드의 "제너레이드" 몬스터를 임의의 수만큼 릴리스하고, 자신 필드의 엑시즈 몬스터 1장을 대상으로 하여 발동할 수 있다. 릴리스한 수만큼 자신의 패 / 필드 / 묘지에서, 릴리스한 몬스터 이외의 "제너레이드" 몬스터를 고르고, 대상 몬스터의 아래에 겹쳐 엑시즈 소재로 한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：解放自己场上任意数量的"创王"怪兽，可以自己场上的1只超量怪兽为对象发动。从自己手牌・场上・墓地挑选与解放数量等量的、被解放的怪兽以外的"创王"怪兽，重叠在对象怪兽下方作为超量素材。
+card_type: Trap
+property: Normal
+series:
+- Generaider
+images:
+- index: 1
+  image: GeneraiderBossBite-MYFI-EN-SR-1E.png
+sets:
+  en:
+  - set_number: MYFI-EN039
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  de:
+  - set_number: MYFI-DE039
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  es:
+  - set_number: MYFI-SP039
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: MYFI-FR039
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  it:
+  - set_number: MYFI-IT039
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: MYFI-PT039
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: DBMF-JP039
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: DBMF-KR039
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DBMF-SC039
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 645338
+master_duel_rarity: N

@@ -1,0 +1,69 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 20871
+name:
+  en: Legend Emblem
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: レジェンド・エンブレム
+  ja_romaji: Rejendo Enburemu
+  ko: 레전드 엠블럼
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    You have 10 or more cards in your Deck and 2 or more LIGHT Attribute monsters with 300 DEF in your Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分のデッキのカードが１０枚以上で、自分の墓地にモンスター（光属性／守備力３００）が２体以上いる場合に発動できる。
+  ko: |-
+    자신의 덱의 카드가 10장 이상이고, 자신 묘지에 몬스터(빛 속성 / 수비력 300)가 2장 이상 있을 경우에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 1 Legend monster from your Graveyard to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地のレジェンドモンスター１体を選んで手札に加える。
+  ko: |-
+    자신 묘지의 레전드 몬스터 1장을 고르고 패에 넣는다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Legend
+images:
+- index: 1
+  image: LegendEmblem-RDLGP2-JP-C.png
+sets:
+  ja:
+  - set_number: RD/LGP2-JP053
+    set_name: Neo Legend Awakening Pack
+    rarities:
+    - Common
+    - Secret Rare
+  ko:
+  - set_number: RD/LGP2-KR053
+    set_name: Neo Legend Awakening Pack
+    rarities:
+    - Common
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1077904

@@ -1,0 +1,105 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5398
+password: 61622107
+name:
+  en: Bubble Crash
+  de: Zuviel des Guten
+  es: Ruptura de la Burbuja
+  fr: Crash Boursier
+  it: Sogno Economico Infranto
+  pt: Destruição da Bolha
+  ja: バブル・クラッシュ
+  ja_romaji: Baburu Kurasshu
+  ko: 버블 크래시
+  ko_rr:
+  zh-TW: 泡沫粉碎
+  zh-CN: 泡沫粉碎
+text:
+  en: |-
+    This card can only be activated when any player has 6 or more cards on the field and/or in their hand. The player(s) then select and send cards to their respective Graveyards until the amount remaining on the field and in their hand is 5.
+  de: |-
+    Beide Spieler wählen Karten auf ihrer jeweiligen Spielfeldseite und/oder auf ihrer jeweiligen Hand und legen diese auf den Friedhof, bis sie auf ihrer jeweiligen Spielfeldseite und/oder ihrer jeweiligen Hand nur noch 5 Karten haben.
+  es: |-
+    Esta carta sólo puede ser activada cuando cualquier jugador tiene 6 o más cartas en el Campo y/o en su mano. El jugador (o jugadores) seleccionan y mandan cartas a sus respectivos Cementerios hasta que las cartas en el Campo y en su mano sean 5.
+  fr: |-
+    Cette carte ne peut être activée que lorsqu'un joueur détient 6 cartes ou plus, sur le Terrain ou dans sa main. Les deux joueurs sélectionnent et envoient au Cimetière autant de cartes que nécessaire de leur Terrain ou de leur main jusqu'à ce qu'il reste 5 cartes sur leur Terrain ou dans leur main.
+  it: |-
+    Entrambi i giocatori scelgono e mandano nei rispettivi Cimiteri tante carte quante necessarie dal proprio Terreno e/o dalla loro mano fino a quando non restano con 5 carte sul loro Terreno e/o nella loro mano.
+  pt:
+  ja: |-
+    手札・フィールド上のカードの合計が６枚以上あるプレイヤーは、その合計が５枚になるようにカードを墓地へ送る。
+  ko: |-
+    이 카드는 패와 필드 위 카드의 합계가 6장 이상인 플레이어가 존재할 경우에 발동할 수 있다. 양쪽의 플레이어는 각각 자신 필드 위와 패에 남은 카드의 합계 매수가 5장이 되도록, 그 밖의 카드를 필드 위와 패에서 선택하여 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    手卡·场上的卡合计有6张以上的玩家直到让那个合计变成5张把卡送去墓地。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: BubbleCrash-DB2-EN-C-UE.png
+sets:
+  en:
+  - set_number: LOD-EN090
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: DB2-EN199
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LOD-090
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: DB2-DE199
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP199
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR199
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT199
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  ja:
+  - set_number: MA-42
+    set_name: Mythological Age
+    rarities:
+    - Common
+  - set_number: DL5-081
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP199
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP161
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR090
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: BP2-KR199
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10412
+master_duel_rarity: R

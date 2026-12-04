@@ -1,0 +1,113 @@
+konami_id: 14527
+password: 59778096
+name:
+  en: World Legacy Bestowal
+  de: Verleihung des Weltvermächtnisses
+  es: Otorgamiento del Legado Mundial
+  fr: Octroi de l'Héritage du Monde
+  it: Concessione Eredità del Mondo
+  pt: Concessão do Legado Mundial
+  ja: <ruby>星<rt>せい</rt></ruby><ruby>遺<rt>い</rt></ruby><ruby>物<rt>ぶつ</rt></ruby>の<ruby>選<rt>せん</rt></ruby><ruby>託<rt>たく</rt></ruby>
+  ja_romaji: Seiibutsu no Sentaku
+  ko: 성유물의 선탁
+  ko_rr: Seong-yumul-ui Seontak
+  zh-TW: 星遺物的選託
+  zh-CN: 星遗物之选讬
+text:
+  en: |-
+    Activate 1 of the following effects.
+    ● Send 1 Link Monster your opponent controls to the GY.
+    ● Banish 7 "World Legacy" cards from your GY; add 1 Cyberse monster from your Deck to your hand.
+    You can only activate 1 "World Legacy Bestowal" per turn.
+  de: |-
+    Aktiviere 1 der folgenden Effekte.
+    ● Lege 1 Linkmonster, das dein Gegner kontrolliert, auf den Friedhof.
+    ● Verbanne 7 „Weltvermächtnis“-Karten von deinem Friedhof; füge deiner Hand 1 Cyberse-Monster von deinem Deck hinzu.
+    Du kannst nur 1 „Verleihung des Weltvermächtnisses“ pro Spielzug aktivieren.
+  es: |-
+    Activa 1 de los siguientes efectos.
+    ● Manda al Cementerio 1 Monstruo de Enlace que controle tu adversario.
+    ● Destierra 7 cartas "Legado Mundial" en tu Cementerio; añade a tu mano 1 monstruo Ciberso en tu Deck.
+    Sólo puedes activar 1 "Otorgamiento del Legado Mundial" por turno.
+  fr: |-
+    Activez 1 des effets suivants.
+    ● Envoyez 1 Monstre Lien contrôlé par votre adversaire au Cimetière.
+    ● Bannissez 7 cartes "Héritage du Monde" depuis votre Cimetière ; ajoutez 1 monstre Cyberse depuis votre Deck à votre main.
+    Vous ne pouvez activer qu'1 "Octroi de l'Héritage du Monde" par tour.
+  it: |-
+    Attiva 1 dei seguenti effetti.
+    ● Manda al Cimitero 1 Mostro Link controllato dal tuo avversario.
+    ● Bandisci 7 carte "Eredità del Mondo" dal tuo Cimitero; aggiungi 1 mostro Cyberso dal tuo Deck alla tua mano.
+    Puoi attivare solo 1 "Concessione Eredità del Mondo" per turno.
+  pt: |-
+    Ative 1 dos seguintes efeitos.
+    ● Envie 1 Monstro Link que seu oponente controla para o Cemitério.
+    ● Bana 7 cards "Legado Mundial" do seu Cemitério; adicione 1 monstro Ciberso do seu Deck à sua mão.
+    Você só pode ativar 1 "Concessão do Legado Mundial" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：以下の効果から１つを選択して発動できる。●相手フィールドのリンクモンスター１体を選んで墓地へ送る。●自分の墓地から「星遺物」カード７枚を除外して発動できる。デッキからサイバース族モンスター１体を手札に加える。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 이하의 효과에서 1개를 선택하고 발동할 수 있다.
+    ●상대 필드의 링크 몬스터 1장을 골라 묘지로 보낸다.
+    ●자신 묘지에서 "성유물" 카드 7장을 제외하고 발동할 수 있다. 덱에서 사이버스족 몬스터 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：可从以下效果中选择1个发动。●挑选对手场上的1只连接怪兽送至墓地。●从自己墓地将7张"星遗物"卡除外可以发动。从牌组将1只电子界族怪兽加入手牌。
+card_type: Trap
+property: Normal
+series:
+- World Legacy
+images:
+- index: 1
+  image: WorldLegacyBestowal-RIRA-EN-C-1E.png
+sets:
+  en:
+  - set_number: RIRA-EN074
+    set_name: Rising Rampage
+    rarities:
+    - Common
+  de:
+  - set_number: RIRA-DE074
+    set_name: Rising Rampage
+    rarities:
+    - Common
+  es:
+  - set_number: RIRA-SP074
+    set_name: Rising Rampage
+    rarities:
+    - Common
+  fr:
+  - set_number: RIRA-FR074
+    set_name: Rising Rampage
+    rarities:
+    - Common
+  it:
+  - set_number: RIRA-IT074
+    set_name: Rising Rampage
+    rarities:
+    - Common
+  pt:
+  - set_number: RIRA-PT074
+    set_name: Rising Rampage
+    rarities:
+    - Common
+  ja:
+  - set_number: RIRA-JP074
+    set_name: Rising Rampage
+    rarities:
+    - Common
+  ko:
+  - set_number: RIRA-KR074
+    set_name: Rising Rampage
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP3-SC141
+    set_name: Mega Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 600871
+master_duel_rarity: R

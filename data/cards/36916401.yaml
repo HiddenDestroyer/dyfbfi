@@ -1,0 +1,149 @@
+konami_id: 10791
+password: 36916401
+name:
+  en: Battlin' Boxing Spirits
+  de: Unermüdliche Boxgeister
+  es: Espíritu de los Boxeadores
+  fr: Courage de la Boxe Indomptable
+  it: Spiriti Pugilistici Indomiti
+  pt: Espíritos Boxeadores Obstinados
+  ja: バーニングナックル・スピリッツ
+  ja_romaji: Bāningu Nakkuru Supirittsu
+  ko: 버닝나클 스피릿
+  ko_rr: Beoningnakeul Seupirit
+  zh-TW: 燃燒拳擊・鬥魂
+  zh-CN: 燃烧拳击・斗魂
+text:
+  en: |-
+    Send the top card of your Deck to the GY, then target 1 "Battlin' Boxer" monster in your GY; Special Summon that target in face-up Defense Position. You can only activate 1 "Battlin' Boxing Spirits" per turn.
+  de: |-
+    Lege die oberste Karte deines Decks auf den Friedhof und wähle dann 1 „Unermüdlicher Boxer“-Monster in deinem Friedhof; beschwöre jenes gewählte Ziel als Spezialbeschwörung in die offene Verteidigungsposition. Du kannst nur 1 „Unermüdliche Boxgeister“ pro Spielzug aktivieren.
+  es: |-
+    Manda al Cementerio la carta de la parte superior de tu Deck, y después selecciona 1 monstruo "Boxeador Indómito" en tu Cementerio; Invoca ese objetivo de Modo Especial en Posición de Defensa boca arriba. Sólo puedes activar 1 "Espíritu de los Boxeadores" por turno.
+  fr: |-
+    Envoyez la carte du dessus de votre Deck au Cimetière, puis ciblez 1 monstre "Boxeur Indomptable" dans votre Cimetière ; Invoquez Spécialement la cible en Position de Défense face recto. Vous ne pouvez activer qu'1 "Courage de la Boxe Indomptable" par tour.
+  it: |-
+    Manda la prima carta del tuo Deck al Cimitero, poi scegli come bersaglio 1 mostro "Pugile Indomito" nel tuo Cimitero; Evoca Specialmente quel bersaglio scoperto in Posizione di Difesa. Puoi attivare solo 1 "Spiriti Pugilistici Indomiti" per turno.
+  pt: |-
+    Envie o card do topo do seu Deck para o Cemitério e, depois, escolha 1 monstro "Boxeador Obstinado" no seu Cemitério; Invoque o alvo por Invocação-Especial com a face para cima em Posição de Defesa. Você só pode ativar 1 "Espíritos Boxeadores Obstinados" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：デッキの一番上のカードを墓地へ送り、自分の墓地の「ＢＫ」モンスター１体を対象として発動できる。そのモンスターを守備表示で特殊召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 덱 맨 위의 카드를 묘지로 보내고, 자신 묘지의 "BK(버닝나쿠라)" 몬스터 1장을 대상으로 하여 발동할 수 있다. 그 몬스터를 수비 표시로 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。①：将牌组最上面的卡送至墓地，以自己墓地的１只“燃烧拳斗士”怪兽为对象可以发动。将该怪兽以守备表示特殊召唤。
+card_type: Spell
+property: Normal
+series:
+- Battlin' Boxing
+images:
+- index: 1
+  image: BattlinBoxingSpirits-LD10-EN-C-1E.png
+sets:
+  en:
+  - set_number: SHSP-EN060
+    set_name: Shadow Specters
+    rarities:
+    - Super Rare
+  - set_number: MP14-EN168
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LD10-EN045
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  de:
+  - set_number: SHSP-DE060
+    set_name: Shadow Specters
+    rarities:
+    - Super Rare
+  - set_number: MP14-DE168
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LD10-DE045
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  es:
+  - set_number: SHSP-SP060
+    set_name: Shadow Specters
+    rarities:
+    - Super Rare
+  - set_number: MP14-SP168
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LD10-SP045
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  fr:
+  - set_number: SHSP-FR060
+    set_name: Shadow Specters
+    rarities:
+    - Super Rare
+  - set_number: MP14-FR168
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LD10-FR045
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  it:
+  - set_number: SHSP-IT060
+    set_name: Shadow Specters
+    rarities:
+    - Super Rare
+  - set_number: MP14-IT168
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LD10-IT045
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  pt:
+  - set_number: SHSP-PT060
+    set_name: Shadow Specters
+    rarities:
+    - Super Rare
+  - set_number: MP14-PT168
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LD10-PT045
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  ja:
+  - set_number: SHSP-JP060
+    set_name: Shadow Specters
+    rarities:
+    - Rare
+  - set_number: DP28-JP045
+    set_name: 'Duelist Pack: Duelists of Explosion'
+    rarities:
+    - Common
+  ko:
+  - set_number: SHSP-KR060
+    set_name: Shadow Specters
+    rarities:
+    - Rare
+  - set_number: DP28-KR045
+    set_name: 'Duelist Pack: Duelists of Explosion'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DP29-SC076
+    set_name: 'Duelist Pack: Duelists of Brilliance'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 270085
+master_duel_rarity: R

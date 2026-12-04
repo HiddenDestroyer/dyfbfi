@@ -1,0 +1,111 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 15556
+password: 75025112
+name:
+  en: Free-Range Monsters
+  de: Freilaufende Monster
+  es: Monstruos Libres
+  fr: Monstres Élevés en Plein Air
+  it: Mostri Ruspanti
+  pt: Monstros à Solta
+  ja: <ruby>魍<rt>もう</rt></ruby><ruby>魎<rt>りょう</rt></ruby><ruby>跋<rt>ばっ</rt></ruby><ruby>扈<rt>こ</rt></ruby>
+  ja_romaji: Mōryōbakko
+  ko: 망량발호
+  ko_rr:
+  zh-TW: 魍魎跋扈
+  zh-CN: 魍魉跋扈
+text:
+  en: |-
+    During the Main Phase: Immediately after this effect resolves, Normal Summon/Set 1 monster.
+  de: |-
+    Während der Main Phase: Sofort nachdem dieser Effekt aufgelöst wurde, beschwöre 1 Monster als Normalbeschwörung / setze es Normal.
+  es: |-
+    Durante la Main Phase: inmediatamente después de que se resuelva este efecto, Invoca de Modo Normal/Coloca 1 monstruo.
+  fr: |-
+    Durant la Main Phase : immédiatement après la résolution de cet effet, Invoquez/Posez Normalement 1 monstre.
+  it: |-
+    Durante la Main Phase: immediatamente dopo che questo effetto si è risolto, Evoca Normalmente/Posiziona 1 mostro.
+  pt: |-
+    Durante a Fase Principal: imediatamente depois que este efeito resolver, Invoque 1 monstro por Invocação-Normal/Baixar.
+  ja: |-
+    ①：自分・相手のメインフェイズに発動できる。モンスター１体を通常召喚する。
+  ko: |-
+    ①: 자신 / 상대 메인 페이즈에 발동할 수 있다. 몬스터 1장을 통상 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己·对方的主要阶段才能发动。把1只怪兽通常召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: FreeRangeMonsters-MP21-EN-C-1E.png
+sets:
+  en:
+  - set_number: PHRA-EN077
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-EN215
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  de:
+  - set_number: PHRA-DE077
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-DE215
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  es:
+  - set_number: PHRA-SP077
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-SP215
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  fr:
+  - set_number: PHRA-FR077
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-FR215
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  it:
+  - set_number: PHRA-IT077
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-IT215
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  pt:
+  - set_number: PHRA-PT077
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-PT215
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  ja:
+  - set_number: PHRA-JP077
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  ko:
+  - set_number: PHRA-KR077
+    set_name: Phantom Rage
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 715012
+master_duel_rarity: R

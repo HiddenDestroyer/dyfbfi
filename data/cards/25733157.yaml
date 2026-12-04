@@ -1,0 +1,175 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 13676
+password: 25733157
+name:
+  en: Sky Striker Mecha - Eagle Booster
+  de: Himmelsjäger-Mech - Adlerdüse
+  es: Caza del Cielo Mecha - Amplificador Águila
+  fr: Assaut de l'Air - Mécha - Boost Aigle
+  it: Assaltatrice del Cielo Mecha - Booster Aquila
+  pt: Força Celeste - Mecha - Impulsionador Águia
+  ja: <ruby>閃<rt>せん</rt></ruby><ruby>刀<rt>とう</rt></ruby><ruby>機<rt>き</rt></ruby>－イーグルブースター
+  ja_romaji: Sentōki - Īguru Būsutā
+  ko: 섬도기－이글부스터
+  ko_rr:
+  zh-TW: 閃刀機－鷹式助推器
+  zh-CN: 闪刀机－鹰式助推器
+text:
+  en: |-
+    If you control no monsters in your Main Monster Zone: Target 1 face-up monster on the field; that target is unaffected by card effects this turn, except its own, and if you have 3 or more Spells in your GY, it cannot be destroyed by battle this turn.
+  de: |-
+    Falls du keine Monster in deiner Main-Monsterzone kontrollierst: Wähle 1 offenes Monster auf dem Spielfeld; jenes gewählte Ziel bleibt in diesem Spielzug von Karteneffekten unberührt, außer von seinen eigenen, und falls du 3 oder mehr Zauber in deinem Friedhof hast, kann es in diesem Spielzug nicht durch Kampf zerstört werden.
+  es: |-
+    Si no controlas monstruos en tu Zona de Monstruos Principal: selecciona 1 monstruo boca arriba en el Campo; ese objetivo no es afectado por efectos de cartas este turno, excepto los propios, y si tienes 3 o más Mágicas en tu Cementerio, este turno éste no puede ser destruido en batalla.
+  fr: |-
+    Si vous ne contrôlez aucun monstre dans votre Zone Monstre Main : ciblez 1 monstre face recto sur le Terrain ; la cible n'est pas affectée par des effets de carte (ses propres effets exclus) ce tour, et si vous avez min. 3 Magies dans votre Cimetière, elle ne peut pas être détruite au combat ce tour.
+  it: |-
+    Se non controlli nessun mostro nella tua Zona Mostri Main: scegli come bersaglio 1 mostro scoperto sul Terreno; quel bersaglio è immune agli effetti delle carte in questo turno, eccetto i suoi stessi, e, se hai 3 o più Magie nel tuo Cimitero, esso non può essere distrutto in battaglia in questo turno.
+  pt: |-
+    Se você não controlar nenhum monstro na sua Zona de Monstros Principal: escolha 1 monstro com a face para cima no campo; o alvo não é afetado por efeitos de card neste turno, exceto seus próprios e, se você tiver 3 ou mais Magias no seu Cemitério, ele não pode ser destruído em batalha neste turno.
+  ja: |-
+    ①：自分のメインモンスターゾーンにモンスターが存在しない場合、フィールドの表側表示モンスター１体を対象として発動できる。その表側表示モンスターはターン終了時まで、自身以外のカードの効果を受けない。自分の墓地に魔法カードが３枚以上存在する場合、さらにこのターン、そのモンスターは戦闘では破壊されない。
+  ko: |-
+    ①: 자신 메인 몬스터 존에 몬스터가 존재하지 않을 경우, 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 앞면 표시 몬스터는 턴 종료시까지, 자신 이외의 카드의 효과를 받지 않는다. 자신 묘지에 마법 카드가 3장 이상 존재할 경우, 추가로 이 턴에, 그 몬스터는 전투로는 파괴되지 않는다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己的主要怪兽区域不存在怪兽的情况下，以场上的1只表侧表示怪兽为对象可以发动。该表侧表示怪兽直至回合结束时为止，不受自身以外的卡的效果影响。自己墓地存在3张以上的魔法卡的情况下，进而在此回合，该怪兽不会因战斗被破坏。
+card_type: Spell
+property: Quick-Play
+series:
+- Sky Striker
+images:
+- index: 1
+  image: SkyStrikerMechaEagleBooster-L26D-EN-C-1E.png
+sets:
+  en:
+  - set_number: DASA-EN035
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MP19-EN265
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-ENS15
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: DASA-DE035
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MP19-DE265
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-DES15
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: DASA-SP035
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MP19-SP265
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-SPS15
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: DASA-FR035
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MP19-FR265
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-FRS15
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: DASA-IT035
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MP19-IT265
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-ITS15
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: DASA-PT035
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MP19-PT265
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: L26D-PTS15
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  ja:
+  - set_number: DBDS-JP035
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SLF1-JP048
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  - set_number: DDS2-JP023
+    set_name: 'Deluxe Duel Set: Sky Striker Ace'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: DBDS-KR035
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SLF1-KR048
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  - set_number: DDS1-KR023
+    set_name: 'Deluxe Duel Set: Sky Striker Ace'
+    rarities:
+    - Ultra Rare
+  zh-CN:
+  - set_number: DBDS-SC035
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: QCAC-SC092
+    set_name: Quarter Century Art Collection
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: SGP1-SC049
+    set_name: Time Leap Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 552514
+master_duel_rarity: N

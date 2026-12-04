@@ -1,0 +1,111 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 13450
+password: 29185231
+name:
+  en: Parthian Shot
+  de: Parthisches Manöver
+  es: Disparo Parto
+  fr: Tir Parthe
+  it: Tiro Alla Partica
+  pt: Disparo Parta
+  ja: <ruby>一撃離脱<rt>パルティアンショット</rt></ruby>
+  ja_romaji: Parutian Shotto
+  ko: 파르티안샷
+  ko_rr:
+  zh-TW: 一擊脫離
+  zh-CN: 一击离脱
+text:
+  en: |-
+    At the end of the Battle Phase: It becomes the End Phase of this turn.
+  de: |-
+    Am Ende der Battle Phase: Die End Phase dieses Spielzugs beginnt.
+  es: |-
+    Al final de la Battle Phase: pasa a la End Phase de este turno.
+  fr: |-
+    À la fin de la Battle Phase : passez à la End Phase de ce tour.
+  it: |-
+    Alla fine della Battle Phase: passa alla End Phase di questo turno.
+  pt: |-
+    No final da Fase de Batalha: essa se torna a Fase Final deste turno.
+  ja: |-
+    ①：自分・相手のバトルフェイズ終了時に発動できる。このターンのエンドフェイズになる。
+  ko: |-
+    ①: 자신 / 상대의 배틀 페이즈 종료시에 발동할 수 있다. 이 턴의 엔드 페이즈가 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己·对方的战斗阶段结束时才能发动。变成这个回合的结束阶段。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: ParthianShot-MP18-EN-C-1E.png
+sets:
+  en:
+  - set_number: EXFO-EN079
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-EN222
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: EXFO-DE079
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-DE222
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: EXFO-SP079
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-SP222
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: EXFO-FR079
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-FR222
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: EXFO-IT079
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-IT222
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: EXFO-PT079
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-PT222
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: EXFO-JP079
+    set_name: Extreme Force
+    rarities:
+    - Common
+  ko:
+  - set_number: EXFO-KR079
+    set_name: Extreme Force
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 532134
+master_duel_rarity: N

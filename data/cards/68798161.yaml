@@ -1,0 +1,51 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6631
+password: 68798161
+name:
+  en: Thoroughbred Elf
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: サラブレッド・エルフ
+  ja_romaji: Sarabureddo Erufu
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    During your Main Phase: You can send 1 Equip Spell from your Deck to the GY, then this card gains 500 ATK until the end of your opponent's turn. You can only use this effect of "Thoroughbred Elf" once per turn. When this card destroys an opponent's monster by battle: You can add to your hand, or Special Summon, 1 Level 4 or lower LIGHT Spellcaster monster from your Deck, except "Thoroughbred Elf".
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカード名の①の効果は１ターンに１度しか使用できない。①：自分メインフェイズに発動できる。デッキから装備魔法カード１枚を墓地へ送る。その後、このカードの攻撃力は相手ターン終了時まで５００アップする。②：このカードが戦闘で相手モンスターを破壊した時に発動できる。「サラブレッド・エルフ」を除く、レベル４以下の魔法使い族・光属性モンスター１体をデッキから選び、手札に加えるか特殊召喚する。
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Spellcaster / Effect
+attribute: LIGHT
+level: 4
+atk: 1800
+def: 1500
+images:
+- index: 1
+  image: ThoroughbredElf-VJMP-JP-UR.png
+sets:
+  ja:
+  - set_number: VJMP-JP292
+    set_name: V Jump Fall 2026 subscription bonus
+    rarities:
+    - Ultra Rare
+limit_regulation:
+  tcg: Not yet released
+  ocg: Unlimited
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1187489

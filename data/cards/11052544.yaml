@@ -1,0 +1,146 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8348
+password: 11052544
+name:
+  en: Saber Slash
+  de: Säbelhieb
+  es: Tajo de Sable
+  fr: Lacération de Sabre
+  it: Colpo Sciabola
+  pt: Corte de Sabre
+  ja: セイバー・スラッシュ
+  ja_romaji: Seibā Surasshu
+  ko: 세이버 슬래시
+  ko_rr:
+  zh-TW: 軍刀斬
+  zh-CN: 军刀斩
+text:
+  en: |-
+    Destroy face-up cards on the field equal to the number of Attack Position "X-Saber" monsters you control.
+  de: |-
+    Zerstöre offene Karten auf dem Spielfeld in Höhe der Anzahl der „X-Säbel“-Monster in Angriffsposition, die du kontrollierst.
+  es: |-
+    Destruye cartas boca arriba en el Campo igual al número de monstruos "Sable-X" en Posición de Ataque que controles.
+  fr: |-
+    Détruisez un nombre de cartes face recto sur le Terrain égal au nombre de monstres "Sabre X" en Position d'Attaque que vous contrôlez.
+  it: |-
+    Distruggi carte scoperte sul Terreno pari al numero di mostri "Sciabola-X" in Posizione di Attacco che controlli.
+  pt: |-
+    Destrua cards com a face para cima no campo igual ao número de monstros "Sabre-X" em Posição de Ataque que você controla.
+  ja: |-
+    ①：自分フィールドの攻撃表示の「Ｘ－セイバー」モンスターの数だけ、フィールドの表側表示カードを破壊する。
+  ko: |-
+    ①: 자신 필드의 공격 표시의 "X－세이버" 몬스터의 수만큼, 필드의 앞면 표시 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：依自己场上的攻击表示的“X－军刀”怪兽的数量，将场上的表侧表示卡破坏。
+card_type: Spell
+property: Normal
+series:
+- Saber
+images:
+- index: 1
+  image: SaberSlash-L26D-EN-C-1E.png
+sets:
+  en:
+  - set_number: ANPR-EN058
+    set_name: Ancient Prophecy
+    rarities:
+    - Super Rare
+  - set_number: TU03-EN011
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Rare
+  - set_number: L26D-ENX17
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: ANPR-DE058
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: TU03-DE011
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Rare
+  - set_number: L26D-DEX17
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: ANPR-SP058
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: TU03-SP011
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Rare
+  - set_number: L26D-SPX17
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: ANPR-FR058
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: TU03-FR011
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Rare
+  - set_number: L26D-FRX17
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: ANPR-IT058
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: TU03-IT011
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Rare
+  - set_number: L26D-ITX17
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: L26D-PTX17
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  ja:
+  - set_number: ANPR-JP058
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: DE04-JP032
+    set_name: Duelist Edition Volume 4
+    rarities:
+    - Common
+  - set_number: TW03-JP014
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: ANPR-KR058
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: TW03-KR014
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: TW03-SC022
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 103853
+master_duel_rarity: N

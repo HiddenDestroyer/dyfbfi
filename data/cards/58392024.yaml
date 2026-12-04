@@ -1,0 +1,121 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6360
+password: 58392024
+name:
+  en: Mispolymerization
+  de: Fehlpolymerisation
+  es: Mispolimerización
+  fr: Dépolymérisation
+  it: Depolimerizzazione
+  pt: Despolimerização
+  ja: <ruby>融<rt>ゆう</rt></ruby><ruby>合<rt>ごう</rt></ruby><ruby>失<rt>しっ</rt></ruby><ruby>敗<rt>ぱい</rt></ruby>
+  ja_romaji: Yūgō Shippai
+  ko: 융합 실패
+  ko_rr:
+  zh-TW: 融合失敗
+  zh-CN: 融合失败
+text:
+  en: |-
+    Activate only when a Fusion Monster is Special Summoned. Return all face-up Fusion Monsters to their respective Extra Decks.
+  de: |-
+    Du kannst diese Karte nur aktivieren, wenn ein Fusionsmonster als Spezialbeschwörung beschworen wird. Lege alle offenen Fusionsmonster auf dem Spielfeld in ihre entsprechenden Extra Decks zurück.
+  es: |-
+    Sólo puedes activar esta carta cuando un Monstruo de Fusión es Invocado mediante una Invocación Especial. Devuelve todos los Monstruos de Fusión boca arriba en el Campo a sus respectivos Decks Extra.
+  fr: |-
+    Vous ne pouvez activer cette carte que lorsqu'un Monstre de Fusion est Invoqué par Invocation Spéciale. Renvoyez tous les Monstres de Fusion face recto sur le Terrain dans leur Extra Deck respectif.
+  it: |-
+    Puoi attivare questa carta solo quando un Mostro Fusione viene Evocato tramite Evocazione Speciale. Fai ritornare tutti i Mostri Fusione scoperti sul Terreno nei rispettivi Extra Deck.
+  pt: |-
+    Você pode ativar este card apenas quando um Monstro de Fusão é Invocado, por Invocação-Especial. Devolva todos os Monstros de Fusão no Campo com a face para cima para os respectivos Decks de Fusão.
+  ja: |-
+    融合モンスターが特殊召喚された時に発動する事ができる。フィールド上に存在する全ての融合モンスターを融合デッキに戻す。
+  ko: |-
+    융합 몬스터가 특수 소환되었을 때 발동할 수 있다. 필드 위에 존재하는 모든 융합 몬스터를 융합 덱으로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    融合怪兽特殊召唤时才能发动。场上存在的全部融合怪兽回到融合卡组。
+card_type: Trap
+property: Normal
+series:
+- Polymerization
+images:
+- index: 1
+  image: Mispolymerization-EE3-JP-C.jpg
+  illustration: Mispolymerization-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: Mispolymerization-DR3-EN-C-UE.png
+  illustration: Mispolymerization-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: TLM-EN053
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-EN233
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  de:
+  - set_number: TLM-DE053
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-DE233
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  es:
+  - set_number: TLM-SP053
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-SP233
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  fr:
+  - set_number: TLM-FR053
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-FR233
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  it:
+  - set_number: TLM-IT053
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-IT233
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  pt:
+  - set_number: TLM-PT053
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  ja:
+  - set_number: TLM-JP053
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: EE3-JP233
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: TLM-KR053
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: HGP3-KR233
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16145
+master_duel_rarity: N

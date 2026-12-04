@@ -1,0 +1,94 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12810
+password: 5153769
+name:
+  en: Majespecter Gust
+  de: Majespenster-Böe
+  es: Ráfaga Majespectro
+  fr: Rafale Majesspectre
+  it: Folata Maestospettro
+  pt: Vendaval Majespectro
+  ja: マジェスペクター・ガスト
+  ja_romaji: Majesupekutā Gasuto
+  ko: 마제스펙터 거스트
+  ko_rr:
+  zh-TW: 威風魔靈 突風
+  zh-CN: 威风魔灵・阵风
+text:
+  en: |-
+    Target 1 "Majespecter" card in your Pendulum Zone; Special Summon it.
+  de: |-
+    Wähle 1 „Majespenst“-Karte in deiner Pendelzone; beschwöre sie als Spezialbeschwörung.
+  es: |-
+    Selecciona 1 carta "Majespectro" en tu Zona del Péndulo; Invócala de Modo Especial.
+  fr: |-
+    Ciblez 1 carte "Majesspectre" dans votre Zone Pendule ; Invoquez-la Spécialement.
+  it: |-
+    Scegli come bersaglio 1 carta "Maestospettro" nella tua Zona Pendulum; Evocala Specialmente.
+  pt: |-
+    Escolha 1 card "Majespectro" nas suas Zonas de Pêndulo; Invoque-o por Invocação-Especial.
+  ja: |-
+    ①：自分のＰゾーンの「マジェスペクター」カード１枚を対象として発動できる。そのカードを特殊召喚する。
+  ko: |-
+    ①: 자신의 펜듈럼 존의 "마제스펙터" 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드를 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己的灵摆区域的１张“威风魔灵”卡为对象可以发动。将该卡特殊召唤。
+card_type: Trap
+property: Normal
+series:
+- Majespecter
+images:
+- index: 1
+  image: MajespecterGust-RATE-EN-C-1E.png
+sets:
+  en:
+  - set_number: RATE-EN075
+    set_name: Raging Tempest
+    rarities:
+    - Common
+  de:
+  - set_number: RATE-DE075
+    set_name: Raging Tempest
+    rarities:
+    - Common
+  es:
+  - set_number: RATE-SP075
+    set_name: Raging Tempest
+    rarities:
+    - Common
+  fr:
+  - set_number: RATE-FR075
+    set_name: Raging Tempest
+    rarities:
+    - Common
+  it:
+  - set_number: RATE-IT075
+    set_name: Raging Tempest
+    rarities:
+    - Common
+  pt:
+  - set_number: RATE-PT075
+    set_name: Raging Tempest
+    rarities:
+    - Common
+  ja:
+  - set_number: RATE-JP075
+    set_name: Raging Tempest
+    rarities:
+    - Common
+  ko:
+  - set_number: RATE-KR075
+    set_name: Raging Tempest
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: TM03-SC050
+    set_name: 'Theme Pack: Dragon Sword Trail'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 459087
+master_duel_rarity: N

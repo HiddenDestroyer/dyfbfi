@@ -1,0 +1,73 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23753
+name:
+  en: Healthie Elizalamilla
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ヘルシィ・エリザラミラ
+  ja_romaji: Herushyi Erizaramira
+  ko: 헬시 엘리자라밀라
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During your Main Phase that you Ritual Summoned this card, send 1 monster from your field to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードをリチュアル召喚した自分メインフェイズに、自分フィールドのモンスター１体を墓地へ送って発動できる。
+  ko: |-
+    이 카드를 리추얼 소환한 자신 메인 페이즈에, 자신 필드의 몬스터 1장을 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Gain 700 LP. Then, you can destroy 1 monster on your opponent's field. This turn, you cannot activate the effect of "Healthie Elizalamilla".
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分は７００ＬＰ回復する。その後、相手フィールドのモンスター１体を選んで破壊できる。このターン、自分は「ヘルシィ・エリザラミラ」の効果を発動できない。
+  ko: |-
+    자신은 700 LP 회복한다. 그 후, 상대 필드의 몬스터 1장을 고르고 파괴할 수 있다. 이 턴에, 자신은 "헬시 엘리자라밀라"의 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Pyro / Ritual / Effect
+attribute: DARK
+level: 7
+atk: 1900
+def: 1300
+series:
+- Healthie
+images:
+- index: 1
+  image: HealthieElizalamilla-RDKP26-JP-R.png
+sets:
+  ja:
+  - set_number: RD/KP26-JP041
+    set_name: Headliner of Reigning
+    rarities:
+    - Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/KP26-KR041
+    set_name: Headliner of Reigning
+    rarities:
+    - Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1207700

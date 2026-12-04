@@ -1,0 +1,131 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8684
+password: 44901281
+name:
+  en: Saber Hole
+  de: Säbelloch
+  es: Agujero del Sable
+  fr: Ravin du Sabre
+  it: Buco Sciabola
+  pt: Buraco-Sabre
+  ja: セイバー・ホール
+  ja_romaji: Seibā Hōru
+  ko: 세이버 홀
+  ko_rr:
+  zh-TW: 軍刀空洞
+  zh-CN: 军刀空洞
+text:
+  en: |-
+    When a monster(s) would be Summoned, while you control an "X-Saber" monster: Negate the Summon, and if you do, destroy that monster(s).
+  de: |-
+    Wenn ein oder mehr Monster beschworen würden, solange du ein „X-Säbel“-Monster kontrollierst: Annulliere die Beschwörung und falls du dies tust, zerstöre jene Monster.
+  es: |-
+    Cuando uno o más monstruos fueran a ser Invocados, mientras controles un monstruo "Sable-X": niega la Invocación y, si lo haces, destruye ese o esos monstruos.
+  fr: |-
+    Lorsqu'un ou plusieurs monstres vont être Invoqués, tant que vous contrôlez un monstre "Sabre X" : annulez l'Invocation, et si vous le faites, détruisez ces monstres.
+  it: |-
+    Quando uno o più mostri stanno per essere Evocati, mentre tu controlli un mostro "Sciabola-X": annulla l'Evocazione e, se lo fai, distruggi quei mostri.
+  pt: |-
+    Quando um ou mais monstros seriam Invocados, enquanto você controlar um monstro "Sabre-X": negue a Invocação e, se isso acontecer, destrua esse(s) monstro(s).
+  ja: |-
+    ①：自分フィールドに「Ｘ－セイバー」モンスターが存在し、自分か相手がモンスターを召喚・反転召喚・特殊召喚する際に発動できる。それを無効にし、そのモンスターを破壊する。
+  ko: |-
+    ①: 자신 필드에 "X－세이버" 몬스터가 존재하고, 자신이나 상대가 몬스터를 일반 소환 / 반전 소환 / 특수 소환할 시기에 발동할 수 있다. 그것을 무효로 하고, 그 몬스터를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上存在“X－军刀”怪兽，且自己或对手召唤・反转召唤・特殊召唤怪兽之际可以发动。将其无效，将该怪兽破坏。
+card_type: Trap
+property: Counter
+series:
+- Hole
+- Saber
+images:
+- index: 1
+  image: SaberHole-L26D-EN-C-1E.png
+sets:
+  en:
+  - set_number: ABPF-EN073
+    set_name: Absolute Powerforce
+    rarities:
+    - Super Rare
+  - set_number: L26D-ENX27
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: ABPF-DE073
+    set_name: Absolute Powerforce
+    rarities:
+    - Super Rare
+  - set_number: L26D-DEX27
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: ABPF-SP073
+    set_name: Absolute Powerforce
+    rarities:
+    - Super Rare
+  - set_number: L26D-SPX27
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: ABPF-FR073
+    set_name: Absolute Powerforce
+    rarities:
+    - Super Rare
+  - set_number: L26D-FRX27
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: ABPF-IT073
+    set_name: Absolute Powerforce
+    rarities:
+    - Super Rare
+  - set_number: L26D-ITX27
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: L26D-PTX27
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  ja:
+  - set_number: ABPF-JP073
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  - set_number: AT07-JP008
+    set_name: Advanced Tournament Pack 2014 Vol.3
+    rarities:
+    - Common
+  - set_number: TW03-JP017
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: ABPF-KR073
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  - set_number: AE06-KR025
+    set_name: Advanced Event Pack 2014 Vol.4
+    rarities:
+    - Common
+  - set_number: TW03-KR017
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: TW03-SC025
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 108010
+master_duel_rarity: N

@@ -1,0 +1,200 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 20437
+password: 58570206
+name:
+  en: Heavy Polymerization
+  de: Schwere Polymerisation
+  es: Polimerización Pesada
+  fr: Grande Polymérisation
+  it: Polimerizzazione Pesante
+  pt: Polimerização Pesada
+  ja: <ruby>多<rt>た</rt></ruby><ruby>層<rt>そう</rt></ruby><ruby>融<rt>ゆう</rt></ruby><ruby>合<rt>ごう</rt></ruby>
+  ja_romaji: Tasō Yūgō
+  ko: 다층융합
+  ko_rr:
+  zh-TW: 多層融合
+  zh-CN: 多层融合
+text:
+  en: |-
+    Fusion Summon 1 Fusion Monster from your Extra Deck, using 3 or more monsters from your hand or field. You can also banish monsters from your Extra Deck as material, up to the number of monsters your opponent controls, but you lose LP equal to the total ATK of monsters banished this way, when the monster is Fusion Summoned.
+  de: |-
+    Beschwöre 1 Fusionsmonster als Fusionsbeschwörung von deinem Extra Deck, indem du 3 oder mehr Monster von deiner Hand oder Spielfeldseite verwendest. Du kannst auch Monster von deinem Extra Deck bis zur Anzahl der Monster, die dein Gegner kontrolliert, als Material verbannen, aber du verlierst LP in Höhe der Summe der ATK der Monster, die auf diese Art verbannt werden, wenn das Monster als Fusionsbeschwörung beschworen wird.
+  es: |-
+    Invoca por Fusión 1 Monstruo de Fusión desde tu Deck Extra, usando 3 o más monstruos en tu mano o Campo. También puedes desterrar monstruos en tu Deck Extra como material, hasta el número de monstruos que controle tu adversario, pero pierdes LP iguales al ATK total de los monstruos desterrados de esta forma cuando el monstruo es Invocado por Fusión.
+  fr: |-
+    Invoquez par Fusion 1 Monstre Fusion depuis votre Extra Deck, en utilisant min. 3 monstres depuis votre main ou Terrain. Vous pouvez aussi bannir un nombre de monstres depuis votre Extra Deck comme Matériel, inférieur ou égal au nombre de monstres contrôlés par votre adversaire, mais vous perdez des LP égaux à la somme des ATK des monstres bannis de cette façon, lorsque le monstre est Invoqué par Fusion.
+  it: |-
+    Evoca tramite Fusione 1 Mostro Fusione dal tuo Extra Deck, utilizzando 3 o più mostri dalla tua mano o Terreno. Puoi anche bandire mostri dal tuo Extra Deck come materiale, fino al numero di mostri controllati dal tuo avversario, ma perdi LP pari alla somma degli ATK dei mostri banditi in questo modo, quando il mostro viene Evocato tramite Fusione.
+  pt: |-
+    Invoque por Invocação-Fusão 1 Monstro de Fusão do seu Deck Adicional, usando 3 ou mais monstros da sua mão ou do campo. Você também pode banir monstros do seu Deck Adicional como matéria, até o número de monstros que seu oponente controla, mas você perde PV igual à soma do ATK dos monstros banidos desta forma, quando o monstro for Invocado por Invocação-Fusão.
+  ja: |-
+    ①：自分の手札・フィールドのモンスターを融合素材とし、融合モンスター１体を融合召喚する（融合素材モンスターは３体以上でなければならない）。相手フィールドにモンスターが存在する場合、その数まで自分のＥＸデッキのモンスターを除外して融合素材とする事もできる。その場合、融合召喚した時に自分はその除外したモンスターの攻撃力の合計分のＬＰを失う。
+  ko: |-
+    ①: 자신의 패 / 필드의 몬스터를 융합 소재로 하고, 융합 몬스터 1장을 융합 소환한다(융합 소재 몬스터는 3장 이상이어야 한다). 상대 필드에 몬스터가 존재할 경우, 그 수까지 자신의 엑스트라 덱의 몬스터를 제외하고 융합 소재로 할 수도 있다. 그 경우, 융합 소환했을 때에 자신은 그 제외한 몬스터의 공격력의 합계만큼의 LP를 상실한다.
+  zh-TW:
+  zh-CN: |-
+    ①：将自己手牌・场上的怪兽作为融合素材，将1只融合怪兽融合召唤（融合素材怪兽必须为3只以上）。对手场上存在怪兽的情况下，也可以其数量为上限，将自己额外牌组的怪兽除外并作为融合素材。该情况下，融合召唤时自己失去相当于所除外怪兽的攻击力合计数值的LP。
+card_type: Spell
+property: Normal
+series:
+- Polymerization
+images:
+- index: 1
+  image: HeavyPolymerization-LAVD-EN-C-1E.png
+sets:
+  en:
+  - set_number: MP24-EN150
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA05-EN071
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-ENL25
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  de:
+  - set_number: MP24-DE150
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA05-DE071
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-DEL25
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  es:
+  - set_number: MP24-SP150
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA05-SP071
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-SPL25
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: MP24-FR150
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA05-FR071
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-FRL25
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  it:
+  - set_number: MP24-IT150
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA05-IT071
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-ITL25
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: MP24-PT150
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA05-PT071
+    set_name: Rarity Collection 5
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Starlight Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-PTL25
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: WPP5-JP072
+    set_name: World Premiere Pack 2024
+    rarities:
+    - Rare
+  - set_number: LOCH-JP074
+    set_name: 'Limit Over Collection: The Heroes'
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Collector's Rare
+  ko:
+  - set_number: WPP5-KR072
+    set_name: World Premiere Pack 2024
+    rarities:
+    - Rare
+  - set_number: LOCH-KR074
+    set_name: 'Limit Over Collection: The Heroes'
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Collector's Rare
+  zh-CN:
+  - set_number: DBJH-SC060
+    set_name: 'Deck-Build Pack: Justice Hunters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: LOCH-SC077
+    set_name: 'Limit Over Collection: The Heroes'
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Collector's Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1078912
+master_duel_rarity: SR

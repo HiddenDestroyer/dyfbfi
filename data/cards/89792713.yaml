@@ -1,0 +1,192 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9360
+password: 89792713
+name:
+  en: Nordic Relic Laevateinn
+  de: Nordische Reliquie Läwateinn
+  es: Reliquia Nórdica Laevateinn
+  fr: Lævateinn, Relique Nordique
+  it: Reliquia Nordic Laevateinn
+  pt: Relíquia Nórdica Laevateinn
+  ja: <ruby>極<rt>きょく</rt></ruby><ruby>星<rt>せい</rt></ruby><ruby>宝<rt>ほう</rt></ruby>レーヴァテイン
+  ja_romaji: Kyokuseihō Rēvatein
+  ko: 극성보 레바테이인
+  ko_rr:
+  zh-TW: 極星寶 雷瓦汀
+  zh-CN: 极星宝 雷瓦汀
+text:
+  en: |-
+    Target 1 face-up monster on the field that destroyed a monster by battle this turn; destroy it. Cards and effects cannot be activated in response to this card's activation.
+  de: |-
+    Wähle 1 offenes Monster auf dem Spielfeld, das in diesem Spielzug ein Monster durch Kampf zerstört hat; zerstöre es. Karten und Effekte können nicht in Reaktion auf die Aktivierung dieser Karte aktiviert werden.
+  es: |-
+    Selecciona 1 monstruo boca arriba en el Campo que este turno haya destruido un monstruo en batalla; destrúyelo. No se pueden activar cartas ni efectos en respuesta a la activación de esta carta.
+  fr: |-
+    Ciblez 1 monstre face recto sur le Terrain qui a détruit un monstre au combat ce tour ; détruisez-le. Les cartes et effets ne peuvent pas être activés en réponse à l'activation de cette carte.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto sul Terreno che ha distrutto un mostro in battaglia in questo turno; distruggilo. Le carte e gli effetti non possono essere attivati in risposta all'attivazione di questa carta.
+  pt: |-
+    Escolha 1 monstro com a face para cima no campo que destruiu um monstro em batalha neste turno; destrua-o. Cards e efeitos não podem ser ativados em resposta à ativação deste card.
+  ja: |-
+    このターン戦闘によってモンスターを破壊した、フィールド上に表側表示で存在するモンスター１体を選択して発動する事ができる。選択したモンスターを破壊する。このカードの発動に対して、魔法・罠・効果モンスターの効果を発動する事はできない。
+  ko: |-
+    이 턴에 전투에 의해서 몬스터를 파괴한, 필드 위에 앞면 표시로 존재하는 몬스터 1장을 선택하고 발동할 수 있다. 선택한 몬스터를 파괴한다. 이 카드의 발동에 대하여, 마법/함정/효과 몬스터의 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    选择这个回合战斗破坏怪兽的场上表侧表示存在的1只怪兽才能发动。选择的怪兽破坏。不能对应这张卡的发动把魔法·陷阱·效果怪兽的效果发动。
+card_type: Trap
+property: Normal
+series:
+- Nordic
+- Nordic Relic
+images:
+- index: 1
+  image: NordicRelicLaevateinn-LEHD-EN-C-1E.png
+sets:
+  en:
+  - set_number: STOR-EN069
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: BP03-EN221
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LC5D-EN199
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-ENB26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  - set_number: BPW2-EN089
+    set_name: 'War of the Giants: Round 2'
+    rarities:
+    - Super Rare
+  - set_number: WGRT-EN089
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  de:
+  - set_number: STOR-DE069
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: WGRT-DE089
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  - set_number: BP03-DE221
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LC5D-DE199
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-DEB26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  es:
+  - set_number: STOR-SP069
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: WGRT-SP089
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  - set_number: BP03-SP221
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LC5D-SP199
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-SPB26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: STOR-FR069
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: WGRT-FR089
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  - set_number: BP03-FR221
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LC5D-FR199
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-FRB26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  it:
+  - set_number: STOR-IT069
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: WGRT-IT089
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  - set_number: BP03-IT221
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LC5D-IT199
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-ITB26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: WGRT-PT089
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  - set_number: BP03-PT221
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LC5D-PT199
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-PTB26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: STOR-JP069
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  ko:
+  - set_number: STOR-KR069
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 143546
+master_duel_rarity: N

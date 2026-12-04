@@ -1,0 +1,142 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8481
+password: 96907086
+name:
+  en: Earthbound Whirlwind
+  de: Erdgebundener Wirbelwind
+  es: Torbellino Terrestre
+  fr: Tornade des Esprits de la Terre
+  it: Turbine Terrestre
+  pt: Redemoinho Terrestre
+  ja: <ruby>地<rt>じ</rt></ruby><ruby>縛<rt>ばく</rt></ruby><ruby>旋<rt>せん</rt></ruby><ruby>風<rt>ぷう</rt></ruby>
+  ja_romaji: Jibaku Senpū
+  ko: 지박선풍
+  ko_rr: Jibakseonpung
+  zh-TW: 地縛旋風
+  zh-CN: 地缚旋风
+text:
+  en: |-
+    If you control an "Earthbound Immortal" monster: Destroy all Spells and Traps your opponent controls.
+  de: |-
+    Falls du ein „Erdgebundener Unsterblicher“-Monster kontrollierst: Zerstöre alle Zauber und Fallen, die dein Gegner kontrolliert.
+  es: |-
+    Si controlas un monstruo "Inmortal Terrestre": destruye todas las Mágicas y Trampas que controle tu adversario.
+  fr: |-
+    Si vous contrôlez un monstre "Esprit de la Terre Immortel" : détruisez toutes les Magies et tous les Pièges contrôlés par votre adversaire.
+  it: |-
+    Se controlli un mostro "Immortale Terrestre": distruggi tutte le Magie e Trappole controllate dal tuo avversario.
+  pt: |-
+    Se você controlar um monstro "Imortal Terrestre": destrua todas as Magias e Armadilhas que seu oponente controla.
+  ja: |-
+    自分フィールド上に「地縛神」と名のついたモンスターが存在する場合に発動できる。相手フィールド上の魔法・罠カードを全て破壊する。
+  ko: |-
+    ①: 자신 필드에 "지박신" 몬스터가 존재할 경우에 발동할 수 있다. 상대 필드의 마법 / 함정 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有名字带有「地缚神」的怪兽存在的场合才能发动。对方场上的魔法·陷阱卡全部破坏。
+card_type: Spell
+property: Normal
+series:
+- Earthbound
+images:
+- index: 1
+  image: EarthboundWhirlwind-LDS3-EN-C-1E.png
+sets:
+  en:
+  - set_number: SOVR-EN046
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  - set_number: LC5D-EN155
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LDS3-EN054
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  de:
+  - set_number: SOVR-DE046
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  - set_number: LC5D-DE155
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LDS3-DE054
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  es:
+  - set_number: SOVR-SP046
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  - set_number: LC5D-SP155
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LDS3-SP054
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  fr:
+  - set_number: SOVR-FR046
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  - set_number: LC5D-FR155
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LDS3-FR054
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  it:
+  - set_number: SOVR-IT046
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  - set_number: LC5D-IT155
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LDS3-IT054
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT155
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LDS3-PT054
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  ja:
+  - set_number: SOVR-JP046
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: DE04-JP070
+    set_name: Duelist Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: SOVR-KR046
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SYP1-KR070
+    set_name: 'Synergy Pack 01: Syncro Acceleration'
+    rarities:
+    - Common
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 92780
+master_duel_rarity: R

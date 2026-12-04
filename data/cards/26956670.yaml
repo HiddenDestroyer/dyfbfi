@@ -1,0 +1,91 @@
+konami_id: 7317
+password: 26956670
+name:
+  en: Release from Stone
+  de: Befreiung aus dem Stein
+  es: Liberar de la Piedra
+  fr: Libération de Fossile
+  it: Rilascio di Roccia
+  pt: Libertação da Pedra
+  ja: <ruby>化<rt>か</rt></ruby><ruby>石<rt>せき</rt></ruby><ruby>岩<rt>がん</rt></ruby>の<ruby>解<rt>かい</rt></ruby><ruby>放<rt>ほう</rt></ruby>
+  ja_romaji: Kasekigan no Kaihō
+  ko: 화석암의 해방
+  ko_rr:
+  zh-TW: 化石岩的解放
+  zh-CN: 化石岩的解放
+text:
+  en: |-
+    Target 1 of your banished Rock monsters; Special Summon it. When this card leaves the field, destroy that monster. When that monster is destroyed, destroy this card.
+  de: |-
+    Wähle 1 deiner aus dem Spiel entfernten Monster vom Typ Fels und beschwöre es als Spezialbeschwörung. Wenn diese Karte vom Spielfeld entfernt wird, zerstöre dieses Monster. Wenn dieses Monster zerstört wird, zerstöre diese Karte.
+  es: |-
+    Selecciona 1 monstruo de Tipo Roca que hayas retirado del juego, e Invócalo de Modo Especial. Cuando esta carta es retirada del campo, destruye ese monstruo. Cuando ese monstruo es destruido, destruye esta carta.
+  fr: |-
+    Sélectionnez 1 de vos monstres de Type Rocher retiré du jeu puis Invoquez-le Spécialement. Lorsque cette carte est retirée du Terrain, détruisez ce monstre. Lorsque ce monstre est détruit, détruisez cette carte.
+  it: |-
+    Scegli 1 tuo mostro di Tipo Roccia che è stato rimosso dal gioco ed Evocalo tramite Evocazione Speciale. Quando questa carta è rimossa dal Terreno, distruggi quel mostro. Quando quel mostro viene distrutto, distruggi questa carta.
+  pt:
+  ja: |-
+    ゲームから除外されている自分の岩石族モンスター１体を選択して特殊召喚する。このカードがフィールド上から離れた時、そのモンスターを破壊する。そのモンスターが破壊された時、このカードを破壊する。
+  ko: |-
+    게임에서 제외되어 있는 자신의 암석족 몬스터 1장을 선택하고, 자신 필드 위에 특수 소환한다. 이 카드가 필드 위에서 벗어났을 때, 그 몬스터를 파괴한다. 그 몬스터가 파괴되었을 때 이 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    选择从游戏中除外的1只自己的岩石族怪兽特殊召唤。这张卡从场上离开时，那只怪兽破坏。那只怪兽破坏时，这张卡破坏。
+card_type: Trap
+property: Continuous
+series:
+- Fossil
+images:
+- index: 1
+  image: ReleasefromStone-SGX4-NA-C-1E.png
+sets:
+  en:
+  - set_number: GLAS-EN068
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: SGX4-END17
+    set_name: 'Speed Duel GX: Midterm Destruction'
+    rarities:
+    - Common
+  de:
+  - set_number: GLAS-DE068
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  es:
+  - set_number: GLAS-SP068
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  fr:
+  - set_number: GLAS-FR068
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  it:
+  - set_number: GLAS-IT068
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ja:
+  - set_number: GLAS-JP068
+    set_name: Gladiator's Assault
+    rarities:
+    - Rare
+  - set_number: DE02-JP058
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: GLAS-KR068
+    set_name: Gladiator's Assault
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 540013
+master_duel_rarity: R

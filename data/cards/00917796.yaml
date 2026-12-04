@@ -1,0 +1,122 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10790
+password: 917796
+name:
+  en: Gagagatag
+  de: Gagaga-Team
+  es: Gagagatag
+  fr: Gagagatag
+  it: Gagagasegnale
+  pt: Gagagatag
+  ja: ガガガタッグ
+  ja_romaji: Gagaga Taggu
+  ko: 가가가 태그
+  ko_rr:
+  zh-TW: 我我我搭檔
+  zh-CN: 我我我搭档
+text:
+  en: |-
+    All "Gagaga" monsters you currently control gain 500 ATK for each "Gagaga" monster you currently control, until your next Standby Phase. You can only activate 1 "Gagagatag" per turn.
+  de: |-
+    Alle „Gagaga“-Monster, die du derzeit kontrollierst, erhalten bis zu deiner nächsten Standby Phase 500 ATK für jedes „Gagaga“-Monster, das du derzeit kontrollierst. Du kannst nur 1 „Gagaga-Team“ pro Spielzug aktivieren.
+  es: |-
+    Hasta tu próxima Standby Phase, todos los monstruos "Gagaga" que controles en este momento ganan 500 ATK por cada monstruo "Gagaga" que controles en este momento. Sólo puedes activar 1 "Gagagatag" por turno.
+  fr: |-
+    Jusqu'à votre prochaine Standby Phase, tous les monstres "Gagaga" que vous contrôlez actuellement gagnent 500 ATK pour chaque monstre "Gagaga" que vous contrôlez actuellement. Vous ne pouvez activer qu'1 "Gagagatag" par tour.
+  it: |-
+    Tutti i mostri "Gagaga" che controlli attualmente guadagnano 500 ATK per ogni mostro "Gagaga" che controlli attualmente, fino alla tua prossima Standby Phase. Puoi attivare solo 1 "Gagagasegnale" per turno.
+  pt: |-
+    Até sua próxima Fase de Apoio, todos os monstros "Gagaga" que você controla atualmente ganham 500 de ATK para cada monstro "Gagaga" que você controla atualmente. Você só pode ativar 1 "Gagagatag" por turno.
+  ja: |-
+    自分フィールド上の全ての「ガガガ」と名のついたモンスターの攻撃力は、次の自分のスタンバイフェイズ時まで、自分フィールド上の「ガガガ」と名のついたモンスターの数×５００ポイントアップする。「ガガガタッグ」は１ターンに１枚しか発動できない。
+  ko: |-
+    자신 필드 위의 모든 "가가가"라는 이름이 붙은 몬스터의 공격력은, 다음 자신의 스텐바이 페이즈시까지, 자신 필드 위의 "가가가"라는 이름이 붙은 몬스터의 수 × 500 포인트 올린다. "가가가 태그"는 1턴에 1장밖에 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：自己场上的所有“我我我”怪兽的攻击力直至下个自己准备阶段为止，上升相当于自己场上的“我我我”怪兽的数量×500的数值。
+card_type: Spell
+property: Normal
+series:
+- Gagaga
+images:
+- index: 1
+  image: Gagagatag-SHSP-JP-C.png
+  illustration: Gagagatag-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: Gagagatag-MP14-EN-C-1E.png
+  illustration: Gagagatag-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: SHSP-EN059
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-EN167
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: SHSP-DE059
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-DE167
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: SHSP-SP059
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-SP167
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: SHSP-FR059
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-FR167
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: SHSP-IT059
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-IT167
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: SHSP-PT059
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-PT167
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: SHSP-JP059
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  ko:
+  - set_number: SHSP-KR059
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25BZ-SC110
+    set_name: Duelist Advance Patchwork Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 275932
+master_duel_rarity: N

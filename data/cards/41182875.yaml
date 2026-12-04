@@ -1,0 +1,78 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4702
+password: 41182875
+name:
+  en: Javelin Beetle Pact
+  de: Speerkäfer-Pakt
+  es: Pacto de Escarabajo de jabalina
+  fr: Pacte du Scarabée Javelot
+  it: Patto dello Scarabeo-Lancia
+  pt: Pacto do Besouro da Lança
+  ja: ジャベリンビートルの<ruby>契<rt>けい</rt></ruby><ruby>約<rt>やく</rt></ruby>
+  ja_romaji: Jaberin Bītoru no Keiyaku
+  ko: 자베린 비틀의 계약
+  ko_rr:
+  zh-TW: 標槍甲蟲的契約
+  zh-CN: 标枪甲虫的契约
+text:
+  en: |-
+    This card is used to Ritual Summon "Javelin Beetle". You must also Tribute monsters from the field or your hand whose total Levels equal 8 or more.
+  de: |-
+    Mit dieser Karte wird „Speerkäfer“ als Ritualbeschwörung beschworen. Biete zusätzlich Monster vom Spielfeld oder deiner Hand als Tribut an, die zusammen 8 oder mehr Stufen haben.
+  es:
+  fr: |-
+    Cette carte est utilisée pour Invoquer Rituellement "Scarabée Javelot". Vous devez également Sacrifier des monstres depuis le Terrain ou votre main avec un total de Niveaux cumulés de 8 ou plus.
+  it: |-
+    Questa carta è utilizzata per Evocare tramite Evocazione Rituale "Scarabeo-Lancia". Devi anche offrire come Tributo, dal Terreno o dalla mano, mostri il cui Livello totale sia pari o superiore a 8.
+  pt:
+  ja: |-
+    「ジャベリンビートル」の降臨に必要。場か手札から、星の数が合計８個以上になるようカードを生け贄に捧げなければならない。
+  ko:
+  zh-TW:
+  zh-CN: |-
+    ①：为使合计等级达到8以上，解放自己手牌・场上的怪兽，从手牌将“标枪甲虫”仪式召唤。
+card_type: Spell
+property: Ritual
+images:
+- index: 1
+  image: JavelinBeetlePact-PP01-EN-SR-UE.jpg
+sets:
+  en:
+  - set_number: PP01-EN012
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  de:
+  - set_number: PP01-DE012
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  fr:
+  - set_number: PP01-FR012
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  it:
+  - set_number: PP01-IT012
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ja:
+  - set_number: ''
+    set_name: Dark Ceremony Edition
+    rarities:
+    - Super Rare
+  zh-CN:
+  - set_number: 26BZ-SC334
+    set_name: Immortal Phoenix Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 15837
+master_duel_rarity: R

@@ -1,0 +1,122 @@
+konami_id: 4688
+password: 42578427
+name:
+  en: Eatgaboon
+  de: Fressgaboon
+  es: Eatgaboon
+  fr: Mangegaboon
+  it: Mangia-Gaboon
+  pt: Comergaboon
+  ja: ねずみ<ruby>取<rt>と</rt></ruby>り
+  ja_romaji: Nezumi Tori
+  ko: 쥐덫
+  ko_rr:
+  zh-TW: 捕鼠夾
+  zh-CN: 捕鼠夹
+text:
+  en: |-
+    If the ATK of a monster summoned by your opponent (excluding Special Summon) is 500 points or less, the monster is destroyed.
+  de: |-
+    Wenn ein Monster, das dein Gegner beschwört (mit Ausnahme von Spezialbeschwörung) eine ATK von 500 oder weniger hat, ist es zerstört.
+  es: |-
+    Si el ATK de un monstruo Invocado por tu adversario (excluyendo una Invocación Especial) es 500 puntos o menos, el monstruo es destruido.
+  fr: |-
+    Lorsque votre adversaire fait une Invocation Normale ou une Invocation Flip d'un monstre avec une ATK de 500 points ou moins, ce monstre est détruit.
+  it: |-
+    Quando il tuo avversario evoca un mostro (eccetto le Evocazioni Speciali), se l'ATK di quel mostro evocato è di 500 o inferiore, il mostro viene distrutto.
+  pt: |-
+    Se o ATK de um monstro Invocado pelo seu oponente (exceto Invocação-Especial) for de 500 ou menos, o monstro é destruído.
+  ja: |-
+    相手が召喚・反転召喚したモンスターの攻撃力が５００以下だった場合、そのモンスター１体を破壊する事ができる。
+  ko: |-
+    상대가 일반 소환/반전 소환한 몬스터의 공격력이 500 이하였을 경우, 그 몬스터 1장을 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    对方召唤·反转召唤的怪兽的攻击力是500以下的场合，可以把那1只怪兽破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: Eatgaboon-SRL-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: SRL-EN065
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-EN065
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRL-065
+    set_name: Magic Ruler
+    rarities:
+    - Common
+  - set_number: SRL-065
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: MRL-E065
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  de:
+  - set_number: SRL-G065
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-DE065
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: SDH-S065
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-SP065
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F065
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-FR065
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I065
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-IT065
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: SRL-PT065
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: PS-14
+    set_name: Pharaoh's Servant (Japanese)
+    rarities:
+    - Common
+  - set_number: DL1-049
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: SRL-K065
+    set_name: Spell Ruler
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 3910
+master_duel_rarity: N

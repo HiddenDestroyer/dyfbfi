@@ -1,0 +1,167 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12023
+password: 1637760
+name:
+  en: Grand Horn of Heaven
+  de: Großes Horn des Himmels
+  es: Gran Cuerno de los Cielos
+  fr: Grande Corne du Paradis
+  it: Grande Corno del Paradiso
+  pt: Grande Corneta Celestial
+  ja: <ruby>昇<rt>しょう</rt></ruby><ruby>天<rt>てん</rt></ruby>の<ruby>剛角笛<rt>グレイトホーン</rt></ruby>
+  ja_romaji: Shōten no Gureito Hōn
+  ko: 승천의 그레이트 혼
+  ko_rr:
+  zh-TW: 升天之剛角笛
+  zh-CN: 升天之刚角笛
+text:
+  en: |-
+    During your opponent's Main Phase, when they would Special Summon a monster(s): Negate the Summon, and if you do, destroy that monster, then your opponent draws 1 card, then end the Main Phase.
+  de: |-
+    Während der Main Phase deines Gegners, wenn er ein oder mehr Monster als Spezialbeschwörung beschwören würde: Annulliere die Beschwörung und falls du dies tust, zerstöre das Monster, dann zieht dein Gegner 1 Karte, dann beende die Main Phase.
+  es: |-
+    Durante la Main Phase de tu adversario, cuando éste fuera a Invocar uno o más monstruos de Modo Especial: niega la Invocación y, si lo haces, destruye ese monstruo, y después tu adversario roba 1 carta, y después termina la Main Phase.
+  fr: |-
+    Durant la Main Phase de votre adversaire, lorsqu'il va Invoquer Spécialement un ou plusieurs monstres : annulez l'Invocation, et si vous le faites, détruisez le monstre, puis votre adversaire pioche 1 carte, puis terminez la Main Phase.
+  it: |-
+    Durante la Main Phase del tuo avversario, quando sta per Evocare Specialmente uno o più mostri: annulla l'Evocazione e, se lo fai, distruggi quel mostro, poi il tuo avversario pesca 1 carta, poi termina la Main Phase.
+  pt: |-
+    Durante a Fase Principal do seu oponente, quando ele Invocaria um ou mais monstros por Invocação-Especial: negue a Invocação e, se isso acontecer, destrua esse monstro e, depois, seu oponente compra 1 card e, depois, termine a Fase Principal.
+  ja: |-
+    ①：相手メインフェイズに相手がモンスターを特殊召喚する際に発動できる。その特殊召喚を無効にし、そのモンスターを破壊する。その後、相手はデッキから１枚ドローし、相手メインフェイズを終了する。
+  ko: |-
+    ①: 상대 메인 페이즈에 상대가 몬스터를 특수 소환할 시기에 발동할 수 있다. 그 특수 소환을 무효로 하고, 그 몬스터를 파괴한다. 그 후, 상대는 덱에서 1장 드로우하고, 상대 메인 페이즈를 종료한다.
+  zh-TW:
+  zh-CN: |-
+    ①：对方主要阶段由对方把怪兽特殊召唤之际才能发动。那次特殊召唤无效，那些怪兽破坏。那之后，对方从卡组抽1张，对方主要阶段结束。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: GrandHornofHeaven-SR04-EN-C-1E.png
+sets:
+  en:
+  - set_number: DOCS-EN079
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: PGL3-EN040
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Secret Rare
+  - set_number: MP16-EN160
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-EN037
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  de:
+  - set_number: DOCS-DE079
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: PGL3-DE040
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Secret Rare
+  - set_number: MP16-DE160
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-DE037
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: DOCS-SP079
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: PGL3-SP040
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Secret Rare
+  - set_number: MP16-SP160
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-SP037
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: DOCS-FR079
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: PGL3-FR040
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Secret Rare
+  - set_number: MP16-FR160
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-FR037
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: DOCS-IT079
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: PGL3-IT040
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Secret Rare
+  - set_number: MP16-IT160
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-IT037
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  pt:
+  - set_number: DOCS-PT079
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: PGL3-PT040
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Secret Rare
+  - set_number: MP16-PT160
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SR04-PT037
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  ja:
+  - set_number: DOCS-JP079
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: SR04-JP037
+    set_name: "Structure Deck R: Tyranno's Rage"
+    rarities:
+    - Common
+  ko:
+  - set_number: DOCS-KR079
+    set_name: Dimension of Chaos
+    rarities:
+    - Common
+  - set_number: SR04-KR037
+    set_name: "Structure Deck R: Tyranno's Rage"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 399424
+master_duel_rarity: UR

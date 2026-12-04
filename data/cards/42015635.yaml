@@ -1,0 +1,176 @@
+konami_id: 6775
+password: 42015635
+name:
+  en: Neo Space
+  de: Neo-Weltraum
+  es: Neo Espacio
+  fr: Néo-Space
+  it: Neo-Spazio
+  pt: Neo Espaço
+  ja: ネオスペース
+  ja_romaji: Neosupēsu
+  ko: 네오스페이스
+  ko_rr: Ne-oseupeiseu
+  zh-TW: 新宇空間
+  zh-CN: 新宇空间
+text:
+  en: |-
+    "Elemental HERO Neos" and all Fusion Monsters that mention "Elemental HERO Neos" as Fusion Material gain 500 ATK. Fusion Monsters that mention "Elemental HERO Neos" as Fusion Material do not have to activate their effects during the End Phase that shuffle them into the Extra Deck.
+  de: |-
+    „Elementar-HELD Neos“ und alle Fusionsmonster, die ausdrücklich „Elementar-HELD Neos“ als Fusionsmaterial aufführen, erhalten 500 ATK. Die Effekte von Fusionsmonstern, die ausdrücklich „Elementar-HELD Neos“ als Fusionsmaterial aufführen, die sie ins Extra Deck mischen, müssen während der End Phase nicht aktiviert werden.
+  es: |-
+    "HÉROE Elemental Neos" y todos los Monstruos de Fusión que específicamente listen a "HÉROE Elemental Neos" como Material de Fusión ganan 500 ATK. Los Monstruos de Fusión que específicamente listen a "HÉROE Elemental Neos" como Material de Fusión no tienen que activar sus efectos que los devuelven al Deck Extra durante la End Phase.
+  fr: |-
+    "Néos, HÉROS Élémentaire" et tous les Monstres Fusion qui listent spécifiquement "Néos, HÉROS Élémentaire" comme Matériel Fusion gagnent 500 ATK. Les Monstres Fusion qui listent spécifiquement "Néos, HÉROS Élémentaire" comme Matériel Fusion n'ont pas à activer leurs effets durant la End Phase qui les mélange dans l'Extra Deck.
+  it: |-
+    "Neos EROE Elementale" e tutti i Mostri Fusione che indicano specificamente "Neos EROE Elementale" come Materiale da Fusione guadagnano 500 ATK. I Mostri Fusione che indicano specificamente "Neos EROE Elementale" come Materiale da Fusione non devono obbligatoriamente attivare i loro effetti che li fanno mischiare nell'Extra Deck durante la End Phase.
+  pt: |-
+    "Neos, o HERÓI do Elemento" e todos os Monstros de Fusão que listem especificamente "Neos, o HERÓI do Elemento" como uma Matéria de Fusão ganham 500 de ATK. Monstros de Fusão que listem especificamente "Neos, o HERÓI do Elemento" como uma Matéria de Fusão não precisam ativar seus efeitos que os embaralham no Deck Adicional durante a Fase Final.
+  ja: |-
+    このカードがフィールド上に存在する限り、「Ｅ・ＨＥＲＯ ネオス」及び「Ｅ・ＨＥＲＯ ネオス」を融合素材とする融合モンスターの攻撃力は５００ポイントアップする。また、「Ｅ・ＨＥＲＯ ネオス」を融合素材とする融合モンスターは、エンドフェイズ時にエクストラデッキに戻る効果を発動しなくてもよい。
+  ko: |-
+    ①: 필드의 "엘리멘틀 히어로 네오스" 및 "엘리멘틀 히어로 네오스"를 융합 소재로 하는 융합 몬스터의 공격력은 500 올린다. ②: 필드의 "엘리멘틀 히어로 네오스"를 융합 소재로 하는 융합 몬스터는, 엔드 페이즈에 자신을 엑스트라 덱으로 되돌리는 효과를 발동하지 않아도 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要此卡存在于场地区域，“元素－英雄 新宇侠”及以“元素－英雄 新宇侠”为融合素材的融合怪兽的攻击力上升５００。②：只要此卡存在于场地区域，以“元素－英雄 新宇侠”为融合素材的融合怪兽在结束阶段，可以不发动放回额外牌组的效果。
+card_type: Spell
+property: Field
+series:
+- Neo Space
+- Neos
+images:
+- index: 1
+  image: NeoSpace-SGX4-NA-C-1E.png
+sets:
+  en:
+  - set_number: POTD-EN046
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-EN024
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: LCGX-EN094
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: OP08-EN021
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: SGX4-ENA11
+    set_name: 'Speed Duel GX: Midterm Destruction'
+    rarities:
+    - Common
+  de:
+  - set_number: POTD-DE046
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-DE024
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: LCGX-DE094
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: OP08-DE021
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  es:
+  - set_number: POTD-SP046
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-SP024
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: OP08-SP021
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  fr:
+  - set_number: POTD-FR046
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-FR024
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: OP08-FR021
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  it:
+  - set_number: POTD-IT046
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-IT024
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: LCGX-IT094
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: OP08-IT021
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  pt:
+  - set_number: OP08-PT021
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  ja:
+  - set_number: POTD-JP046
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+  - set_number: DP03-JP024
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: DE01-JP034
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: POTD-KR046
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+  - set_number: DP03-KR024
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: PC01-KR035
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Common
+  - set_number: AE13-KR018
+    set_name: Advanced Event Pack 2019 Vol.1
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL03-SC035
+    set_name: Classic Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 6964
+master_duel_rarity: N

@@ -1,0 +1,60 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 15602
+name:
+  en: Return
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>差<rt>さ</rt></ruby>し<ruby>戻<rt>もど</rt></ruby>し
+  ja_romaji:
+  ko: 반송
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    When your opponent adds a card(s) from the Graveyard to their hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手が墓地のカードを手札に加えた時に発動できる。
+  ko: |-
+    상대가 묘지의 카드를 패에 넣었을 때에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Shuffle 1 random card from your opponent's hand into the Deck.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手の手札をランダムに１枚選んでデッキに戻す。
+  ko: |-
+    상대의 패를 무작위로 1장 고르고 덱으로 되돌린다.
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: Return-RDLGP1-JP-R.png
+sets:
+  ja:
+  - set_number: RD/LGP1-JP027
+    set_name: Legend Awakening Pack
+    rarities:
+    - Rare
+  ko:
+  - set_number: RD/LGP1-KR027
+    set_name: Legend Awakening Pack
+    rarities:
+    - Rare
+yugipedia_page_id: 716444

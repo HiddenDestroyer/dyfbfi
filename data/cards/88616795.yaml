@@ -1,0 +1,201 @@
+konami_id: 10190
+password: 88616795
+name:
+  en: Spellbook of Wisdom
+  de: Magiebuch der Weisheit
+  es: Libro de Magia de la Sabiduría
+  fr: Livre de Magie de la Sagesse
+  it: Libro di Magia della Saggezza
+  pt: Livro de Magia da Sabedoria
+  ja: トーラの<ruby>魔<rt>ま</rt></ruby><ruby>導<rt>どう</rt></ruby><ruby>書<rt>しょ</rt></ruby>
+  ja_romaji: Tōra no Madōsho
+  ko: 토라의 마도서
+  ko_rr: Tora-ui Madoseo
+  zh-TW: 律法的魔導書
+  zh-CN: 律法的魔导书
+text:
+  en: |-
+    Target 1 Spellcaster monster on the field, then activate 1 of these effects;
+    ● That face-up monster is unaffected by other Spell effects this turn.
+    ● That face-up monster is unaffected by Trap effects this turn.
+  de: |-
+    Wähle 1 Hexer-Monster auf dem Spielfeld und aktiviere dann 1 dieser Effekte;
+    ● Das offene Monster bleibt in diesem Spielzug von anderen Zaubereffekten unberührt.
+    ● Das offene Monster bleibt in diesem Spielzug von Falleneffekten unberührt.
+  es: |-
+    Selecciona 1 monstruo Lanzador de Conjuros en el Campo, y después activa 1 de estos efectos;
+    ● Este turno, ese monstruo boca arriba no es afectado por otros efectos de Mágicas.
+    ● Este turno, ese monstruo boca arriba no es afectado por efectos de Trampas.
+  fr: |-
+    Ciblez 1 monstre Magicien sur le Terrain, puis activez 1 de ces effets ;
+    ● Ce tour, le monstre face recto n'est pas affecté par d'autres effets de Magie.
+    ● Ce tour, le monstre face recto n'est pas affecté par des effets de Piège.
+  it: |-
+    Scegli come bersaglio 1 mostro Incantatore sul Terreno, poi attiva 1 di questi effetti;
+    ● Quel mostro scoperto è immune agli effetti delle altre Magie in questo turno.
+    ● Quel mostro scoperto è immune agli effetti delle Trappole in questo turno.
+  pt: |-
+    Escolha 1 monstro Mago no campo e, depois, ative 1 desses efeitos;
+    ● Esse monstro com a face para cima não é afetado por outros efeitos de Magia neste turno.
+    ● Esse monstro com a face para cima não é afetado por efeitos de Armadilha neste turno.
+  ja: |-
+    ①：フィールドの魔法使い族モンスター１体を対象として、以下の効果から１つを選択して発動できる。
+    ●このターン、その表側表示モンスターはこのカード以外の魔法カードの効果を受けない。
+    ●このターン、その表側表示モンスターは罠カードの効果を受けない。
+  ko: |-
+    ①: 필드의 마법사족 몬스터 1장을 대상으로 하고, 이하의 효과에서 1개를 선택하여 발동할 수 있다.
+    ●이 턴에, 그 앞면 표시 몬스터는 이 카드 이외의 마법 카드의 효과를 받지 않는다.
+    ●이 턴에, 그 앞면 표시 몬스터는 함정 카드의 효과를 받지 않는다.
+  zh-TW: |-
+    选择场上的1只魔法师族怪兽，并可从以下效果中选择1个发动。
+    ●此回合，被选择怪兽不受除此卡以外的魔法卡的效果影响。
+    ●此回合，被选择怪兽不受陷阱卡的效果影响。
+  zh-CN: |-
+    ①：可以以场上1只魔法师族怪兽为对象，从以下效果选择1个发动。
+    ●这个回合，那只表侧表示怪兽不受这张卡以外的魔法卡的效果影响。
+    ●这个回合，那只表侧表示怪兽不受陷阱卡的效果影响。
+card_type: Spell
+property: Quick-Play
+series:
+- Spellbook
+- Prophecy
+images:
+- index: 1
+  image: SpellbookofWisdom-SR08-JP-C.png
+  illustration: SpellbookofWisdom-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: SpellbookofWisdom-SR08-EN-C-1E.png
+  illustration: SpellbookofWisdom-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: REDU-EN060
+    set_name: Return of the Duelist
+    rarities:
+    - Rare
+  - set_number: AP04-EN010
+    set_name: Astral Pack Four
+    rarities:
+    - Super Rare
+  - set_number: BP03-EN177
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR08-EN029
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  de:
+  - set_number: REDU-DE060
+    set_name: Return of the Duelist
+    rarities:
+    - Rare
+  - set_number: AP04-DE010
+    set_name: Astral Pack Four
+    rarities:
+    - Super Rare
+  - set_number: BP03-DE177
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR08-DE029
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  es:
+  - set_number: REDU-SP060
+    set_name: Return of the Duelist
+    rarities:
+    - Rare
+  - set_number: AP04-SP010
+    set_name: Astral Pack Four
+    rarities:
+    - Super Rare
+  - set_number: BP03-SP177
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR08-SP029
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  fr:
+  - set_number: REDU-FR060
+    set_name: Return of the Duelist
+    rarities:
+    - Rare
+  - set_number: AP04-FR010
+    set_name: Astral Pack Four
+    rarities:
+    - Super Rare
+  - set_number: BP03-FR177
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR08-FR029
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  it:
+  - set_number: REDU-IT060
+    set_name: Return of the Duelist
+    rarities:
+    - Rare
+  - set_number: AP04-IT010
+    set_name: Astral Pack Four
+    rarities:
+    - Super Rare
+  - set_number: BP03-IT177
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR08-IT029
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  pt:
+  - set_number: AP04-PT010
+    set_name: Astral Pack Four
+    rarities:
+    - Super Rare
+  - set_number: BP03-PT177
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR08-PT029
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  ja:
+  - set_number: REDU-JP060
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: SR08-JP029
+    set_name: 'Structure Deck R: Lord of Magician'
+    rarities:
+    - Common
+  ko:
+  - set_number: REDU-KR060
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: SR08-KR029
+    set_name: 'Structure Deck R: Lord of Magician'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: REDU-TC060
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 221354
+master_duel_rarity: R

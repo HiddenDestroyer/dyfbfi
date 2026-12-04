@@ -1,0 +1,120 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11904
+password: 33453260
+name:
+  en: Comic Hand
+  de: Comic-Hand
+  es: Delimitador
+  fr: Main Comique
+  it: Mano dei Fumetti
+  pt: Mão Cômica
+  ja: コミックハンド
+  ja_romaji: Komikku Hando
+  ko: 코믹핸드
+  ko_rr:
+  zh-TW: 漫畫手
+  zh-CN: 漫画手
+text:
+  en: |-
+    If you control "Toon World", equip to an opponent's monster. Take control of it. It is treated as a Toon monster. If your opponent controls no Toon monsters, it can attack your opponent directly. If "Toon World" is not on the field, destroy this card.
+  de: |-
+    Falls du „Toon-Welt“ kontrollierst, rüste ein Monster eines Gegners mit dieser Karte aus. Übernimm die Kontrolle darüber. Es wird als Toon-Monster behandelt. Falls dein Gegner keine Toon-Monster kontrolliert, kann es deinen Gegner direkt angreifen. Falls sich „Toon-Welt“ nicht auf dem Spielfeld befindet, zerstöre diese Karte.
+  es: |-
+    Si controlas "Mundo Toon", equipa esta carta a un monstruo del adversario. Toma su control. Se trata como un monstruo Toon. Si tu adversario no controla monstruos Toon, este monstruo puede atacar a tu adversario directamente. Si "Mundo Toon" no está en el Campo, destruye esta carta.
+  fr: |-
+    Si vous contrôlez "Monde des Toons", équipez cette carte à un monstre de l'adversaire. Prenez son contrôle. Il est traité comme un monstre Toon. Si votre adversaire ne contrôle aucun monstre Toon, il peut attaquer directement votre adversaire. Si "Monde des Toons" n'est pas sur le Terrain, détruisez cette carte.
+  it: |-
+    Se controlli "Mondo Toon", equipaggia questa carta ad un mostro dell'avversario. Prendine il controllo. Esso viene considerato come un mostro Toon. Se il tuo avversario non controlla mostri Toon, esso può attaccare il tuo avversario direttamente. Se "Mondo Toon" non è sul Terreno, distruggi questa carta.
+  pt: |-
+    Se você controlar "Mundo Toon", equipe a um monstro do oponente. Tome o controle dele. Ele é considerado como um monstro Toon. Se seu oponente não controlar nenhum monstro Toon, esse monstro pode atacar seu oponente diretamente. Se "Mundo Toon" não estiver no campo, destrua este card.
+  ja: |-
+    自分フィールドに「トゥーン・ワールド」が存在する場合に相手フィールドのモンスターに装備できる。①：装備モンスターのコントロールを得る。②：装備モンスターはトゥーンモンスターとしても扱い、相手フィールドにトゥーンモンスターが存在しない場合、装備モンスターは直接攻撃できる。③：フィールドに「トゥーン・ワールド」が存在しない場合にこのカードは破壊される。
+  ko: |-
+    자신 필드에 "툰 월드"가 존재할 경우에 상대 필드의 몬스터에 장착할 수 있다. ①: 장착 몬스터의 컨트롤을 얻는다. ②: 장착 몬스터는 툰 몬스터로도 취급하고, 상대 필드에 툰 몬스터가 존재하지 않을 경우, 장착 몬스터는 직접 공격할 수 있다. ③: 필드에 "툰 월드"가 존재하지 않을 경우에 이 카드는 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    可在自己场上存在“卡通世界”的情况下装备于对手场上的怪兽。①：获得装备怪兽的控制权。②：装备怪兽也视为卡通怪兽，对手场上不存在卡通怪兽的情况下，装备怪兽可直接攻击。③：场上不存在“卡通世界”的情况下，此卡将被破坏。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: ComicHand-DLCS-EN-UR-1E.png
+sets:
+  en:
+  - set_number: DRL2-EN026
+    set_name: Dragons of Legend 2
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-EN077
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: DRL2-DE026
+    set_name: Dragons of Legend 2
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-DE077
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: DRL2-SP026
+    set_name: Dragons of Legend 2
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-SP077
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: DRL2-FR026
+    set_name: Dragons of Legend 2
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-FR077
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: DRL2-IT026
+    set_name: Dragons of Legend 2
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-IT077
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: DRL2-PT026
+    set_name: Dragons of Legend 2
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-PT077
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: CPD1-JP026
+    set_name: 'Collectors Pack: Duelist of Destiny Version'
+    rarities:
+    - Common
+  - set_number: 26TP-JP210
+    set_name: Tournament Pack 2026 Vol.2
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: CPD1-KR026
+    set_name: 'Collectors Pack: Duelist of Destiny Version'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26BZ-SC236
+    set_name: Beyond the Brave Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 337100
+master_duel_rarity: R

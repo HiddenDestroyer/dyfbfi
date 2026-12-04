@@ -1,0 +1,92 @@
+konami_id: 10439
+password: 31863912
+name:
+  en: Dice-nied
+  de: Erwürfelte Ablehnung
+  es: Dene-Dado
+  fr: Dé-nie
+  it: Dado-negato
+  pt: Nega-dado
+  ja: <ruby>出<rt>ダ</rt></ruby><ruby>目<rt>メ</rt></ruby><ruby>出<rt>だ</rt></ruby>し
+  ja_romaji: Damedashi
+  ko: 퇴짜
+  ko_rr:
+  zh-TW: 失敗的骰子
+  zh-CN: 失败的股子
+text:
+  en: |-
+    Each time your opponent Special Summons a monster(s): Roll a six-sided die, and return all of those Summoned monster(s) to the hand with a current Level that's the same as the result.
+  de: |-
+    Jedes Mal, wenn dein Gegner Monster als Spezialbeschwörung beschwört: Wirf einen sechsseitigen Würfel und gib alle der beschworenen Monster auf die Hand zurück, deren derzeitige Stufe dem Ergebnis entspricht.
+  es: |-
+    Cada vez que tu adversario Invoca uno o más monstruos de Modo Especial: lanza un dado de seis caras, y devuelve a la mano a todos los monstruos Invocados cuyo Nivel sea igual al resultado del lanzamiento.
+  fr: |-
+    Chaque fois que votre adversaire Invoque Spécialement un ou plusieurs monstres : lancez un dé à six faces, et retournez tous ces monstres Invoqués Spécialement à la main dont le Niveau actuel est le même que le résultat.
+  it: |-
+    Ogni volta che il tuo avversario Evoca Specialmente uno o più mostri: tira un dado a sei facce e fai ritornare nella mano tutti quei mostri Evocati con un Livello attuale che è pari al risultato.
+  pt: |-
+    Cada vez que seu oponente Invocar um ou mais monstros por Invocação-Especial: role um dado de 6 faces e volte para a mão todos os monstros Invocados cujo Nível atual seja igual ao resultado do dado.
+  ja: |-
+    相手がモンスターの特殊召喚に成功した時、サイコロを１回振る。出た目がその特殊召喚されたモンスターのレベルと同じだった場合、そのモンスターを持ち主の手札に戻す。
+  ko: |-
+    상대가 몬스터의 특수 소환에 성공했을 때, 주사위를 1회 던진다. 나온 눈이 그 특수 소환된 몬스터의 레벨과 같은 경우, 그 몬스터를 주인의 패로 되돌린다.
+  zh-TW: |-
+    对手特殊召唤怪兽成功时，掷1次骰子。掷出的点数与被特殊召唤的该怪兽等级相同的场合，该怪兽返回至持有者手牌。
+  zh-CN: |-
+    对方对怪兽的特殊召唤成功时，掷1次骰子。出现的数目和那特殊召唤的怪兽的等级相同的场合，那怪兽回到持有者手卡。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: Dicenied-CBLZ-EN-SP-1E.png
+sets:
+  en:
+  - set_number: CBLZ-EN080
+    set_name: Cosmo Blazer
+    rarities:
+    - Short Print
+  de:
+  - set_number: CBLZ-DE080
+    set_name: Cosmo Blazer
+    rarities:
+    - Short Print
+  es:
+  - set_number: CBLZ-SP080
+    set_name: Cosmo Blazer
+    rarities:
+    - Short Print
+  fr:
+  - set_number: CBLZ-FR080
+    set_name: Cosmo Blazer
+    rarities:
+    - Short Print
+  it:
+  - set_number: CBLZ-IT080
+    set_name: Cosmo Blazer
+    rarities:
+    - Short Print
+  pt:
+  - set_number: CBLZ-PT080
+    set_name: Cosmo Blazer
+    rarities:
+    - Short Print
+  ja:
+  - set_number: CBLZ-JP080
+    set_name: Cosmo Blazer
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: CBLZ-KR080
+    set_name: Cosmo Blazer
+    rarities:
+    - Normal Rare
+  zh-TW:
+  - set_number: CBLZ-TC080
+    set_name: Cosmo Blazer
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 230846
+master_duel_rarity: R

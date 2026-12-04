@@ -1,0 +1,120 @@
+konami_id: 15109
+password: 45730592
+name:
+  en: Adamancipator Resonance
+  de: Steinbefreier-Resonanz
+  es: Resonancia Adamancipador
+  fr: Résonance Inflexcipateur
+  it: Risonanza Irremovibilatore
+  pt: Ressonância do Adamancipador
+  ja: <ruby>魔救共振撃<rt>アダマシア・レゾナンス</rt></ruby>
+  ja_romaji: Adamashia Rezonansu
+  ko: 아다마시아 레저넌스
+  ko_rr: Adamasia Rejeoneonseu
+  zh-TW: 魔救共振擊
+  zh-CN: 魔救共振击
+text:
+  en: |-
+    When a monster effect is activated, while you control an "Adamancipator" Synchro Monster: Negate the activation, and if you do, destroy it.
+  de: |-
+    Wenn ein Monstereffekt aktiviert wird, solange du ein „Steinbefreier“-Synchromonster kontrollierst: Annulliere die Aktivierung und falls du dies tust, zerstöre es.
+  es: |-
+    Cuando es activado el efecto de un monstruo, mientras controlas un Monstruo de Sincronía "Adamancipador": niega la activación y, si lo haces, destrúyelo.
+  fr: |-
+    Lorsqu'un effet de monstre est activé, tant que vous contrôlez un Monstre Synchro "Inflexcipateur" : annulez l'activation, et si vous le faites, détruisez-le.
+  it: |-
+    Quando viene attivato l'effetto di un mostro mentre controlli un Mostro Synchro "Irremovibilatore": annulla l'attivazione e, se lo fai, distruggilo.
+  pt: |-
+    Quando um efeito de monstro for ativado, enquanto você controlar um Monstro Sincro "Adamancipador": negue a ativação e, se isso acontecer, destrua-o.
+  ja: |-
+    ①：自分フィールドに「アダマシア」Ｓモンスターが存在し、モンスターの効果が発動した時に発動できる。その発動を無効にし破壊する。
+  ko: |-
+    ①: 자신 필드에 "아다마시아" 싱크로 몬스터가 존재하고, 몬스터의 효과가 발동했을 때에 발동할 수 있다. 그 발동을 무효로 하고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上存在"魔救"同步怪兽，且怪兽的效果发动时可以发动。将该发动无效并破坏。
+card_type: Trap
+property: Counter
+series:
+- Adamancipator
+images:
+- index: 1
+  image: AdamancipatorResonance-MP21-EN-C-1E.png
+sets:
+  en:
+  - set_number: SESL-EN013
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: MP21-EN236
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  de:
+  - set_number: SESL-DE013
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: MP21-DE236
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  es:
+  - set_number: SESL-SP013
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: MP21-SP236
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  fr:
+  - set_number: SESL-FR013
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: MP21-FR236
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  it:
+  - set_number: SESL-IT013
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: MP21-IT236
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  pt:
+  - set_number: SESL-PT013
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: MP21-PT236
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  ja:
+  - set_number: DBSS-JP013
+    set_name: 'Deck-Build Pack: Secret Slayers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: DBSS-KR013
+    set_name: 'Deck-Build Pack: Secret Slayers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DBSS-SC013
+    set_name: 'Deck-Build Pack: Secret Slayers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 712495
+master_duel_rarity: R

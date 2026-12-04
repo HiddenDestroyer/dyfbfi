@@ -1,0 +1,138 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9348
+password: 52971673
+name:
+  en: Token Sundae
+  de: Spielmarken-Eiscreme
+  es: Postre de Fichas
+  fr: Sundae au Jeton
+  it: Gelati Segna-Mostro
+  pt: Sundae de Fichas
+  ja: トークン<ruby>復<rt>ふっ</rt></ruby><ruby>活<rt>かつ</rt></ruby><ruby>祭<rt>さい</rt></ruby>
+  ja_romaji: Tōkun Fukkatsusai
+  ko: 토큰 부활제
+  ko_rr:
+  zh-TW: 衍生物復活祭
+  zh-CN: 衍生物复活祭
+text:
+  en: |-
+    Destroy as many Tokens you control as possible, then destroy cards on the field up to the number of Tokens destroyed by this effect.
+  de: |-
+    Zerstöre so viele Spielmarken, die du kontrollierst, wie möglich, dann zerstöre Karten auf dem Spielfeld bis zur Anzahl der durch diesen Effekt zerstörten Spielmarken.
+  es: |-
+    Destruye tantas Fichas que controles como sea posible, y después destruye cartas en el Campo hasta el número de Fichas destruidas por este efecto.
+  fr: |-
+    Détruisez autant de Jetons que vous contrôlez que possible, puis détruisez un nombre de cartes sur le Terrain inférieur ou égal au nombre de Jetons détruits par cet effet.
+  it: |-
+    Distruggi tanti Segna-Mostro che controlli quanti possibile, poi distruggi carte sul Terreno fino al numero di Segna-Mostro distrutti da questo effetto.
+  pt: |-
+    Destrua tantas Fichas que você controla quanto possível e, depois, destrua cards no campo até o número de Fichas destruídas por este efeito.
+  ja: |-
+    自分フィールド上に存在するトークンを全て破壊する。この効果で破壊したトークンの数まで、フィールド上に存在するカードを破壊する。
+  ko: |-
+    자신 필드 위에 존재하는 토큰을 전부 파괴한다. 이 효과로 파괴한 토큰의 수만큼, 필드 위에 존재하는 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上存在的衍生物全部破坏。最多有这个效果破坏的衍生物数量的场上存在的卡破坏。
+card_type: Spell
+property: Normal
+series:
+- Token Celebration
+images:
+- index: 1
+  image: TokenSundae-STOR-JP-C.jpg
+  illustration: TokenSundae-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: TokenSundae-SBC1-EN-C-1E.png
+  illustration: TokenSundae-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: STOR-EN057
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: LED7-EN054
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBC1-ENH14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: STOR-DE057
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: LED7-DE054
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBC1-DEH14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: STOR-SP057
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: LED7-SP054
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBC1-SPH14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: STOR-FR057
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: LED7-FR054
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBC1-FRH14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: STOR-IT057
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  - set_number: LED7-IT054
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBC1-ITH14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: LED7-PT054
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBC1-PTH14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: STOR-JP057
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  ko:
+  - set_number: STOR-KR057
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 158400
+master_duel_rarity: N

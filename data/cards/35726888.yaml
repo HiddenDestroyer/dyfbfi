@@ -1,0 +1,347 @@
+konami_id: 12800
+password: 35726888
+name:
+  en: Foolish Burial Goods
+  de: Törichte Begräbnisbeigaben
+  es: Bienes del Entierro Insensato
+  fr: Objets de Sacrifice Inutile
+  it: Sepoltura Sciocca di Beni
+  pt: Espólios do Enterro Tolo
+  ja: おろかな<ruby>副<rt>ふく</rt></ruby><ruby>葬<rt>そう</rt></ruby>
+  ja_romaji: Orokana Fukusō
+  ko: 어리석은 부장
+  ko_rr: Eoriseok-eun Bujang
+  zh-TW: 愚蠢的副葬
+  zh-CN: 愚蠢副葬
+text:
+  en: |-
+    Send 1 Spell/Trap from your Deck to the GY. You can only activate 1 "Foolish Burial Goods" per turn.
+  de: |-
+    Lege 1 Zauber/Falle von deinem Deck auf den Friedhof. Du kannst nur 1 „Törichte Begräbnisbeigaben“ pro Spielzug aktivieren.
+  es: |-
+    Manda al Cementerio 1 Mágica/Trampa en tu Deck. Sólo puedes activar 1 "Bienes del Entierro Insensato" por turno.
+  fr: |-
+    Envoyez 1 Magie/Piège depuis votre Deck au Cimetière. Vous ne pouvez activer qu'1 "Objets de Sacrifice Inutile" par tour.
+  it: |-
+    Manda 1 Magia/Trappola dal tuo Deck al Cimitero. Puoi attivare solo 1 "Sepoltura Sciocca di Beni" per turno.
+  pt: |-
+    Envie 1 Magia/Armadilha do seu Deck para o Cemitério. Você só pode ativar 1 "Espólios do Enterro Tolo" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：デッキから魔法・罠カード１枚を墓地へ送る。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 덱에서 마법 / 함정 카드 1장을 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：从牌组将1张魔法・陷阱卡送至墓地。
+card_type: Spell
+property: Normal
+series:
+- Foolish
+images:
+- index: 1
+  image: FoolishBurialGoods-LAVD-EN-C-1E.png
+sets:
+  en:
+  - set_number: RATE-EN065
+    set_name: Raging Tempest
+    rarities:
+    - Secret Rare
+  - set_number: MP17-EN218
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SR06-EN026
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  - set_number: DASA-EN058
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: BLRR-EN095
+    set_name: 'Battles of Legend: Relentless Revenge'
+    rarities:
+    - Ultra Rare
+  - set_number: MAGO-EN054
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SDCB-EN030
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: WI26-EN025
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-ENL18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  de:
+  - set_number: RATE-DE065
+    set_name: Raging Tempest
+    rarities:
+    - Secret Rare
+  - set_number: MP17-DE218
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SR06-DE026
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  - set_number: DASA-DE058
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: BLRR-DE095
+    set_name: 'Battles of Legend: Relentless Revenge'
+    rarities:
+    - Ultra Rare
+  - set_number: MAGO-DE054
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SDCB-DE030
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: WI26-DE025
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-DEL18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  es:
+  - set_number: RATE-SP065
+    set_name: Raging Tempest
+    rarities:
+    - Secret Rare
+  - set_number: MP17-SP218
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SR06-SP026
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  - set_number: DASA-SP058
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: BLRR-SP095
+    set_name: 'Battles of Legend: Relentless Revenge'
+    rarities:
+    - Ultra Rare
+  - set_number: MAGO-SP054
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SDCB-SP030
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: WI26-SP025
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-SPL18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: RATE-FR065
+    set_name: Raging Tempest
+    rarities:
+    - Secret Rare
+  - set_number: MP17-FR218
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SR06-FR026
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  - set_number: DASA-FR058
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: BLRR-FR095
+    set_name: 'Battles of Legend: Relentless Revenge'
+    rarities:
+    - Ultra Rare
+  - set_number: MAGO-FR054
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SDCB-FR030
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: WI26-FR025
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-FRL18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  it:
+  - set_number: RATE-IT065
+    set_name: Raging Tempest
+    rarities:
+    - Secret Rare
+  - set_number: MP17-IT218
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SR06-IT026
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  - set_number: DASA-IT058
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: BLRR-IT095
+    set_name: 'Battles of Legend: Relentless Revenge'
+    rarities:
+    - Ultra Rare
+  - set_number: MAGO-IT054
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SDCB-IT030
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: WI26-IT025
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-ITL18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: RATE-PT065
+    set_name: Raging Tempest
+    rarities:
+    - Secret Rare
+  - set_number: MP17-PT218
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SR06-PT026
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  - set_number: DASA-PT058
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: BLRR-PT095
+    set_name: 'Battles of Legend: Relentless Revenge'
+    rarities:
+    - Ultra Rare
+  - set_number: MAGO-PT054
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SDCB-PT030
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: WI26-PT025
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-PTL18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: RATE-JP065
+    set_name: Raging Tempest
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SR06-JP026
+    set_name: 'Structure Deck R: Curse of the Dark'
+    rarities:
+    - Common
+  - set_number: RC03-JP039
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Collector's Rare
+  - set_number: SD44-JP030
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+  - set_number: TT01-JPC12
+    set_name: 'Tactical-Try Deck: Eldlich the Conqueror'
+    rarities:
+    - Common
+  - set_number: QCAC-JP093
+    set_name: Quarter Century Art Collection
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: RATE-KR065
+    set_name: Raging Tempest
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SR06-KR026
+    set_name: 'Structure Deck R: Curse of the Dark'
+    rarities:
+    - Common
+  - set_number: RC03-KR039
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Extra Secret Rare
+  - set_number: SD44-KR030
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+  - set_number: TT01-KRC12
+    set_name: 'Tactical-Try Deck: Eldlich the Conqueror'
+    rarities:
+    - Common
+  - set_number: QCAC-KR093
+    set_name: Quarter Century Art Collection
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  zh-CN:
+  - set_number: RC03-SC039
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Extra Secret Rare
+  - set_number: TM01-SC098
+    set_name: 'Theme Pack: War of Infinite Machine'
+    rarities:
+    - Common
+  - set_number: QCAC-SC090
+    set_name: Quarter Century Art Collection
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Semi-Limited
+yugipedia_page_id: 432321
+master_duel_rarity: SR

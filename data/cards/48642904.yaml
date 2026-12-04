@@ -1,0 +1,159 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4814
+password: 48642904
+name:
+  en: Mesmeric Control
+  de: Hypnotische Kontrolle
+  es: Control Mesmérico
+  fr: Côntrole Hypnotique
+  it: Controllo Mesmerico
+  pt: Controle Hipnotizante
+  ja: <ruby>催<rt>さい</rt></ruby><ruby>眠<rt>みん</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>
+  ja_romaji: Saiminjutsu
+  ko: 최면술
+  ko_rr: Choemyeonsul
+  zh-TW: 催眠術
+  zh-CN: 催眠术
+text:
+  en: |-
+    Your opponent cannot change the battle positions of monsters during their next turn.
+  de: |-
+    Während des nächsten Spielzugs deines Gegners nachdem du diese Karte aktiviert hast, kann dein Gegner die Kampfpositionen von Monstern nicht ändern, außer durch einen Karteneffekt.
+  es: |-
+    Durante el próximo turno de tu adversario luego de que actives esta carta, tu adversario no podrá cambiar las posiciones de batalla de sus monstruos a menos que utilice un efecto.
+  fr: |-
+    Durant le prochain tour de votre adversaire après l'activation de cette carte, votre adversaire ne peut pas changer la position de combat de ses monstres, excepté par l'effet d'une carte.
+  it: |-
+    Durante il turno del tuo avversario successivo all'attivazione di questa carta, il tuo avversario non può cambiare la posizione dei mostri, eccetto per effetto di una carta.
+  pt:
+  ja: |-
+    ①：次の相手ターン、相手はモンスターの表示形式を変更できない。
+  ko: |-
+    ①: 다음 상대 턴에, 상대는 몬스터의 표시 형식을 변경할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：下次的对方回合，对方不能把怪兽的表示形式变更。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: MesmericControl-KC01-EN-UR-UE.png
+sets:
+  en:
+  - set_number: SD09-EN022
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: KC01-EN040
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  - set_number: SOI-ENSE4
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Secret Rare
+  - set_number: DOD-EN001
+    set_name: Yu-Gi-Oh! The Dawn of Destiny promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SOI-ENSE4
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: DOD-DE001
+    set_name: Yu-Gi-Oh! The Dawn of Destiny promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SOI-DESE4
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: SD09-DE022
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  es:
+  - set_number: DOD-SP001
+    set_name: Yu-Gi-Oh! The Dawn of Destiny promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SOI-SPSE4
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: SD09-SP022
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  fr:
+  - set_number: DOD-FR001
+    set_name: Yu-Gi-Oh! The Dawn of Destiny promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SOI-FRSE4
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: SD09-FR022
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  it:
+  - set_number: DOD-IT001
+    set_name: Yu-Gi-Oh! The Dawn of Destiny promotional cards
+    rarities:
+    - Super Rare
+  - set_number: SOI-ITSE4
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: SD09-IT022
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  ja:
+  - set_number: G4-10
+    set_name: 'Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist: Yugi Deck promotional cards'
+    rarities:
+    - Ultra Rare
+  - set_number: KA-22
+    set_name: 'Structure Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SK2-024
+    set_name: 'Structure Deck: Kaiba Volume 2'
+    rarities:
+    - Common
+  - set_number: SD09-JP022
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: 15AX-JPY42
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+  - set_number: KC01-JP040
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  - set_number: YAS3-JP022
+    set_name: 'Original Artwork Duel Set: Kaiba'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: SD09-KR022
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: 15AX-KRY42
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1785
+master_duel_rarity: N

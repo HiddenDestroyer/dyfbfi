@@ -1,0 +1,174 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 18530
+password: 19403423
+name:
+  en: Time-Tearing Morganite
+  de: Zeitzerreißender Morganit
+  es: Morganita Desgarra-Tiempo
+  fr: Morganite Déchireuse de Temps
+  it: Morganite Strappa-Tempo
+  pt: Morganita Corta-Tempo
+  ja: <ruby>時<rt>とき</rt></ruby>を<ruby>裂<rt>さ</rt></ruby>く<ruby>魔瞳<rt>モルガナイト</rt></ruby>
+  ja_romaji: Toki o Saku Moruganaito
+  ko: 시간을 가르는 모르가나이트
+  ko_rr: Sigan-eul Gareu-neun Moreuganaiteu
+  zh-TW: 撕裂時間的綠柱魔瞳
+  zh-CN: 撕裂时间的绿柱魔瞳
+text:
+  en: |-
+    For the rest of this Duel, apply the following effects.
+    ● You cannot activate monster effects in the hand.
+    ● Draw 2 cards instead of 1 for your normal draw during your Draw Phase.
+    ● You can conduct 2 Normal Summons/Sets per turn, not just 1.
+    You can banish this card from your GY, then discard 1 "Time-Tearing Morganite"; your opponent cannot activate monster effects when you Normal Summon this turn.
+  de: |-
+    Wende für den Rest dieses Duells die folgenden Effekte an.
+    ● Du kannst keine Monstereffekte in der Hand aktivieren.
+    ● Ziehe während deiner Draw Phase als dein normales Ziehen 2 Karten anstatt 1.
+    ● Du kannst pro Spielzug 2 Normalbeschwörungen/Setzen durchführen, nicht nur 1.
+    Du kannst diese Karte von deinem Friedhof verbannen und dann 1 „Zeitzerreißender Morganit“ abwerfen; dein Gegner kann in diesem Spielzug keine Monstereffekte aktivieren, wenn du eine Normalbeschwörung durchführst.
+  es: |-
+    Por el resto de este Duelo, aplica los siguientes efectos.
+    ● No puedes activar efectos de monstruo en la mano.
+    ● Roba 2 cartas en vez de 1 en tu robo normal durante tu Draw Phase.
+    ● Puedes realizar 2 Invocaciones Normales/Colocaciones por turno, no sólo 1.
+    Puedes desterrar esta carta en tu Cementerio, y después descarta 1 "Morganita Desgarra-Tiempo"; tu adversario no puede activar efectos de monstruos cuando Invocas de Modo Normal este turno.
+  fr: |-
+    Le reste de ce Duel, appliquez les effets suivants.
+    ● Vous ne pouvez pas activer d'effets de monstre dans la main.
+    ● Durant votre Draw Phase, piochez 2 cartes au lieu d'1 pour votre pioche normale.
+    ● Vous pouvez mener 2 Invocations/Poses Normales par tour, pas uniquement 1.
+    Vous pouvez bannir cette carte depuis votre Cimetière, puis défaussez 1 "Morganite Déchireuse de Temps" ; ce tour, votre adversaire ne peut pas activer d'effets de monstre lorsque vous Invoquez Normalement.
+  it: |-
+    Per il resto di questo Duello, applica i seguenti effetti.
+    ● Non puoi attivare effetti di mostri nella mano.
+    ● Pesca 2 carte invece di 1 per la tua normale pescata durante la tua Draw Phase.
+    ● Puoi effettuare 2 Evocazioni Normali/Posizionamenti per turno, non solo 1.
+    Puoi bandire questa carta dal tuo Cimitero, poi scartare 1 "Morganite Strappa-Tempo"; il tuo avversario non può attivare effetti di mostri quando Evochi Normalmente in questo turno.
+  pt: |-
+    Pelo resto deste Duelo, aplique os seguintes efeitos.
+    ● Você não pode ativar efeitos de monstro na mão.
+    ● Compre 2 cards em vez de 1 em sua compra normal durante sua Fase de Compra.
+    ● Você pode conduzir 2 Invocações-Normal/Baixar por turno, não apenas 1.
+    Você pode banir este card do seu Cemitério e, depois, descarte 1 "Morganita Corta-Tempo"; seu oponente não pode ativar efeitos de monstro quando você Invocar por Invocação-Normal neste turno.
+  ja: |-
+    ①：このデュエル中、以下の効果をそれぞれ適用する。
+    ●自分は手札のモンスターの効果を発動できない。
+    ●自分ドローフェイズの通常のドローは２枚になる。
+    ●自分は通常召喚を１ターンに２回まで行う事ができる。
+    ②：墓地のこのカードを除外し、手札から「時を裂く魔瞳」１枚を捨てて発動できる。このターン、自分のモンスターの召喚成功時に相手はモンスターの効果を発動できない。
+  ko: |-
+    ①: 이 듀얼 중, 이하의 효과를 각각 적용한다.
+    ●자신은 패의 몬스터 효과를 발동할 수 없다.
+    ●자신 드로우 페이즈의 일반 드로우는 2장이 된다.
+    ●자신은 통상 소환을 1턴에 2회까지 실행할 수 있다.
+    ②: 묘지의 이 카드를 제외하고, 패에서 "시간을 가르는 모르가나이트" 1장을 버리고 발동할 수 있다. 이 턴에, 자신 몬스터의 일반 소환 성공시에 상대는 몬스터의 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：此决斗中，分别适用以下效果。
+    ●自己不可发动手牌的怪兽的效果。
+    ●自己的抽牌阶段的通常抽牌变为2张。
+    ●自己1回合可进行最多2次通常召唤。
+    ②：将墓地的此卡除外，从手牌舍弃1张“撕裂时间的绿柱魔瞳”可以发动。此回合，自己的怪兽召唤成功时，对手不可发动怪兽的效果。
+card_type: Spell
+property: Normal
+series:
+- Morganite
+images:
+- index: 1
+  image: TimeTearingMorganite-MP24-EN-PScR-1E.png
+sets:
+  en:
+  - set_number: CYAC-EN067
+    set_name: Cyberstorm Access
+    rarities:
+    - Super Rare
+  - set_number: MP24-EN088
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  de:
+  - set_number: CYAC-DE067
+    set_name: Cyberstorm Access
+    rarities:
+    - Super Rare
+  - set_number: MP24-DE088
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  es:
+  - set_number: CYAC-SP067
+    set_name: Cyberstorm Access
+    rarities:
+    - Super Rare
+  - set_number: MP24-SP088
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  fr:
+  - set_number: CYAC-FR067
+    set_name: Cyberstorm Access
+    rarities:
+    - Super Rare
+  - set_number: MP24-FR088
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  it:
+  - set_number: CYAC-IT067
+    set_name: Cyberstorm Access
+    rarities:
+    - Super Rare
+  - set_number: MP24-IT088
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  pt:
+  - set_number: CYAC-PT067
+    set_name: Cyberstorm Access
+    rarities:
+    - Super Rare
+  - set_number: MP24-PT088
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Prismatic Secret Rare
+  ja:
+  - set_number: CYAC-JP067
+    set_name: Cyberstorm Access
+    rarities:
+    - Rare
+  - set_number: 25WP-JP104
+    set_name: Winner's Pack 2025 Vol.1
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: CF02-JP075
+    set_name: 'Complete File: Seeker of Sinful Spoils'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: CYAC-KR067
+    set_name: Cyberstorm Access
+    rarities:
+    - Rare
+  - set_number: AE23-KR023
+    set_name: Advanced Event Pack 2025 Vol.2 Version 1
+    rarities:
+    - Common
+  - set_number: AE23-KRS23
+    set_name: Advanced Event Pack 2025 Vol.2 Version 2
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP8-SC177
+    set_name: Mega Pack 08
+    rarities:
+    - Super Rare
+  - set_number: SGP1-SC056
+    set_name: Time Leap Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 717164
+master_duel_rarity: UR

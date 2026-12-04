@@ -1,0 +1,220 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4340
+password: 22702055
+name:
+  en: Umi
+  de: Umi
+  es: Umi
+  fr: Umi
+  it: Umi
+  pt: Umi
+  ja: <ruby>海<rt>うみ</rt></ruby>
+  ja_romaji: Umi
+  ko: 바다
+  ko_rr:
+  zh-TW: 海
+  zh-CN: 海
+text:
+  en: |-
+    All Fish, Sea Serpent, Thunder, and Aqua monsters on the field gain 200 ATK/DEF, also all Machine and Pyro monsters on the field lose 200 ATK/DEF.
+  de: |-
+    Alle Fisch-, Seeschlange-, Donner- und Aqua-Monster auf dem Spielfeld erhalten 200 ATK/DEF, zusätzlich verlieren alle Maschine- und Pyro-Monster auf dem Spielfeld 200 ATK/DEF.
+  es: |-
+    Todos los monstruos Pez, Serpiente Marina, Trueno y Aqua en el Campo ganan 200 ATK/DEF, y además todos los monstruos Máquina y Piro en el Campo pierden 200 ATK/DEF.
+  fr: |-
+    Tous les monstres Poisson, Serpent de Mer, Tonnerre ou Aqua sur le Terrain gagnent 200 ATK/DEF, et aussi, tous les monstres Machine et Pyro sur le Terrain perdent 200 ATK/DEF.
+  it: |-
+    Tutti i mostri Pesce, Serpente Marino, Tuono e Acqua sul Terreno guadagnano 200 ATK/DEF, inoltre tutti i mostri Macchina e Pyro sul Terreno perdono 200 ATK/DEF.
+  pt: |-
+    Todos os monstros Peixe, Serpente Marinha, Trovão e Aqua no campo ganham 200 de ATK/DEF e, além disso, todos os monstros Máquina e Piro no campo perdem 200 de ATK/DEF.
+  ja: |-
+    フィールド上に表側表示で存在する魚族・海竜族・雷族・水族モンスターの攻撃力・守備力は２００ポイントアップする。フィールド上に表側表示で存在する機械族・炎族モンスターの攻撃力・守備力は２００ポイントダウンする。
+  ko: |-
+    모든 어류족, 해룡족, 번개족, 물족의 공격력과 수비력은 200 포인트 올린다. 또한 모든 기계족, 화염족의 공격력과 수비력은 200 포인트 내린다.
+  zh-TW:
+  zh-CN: |-
+    ①：场上的鱼族・海龙族・雷族・水族怪兽的攻击力・守备力上升200，场上的机械族・炎族怪兽的攻击力・守备力下降200。
+card_type: Spell
+property: Field
+series:
+- Umi
+- Type Booster
+images:
+- index: 1
+  image: Umi-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: DB1-EN112
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LOB-EN050
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SBAD-EN031
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-EN050
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-ENC13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: LOB-050
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-E039
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-A050
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  de:
+  - set_number: LOB-G039
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: DB1-DE112
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SBAD-DE031
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-DE050
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-DEC13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S050
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: DB1-SP112
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SBAD-SP031
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-SP050
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-SPC13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F039
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SBAD-FR031
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-FR050
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-FRC13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: LDD-C050
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  it:
+  - set_number: LDD-I039
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SBAD-IT031
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-IT050
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-ITC13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P050
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SBAD-PT031
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-PT050
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-PTC13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: 'Starter Box: Theatrical Release'
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Starter Box
+    rarities:
+    - Rare
+  - set_number: LB-49
+    set_name: Legend of Blue Eyes White Dragon (Japanese)
+    rarities:
+    - Rare
+  - set_number: DL2-031
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  - set_number: BE1-JP112
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP097
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K050
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: BP1-KR112
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26BZ-SC220
+    set_name: Beyond the Brave Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 570
+master_duel_rarity: R

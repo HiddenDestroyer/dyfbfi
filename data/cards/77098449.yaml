@@ -1,0 +1,82 @@
+konami_id: 9936
+password: 77098449
+name:
+  en: Galaxy Wave
+  de: Galaxiewelle
+  es: Ola Galáctica
+  fr: Vague Galactique
+  it: Ondata Galattica
+  pt: Onda da Galáxia
+  ja: ギャラクシー・ウェーブ
+  ja_romaji: Gyarakushī Wēbu
+  ko: 갤럭시 웨이브
+  ko_rr:
+  zh-TW: 銀河波動
+  zh-CN: 银河波动
+text:
+  en: |-
+    Each time you Xyz Summon: Inflict 500 damage to your opponent.
+  de: |-
+    Jedes Mal, wenn du ein Monster als Xyz-Beschwörung beschwörst: Füge deinem Gegner 500 Schaden zu.
+  es: |-
+    Cada vez que Invoques Xyz: inflige 500 puntos de daño a tu adversario.
+  fr: |-
+    Chaque fois que vous Invoquez par Xyz : infligez 500 points de dommages à votre adversaire.
+  it: |-
+    Ogni volta che Evochi Xyz: infliggi 500 danni al tuo avversario.
+  pt:
+  ja: |-
+    自分がエクシーズ召喚に成功する度に、相手ライフに５００ポイントダメージを与える。
+  ko: |-
+    자신이 엑시즈 소환에 성공할 때마다, 상대 라이프에 500 포인트 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    每次自己XYZ召唤成功，给与对方基本分500分伤害。
+card_type: Spell
+property: Continuous
+series:
+- Galaxy
+images:
+- index: 1
+  image: GalaxyWave-ORCS-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: ORCS-EN062
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: ORCS-DE062
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  es:
+  - set_number: ORCS-SP062
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  fr:
+  - set_number: ORCS-FR062
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  it:
+  - set_number: ORCS-IT062
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  ja:
+  - set_number: ORCS-JP062
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  ko:
+  - set_number: ORCS-KR062
+    set_name: Order of Chaos
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 194752
+master_duel_rarity: R

@@ -1,0 +1,185 @@
+konami_id: 5216
+password: 33767325
+name:
+  en: Meteor of Destruction
+  de: Meteor der Zerstörung
+  es: Meteoro de Destrucción
+  fr: Météore Destructeur
+  it: Meteora Della Morte
+  pt: Meteorito da Destruição
+  ja: デス・メテオ
+  ja_romaji: Desu Meteo
+  ko: 데스 메테오
+  ko_rr:
+  zh-TW: 死亡流星
+  zh-CN: 死亡流星
+text:
+  en: |-
+    If your opponent's Life Points are higher than 3000: Inflict 1000 damage to your opponent.
+  de: |-
+    Falls dein Gegner mehr als 3000 Life Points hat: Füge deinem Gegner 1000 Schaden zu.
+  es: |-
+    Si los Life Points de tu adversario son más de 3000: inflige 1000 puntos de daño a tu adversario.
+  fr: |-
+    Si les Life Points de votre adversaire sont supérieurs à 3000 : infligez 1000 points de dommages à votre adversaire.
+  it: |-
+    Se i Life Point del tuo avversario sono più alti di 3000: infliggi 1000 danni al tuo avversario.
+  pt: |-
+    Se os Pontos de Vida do seu oponente estiverem acima de 3000: cause 1000 de dano ao seu oponente.
+  ja: |-
+    相手ライフに１０００ポイントダメージを与える。相手ライフが３０００ポイント以下の場合このカードは発動できない。
+  ko: |-
+    상대 라이프에 1000 포인트 데미지를 준다. 상대 라이프가 3000 포인트 이하일 경우, 이 카드는 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    给与对方基本分1000分伤害。对方基本分是3000以下的场合这张卡不能发动。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: MeteorofDestruction-LCJW-EN-C-1E.png
+sets:
+  en:
+  - set_number: FET-EN041
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD3-EN026
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR3-EN161
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: LCJW-EN068
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  de:
+  - set_number: FET-DE041
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD3-DE026
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR3-DE161
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: LCJW-DE068
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: FET-SP041
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD3-SP026
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR3-SP161
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: LCJW-SP068
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: FET-FR041
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD3-FR026
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR3-FR161
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: LCJW-FR068
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: FET-IT041
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD3-IT026
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR3-IT161
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: LCJW-IT068
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  pt:
+  - set_number: FET-PT041
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD3-PT026
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: LCJW-PT068
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  ja:
+  - set_number: FET-JP041
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+  - set_number: SD3-JP026
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: EE3-JP161
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+  - set_number: DB12-JP027
+    set_name: Duelist Box 2012
+    rarities:
+    - Common
+  ko:
+  - set_number: SD3-KR026
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: FET-KR041
+    set_name: Flaming Eternity
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: HGP3-KR161
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+  - set_number: XS12-KR031
+    set_name: 'X-Saber: Special Edition'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 8695
+master_duel_rarity: R

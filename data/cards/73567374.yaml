@@ -1,0 +1,109 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7455
+password: 73567374
+name:
+  en: Unleash Your Power!
+  de: Entfessle deine Kraft!
+  es: ¡Libera tu Poder!
+  fr: Déchaînement de Puissance
+  it: Scatena la tua Potenza!
+  pt: Liberte o Seu Poder!
+  ja: フォース・リリース
+  ja_romaji: Fōsu Rirīsu
+  ko: 포스 릴리스
+  ko_rr:
+  zh-TW: 力量解放
+  zh-CN: 力量解放
+text:
+  en: |-
+    All Gemini monsters that were on your side of the field when this card was activated are treated as Effect Monsters, and gain their effect(s). During the End Phase of this turn, Set all monsters affected by this card's effect.
+  de: |-
+    Alle Zwillingsmonster, die auf deiner Spielfeldseite lagen, als diese Karte aktiviert wurde, werden als Effektmonster behandelt und erhalten ihre Effekte. Während der End Phase dieses Spielzugs, setze alle Monster, die vom Effekt dieser Karte betroffen waren.
+  es: |-
+    Todos los monstruos Géminis que estén en tu Campo cuando esta carta sea activada se tratan como Monstruos de Efecto, y ganan sus efectos. Durante la End Phase de este turno, Coloca todos los monstruos afectados por el efecto de esta carta.
+  fr: |-
+    Lorsque cette carte est activée, tous les monstres Gémeaux sur votre Terrain sont traités comme des Monstres à Effet et gagnent leur(s) effet(s). Durant la End Phase de ce tour, Posez tous les monstres affectés par l'effet de cette carte.
+  it: |-
+    Tutti i mostri Gemello che erano sul tuo Terreno quando questa carta è stata attivata sono considerati come Mostri con Effetto, e guadagnano i loro effetti. Durante l'End Phase di questo turno, Posiziona tutti i mostri che hanno subito l'effetto di questa carta.
+  pt:
+  ja: |-
+    このカードの発動時に自分フィールド上に表側表示で存在する全てのデュアルモンスターは再度召喚した状態になる。この効果を適用したモンスターはエンドフェイズ時に裏側守備表示になる。
+  ko: |-
+    이 카드의 발동시에 자신 필드 위에 앞면 표시로 존재하는 모든 듀얼 몬스터는 다시 소환한 상태가 된다. 이 효과를 적용한 몬스터는 엔드 페이즈시에 뒷면 수비 표시가 된다.
+  zh-TW:
+  zh-CN: |-
+    这张卡的发动时自己场上表侧表示存在的全部二重怪兽变成再度召唤的状态。这个效果适用的怪兽在结束阶段时变成里侧守备表示。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: UnleashYourPower-SDWS-EN-C-1E.png
+sets:
+  en:
+  - set_number: PTDN-EN056
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: SDWS-EN031
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  de:
+  - set_number: PTDN-DE056
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: SDWS-DE031
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: PTDN-SP056
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: SDWS-SP031
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: PTDN-FR056
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: SDWS-FR031
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: PTDN-IT056
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: SDWS-IT031
+    set_name: Warriors' Strike Structure Deck
+    rarities:
+    - Common
+  ja:
+  - set_number: PTDN-JP056
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: SD17-JP032
+    set_name: "Structure Deck: Warriors' Strike"
+    rarities:
+    - Common
+  ko:
+  - set_number: PTDN-KR056
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: SD17-KR032
+    set_name: "Structure Deck: Warriors' Strike"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 66956
+master_duel_rarity: R

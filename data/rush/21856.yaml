@@ -1,0 +1,82 @@
+konami_id: 21856
+name:
+  en: Zera Advent
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ゼラの<ruby>降<rt>こう</rt></ruby><ruby>臨<rt>りん</rt></ruby>
+  ja_romaji: Zera no Kōrin
+  ko: 제라의 강림
+  ko_rr:
+  zh-TW:
+  zh-CN:
+summoning_condition:
+  en: |-
+    This card's name becomes "Zera Ritual" while in the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    墓地にあるこのカードのカード名は「ゼラの儀式」になる。
+  ko: |-
+    묘지에 있는 이 카드의 카드명은 "제라의 의식"이 된다.
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Ritual Summon "Zera the Mant" or "Zera the Evil Fiend" by sending face-up monsters whose total Levels equal 8 or more from your field to the Graveyard as material (cannot use additional monsters as material).
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    レベルの合計が８以上になるように、自分フィールドの表側表示モンスターを素材として墓地へ送り、「ゼラ」または「邪悪なる魔族ゼラ」をリチュアル召喚する（余分にモンスターを素材にできない）。
+  ko: |-
+    레벨의 합계가 8 이상이 되도록, 자신 필드의 앞면 표시 몬스터를 소재로서 묘지로 보내고, "제라" 또는 "사악한 마족 제라"를 리추얼 소환한다(여분의 몬스터를 소재로 할 수 없다).
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Ritual
+series:
+- Zera
+images:
+- index: 1
+  image: ZeraAdvent-RDAP01-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/AP01-JP009
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/AP01-KR009
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Super Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1129280

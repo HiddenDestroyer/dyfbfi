@@ -1,0 +1,198 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11180
+password: 34507039
+name:
+  en: Wiretap
+  de: Abhören
+  es: Intervención Telefónica
+  fr: Mouchard Électronique
+  it: Microspia
+  pt: Escuta
+  ja: ギャクタン
+  ja_romaji: Gyakutan
+  ko: 도청
+  ko_rr:
+  zh-TW: 反偵查
+  zh-CN: 发讯追踪
+text:
+  en: |-
+    When a Trap is activated: Negate the activation, and if you do, shuffle that card into the Deck.
+  de: |-
+    Wenn eine Falle aktiviert wird: Annulliere die Aktivierung und falls du dies tust, mische die Karte ins Deck.
+  es: |-
+    Cuando una Trampa es activada: niega la activación y, si lo haces, baraja esa carta al Deck.
+  fr: |-
+    Lorsqu'un Piège est activé : annulez l'activation, et si vous le faites, mélangez la carte dans le Deck.
+  it: |-
+    Quando viene attivata una Trappola: annulla l'attivazione e, se lo fai, mischia quella carta nel Deck.
+  pt: |-
+    Quando uma Armadilha for ativada: negue a ativação e, se isso acontecer, embaralhe esse card no Deck.
+  ja: |-
+    ①：罠カードが発動した時に発動できる。その発動を無効にし、そのカードをデッキに戻す。
+  ko: |-
+    ①: 함정 카드가 발동했을 때에 발동할 수 있다. 그 발동을 무효로 하고, 그 카드를 덱으로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    ①：陷阱卡发动时可以发动。将该发动无效，将该卡放回持有者的牌组。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: Wiretap-DLCS-EN-C-1E.png
+sets:
+  en:
+  - set_number: DRLG-EN035
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: OP02-EN027
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DRL3-EN054
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DUDE-EN054
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-EN037
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  de:
+  - set_number: DRLG-DE035
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: OP02-DE027
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DRL3-DE054
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DUDE-DE054
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-DE037
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  es:
+  - set_number: DRLG-SP035
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: OP02-SP027
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DRL3-SP054
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DUDE-SP054
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-SP037
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  fr:
+  - set_number: DRLG-FR035
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: OP02-FR027
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DRL3-FR054
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DUDE-FR054
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-FR037
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  it:
+  - set_number: DRLG-IT035
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: OP02-IT027
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DRL3-IT054
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DUDE-IT054
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-IT037
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  pt:
+  - set_number: DRLG-PT035
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: OP02-PT027
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DRL3-PT054
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DUDE-PT054
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-PT037
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  ja:
+  - set_number: CPL1-JP035
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Common
+  - set_number: 24EP-JP215
+    set_name: Event Pack 2024 Vol.2
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: CPL1-KR035
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Common
+  - set_number: 26IM-KRB31
+    set_name: I Park Mall Pop-Up Special Pack B
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: ST21-SCP19
+    set_name: Starter Deck 2021 Special Pack
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 26980
+master_duel_rarity: SR

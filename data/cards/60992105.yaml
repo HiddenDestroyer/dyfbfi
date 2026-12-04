@@ -1,0 +1,116 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 11012
+password: 60992105
+name:
+  en: Blackfeather Darkrage Dragon
+  de: Schwarzfeder-Dunkelwutdrache
+  es: Dragón Rabiaoscura Plumanegra
+  fr: Dragon Ragesombre Plumenoire
+  it: Drago Rabbiaoscura Piumanera
+  pt: Dragão Penanegra Fúria-obscura
+  ja: <ruby>玄<rt>げん</rt></ruby><ruby>翼<rt>よく</rt></ruby><ruby>竜<rt>りゅう</rt></ruby> ブラック・フェザー
+  ja_romaji: Gen'yokuryū Burakku Fezā
+  ko: 현익룡 블랙 페더
+  ko_rr:
+  zh-TW: 玄翼龍 黑色翼
+  zh-CN: 玄翼龙 黑翅
+text:
+  en: |-
+    1 Tuner + 1 or more non-Tuner monsters
+    Once per turn, when you take damage: You can send up to 5 cards from the top of your Deck to the Graveyard, then if any monsters were sent to the Graveyard by this effect, this card gains 400 ATK.
+  de: |-
+    1 Empfänger- + 1 oder mehr Nicht-Empfänger-Monster
+    Einmal pro Spielzug, wenn du Schaden erhältst: Du kannst die bis zu 5 obersten Karten deines Decks auf den Friedhof legen, dann, falls durch diesen Effekt Monster auf den Friedhof gelegt wurden, erhält diese Karte 400 ATK.
+  es: |-
+    1 Cantante + 1 o más monstruos que no sean Cantantes
+    Una vez por turno, cuando recibes daño: puedes mandar al Cementerio hasta 5 cartas de la parte superior de tu Deck y después, si algún monstruo fue mandado al Cementerio por este efecto, esta carta gana 400 ATK.
+  fr: |-
+    1 Syntoniseur + 1 monstre non-Syntoniseur ou plus
+    Une fois par tour, lorsque vous recevez des dommages : vous pouvez envoyer max. 5 cartes du dessus de votre Deck au Cimetière, puis si un ou plusieurs monstres ont été envoyés au Cimetière par cet effet, cette carte gagne 400 ATK.
+  it: |-
+    1 Tuner + 1 o più mostri non-Tuner
+    Una volta per turno, quando subisci danno: puoi mandare fino a 5 carte dalla cima del tuo Deck al Cimitero, poi se un qualsiasi mostro è stato mandato al Cimitero da questo effetto, questa carta guadagna 400 ATK.
+  pt: |-
+    1 Regulador + 1 ou mais monstros não-Reguladores
+    Uma vez por turno, quando você sofrer dano: você pode enviar até 5 cards do topo do seu Deck para o Cemitério e, depois, se algum monstro foi enviado para o Cemitério por este efeito, este card ganha 400 de ATK.
+  ja: |-
+    チューナー＋チューナー以外のモンスター１体以上
+    １ターンに１度、戦闘またはカードの効果によって自分がダメージを受けた時に発動できる。自分のデッキの上からカードを５枚まで墓地へ送る。この効果で墓地へ送ったカードの中にモンスターカードがあった場合、このカードの攻撃力は４００ポイントアップする。
+  ko: |-
+    튜너 ＋ 튜너 이외의 몬스터 1장 이상
+    ①: 1턴에 1번, 자신이 전투 / 효과로 데미지를 받았을 때에 발동할 수 있다. 자신의 덱 위에서 카드를 5장까지 묘지로 보낸다. 이 효과로 몬스터가 묘지로 보내졌을 경우, 이 카드의 공격력은 400 올린다.
+  zh-TW:
+  zh-CN: |-
+    协调＋协调以外的怪兽1只以上
+    ①：1回合1次，自己因战斗・效果受到伤害时可以发动。从自己牌组上面将最多5张卡送至墓地。有怪兽因此效果被送至墓地的情况下，此卡的攻击力进而上升400。
+card_type: Monster
+monster_type_line: Dragon / Synchro / Effect
+attribute: DARK
+level: 8
+atk: 2800
+def: 1600
+materials: 1 Tuner + 1 or more non-Tuner monsters
+series:
+- Duel Dragon
+images:
+- index: 1
+  image: BlackfeatherDarkrageDragon-PGLD-EN-GScR-1E.png
+sets:
+  en:
+  - set_number: PGLD-EN017
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  de:
+  - set_number: PGLD-DE017
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  es:
+  - set_number: PGLD-SP017
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  fr:
+  - set_number: PGLD-FR017
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  it:
+  - set_number: PGLD-IT017
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  pt:
+  - set_number: PGLD-PT017
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  ja:
+  - set_number: PP16-JP008
+    set_name: Premium Pack 16
+    rarities:
+    - Common
+    - Secret Rare
+  ko:
+  - set_number: PP09-KR008
+    set_name: Premium Pack Vol.9
+    rarities:
+    - Super Rare
+  - set_number: SYP1-KR013
+    set_name: 'Synergy Pack 01: Syncro Acceleration'
+    rarities:
+    - Common
+    - Secret Rare
+  zh-CN:
+  - set_number: NE03-SC146
+    set_name: 'Nature Pack: Righteous Warriors'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Secret Rare (Special Red Version)
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 250579
+master_duel_rarity: SR

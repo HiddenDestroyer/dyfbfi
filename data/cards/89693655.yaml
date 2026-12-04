@@ -1,0 +1,135 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 22687
+password: 89693655
+name:
+  en: Subspace Battle
+  de: Kampf im Subraum
+  es: Batalla Subespacial
+  fr: Bataille Sous-Spatiale
+  it: Battaglia Subspaziale
+  pt: Batalha Subespacial
+  ja: <ruby>亜<rt>あ</rt></ruby><ruby>空<rt>くう</rt></ruby><ruby>間<rt>かん</rt></ruby>バトル
+  ja_romaji: Akūkan Batoru
+  ko: 아공간 배틀
+  ko_rr:
+  zh-TW: 亞空間戰鬥
+  zh-CN: 亚空间战斗
+text:
+  en: |-
+    Apply the following effect, 3 times, in sequence.
+    ● Each player reveals 1 monster from their Deck that does not have ? ATK. Add the monster with the higher ATK to the hand of the player that revealed it, also destroy the monster with the lower ATK and inflict 500 damage to the player that revealed it. If tied, shuffle those monsters into the Decks.
+    For the rest of this turn, neither player can activate the effects of monsters with any of their revealed monsters' names. You can only activate 1 "Subspace Battle" per turn.
+  de: |-
+    Führe den folgenden Effekt 3-mal nacheinander aus.
+    ● Jeder Spieler zeigt 1 Monster, das nicht ? ATK hat, von seinem Deck vor. Füge das Monster mit den höheren ATK der Hand des Spielers hinzu, der es vorgezeigt hat, zusätzlich zerstöre das Monster mit den niedrigeren ATK und füge dem Spieler, der es vorgezeigt hat, 500 Schaden zu. Bei Gleichstand mische jene Monster in die Decks.
+    Für den Rest dieses Spielzugs kann kein Spieler die Effekte von Monstern mit einem der Namen seiner vorgezeigten Monster aktivieren. Du kannst nur 1 „Kampf im Subraum“ pro Spielzug aktivieren.
+  es: |-
+    Aplica el siguiente efecto, 3 veces en secuencia.
+    ● Cada jugador muestra 1 monstruo en su Deck que no tenga ? ATK. Añade el monstruo con el mayor ATK a la mano del jugador que lo mostró, y además destruye el monstruo con el menor ATK e inflige 500 puntos de daño al jugador que lo mostró. Si hay empate, baraja esos monstruos a los Decks.
+    Por el resto de este turno, ningún jugador puede activar los efectos de monstruos con cualquiera de los nombres de sus monstruos mostrados. Sólo puedes activar 1 "Batalla Subespacial" por turno.
+  fr: |-
+    Appliquez l'effet suivant, 3 fois, dans l'ordre.
+    ● Chaque joueur révèle 1 monstre depuis son Deck qui n'a pas ? ATK. Ajoutez le monstre avec la plus haute ATK à la main du joueur qui l'a révélé, et aussi, détruisez le monstre avec la plus faible ATK et infligez 500 points de dommages au joueur qui l'a révélé. En cas d'égalité, mélangez ces monstres dans les Decks.
+    Le reste de ce tour, aucun joueur ne peut activer les effets des monstres des noms de leurs monstres révélés. Vous ne pouvez activer qu'1 "Bataille Sous-Spatiale" par tour.
+  it: |-
+    Applica il seguente effetto, 3 volte di fila.
+    ● Ogni giocatore rivela dal suo Deck 1 mostro che non ha ? ATK. Aggiungi il mostro con l'ATK maggiore alla mano del giocatore che l'ha rivelato, inoltre distruggi il mostro con l'ATK inferiore e infliggi 500 danni al giocatore che l'ha rivelato. In caso di parità, mischia quei mostri nei Deck.
+    Per il resto di questo turno, nessun giocatore può attivare gli effetti dei mostri con qualsiasi dei nomi dei suoi mostri rivelati. Puoi attivare solo 1 "Battaglia Subspaziale" per turno.
+  pt: |-
+    Aplique o seguinte efeito, 3 vezes em sequência.
+    ● Cada duelista revela 1 monstro do Deck dele que não tenha ATK ?. Adicione o monstro com o maior ATK à mão do duelista que o revelou e, além disso, destrua o monstro com o menor ATK e cause 500 de dano ao duelista que o revelou. Em caso de empate, embaralhe esses monstros nos Decks.
+    Pelo resto deste turno, nenhum duelista pode ativar os efeitos de monstros com qualquer um dos nomes de monstros que revelou. Você só pode ativar 1 "Batalha Subespacial" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：以下の効果を３回適用する。●お互いはそれぞれ自身のデッキから攻撃力？以外のモンスター１体を選び、お互いに確認する。攻撃力が高い方のモンスターは、それを選んだプレイヤーの手札に加わる。攻撃力が低い方のモンスターは破壊され、それを選んだプレイヤーは５００ダメージを受ける。攻撃力が同じだった場合、選んだモンスターはデッキに戻す。このターン、お互いはこの効果で自身が選んだモンスター及びその同名モンスターのモンスター効果を発動できない。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 이하의 효과를 3회 적용한다. ●양쪽 플레이어는 각각 자신의 덱에서 공격력 ? 이외의 몬스터 1장을 골라, 서로 확인한다. 공격력이 높은 쪽의 몬스터는, 그것을 고른 플레이어의 패에 추가된다. 공격력이 낮은 쪽의 몬스터는 파괴되고, 그것을 고른 플레이어는 500 데미지를 받는다. 공격력이 같았을 경우, 고른 몬스터는 덱으로 되돌린다. 이 턴에, 양쪽 플레이어는 이 효과로 자신이 고른 몬스터 및 그와 같은 이름의 몬스터의 몬스터 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：适用以下效果3次。
+    ●双方各从自身牌组挑选1只攻击力为？以外的怪兽给双方确认。所选的怪兽攻击力较高的一方，该玩家将其加入手牌。所选的怪兽攻击力较低的一方，该怪兽将被破坏，该玩家受到500伤害。攻击力相同的情况下，将所选的怪兽放回牌组。此回合，双方不可发动自身以此效果所选的怪兽及其同名怪兽的怪兽效果。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: SubspaceBattle-MAMO-EN-UR-1E.png
+sets:
+  en:
+  - set_number: BLZD-EN100
+    set_name: Blazing Dominion
+    rarities:
+    - Common
+  - set_number: MAMO-EN111
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: BLZD-DE100
+    set_name: Blazing Dominion
+    rarities:
+    - Common
+  - set_number: MAMO-DE111
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: BLZD-SP100
+    set_name: Blazing Dominion
+    rarities:
+    - Common
+  - set_number: MAMO-SP111
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: BLZD-FR100
+    set_name: Blazing Dominion
+    rarities:
+    - Common
+  - set_number: MAMO-FR111
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: BLZD-IT100
+    set_name: Blazing Dominion
+    rarities:
+    - Common
+  - set_number: MAMO-IT111
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: BLZD-PT100
+    set_name: Blazing Dominion
+    rarities:
+    - Common
+  - set_number: MAMO-PT111
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: VJMP-JP283
+    set_name: V Jump March 2026 promotional card
+    rarities:
+    - Ultra Rare
+  - set_number: 27PP-JP030
+    set_name: Premium Pack 2027
+    rarities:
+    - Secret Rare
+    - Secret Rare (Special Red Version)
+  ko:
+  - set_number: SYP3-KR098
+    set_name: 'Synergy Pack 03: Heroes Universe'
+    rarities:
+    - Normal Parallel Rare
+    - Super Rare
+  zh-CN:
+  - set_number: SGP1-SC062
+    set_name: Time Leap Pack
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1164121
+master_duel_rarity: UR

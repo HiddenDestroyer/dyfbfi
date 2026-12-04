@@ -1,0 +1,162 @@
+konami_id: 4890
+password: 83225447
+name:
+  en: Stim-Pack
+  de: Stim-Pack
+  es: Estimu-Pack
+  fr: Stim-Pac
+  it: Stim-Pack
+  pt: Poção de Estimulação
+  ja: ドーピング
+  ja_romaji: Dōpingu
+  ko: 스팀팩
+  ko_rr:
+  zh-TW: 興奮劑
+  zh-CN: 兴奋剂
+text:
+  en: |-
+    The equipped monster gains 700 ATK. During each of your Standby Phases, the equipped monster loses 200 ATK.
+  de: |-
+    Das ausgerüstete Monster erhält 700 ATK. Während jeder deiner Standby Phasen verliert das ausgerüstete Monster 200 ATK.
+  es: |-
+    El monstruo equipado gana 700 ATK. Durante cada una de tus Standby Phases, el monstruo equipado pierde 200 ATK.
+  fr: |-
+    Le monstre équipé gagne 700 ATK. Durant chacune de vos Standby Phases, le monstre équipé perd 200 ATK.
+  it: |-
+    Il mostro equipaggiato guadagna 700 ATK. Durante ogni tua Standby Phase, il mostro equipaggiato perde 200 ATK.
+  pt: |-
+    O monstro equipado ganha 700 de ATK. Durante cada uma das suas Fases de Apoio, o monstro equipado perde 200 de ATK.
+  ja: |-
+    装備モンスターの攻撃力は７００ポイントアップする。また、自分のスタンバイフェイズ毎に、装備モンスターの攻撃力は２００ポイントダウンする。
+  ko: |-
+    장착 몬스터의 공격력은 700 포인트 올린다. 자신의 스텐바이 페이즈마다 장착 몬스터의 공격력은 200 포인트씩 내린다.
+  zh-TW:
+  zh-CN: |-
+    装备怪兽的攻击力上升700。此外，每次自己的准备阶段，装备怪兽的攻击力下降200。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: StimPack-TP14-JP-C.jpg
+  illustration: StimPack-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: StimPack-MRD-EN-C-UE-25thAnniversaryEdition.png
+  illustration: StimPack-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: MRD-EN141
+    set_name: Metal Raiders
+    rarities:
+    - Short Print
+  - set_number: MRD-EN141
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRD-141
+    set_name: Metal Raiders
+    rarities:
+    - Short Print
+  - set_number: BPW2-EN067
+    set_name: 'War of the Giants: Round 2'
+    rarities:
+    - Common
+  - set_number: MRD-E141
+    set_name: Metal Raiders
+    rarities:
+    - Short Print
+  - set_number: WGRT-EN067
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  de:
+  - set_number: MRD-G141
+    set_name: Metal Raiders
+    rarities:
+    - Short Print
+  - set_number: WGRT-DE067
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: MRD-DE141
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: PMT-S141
+    set_name: Metal Raiders
+    rarities:
+    - Short Print
+  - set_number: WGRT-SP067
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: MRD-SP141
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MRD-F141
+    set_name: Metal Raiders
+    rarities:
+    - Short Print
+  - set_number: WGRT-FR067
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: MRD-FR141
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: PMT-I141
+    set_name: Metal Raiders
+    rarities:
+    - Short Print
+  - set_number: WGRT-IT067
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: MRD-IT141
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: PMT-P141
+    set_name: Metal Raiders
+    rarities:
+    - Short Print
+  - set_number: WGRT-PT067
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: MRD-PT141
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Booster 7
+    rarities:
+    - Common
+  - set_number: ME-80
+    set_name: Metal Raiders (Japanese)
+    rarities:
+    - Common
+  - set_number: DL4-070
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+  - set_number: TP14-JP011
+    set_name: Tournament Pack 2010 Vol.2
+    rarities:
+    - Common
+  ko:
+  - set_number: MRD-K141
+    set_name: Metal Raiders
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 4710
+master_duel_rarity: N

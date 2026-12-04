@@ -1,0 +1,64 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 17893
+name:
+  en: Eclipse
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: エクリプス
+  ja_romaji: Ekuripusu
+  ko: 이클립스
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Choose 1 face-up monster on your field and 1 face-up monster on your opponent's field with the same Level as that monster. Destroy those monsters.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドの表側表示モンスター１体を選び、そのモンスターと同じレベルを持つ相手フィールドの表側表示モンスター１体を選ぶ。選んだモンスター２体を破壊する。
+  ko: |-
+    자신 필드의 앞면 표시 몬스터 1장을 고르고, 그 몬스터와 같은 레벨을 가지는 상대 필드의 앞면 표시 몬스터 1장을 고른다. 고른 몬스터 2장을 파괴한다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Eclipse-RDKP10-JP-R.png
+sets:
+  ja:
+  - set_number: RD/KP10-JP045
+    set_name: 'Deck Mod Pack: Requiem of Destruction!!'
+    rarities:
+    - Rare
+  - set_number: RD/ATR1-JP031
+    set_name: Attraction Pack
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP10-KR045
+    set_name: 'Deck Mod Pack: Requiem of Destruction!!'
+    rarities:
+    - Rare
+yugipedia_page_id: 714757

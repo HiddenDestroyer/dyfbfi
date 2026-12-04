@@ -1,0 +1,99 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5535
+password: 10248192
+name:
+  en: Hieroglyph Lithograph
+  de: Hieroglyphen-Lithographie
+  es: Litografía Hieroglifo
+  fr: Lithographie de Hiéroglyphes
+  it: Geroglifico Litografo
+  pt: Hieróglifo Litografado
+  ja: ヒエログリフの<ruby>石<rt>せき</rt></ruby><ruby>版<rt>ばん</rt></ruby>
+  ja_romaji: Hierogurifu no Sekiban
+  ko: 히에로글리프의 석판
+  ko_rr:
+  zh-TW: 象形文字石板
+  zh-CN: 象形文字石板
+text:
+  en: |-
+    Pay 1000 Life Points. During the current Duel, your hand size limit becomes 7.
+  de: |-
+    Zahle 1000 Life Points. Während dieses Duells ist in deiner End Phase die Begrenzung für die Anzahl der Karten auf deiner Hand 7 Karten.
+  es: |-
+    Paga 1000 Life Points. Durante el Duelo en curso, el límite de tu mano en tu End Phase se convierte en 7 cartas.
+  fr: |-
+    Payez 1000 Life Points. Durant le duel en cours, la limite du nombre de cartes de votre main devient de 7 cartes.
+  it: |-
+    Paga 1000 Life Points. Durante il Duello in corso, il tuo limite di carte in mano diventa 7 carte.
+  pt: |-
+    Pague 1000 Life Points. Durante o Duelo atual, o limite da sua mão na sua End Phase torna-se 7 cards.
+  ja: |-
+    １０００ライフポイントを払う。そのデュエル中、自分の手札制限枚数が７枚になる。
+  ko: |-
+    1000 라이프 포인트를 지불한다. 그 듀얼 중, 자신의 패 제한 매수가 7장이 된다.
+  zh-TW:
+  zh-CN: |-
+    支付1000基本分。那次决斗中，自己的手卡制限数量变成7张。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: HieroglyphLithograph-DR1-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR1-EN034
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: PGD-086
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE034
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP034
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR034
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT034
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT034
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  ja:
+  - set_number: 301-034
+    set_name: The New Ruler
+    rarities:
+    - Common
+  - set_number: EE1-JP034
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR086
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  - set_number: HGP1-KR034
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 15948
+master_duel_rarity: N

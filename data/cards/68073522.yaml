@@ -1,0 +1,179 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5850
+password: 68073522
+name:
+  en: Soul Absorption
+  de: Seelenübernahme
+  es: Absorción del Alma
+  fr: Absorption de l'Âme
+  it: Assorbi Anime
+  pt: Absorção de Alma
+  ja: <ruby>魂<rt>たましい</rt></ruby><ruby>吸<rt>きゅう</rt></ruby><ruby>収<rt>しゅう</rt></ruby>
+  ja_romaji: Tamashī Kyūshū
+  ko: 영혼 흡수
+  ko_rr:
+  zh-TW: 魂吸收
+  zh-CN: 魂吸收
+text:
+  en: |-
+    If a card(s) is banished: Gain 500 LP for each.
+  de: |-
+    Falls eine oder mehr Karten verbannt werden: Du erhältst für jede 500 LP.
+  es: |-
+    Si una o más cartas son desterradas: gana 500 LP por cada una.
+  fr: |-
+    Si une ou plusieurs cartes sont bannies : gagnez 500 LP pour chacune d'elles.
+  it: |-
+    Se una o più carte vengono bandite: guadagni 500 LP per ognuna.
+  pt: |-
+    Se um ou mais cards forem banidos: ganhe 500 PV para cada um.
+  ja: |-
+    このカードのコントローラーはカードがゲームから除外される度に、１枚につき５００ライフポイント回復する。
+  ko: |-
+    이 카드의 컨트롤러는 카드가 게임에서 제외될 때마다, 1장당 500 라이프 포인트를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    这张卡的控制者每次卡从游戏中除外，回复每1张500基本分。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: SoulAbsorption-SD14-JP-C.jpg
+  illustration: SoulAbsorption-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: SoulAbsorption-IOC-EN-C-UE-25thAnniversaryEdition.png
+  illustration: SoulAbsorption-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DR2-EN046
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN046
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: THSF-EN049
+    set_name: The Secret Forces
+    rarities:
+    - Super Rare
+  - set_number: IOC-EN046
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-046
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE046
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE046
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: THSF-DE049
+    set_name: The Secret Forces
+    rarities:
+    - Super Rare
+  - set_number: IOC-DE046
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP046
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP046
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: THSF-SP049
+    set_name: The Secret Forces
+    rarities:
+    - Super Rare
+  - set_number: IOC-SP046
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR046
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR046
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: THSF-FR049
+    set_name: The Secret Forces
+    rarities:
+    - Super Rare
+  - set_number: IOC-FR046
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT046
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT046
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: THSF-IT049
+    set_name: The Secret Forces
+    rarities:
+    - Super Rare
+  - set_number: IOC-IT046
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: THSF-PT049
+    set_name: The Secret Forces
+    rarities:
+    - Super Rare
+  - set_number: IOC-PT046
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 306-046
+    set_name: Controller of Chaos
+    rarities:
+    - Common
+  - set_number: EE2-JP046
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD14-JP024
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+  ko:
+  - set_number: ESP3-KR036
+    set_name: Expansion Pack Vol.3
+    rarities:
+    - Common
+  - set_number: HGP2-KR046
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: IOC-KR046
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SD14-KR024
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 504835
+master_duel_rarity: SR

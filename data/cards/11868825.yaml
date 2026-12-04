@@ -1,0 +1,173 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4346
+password: 11868825
+name:
+  en: Goblin's Secret Remedy
+  de: Kobolds letzte Rettung
+  es: El Remedio Secreto del Trasgo
+  fr: Remède Secret du Gobelin
+  it: Cura Segreta Goblin
+  pt: Remédio Secreto dos Goblins
+  ja: ゴブリンの<ruby>秘<rt>ひ</rt></ruby><ruby>薬<rt>やく</rt></ruby>
+  ja_romaji: Goburin no Hiyaku
+  ko: 고블린의 비약
+  ko_rr:
+  zh-TW: 格布林秘藥
+  zh-CN: 格布林秘药
+text:
+  en: |-
+    Increase your Life Points by 600 points.
+  de: |-
+    (Diese Karte wird immer als „Goblin“-Karte behandelt.)
+    Erhöhe deine Life Points um 600 Punkte.
+  es: |-
+    (Esta carta se trata siempre como una carta "Goblin").
+    Aumenta tus Life Points en 600 puntos.
+  fr: |-
+    Augmente vos Life Points de 600 points.
+  it: |-
+    Aumenta i tuoi Life Points di 600 punti.
+  pt: |-
+    Aumente os Life Points do jogador à sua escolha em 600 pontos.
+  ja: |-
+    ①：自分は６００ＬＰ回復する。
+  ko: |-
+    자신은 라이프 포인트를 600 포인트 회복한다.
+  zh-TW: |-
+    恢复我方600点生命点数。
+  zh-CN: |-
+    ①：自己回复600基本分。
+card_type: Spell
+property: Normal
+series:
+- Goblin
+images:
+- index: 1
+  image: GoblinsSecretRemedy-LOB-EN-R-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: LOB-EN099
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-EN099
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: LOB-099
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: TP3-011
+    set_name: 'Tournament Pack: 3rd Season'
+    rarities:
+    - Common
+  - set_number: LOB-E079
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-A099
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  de:
+  - set_number: LOB-G079
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-DE099
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  es:
+  - set_number: LDD-S099
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-SP099
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  fr:
+  - set_number: LDD-F079
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-FR099
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: LDD-C099
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  it:
+  - set_number: LDD-I079
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-IT099
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  pt:
+  - set_number: LDB-P099
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-PT099
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  ja:
+  - set_number: ''
+    set_name: Vol.2
+    rarities:
+    - Common
+  - set_number: PG-38
+    set_name: Phantom God
+    rarities:
+    - Common
+  - set_number: DL2-068
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  - set_number: HD13-JPL14
+    set_name: 'Half-Deck: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD13-JPD14
+    set_name: 'Half-Deck: DARK'
+    rarities:
+    - Common
+  - set_number: HD18-JPL14
+    set_name: 'Half Deck 2018: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD18-JPD14
+    set_name: 'Half Deck 2018: DARK'
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K099
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: TP3-KR011
+    set_name: 'Tournament Pack: 3rd Season'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: HD13-TCL14
+    set_name: 'Half-Deck: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD13-TCD14
+    set_name: 'Half-Deck: DARK'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 506263
+master_duel_rarity: N

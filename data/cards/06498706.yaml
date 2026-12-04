@@ -1,0 +1,286 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 15057
+password: 6498706
+name:
+  en: Fusion Deployment
+  de: Fusionsentsendung
+  es: Despliegue de Fusión
+  fr: Déploiement Fusion
+  it: Dispiegamento Fusione
+  pt: Implantar Fusão
+  ja: <ruby>融<rt>ゆう</rt></ruby><ruby>合<rt>ごう</rt></ruby><ruby>派<rt>は</rt></ruby><ruby>兵<rt>へい</rt></ruby>
+  ja_romaji: Yūgō Hahei
+  ko: 융합파병
+  ko_rr: Yunghappabyeong
+  zh-TW: 融合派兵
+  zh-CN: 融合派兵
+text:
+  en: |-
+    Reveal 1 Fusion Monster in your Extra Deck and Special Summon, from your hand or Deck, 1 of the Fusion Materials whose name is mentioned on that monster, also you cannot Special Summon from the Extra Deck, except Fusion Monsters, the turn you activate this card. You can only activate 1 "Fusion Deployment" per turn.
+  de: |-
+    Zeige 1 Fusionsmonster in deinem Extra Deck vor und beschwöre 1 des Fusionsmaterials, dessen Name auf jenem Monster erwähnt wird, als Spezialbeschwörung von deiner Hand oder deinem Deck, zusätzlich kannst du in dem Spielzug, in dem du diese Karte aktivierst, keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Fusionsmonstern. Du kannst nur 1 „Fusionsentsendung“ pro Spielzug aktivieren.
+  es: |-
+    Muestra 1 Monstruo de Fusión en tu Deck Extra e Invoca de Modo Especial, desde tu mano o Deck, 1 de los Materiales de Fusión cuyo nombre sea mencionado en ese monstruo, y además no puedes Invocar de Modo Especial desde el Deck Extra el turno en el que activas esta carta, excepto Monstruos de Fusión. Sólo puedes activar 1 "Despliegue de Fusión" por turno.
+  fr: |-
+    Révélez 1 Monstre Fusion dans votre Extra Deck et Invoquez Spécialement 1 des Matériels Fusion dont le nom est mentionné sur le monstre depuis votre main ou Deck, et aussi, vous ne pouvez pas Invoquer Spécialement (Monstres Fusion exclus) depuis l'Extra Deck le tour où vous activez cette carte. Vous ne pouvez activer qu'1 "Déploiement Fusion" par tour.
+  it: |-
+    Rivela 1 Mostro Fusione nel tuo Extra Deck ed Evoca Specialmente, dalla tua mano o Deck, 1 dei Materiali da Fusione il cui nome è menzionato su quel mostro, inoltre non puoi Evocare Specialmente dall'Extra Deck, eccetto Mostri Fusione, nel turno in cui attivi questa carta. Puoi attivare solo 1 "Dispiegamento Fusione" per turno.
+  pt: |-
+    Revele 1 Monstro de Fusão no seu Deck Adicional e Invoque por Invocação-Especial, da sua mão ou do Deck, 1 das Matérias de Fusão cujo nome seja mencionado nesse monstro e, além disso, você não pode Invocar por Invocação-Especial do Deck Adicional, exceto Monstros de Fusão, no turno em que ativar este card. Você só pode ativar 1 "Implantar Fusão" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できず、このカードを発動するターン、自分は融合モンスターしかＥＸデッキから特殊召喚できない。①：ＥＸデッキの融合モンスター１体を相手に見せ、そのモンスターにカード名が記された融合素材モンスター１体を手札・デッキから特殊召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없으며, 이 카드를 발동하는 턴에, 자신은 융합 몬스터밖에 엑스트라 덱에서 특수 소환할 수 없다. ①: 엑스트라 덱의 융합 몬스터 1장을 상대에게 보여주고, 그 몬스터에 카드명이 쓰여진 융합 소재 몬스터 1장을 패 / 덱에서 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张，发动此卡的回合中，自己从额外牌组仅可特殊召唤融合怪兽。①：向对手出示额外牌组的1只融合怪兽，从手牌・牌组将卡名记载于该怪兽的1只融合素材怪兽特殊召唤。
+card_type: Spell
+property: Normal
+series:
+- Polymerization
+images:
+- index: 1
+  image: FusionDeployment-RA02-EN-SR-1E.png
+  illustration: FusionDeployment-MADU-EN-VG-artwork.png
+- index: 2
+  image: FusionDeployment-CH01-EN-UR-1E.png
+  illustration: FusionDeployment-MADU-EN-VG-artwork-2.png
+sets:
+  en:
+  - set_number: ETCO-EN071
+    set_name: Eternity Code
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-EN081
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SDCS-EN030
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Super Rare
+  - set_number: RA02-EN065
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH01-EN029
+    set_name: 'THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  de:
+  - set_number: ETCO-DE071
+    set_name: Eternity Code
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-DE081
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SDCS-DE030
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Super Rare
+  - set_number: RA02-DE065
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH01-DE029
+    set_name: 'THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  es:
+  - set_number: ETCO-SP071
+    set_name: Eternity Code
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-SP081
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SDCS-SP030
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Super Rare
+  - set_number: RA02-SP065
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH01-SP029
+    set_name: 'THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  fr:
+  - set_number: ETCO-FR071
+    set_name: Eternity Code
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-FR081
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SDCS-FR030
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Super Rare
+  - set_number: RA02-FR065
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH01-FR029
+    set_name: 'THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  it:
+  - set_number: ETCO-IT071
+    set_name: Eternity Code
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-IT081
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SDCS-IT030
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Super Rare
+  - set_number: RA02-IT065
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH01-IT029
+    set_name: 'THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  pt:
+  - set_number: ETCO-PT071
+    set_name: Eternity Code
+    rarities:
+    - Ultra Rare
+  - set_number: MP21-PT081
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SDCS-PT030
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Super Rare
+  - set_number: RA02-PT065
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: CH01-PT029
+    set_name: 'THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  ja:
+  - set_number: ETCO-JP071
+    set_name: Eternity Code
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - 20th Secret Rare
+  - set_number: SD41-JP030
+    set_name: "Structure Deck: Cyber Style's Successor"
+    rarities:
+    - Common
+  - set_number: 23TP-JP412
+    set_name: Tournament Pack 2023 Vol.4
+    rarities:
+    - Common
+  - set_number: QCDB-JP055
+    set_name: Quarter Century Duelist Box
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  - set_number: 25WP-JP103
+    set_name: Winner's Pack 2025 Vol.1
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: CH01-JP029
+    set_name: 'THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)'
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: ETCO-KR071
+    set_name: Eternity Code
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SD41-KR030
+    set_name: "Structure Deck: Cyber Style's Successor"
+    rarities:
+    - Common
+  - set_number: QCDB-KR055
+    set_name: Quarter Century Duelist Box
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  - set_number: CH01-KR029
+    set_name: 'THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)'
+    rarities:
+    - Super Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: MGP4-SC149
+    set_name: Mega Pack 04
+    rarities:
+    - Rare
+  - set_number: CH01-SC029
+    set_name: 'THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)'
+    rarities:
+    - Super Rare
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 700762
+master_duel_rarity: UR

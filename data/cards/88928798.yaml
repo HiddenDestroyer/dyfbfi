@@ -1,0 +1,109 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8842
+password: 88928798
+name:
+  en: Guard Mines
+  de: Wachminen
+  es: Minas Guardianas
+  fr: Défense Anti-Mines
+  it: Mine di Difesa
+  pt: Minas Guardiãs
+  ja: ボム・ガード
+  ja_romaji: Bomu Gādo
+  ko: 폭탄 가드
+  ko_rr:
+  zh-TW: 炸彈防禦
+  zh-CN: 炸弹防御
+text:
+  en: |-
+    Activate only when a card is activated with an effect that would target and destroy 1 monster you control. Negate the effect and destroy that card. Then inflict 500 damage to your opponent.
+  de: |-
+    Aktiviere diese Karte nur, wenn eine Karte mit einem Effekt aktiviert wird, der 1 Monster, das du kontrollierst, wählen und zerstören würde. Annulliere den Effekt und zerstöre die Karte. Füge dann deinem Gegner 500 Schaden zu.
+  es: |-
+    Sólo puedes activar esta carta cuando se activa una carta con un efecto que seleccionaría como objetivo y destruiría a un monstruo que controlas. Niega el efecto y destruye la carta. Después inflige 500 puntos de daño a tu adversario.
+  fr: |-
+    Activable uniquement lorsqu'une carte est activée avec un effet qui cible et détruit 1 monstre que vous contrôlez. Annulez cet effet et détruisez cette carte. Puis infligez 500 points de dommages à votre adversaire.
+  it: |-
+    Attiva solo quando viene attivata una carta con l'effetto di bersagliare 1 mostro che controlli per distruggerlo. Annulla l'effetto e distruggi quella carta. Poi infliggi 500 danni al tuo avversario.
+  pt:
+  ja: |-
+    「自分フィールド上に存在するモンスター１体を破壊する効果」を持つカードが発動した時に発動する事ができる。その発動を無効にし破壊する。さらに相手ライフに５００ポイントダメージを与える。
+  ko: |-
+    "자신 필드 위에 존재하는 몬스터 1장을 파괴하는 효과"를 가진 카드가 발동했을 때 발동할 수 있다. 그 발동을 무효로 하고 파괴한다. 또한 상대 라이프에 500 포인트 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    持有「把自己场上存在的1只怪兽破坏的效果」的卡发动时才能发动。那个发动无效并破坏。再给与对方基本分500分伤害。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: GuardMines-DP11-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: TSHD-EN067
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  - set_number: DP11-EN028
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  de:
+  - set_number: TSHD-DE067
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  - set_number: DP11-DE028
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  es:
+  - set_number: TSHD-SP067
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  - set_number: DP11-SP028
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  fr:
+  - set_number: TSHD-FR067
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  - set_number: DP11-FR028
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  it:
+  - set_number: TSHD-IT067
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  - set_number: DP11-IT028
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  ja:
+  - set_number: TSHD-JP067
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  - set_number: DP11-JP028
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  ko:
+  - set_number: TSHD-KR067
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  - set_number: DP11-KR028
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 104543
+master_duel_rarity: R

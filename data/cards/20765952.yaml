@@ -1,0 +1,115 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5104
+password: 20765952
+name:
+  en: Mask of Dispel
+  de: Maske der Furcht
+  es: Máscara de Disipar
+  fr: Masque de Dissipation
+  it: Maschera dell' Antimagia
+  pt: Máscara da Dissipação
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>力<rt>りょく</rt></ruby><ruby>無<rt>む</rt></ruby><ruby>力<rt>りょく</rt></ruby><ruby>化<rt>か</rt></ruby>の<ruby>仮<rt>か</rt></ruby><ruby>面<rt>めん</rt></ruby>
+  ja_romaji: Maryoku Muryokuka no Kamen
+  ko: 마력무력화 가면
+  ko_rr:
+  zh-TW: 魔力無力化之假面
+  zh-CN: 魔力无力化之假面
+text:
+  en: |-
+    Select 1 face-up Spell Card on the field. The controller of the Spell Card takes 500 points of damage during each of your Standby Phases. When the selected card is removed from the field, destroy this card.
+  de: |-
+    Wähle 1 offene Zauberkarte auf dem Spielfeld. Der Spieler, der diese Karte kontrolliert, erhält in jeder deiner Standby Phasen 500 Punkte Schaden. Wenn die gewählte Karte vom Spielfeld entfernt wird, zerstöre diese Karte.
+  es: |-
+    Selecciona 1 Carta Mágica boca arriba en el Campo. El controlador de la Carta Mágica recibe 500 puntos de daño durante cada una de tus Standby Phases. Cuando la carta seleccionada es retirada del Campo, destruye esta carta.
+  fr: |-
+    Sélectionnez 1 Carte Magie face recto sur le Terrain. Le contrôleur de la Carte Magie reçoit 500 Life Points de dommages durant chacune de vos Standby Phases. Lorsque la carte sélectionnée est détruite ou retirée du Terrain, cette carte est également détruite.
+  it: |-
+    Seleziona 1 Carta Magia scoperta sul Terreno. Il controllore della Carta Magia riceve 500 punti di danno durante ogni tua Standby Phase. Quando la carta selezionata viene distrutta o rimossa dal Terreno, anche questa carta è distrutta.
+  pt:
+  ja: |-
+    フィールド上に表側表示で存在する魔法カード１枚を選択して発動する。自分のスタンバイフェイズ毎に、選択した魔法カードのコントローラーに５００ポイントダメージを与える。選択したカードがフィールド上に存在しなくなった時、このカードを破壊する。
+  ko: |-
+    필드 위의 앞면 표시의 마법 카드를 1장 지정한다. 그 마법의 컨트롤러는 자신의 스텐바이 페이즈마다 500 포인트의 데미지를 받는다. 지정한 카드가 필드 위에 존재하지 않게 되었을 때, 이 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    选择场上表侧表示存在的1张魔法卡发动。每次自己的准备阶段，给与选择的魔法卡的控制者500分伤害。选择的卡不在场上存在时，这张卡破坏。
+card_type: Spell
+property: Continuous
+series:
+- Mask
+images:
+- index: 1
+  image: MaskofDispel-LON-EN-SR-UE.png
+sets:
+  en:
+  - set_number: DB1-EN220
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LON-EN017
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  - set_number: LON-017
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  - set_number: LON-E017
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  de:
+  - set_number: LON-G017
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  - set_number: DB1-DE220
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  es:
+  - set_number: DB1-SP220
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  fr:
+  - set_number: LDC-F017
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  it:
+  - set_number: LDI-I017
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: SM-16
+    set_name: Spell of Mask
+    rarities:
+    - Super Rare
+  - set_number: DL3-055
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Common
+  - set_number: BE1-JP220
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP181
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LON-KR017
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  - set_number: BP1-KR220
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 5104
+master_duel_rarity: R

@@ -1,0 +1,83 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8828
+password: 29228350
+name:
+  en: Dragon Laser
+  de: Drachenlaser
+  es: Láser Dragón
+  fr: Dragon Laser
+  it: Laser Drago
+  pt: Laser do Dragão
+  ja: ドラゴンレーザー
+  ja_romaji: Doragon Rēzā
+  ko: 드래곤 레이저
+  ko_rr:
+  zh-TW: 火龍雷射
+  zh-CN: 火龙镭射
+text:
+  en: |-
+    Send 1 "Trigon" equipped to a face-up "Delta Tri" you control to the Graveyard, and destroy all monsters your opponent controls.
+  de: |-
+    Lege 1 „Trigon“, mit dem ein offenes „Delta Tri“ ausgerüstet ist, das du kontrollierst, auf den Friedhof und zerstöre alle Monster, die dein Gegner kontrolliert.
+  es: |-
+    Manda al Cementerio a 1 "Trigon" equipado a un "Delta Tri" boca arriba que controles, y destruye todos los monstruos que controle tu adversario.
+  fr: |-
+    Envoyez 1 "Trigon" équipé à un "Delta Tri" face recto que vous contrôlez au Cimetière, et détruisez tous les monstres contrôlés par votre adversaire.
+  it: |-
+    Manda 1 "Trigon" equipaggiato ad un "Delta Tri" che controlli al Cimitero, e distruggi tutti i mostri controllati dal tuo avversario.
+  pt:
+  ja: |-
+    自分フィールド上に表側表示で存在する「デルタトライ」に装備された「トライゴン」１体を墓地へ送り、相手フィールド上に存在するモンスターを全て破壊する。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "델타트라이"에 장착된 "트라이곤" 1장을 묘지로 보내고, 상대 필드 위에 존재하는 몬스터를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上表侧表示存在的「三角三」装备的1只「三角火龙」送去墓地，对方场上存在的怪兽全部破坏。
+card_type: Spell
+property: Quick-Play
+series:
+- Konami Arcade Games
+images:
+- index: 1
+  image: DragonLaser-TSHD-EN-C-1E.png
+sets:
+  en:
+  - set_number: TSHD-EN053
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: TSHD-DE053
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  es:
+  - set_number: TSHD-SP053
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  fr:
+  - set_number: TSHD-FR053
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  it:
+  - set_number: TSHD-IT053
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  ja:
+  - set_number: TSHD-JP053
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  ko:
+  - set_number: TSHD-KR053
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 127921
+master_duel_rarity: N

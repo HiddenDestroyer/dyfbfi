@@ -1,0 +1,209 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4873
+password: 98495314
+name:
+  en: Sword of Deep-Seated
+  de: Schwert der Tiefliegenden
+  es: Espada del Asentamiento Profundo
+  fr: Épée des Profondeurs
+  it: Spada Vendicatrice
+  pt: Espada dos Enraizados
+  ja: <ruby>執<rt>しゅう</rt></ruby><ruby>念<rt>ねん</rt></ruby>の<ruby>剣<rt>つるぎ</rt></ruby>
+  ja_romaji: Shūnen no Tsurugi
+  ko: 집념의 검
+  ko_rr:
+  zh-TW: 執念之劍
+  zh-CN: 执念之剑
+text:
+  en: |-
+    The equipped monster gains 500 ATK/DEF. If this card is sent to your GY: Place it on top of your Deck.
+  de: |-
+    Das ausgerüstete Monster erhält 500 ATK/DEF. Falls diese Karte auf den Friedhof gelegt wird: Lege sie auf dein Deck.
+  es: |-
+    El monstruo equipado gana 500 ATK/DEF. Si esta carta es mandada a tu Cementerio: ponla en la parte superior de tu Deck.
+  fr: |-
+    Le monstre équipé gagne 500 ATK/DEF. Si cette carte est envoyée à votre Cimetière : placez-la au-dessus de votre Deck.
+  it: |-
+    Il mostro equipaggiato guadagna 500 ATK/DEF. Se questa carta viene mandata al tuo Cimitero: mettila in cima al tuo Deck.
+  pt: |-
+    O monstro equipado ganha 500 de ATK/DEF. Se este card for enviado para o seu Cemitério: coloque-o no topo do seu Deck.
+  ja: |-
+    装備モンスターの攻撃力・守備力は５００ポイントアップする。このカードが墓地へ送られた時、このカードをデッキの一番上に戻す。
+  ko: |-
+    장착 몬스터의 공격력과 수비력은 500 포인트 올린다. 이 카드가 묘지로 보내졌을 때, 이 카드는 덱의 맨 위로 되돌아간다.
+  zh-TW:
+  zh-CN: |-
+    ①：装备怪兽的攻击力・守备力上升500。②：此卡被送至墓地的情况下发动。将此卡放回牌组最上面。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: SwordofDeepSeated-MRD-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: MRD-EN132
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: SS01-ENC14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-EN009
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: DEM6-EN016
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-EN132
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRD-132
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-E132
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  de:
+  - set_number: MRD-G132
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: SS01-DEC14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-DE009
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: DEM6-DE016
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-DE132
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: PMT-S132
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: SS01-SPC14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-SP009
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: DEM6-SP016
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-SP132
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MRD-F132
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: SS01-FRC14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-FR009
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: DEM6-FR016
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-FR132
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: PMT-I132
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: SS01-ITC14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-IT009
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: DEM6-IT016
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-IT132
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: PMT-P132
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: SS01-PTC14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-PT009
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: DEM6-PT016
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-PT132
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.7
+    rarities:
+    - Common
+  - set_number: ME-71
+    set_name: Metal Raiders (Japanese)
+    rarities:
+    - Common
+  - set_number: DL4-061
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+  - set_number: TP13-JP011
+    set_name: Tournament Pack 2010 Vol.1
+    rarities:
+    - Common
+  ko:
+  - set_number: MRD-K132
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25SP-SC319
+    set_name: Entry Pack 2025 Vol.3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 6923
+master_duel_rarity: N

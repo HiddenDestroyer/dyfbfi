@@ -1,0 +1,117 @@
+konami_id: 4312
+password: 3492538
+name:
+  en: Insect Armor with Laser Cannon
+  de: Insektenpanzer mit Laserkanone
+  es: Armadura Insecto con Cañón Láser
+  fr: Armure d'Insecte avec Canon Laser
+  it: Armatura Insetto con Cannone Laser
+  pt: Armadura Inseto com Canhão Laser
+  ja: <ruby>火<rt>か</rt></ruby><ruby>器<rt>き</rt></ruby><ruby>付<rt>つき</rt></ruby><ruby>機甲鎧<rt>インセクトアーマー</rt></ruby>
+  ja_romaji: Kakitsuki Insekuto Āmā
+  ko: 화기부착 인섹트 아머
+  ko_rr: Hwagibuchak Insekteu Ameo
+  zh-TW: 火槍砲鎧甲
+  zh-CN: 火枪炮铠甲
+text:
+  en: |-
+    Equip only to an Insect monster. It gains 700 ATK.
+  de: |-
+    Rüste nur ein Insekt-Monster mit dieser Karte aus. Es erhält 700 ATK.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo Insecto. Éste gana 700 ATK.
+  fr: |-
+    Équipable uniquement à un monstre Insecte. Il gagne 700 ATK.
+  it: |-
+    Equipaggia solo a un mostro Insetto. Esso guadagna 700 ATK.
+  pt: |-
+    Só pode ser equipado a um monstro Inseto. Ele ganha 700 de ATK.
+  ja: |-
+    昆虫族モンスターにのみ装備可能。①：装備モンスターの攻撃力は７００アップする。
+  ko: |-
+    곤충족 몬스터에만 장착 가능. ①: 장착 몬스터의 공격력은 700 올린다.
+  zh-TW:
+  zh-CN: |-
+    昆虫族怪兽才能装备。①：装备怪兽的攻击力上升700。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: InsectArmorwithLaserCannon-SBSC-EN-C-1E.png
+sets:
+  en:
+  - set_number: NUMH-EN057
+    set_name: Number Hunters
+    rarities:
+    - Super Rare
+  - set_number: SBSC-EN021
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  de:
+  - set_number: NUMH-DE057
+    set_name: Number Hunters
+    rarities:
+    - Super Rare
+  - set_number: SBSC-DE021
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  es:
+  - set_number: NUMH-SP057
+    set_name: Number Hunters
+    rarities:
+    - Super Rare
+  - set_number: SBSC-SP021
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  fr:
+  - set_number: NUMH-FR057
+    set_name: Number Hunters
+    rarities:
+    - Super Rare
+  - set_number: SBSC-FR021
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  it:
+  - set_number: NUMH-IT057
+    set_name: Number Hunters
+    rarities:
+    - Super Rare
+  - set_number: SBSC-IT021
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  pt:
+  - set_number: NUMH-PT057
+    set_name: Number Hunters
+    rarities:
+    - Super Rare
+  - set_number: SBSC-PT021
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: 'Yu-Gi-Oh! Duel Monsters II: Dark Duel Stories promotional cards'
+    rarities:
+    - Ultra Rare
+  - set_number: 15AX-JPY45
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+  ko:
+  - set_number: 15AX-KRY45
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 5646
+master_duel_rarity: R

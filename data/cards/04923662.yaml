@@ -1,0 +1,143 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7350
+password: 4923662
+name:
+  en: Chaos Burst
+  de: Chaosausbruch
+  es: Estallido del Caos
+  fr: Explosion Chaotique
+  it: Esplosione di Caos
+  pt: Explosão do Caos
+  ja: カオス・バースト
+  ja_romaji: Kaosu Bāsuto
+  ko: 카오스 버스트
+  ko_rr:
+  zh-TW: 混沌爆裂
+  zh-CN: 混沌爆裂
+text:
+  en: |-
+    When your opponent's monster declares an attack: Tribute 1 monster, then target the attacking monster; destroy that target, then inflict 1000 damage to your opponent.
+  de: |-
+    Wenn ein Monster deines Gegners einen Angriff deklariert: Biete 1 Monster als Tribut an und wähle dann das angreifende Monster; zerstöre das gewählte Ziel, dann füge deinem Gegner 1000 Schaden zu.
+  es: |-
+    Cuando un monstruo de tu adversario declara un ataque: Sacrifica 1 monstruo, y después selecciona al monstruo atacante; destruye ese objetivo, y después inflige 1000 puntos de daño a tu adversario.
+  fr: |-
+    Lorsqu'un monstre de votre adversaire déclare une attaque : Sacrifiez 1 monstre, puis ciblez le monstre attaquant ; détruisez la cible, puis infligez 1000 points de dommages à votre adversaire.
+  it: |-
+    Quando un mostro del tuo avversario dichiara un attacco: offri come Tributo 1 mostro, poi scegli come bersaglio il mostro attaccante; distruggi quel bersaglio, poi infliggi 1000 danni al tuo avversario.
+  pt: |-
+    Quando um monstro do seu oponente declarar um ataque: ofereça 1 monstro como Tributo e, depois, escolha o monstro atacante; destrua o alvo e, depois, cause 1000 de dano ao seu oponente.
+  ja: |-
+    ①：相手モンスターの攻撃宣言時に自分フィールドのモンスター１体をリリースし、その攻撃モンスター１体を対象として発動できる。その攻撃モンスターを破壊する。その後、相手に１０００ダメージを与える。
+  ko: |-
+    ①: 상대 몬스터의 공격 선언시에 자신 필드의 몬스터 1장을 릴리스하고, 그 공격 몬스터 1장을 대상으로 하여 발동할 수 있다. 그 공격 몬스터를 파괴한다. 그 후, 상대에게 1000 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    ①：对方怪兽的攻击宣言时把自己场上1只怪兽解放，以那1只攻击怪兽为对象才能发动。那只攻击怪兽破坏。那之后，给与对方1000伤害。
+card_type: Trap
+property: Normal
+series:
+- Chaos
+images:
+- index: 1
+  image: ChaosBurst-YS16-EN-C-1E.png
+sets:
+  en:
+  - set_number: GX04-EN003
+    set_name: Yu-Gi-Oh! GX Tag Force 2 promotional cards
+    rarities:
+    - Super Rare
+  - set_number: BP03-EN203
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS16-EN039
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  de:
+  - set_number: GX04-DE003
+    set_name: Yu-Gi-Oh! GX Tag Force 2 promotional cards
+    rarities:
+    - Super Rare
+  - set_number: BP03-DE203
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS16-DE039
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  es:
+  - set_number: GX04-SP003
+    set_name: Yu-Gi-Oh! GX Tag Force 2 promotional cards
+    rarities:
+    - Super Rare
+  - set_number: BP03-SP203
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS16-SP039
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  fr:
+  - set_number: GX04-FR003
+    set_name: Yu-Gi-Oh! GX Tag Force 2 promotional cards
+    rarities:
+    - Super Rare
+  - set_number: BP03-FR203
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS16-FR039
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  it:
+  - set_number: GX04-IT003
+    set_name: Yu-Gi-Oh! GX Tag Force 2 promotional cards
+    rarities:
+    - Super Rare
+  - set_number: BP03-IT203
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS16-IT039
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  pt:
+  - set_number: BP03-PT203
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS16-PT039
+    set_name: 'Starter Deck: Yuya'
+    rarities:
+    - Common
+  ja:
+  - set_number: GX04-JP003
+    set_name: Yu-Gi-Oh! GX Tag Force 2 promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: ST16-JP039
+    set_name: Starter Deck 2016
+    rarities:
+    - Common
+  ko:
+  - set_number: ST16-KR039
+    set_name: Starter Deck 2016
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 510322
+master_duel_rarity: R

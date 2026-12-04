@@ -1,0 +1,80 @@
+konami_id: 8364
+password: 34545235
+name:
+  en: Iron Core Luster
+  de: Glanz des Eisenkerns
+  es: Lustre del Núcleo de Hierro
+  fr: Explosion du Noyau d'Énergie
+  it: Desiderio del Nucleo d'Acciaio
+  pt: Brilho do Núcleo de Ferro
+  ja: <ruby>鋼<rt>こう</rt></ruby><ruby>核<rt>かく</rt></ruby>の<ruby>輝<rt>かがや</rt></ruby>き
+  ja_romaji: Kōkaku no Kagayaki
+  ko: 강철핵의 빛
+  ko_rr:
+  zh-TW: 鋼核的光輝
+  zh-CN: 钢核的光辉
+text:
+  en: |-
+    Reveal 1 "Iron Core of Koa'ki Meiru" in your hand. Negate the activation of your opponent's Spell or Trap Card, and destroy it.
+  de: |-
+    Zeige 1 „Eisenkern von Koa'ki Meiru“ in deiner Hand vor. Annulliere die Aktivierung einer Zauber- oder Fallenkarte deines Gegners und zerstöre sie.
+  es: |-
+    Muestra 1 "Núcleo de Hierro de Koa'ki Meiru" en tu mano. Niega la activación de una Carta Mágica o de Trampa de tu adversario, y destrúyela.
+  fr: |-
+    Révélez 1 "Noyau d'Énergie Koa'ki Meiru" dans votre main. Annulez l'activation d'une Carte Magie ou Piège de votre adversaire, et détruisez-la.
+  it: |-
+    Rivela 1 "Nucleo di Ferro di Koa'ki Meiru" nella tua mano. Annulla l'attivazione della Carta Magia o Trappola del tuo avversario e distruggila.
+  pt:
+  ja: |-
+    手札にある「コアキメイルの鋼核」１枚を相手に見せて発動する。相手の魔法・罠カードの発動を無効にし破壊する。
+  ko: |-
+    패에 있는 "코아키메일의 강철핵" 1장을 상대에게 보여주고 발동한다. 상대의 마법/함정 카드의 발동을 무효로 하고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    把手卡中的1张「核成兽的钢核」给对方观看发动。对方的魔法·陷阱卡的发动无效并破坏。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: IronCoreLuster-ANPR-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: ANPR-EN074
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  de:
+  - set_number: ANPR-DE074
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  es:
+  - set_number: ANPR-SP074
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  fr:
+  - set_number: ANPR-FR074
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  it:
+  - set_number: ANPR-IT074
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  ja:
+  - set_number: ANPR-JP074
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  ko:
+  - set_number: ANPR-KR074
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 93721
+master_duel_rarity: N

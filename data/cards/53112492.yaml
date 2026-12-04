@@ -1,0 +1,127 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5684
+password: 53112492
+name:
+  en: Anti-Spell
+  de: Gegen-Zauber
+  es: Anti-Hechizo
+  fr: Anti-Magie
+  it: Anti-Magia
+  pt: Anti-Magia
+  ja: <ruby>対<rt>たい</rt></ruby><ruby>抗<rt>こう</rt></ruby><ruby>魔<rt>ま</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>
+  ja_romaji: Taikōmajutsu
+  ko: 대항 마술
+  ko_rr:
+  zh-TW: 對抗魔術
+  zh-CN: 对抗魔术
+text:
+  en: |-
+    Remove 2 Spell Counters on your side of the field to negate the activation of a Spell Card and destroy it.
+  de: |-
+    Entferne 2 Zauberzählmarken von deiner Spielfeldseite, um die Aktivierung einer Zauberkarte zu annullieren und die Zauberkarte zu zerstören.
+  es: |-
+    Retira 2 Contadores Mágicos en tu Campo. Niega la activación de una Carta Mágica y destrúyela.
+  fr: |-
+    Retirez 2 Compteurs Magie sur votre Terrain pour annuler l'activation d'une Carte Magie et la détruire.
+  it: |-
+    Rimuovi 2 Segnalini Magia sul tuo Terreno per annullare l'attivazione di una Carta Magia e distruggerla.
+  pt: |-
+    Remova 2 Contadores Mágicos no seu Campo. Anule a activação de um Card de Magia e destrúa-o.
+  ja: |-
+    自分フィールド上に存在する魔力カウンターを２つ取り除いて発動する。魔法カードの発動を無効にし破壊する。
+  ko: |-
+    자신 필드 위의 마력 카운터를 2개 제거한다. 마법의 발동을 무효로 하여, 그것을 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上存在的2个魔力指示物取除发动。魔法卡的发动无效并破坏。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: AntiSpell-TU02-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR1-EN158
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: TU02-EN016
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  - set_number: MFC-103
+    set_name: Magician's Force
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE158
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: TU02-DE016
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP158
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: TU02-SP016
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR158
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: TU02-FR016
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT158
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: TU02-IT016
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT158
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  ja:
+  - set_number: 303-049
+    set_name: Champion of Black Magic
+    rarities:
+    - Common
+  - set_number: EE1-JP158
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: SD16-JP036
+    set_name: 'Structure Deck: Lord of Magician'
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR103
+    set_name: Magician's Force
+    rarities:
+    - Common
+  - set_number: HGP1-KR158
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: SD16-KR036
+    set_name: 'Structure Deck: Lord of Magician'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 13013
+master_duel_rarity: N

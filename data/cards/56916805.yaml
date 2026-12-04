@@ -1,0 +1,164 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5859
+password: 56916805
+name:
+  en: Energy Drain
+  de: Energieverlust
+  es: Drenaje de Energía
+  fr: Drain d'Énergie
+  it: Risucchio di Energia
+  pt: Escoar Energia
+  ja: エナジー・ドレイン
+  ja_romaji: Enajī Dorein
+  ko: 에너지 드레인
+  ko_rr:
+  zh-TW: 能量吸收
+  zh-CN: 能量吸收
+text:
+  en: |-
+    Target 1 face-up monster you control; it gains 200 ATK/DEF for each card your opponent currently has in their hand, until the end of this turn.
+  de: |-
+    Wähle 1 offenes Monster, das du kontrollierst; es erhält bis zum Ende dieses Spielzugs für jede Karte, die dein Gegner derzeit in seiner Hand hat, 200 ATK/DEF.
+  es: |-
+    Selecciona 1 monstruo boca arriba que controles; hasta el final de este turno, éste gana 200 ATK/DEF por cada carta que tu adversario tenga en este momento en su mano.
+  fr: |-
+    Ciblez 1 monstre face recto que vous contrôlez ; jusqu'à la fin de ce tour, il gagne 200 ATK/DEF pour chaque carte que votre adversaire a actuellement dans sa main.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto che controlli; esso guadagna 200 ATK/DEF per ogni carta che il tuo avversario ha in mano attualmente, fino alla fine di questo turno.
+  pt: |-
+    Escolha 1 monstro com a face para cima que você controla; até o final deste turno, ele ganha 200 de ATK/DEF para cada card que seu oponente tem na mão dele atualmente.
+  ja: |-
+    自分フィールド上に表側表示で存在するモンスター１体を選択する。そのモンスターの攻撃力・守備力は、エンドフェイズ時まで相手の手札の数×２００ポイントアップする。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 몬스터 1장을 선택한다. 그 몬스터의 공격력/수비력은 엔드 페이즈시까지 상대의 패의 수 × 200 포인트를 올린다.
+  zh-TW:
+  zh-CN: |-
+    选择自己场上表侧表示存在的1只怪兽。那只怪兽的攻击力·守备力直到结束阶段时上升对方手卡数量×200的数值。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: EnergyDrain-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN055
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN055
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SBTK-EN041
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: IOC-EN055
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-055
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE055
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE055
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SBTK-DE041
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: IOC-DE055
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP055
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP055
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SBTK-SP041
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: IOC-SP055
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR055
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR055
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SBTK-FR041
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: IOC-FR055
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT055
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT055
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SBTK-IT041
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: IOC-IT055
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: SBTK-PT041
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: IOC-PT055
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 306-055
+    set_name: Controller of Chaos
+    rarities:
+    - Common
+  - set_number: EE2-JP055
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR055
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR055
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 96
+master_duel_rarity: N

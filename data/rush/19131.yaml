@@ -1,0 +1,62 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 19131
+name:
+  en: Destructor Sword Conquedea
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>幻<rt>げん</rt></ruby><ruby>壊<rt>かい</rt></ruby><ruby>剣<rt>けん</rt></ruby>チクエディア
+  ja_romaji: Genkaiken Chikuedia
+  ko: 환괴검 치쿠에디아
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Equip this card to 1 face-up Wyrm Type monster on your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドの表側表示モンスター（幻竜族）１体に装備できる。
+  ko: |-
+    자신 필드의 앞면 표시 몬스터(환룡족) 1장에 장착할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    The equipped monster gains 500 ATK. If you have 5 or more Wyrm Type monsters in your Graveyard, the equipped monster gains an additional 500 ATK.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    装備モンスターの攻撃力は５００アップする。自分の墓地にモンスター（幻竜族）が５体以上いる場合、さらに攻撃力を５００アップする。
+  ko: |-
+    장착 몬스터의 공격력은 500 올린다. 자신 묘지에 몬스터(환룡족)가 5장 이상 있을 경우, 추가로 공격력을 500 올린다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Equip
+series:
+- Destructor
+images:
+- index: 1
+  image: DestructorSwordConquedea-RDTB01-JP-C.png
+sets:
+  ja:
+  - set_number: RD/TB01-JP051
+    set_name: 'Triple Build Pack: Godbreath Wing'
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/TB01-KR051
+    set_name: 'Triple Build Pack: Godbreath Wing'
+    rarities:
+    - Common
+yugipedia_page_id: 978987

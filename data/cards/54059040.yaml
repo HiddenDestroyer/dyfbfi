@@ -1,0 +1,131 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9797
+password: 54059040
+name:
+  en: Eisbahn
+  de: Eisbahn
+  es: Eisbahn
+  fr: Eisbahn
+  it: Eisbahn
+  pt: Eisbahn
+  ja: アイスバーン
+  ja_romaji: Aisubān
+  ko: 아이스반
+  ko_rr:
+  zh-TW: 凍結冰場
+  zh-CN: 冻结冰场
+text:
+  en: |-
+    If a non-WATER monster(s) is Normal or Special Summoned while you control a WATER monster: Change that Summoned monster to Defense Position.
+  de: |-
+    Falls ein oder mehr Nicht-WASSER Monster als Normal- oder Spezialbeschwörung beschworen werden, solange du ein WASSER Monster kontrollierst: Ändere die beschworenen Monster in die Verteidigungsposition.
+  es: |-
+    Si uno o más monstruos que no sean de AGUA son Invocados de Modo Normal o Especial mientras controlas un monstruo de AGUA: cambia ese o esos monstruos Invocados a Posición de Defensa.
+  fr: |-
+    Si un ou plusieurs monstres non-EAU sont Invoqués Normalement ou Spécialement tant que vous contrôlez un monstre EAU : changez le monstre Invoqué en Position de Défense.
+  it: |-
+    Se uno o più mostri non-ACQUA vengono Evocati Normalmente o Specialmente mentre controlli un mostro ACQUA: metti quei mostri Evocati in Posizione di Difesa.
+  pt: |-
+    Se um ou mais monstros que não sejam de ÁGUA forem Invocados por Invocação-Normal ou Especial enquanto você controlar um monstro de ÁGUA: coloque o monstro Invocado em Posição de Defesa.
+  ja: |-
+    自分フィールド上に水属性モンスターが表側表示で存在し、水属性以外のモンスターが召喚・特殊召喚に成功した時、そのモンスターは守備表示になる。
+  ko: |-
+    자신 필드 위에 물 속성 몬스터가 앞면 표시로 존재하고, 물 속성 이외의 몬스터가 일반 소환 / 특수 소환에 성공했을 때, 그 몬스터는 수비 표시가 된다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有水属性怪兽表侧表示存在，水属性以外的怪兽召唤·特殊召唤成功时，那些怪兽变成守备表示。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: Eisbahn-SDFC-EN-C-1E.png
+sets:
+  en:
+  - set_number: PHSW-EN079
+    set_name: Photon Shockwave
+    rarities:
+    - Rare
+  - set_number: OP11-EN024
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  - set_number: SDFC-EN037
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  de:
+  - set_number: PHSW-DE079
+    set_name: Photon Shockwave
+    rarities:
+    - Rare
+  - set_number: OP11-DE024
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  - set_number: SDFC-DE037
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  es:
+  - set_number: PHSW-SP079
+    set_name: Photon Shockwave
+    rarities:
+    - Rare
+  - set_number: OP11-SP024
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  - set_number: SDFC-SP037
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  fr:
+  - set_number: PHSW-FR079
+    set_name: Photon Shockwave
+    rarities:
+    - Rare
+  - set_number: OP11-FR024
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  - set_number: SDFC-FR037
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  it:
+  - set_number: PHSW-IT079
+    set_name: Photon Shockwave
+    rarities:
+    - Rare
+  - set_number: OP11-IT024
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  - set_number: SDFC-IT037
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  pt:
+  - set_number: OP11-PT024
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  - set_number: SDFC-PT037
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  ja:
+  - set_number: PHSW-JP079
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  ko:
+  - set_number: PHSW-KR079
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 172109
+master_duel_rarity: R

@@ -1,0 +1,139 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5793
+password: 57069605
+name:
+  en: Frozen Soul
+  de: Gefrorene Seele
+  es: Alma Congelada
+  fr: Âme Gelée
+  it: Anima Congelata
+  pt: Alma Congelada
+  ja: <ruby>魂<rt>たましい</rt></ruby>の<ruby>氷<rt>ひょう</rt></ruby><ruby>結<rt>けつ</rt></ruby>
+  ja_romaji: Tamashī no Hyōketsu
+  ko: 영혼의 빙결
+  ko_rr:
+  zh-TW: 靈魂凍結
+  zh-CN: 灵魂冻结
+text:
+  en: |-
+    You can only activate this card when your Life Points are at least 2000 lower than your opponent's. Skip your opponent's next Battle Phase.
+  de: |-
+    Du kannst diese Karte nur aktivieren, wenn die Life Points deines Gegners mindestens 2000 Punkte höher als deine sind. Überspringe die nächste Battle Phase deines Gegners.
+  es: |-
+    Solo puedes activar esta carta cuando tus Life Points son al menos 2000 puntos menores que los de tu adversario. Salta la próxima Battle Phase de tu adversario.
+  fr: |-
+    Vous ne pouvez activer cette carte que lorsque les Life Points de votre adversaire sont supérieurs d'au moins 2000 points aux vôtres. Sautez la prochaine Battle Phase de votre adversaire.
+  it: |-
+    Puoi attivare questa carta solo quando i tuoi Life Points sono inferiori a quelli del tuo avversario di almeno 2000 punti. Salta la prossima Battle Phase del tuo avversario.
+  pt: |-
+    Você pode activar este card apenas quando os Life Points do seu adversário forem pelo menos 2000 pontos superiores aos seus. Salte a próxima Battle Phase do seu adversário.
+  ja: |-
+    自分のライフポイントが相手のライフポイントより２０００以上少ない時に発動する事ができる。相手の次のバトルフェイズをスキップする。
+  ko: |-
+    자신의 라이프 포인트가 상대의 라이프 포인트보다 2000 이상 적을 때 발동할 수 있다. 상대의 다음 배틀 페이즈를 스킵한다.
+  zh-TW:
+  zh-CN: |-
+    自己基本分比对方基本分少2000以上时才能发动。对方的下次的战斗阶段跳过。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: FrozenSoul-DCR-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR1-EN258
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-EN096
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-EN096
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: DCR-096
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE258
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-DE096
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-DE096
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP258
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-SP096
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR258
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-FR096
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-FR096
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT258
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-IT096
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-IT096
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT258
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-PT096
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 305-043
+    set_name: Threat of the Dark Demon World
+    rarities:
+    - Common
+  - set_number: EE1-JP258
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: DCR-KR096
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: HGP1-KR258
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 14500
+master_duel_rarity: N

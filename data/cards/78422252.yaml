@@ -1,0 +1,164 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8522
+password: 78422252
+name:
+  en: XX-Saber Fulhelmknight
+  de: XX-Säbel-Fulhelmritter
+  es: Sable-XX Fulhelmknight
+  fr: Chevalier à l'Épée Serpent, Sabre XX
+  it: Fulhelmknight Sciabola-XX
+  pt: Sabre-XX Cavaleiro Fulelmo
+  ja: <ruby>ＸＸ<rt>ダブルエックス</rt></ruby>－セイバー フラムナイト
+  ja_romaji: Daburuekkusu - Seibā Furamunaito
+  ko: <ruby>XX<rt>더블 엑스</rt></ruby>－세이버 풀헴나이트
+  ko_rr:
+  zh-TW: XX－軍刀 佛蘭姆騎士
+  zh-CN: XX－军刀 佛兰姆骑士
+text:
+  en: |-
+    Once while face-up on the field, when an opponent's monster declares an attack: You can target the attacking monster; negate that attack. If this card destroys an opponent's Defense Position monster by battle: You can target 1 Level 4 or lower "X-Saber" monster in your GY; Special Summon it.
+  de: |-
+    Einmal, solange diese Karte offen auf dem Spielfeld liegt, wenn ein Monster eines Gegners einen Angriff deklariert: Du kannst das angreifende Monster wählen; annulliere jenen Angriff. Falls diese Karte ein Monster eines Gegners in Verteidigungsposition durch Kampf zerstört: Du kannst 1 „X-Säbel“-Monster der Stufe 4 oder niedriger in deinem Friedhof wählen; beschwöre es als Spezialbeschwörung.
+  es: |-
+    Una vez mientras esté boca arriba en el Campo, cuando un monstruo del adversario declara un ataque: puedes seleccionar el monstruo atacante; niega ese ataque. Si esta carta destruye un monstruo en Posición de Defensa del adversario en batalla: puedes seleccionar 1 monstruo "Sable-X" de Nivel 4 o menor en tu Cementerio; Invócalo de Modo Especial.
+  fr: |-
+    Une fois, tant que cette carte est face recto sur le Terrain, lorsqu'un monstre de l'adversaire déclare une attaque : vous pouvez cibler le monstre attaquant ; annulez l'attaque. Si cette carte détruit un monstre en Position de Défense de l'adversaire au combat : vous pouvez cibler 1 monstre "Sabre X" de max. Niveau 4 dans votre Cimetière ; Invoquez-le Spécialement.
+  it: |-
+    Una volta mentre è scoperto sul Terreno, quando un mostro dell'avversario dichiara un attacco: puoi scegliere come bersaglio il mostro attaccante; annulla quell'attacco. Se questa carta distrugge in battaglia un mostro in Posizione di Difesa dell'avversario: puoi scegliere come bersaglio 1 mostro "Sciabola-X" di Livello 4 o inferiore nel tuo Cimitero; Evocalo Specialmente.
+  pt: |-
+    Uma vez enquanto estiver com a face para cima no campo, quando um monstro do oponente declarar um ataque: você pode escolher o monstro atacante; negue o ataque. Se este card destruir em batalha um monstro do oponente em Posição de Defesa: você pode escolher 1 monstro "Sabre-X" de Nível 4 ou menos no seu Cemitério; Invoque-o por Invocação-Especial.
+  ja: |-
+    ①：このカードがフィールドに表側表示で存在する限り１度だけ、相手モンスターの攻撃宣言時にそのモンスター１体を対象として発動できる。その攻撃を無効にする。②：このカードが戦闘で相手の守備表示モンスターを破壊した場合、自分の墓地のレベル４以下の「Ｘ－セイバー」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。
+  ko: |-
+    ①: 이 카드가 필드에 앞면 표시로 존재하는 한, 1번만 상대 몬스터의 공격 선언시에 그 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 공격을 무효로 한다. ②: 이 카드가 전투로 상대의 수비 표시 몬스터를 파괴했을 경우, 자신 묘지의 레벨 4 이하의 "X－세이버" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要此卡以表侧表示存在，仅限1次，对手怪兽攻击宣言时，以该1只怪兽为对象可以发动。将该攻击无效。②：此卡战斗破坏对手的守备表示怪兽时，以自己墓地的1只等级4以下的“X－军刀”怪兽为对象可以发动。将该怪兽特殊召唤。
+card_type: Monster
+monster_type_line: Warrior / Tuner / Effect
+attribute: EARTH
+level: 3
+atk: 1300
+def: 1000
+series:
+- Saber
+- X-Saber
+- XX-Saber
+images:
+- index: 1
+  image: XXSaberFulhelmknight-L26D-EN-C-1E.png
+sets:
+  en:
+  - set_number: ANPR-EN081
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  - set_number: SP15-EN005
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: L26D-ENX06
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: XSPU-EN001
+    set_name: X-Saber Power-Up
+    rarities:
+    - Super Rare
+  de:
+  - set_number: ANPR-DE081
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  - set_number: SP15-DE005
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: L26D-DEX06
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: ANPR-SP081
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  - set_number: SP15-SP005
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: L26D-SPX06
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: ANPR-FR081
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  - set_number: SP15-FR005
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: L26D-FRX06
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: ANPR-IT081
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  - set_number: SP15-IT005
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: L26D-ITX06
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: SP15-PT005
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: L26D-PTX06
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  ja:
+  - set_number: EXP3-JP012
+    set_name: Extra Pack Volume 3
+    rarities:
+    - Common
+  - set_number: SPRG-JP018
+    set_name: 'Booster SP: Raging Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: EXP3-KR012
+    set_name: Extra Pack Volume 3
+    rarities:
+    - Common
+  - set_number: SPRG-KR018
+    set_name: 'Booster SP: Raging Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: TW03-SC012
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 105594
+master_duel_rarity: R

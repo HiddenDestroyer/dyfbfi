@@ -1,0 +1,111 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4852
+password: 17092736
+name:
+  en: Ancient Telescope
+  de: Uraltes Teleskop
+  es: Telescopio Antiguo
+  fr: Télescope Ancien
+  it: Antico Telescopio
+  pt: Telescópio Antigo
+  ja: <ruby>古<rt>こ</rt></ruby><ruby>代<rt>だい</rt></ruby>の<ruby>遠<rt>とお</rt></ruby><ruby>眼<rt>め</rt></ruby><ruby>鏡<rt>がね</rt></ruby>
+  ja_romaji: Kodai no Toomegane
+  ko: 고대의 망원경
+  ko_rr:
+  zh-TW: 古代的望遠鏡
+  zh-CN: 古代的望远镜
+text:
+  en: |-
+    See the top 5 cards of your opponent's Deck. Return the cards to the Deck in the same order.
+  de: |-
+    Schau dir die 5 obersten Karten des Decks deines Gegners an. Lege die Karten in derselben Reihenfolge zurück auf das Deck.
+  es: |-
+    Mira las 5 cartas superiores en la Deck de tu adversario. Devuelve las cartas al Deck en el mismo orden.
+  fr: |-
+    Regardez les 5 cartes du dessus du Deck de votre adversaire. Replacez les cartes sur le Deck dans le même ordre.
+  it: |-
+    Guarda le 5 carte superiori del Deck del tuo avversario e riponile nel Deck nello stesso ordine.
+  pt: |-
+    Olhe os 5 cards do Topo do Deck do seu adversário. Devolva os cards para o Deck na mesma ordem.
+  ja: |-
+    相手のデッキのカードを、上から５枚まで見ることができる。その後カードを元通りにする。
+  ko: |-
+    상대 덱의 카드를 위에서부터 5장까지 볼 수 있다. 그 후, 카드를 원래대로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    可以把对方卡组从上面观看最多5张卡，那之后把卡按原样放回。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: AncientTelescope-SDK-NA-C-UE-Reprint.png
+sets:
+  en:
+  - set_number: SDK-039
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDK-E036
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDK-A039
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  de:
+  - set_number: SDK-G036
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  es:
+  - set_number: BIK-S039
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  fr:
+  - set_number: DDK-F036
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: DDK-C039
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  it:
+  - set_number: MIK-I036
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  pt:
+  - set_number: DIK-P039
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Booster 3
+    rarities:
+    - Common
+  - set_number: ''
+    set_name: EX Starter Box
+    rarities:
+    - Common
+  - set_number: B2-47
+    set_name: Booster R2
+    rarities:
+    - Common
+  - set_number: EX-79
+    set_name: EX-R Starter Box
+    rarities:
+    - Common
+  ko:
+  - set_number: SDK-K039
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 9895
+master_duel_rarity: N

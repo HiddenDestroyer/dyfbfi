@@ -1,0 +1,107 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6785
+password: 76442616
+name:
+  en: HERO's Bond
+  de: HELDEN-Bündnis
+  es: Vínculo del HÉROE
+  fr: Lien des HÉROS
+  it: Legame dell'EROE
+  pt: Elo do HERÓI
+  ja: <ruby>ＨＥＲＯ＇Ｓ<rt>ヒーローズ</rt></ruby> ボンド
+  ja_romaji: Hīrōzu Bondo
+  ko: 히어로즈 본드
+  ko_rr:
+  zh-TW: －英雄－之絆
+  zh-CN: －英雄－之绊
+text:
+  en: |-
+    If there is a face-up "HERO" monster on the field: Special Summon 2 Level 4 or lower "Elemental HERO" monsters from your hand.
+  de: |-
+    Falls ein offenes „HELD“-Monster auf dem Spielfeld liegt: Beschwöre 2 „Elementar-HELD“-Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deiner Hand.
+  es: |-
+    Sólo puedes activar esta carta mientras haya un monstruo "HÉROE Elemental", "HÉROE del Destino" o "HÉROE Malvado" boca arriba en el Campo. Invoca de Modo Especial desde tu mano 2 monstruos "HÉROE Elemental" de Nivel 4 o menor.
+  fr: |-
+    Activable uniquement tant qu'il y a un monstre "HÉROS Élémentaire", "HÉROS de la Destinée" ou "HÉROS du Mal" face recto sur le Terrain. Invoquez Spécialement 2 monstres "HÉROS Élémentaire" de Niveau 4 ou moins depuis votre main.
+  it: |-
+    Se c'è un mostro "EROE" scoperto sul Terreno: Evoca Specialmente 2 mostri "EROE Elementale" di Livello 4 o inferiore dalla tua mano.
+  pt: |-
+    Se um monstro "HERÓI" estiver no campo: Invoque por Invocação-Especial 2 monstros "HERÓI do Elemento" de Nível 4 ou menos da sua mão.
+  ja: |-
+    フィールド上に「ＨＥＲＯ」と名のついたモンスターが存在している時に発動する事ができる。手札からレベル４以下の「Ｅ・ＨＥＲＯ」と名のついたモンスター２体を特殊召喚する。
+  ko: |-
+    필드 위에 "히어로"라는 이름이 붙은 몬스터가 존재하고 있을 때 발동할 수 있다. 패에서 레벨 4 이하의 "엘리멘틀 히어로"라는 이름이 붙은 몬스터 2장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：场上有“-英雄”怪兽存在的情况下可以发动。从手牌将2只等级4以下的“元素-英雄”怪兽特殊召唤。
+card_type: Spell
+property: Normal
+series:
+- HERO
+- Rose
+images:
+- index: 1
+  image: HEROsBond-LCGX-EN-C-1E.png
+sets:
+  en:
+  - set_number: PP02-EN012
+    set_name: Premium Pack 2 (TCG)
+    rarities:
+    - Secret Rare
+  - set_number: LCGX-EN106
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  de:
+  - set_number: PP02-DE012
+    set_name: Premium Pack 2 (TCG)
+    rarities:
+    - Secret Rare
+  - set_number: LCGX-DE106
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  es:
+  - set_number: PP02-SP012
+    set_name: Premium Pack 2 (TCG)
+    rarities:
+    - Secret Rare
+  fr:
+  - set_number: PP02-FR012
+    set_name: Premium Pack 2 (TCG)
+    rarities:
+    - Secret Rare
+  it:
+  - set_number: PP02-IT012
+    set_name: Premium Pack 2 (TCG)
+    rarities:
+    - Secret Rare
+  - set_number: LCGX-IT106
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  pt:
+  - set_number: OP30-PT034
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  ja:
+  - set_number: PP10-JP009
+    set_name: Premium Pack 10
+    rarities:
+    - Secret Rare
+  ko:
+  - set_number: PP03-KR009
+    set_name: Premium Pack Vol.3
+    rarities:
+    - Ultra Rare
+  zh-CN:
+  - set_number: SD27-SC026
+    set_name: "Structure Deck: HERO's Strike"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 19175
+master_duel_rarity: R

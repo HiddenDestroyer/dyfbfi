@@ -1,0 +1,121 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12020
+password: 2359348
+name:
+  en: Pendulum Area
+  de: Pendelgebiet
+  es: Área del Péndulo
+  fr: Espace Pendule
+  it: Area Pendulum
+  pt: Área de Pêndulo
+  ja: ペンデュラム・エリア
+  ja_romaji: Pendyuramu Eria
+  ko: 펜듈럼 에리어
+  ko_rr:
+  zh-TW: 鐘擺區域
+  zh-CN: 灵摆区
+text:
+  en: |-
+    If all monsters you control are Pendulum Monsters (min. 1): Target 2 cards in your Pendulum Zones; destroy both cards, and if you do, neither player can Special Summon for the rest of this turn, except by Pendulum Summon.
+  de: |-
+    Falls alle Monster, die du kontrollierst, Pendelmonster sind (min. 1): Wähle 2 Karten in deinen Pendelzonen; zerstöre beide Karten und falls du dies tust, kann kein Spieler für den Rest dieses Spielzugs Monster als Spezialbeschwörung beschwören, außer durch Pendelbeschwörungen.
+  es: |-
+    Si todos los monstruos que controlas son Monstruos de Péndulo (mín. 1): selecciona 2 cartas en tus Zonas de Péndulo; destruye ambas cartas y, si lo haces, por el resto de este turno ningún jugador puede Invocar de Modo Especial, excepto una Invocación por Péndulo.
+  fr: |-
+    Si tous les monstres que vous contrôlez sont des Monstres Pendule (min. 1) : ciblez 2 cartes dans vos Zones Pendule ; détruisez les deux cartes, et si vous le faites, aucun joueur ne peut Invoquer Spécialement le reste de ce tour, sauf par Invocation Pendule.
+  it: |-
+    Se tutti i mostri che controlli sono Mostri Pendulum (minimo 1): scegli come bersaglio 2 carte nelle tue Zone Pendulum; distruggi entrambe le carte e, se lo fai, nessun giocatore può Evocare Specialmente mostri per il resto di questo turno, eccetto con Evocazioni Pendulum.
+  pt: |-
+    Se todos os monstros que você controla forem Monstros Pêndulo (mín. 1): escolha 2 cards nas suas Zonas de Pêndulo; destrua os dois cards e, se isso acontecer, nenhum duelista pode Invocar por Invocação-Especial pelo resto deste turno, exceto por Invocação-Pêndulo.
+  ja: |-
+    ①：自分フィールドのモンスターがＰモンスターのみの場合、自分のＰゾーンのカード２枚を対象として発動できる。そのカード２枚を破壊し、このターンお互いにＰ召喚以外の特殊召喚ができない。
+  ko: |-
+    ①: 자신 필드의 몬스터가 펜듈럼 몬스터뿐일 경우, 자신의 펜듈럼 존의 카드 2장을 대상으로 하고 발동할 수 있다. 그 카드 2장을 파괴하고, 이 턴에 서로 펜듈럼 소환 이외의 특수 소환을 할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上的怪兽只有灵摆怪兽的场合，以自己的灵摆区域2张卡为对象才能发动。那2张卡破坏，这个回合双方不能作灵摆召唤以外的特殊召唤。
+card_type: Trap
+property: Normal
+series:
+- Pendulum
+images:
+- index: 1
+  image: PendulumArea-21TP-JP-C.png
+  illustration: PendulumArea-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: PendulumArea-GFP2-EN-UR-1E.png
+  illustration: PendulumArea-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DOCS-EN077
+    set_name: Dimension of Chaos
+    rarities:
+    - Rare
+  - set_number: GFP2-EN170
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: DOCS-DE077
+    set_name: Dimension of Chaos
+    rarities:
+    - Rare
+  - set_number: GFP2-DE170
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: DOCS-SP077
+    set_name: Dimension of Chaos
+    rarities:
+    - Rare
+  - set_number: GFP2-SP170
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: DOCS-FR077
+    set_name: Dimension of Chaos
+    rarities:
+    - Rare
+  - set_number: GFP2-FR170
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: DOCS-IT077
+    set_name: Dimension of Chaos
+    rarities:
+    - Rare
+  - set_number: GFP2-IT170
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: DOCS-PT077
+    set_name: Dimension of Chaos
+    rarities:
+    - Rare
+  - set_number: GFP2-PT170
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: DOCS-JP077
+    set_name: Dimension of Chaos
+    rarities:
+    - Rare
+  - set_number: 21TP-JP214
+    set_name: Tournament Pack 2021 Vol.2
+    rarities:
+    - Common
+  ko:
+  - set_number: DOCS-KR077
+    set_name: Dimension of Chaos
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 408914
+master_duel_rarity: SR

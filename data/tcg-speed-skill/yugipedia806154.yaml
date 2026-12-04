@@ -1,0 +1,81 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+name:
+  en: Forged Steel
+  de:
+  es: Acero Forjado
+  fr: Acier Forgé
+  it:
+  pt:
+  ja:
+  ja_romaji:
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+type_line: Nightshroud / Skill
+activation:
+  en: |-
+    Flip this card over when you activate this Skill.
+  de:
+  es: |-
+    Voltea esta carta cuando actives esta Habilidad.
+  fr: |-
+    Retournez cette carte lorsque vous activez cette Compétence.
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Once per Duel, during your Main Phase, you can change the name of 1 "Red-Eyes" monster or 1 Dragon Normal Monster you control to "Red-Eyes Black Dragon" while it's face-up on the field. Each "Red-Eyes Darkness Dragon" you control gains the following effect.
+    ● Once per turn, during your Main Phase: You can Special Summon 1 Dragon monster from your GY that can be Normal Summoned/Set.
+  de:
+  es: |-
+    Una vez por Duelo, durante tu Main Phase, puedes cambiar el nombre de 1 monstruo "Ojos Rojos" o 1 Monstruo Normal Dragón que controles a "Dragón Negro de Ojos Rojos", mientras esté boca arriba en el Campo. Cada "Dragón de Oscuridad de Ojos Rojos" que controles gana el siguiente efecto.
+    ● Una vez por turno, durante tu Main Phase: puedes Invocar de Modo Especial 1 monstruo Dragón desde tu Cementerio que pueda ser Invocado de Modo Normal/Colocado.
+  fr: |-
+    Une fois par Duel, durant votre Main Phase, vous pouvez changer le nom d'1 monstre "Yeux Rouges" ou 1 Monstre Normal Dragon que vous contrôlez à "Dragon Noir aux Yeux Rouges" tant qu'il est face recto sur le Terrain. Chaque "Dragon des Ténèbres aux Yeux Rouges" que vous contrôlez gagne l'effet suivant.
+    ● Une fois par tour, durant votre Main Phase: vous pouvez Invoquer Spécialement 1 monstre Dragon depuis votre Cimetière qui est Invocable/Posable Normalement.
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+character: Nightshroud
+image_front: ForgedSteel-SGX3-EN-C-1E.png
+image_back: ShadowRiderNightshroud-SkillCard-EN-Back.png
+sets:
+  en:
+  - set_number: SGX3-ENS02
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  de:
+  - set_number: SGX3-DES02
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  es:
+  - set_number: SGX3-SPS02
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  fr:
+  - set_number: SGX3-FRS02
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  it:
+  - set_number: SGX3-ITS02
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  pt:
+  - set_number: SGX3-PTS02
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+yugipedia_page_id: 806154

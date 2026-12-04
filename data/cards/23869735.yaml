@@ -1,0 +1,194 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6811
+password: 23869735
+name:
+  en: Fossil Excavation
+  de: Fossile Ausgrabung
+  es: Excavación de Fósiles
+  fr: Excavation Fossile
+  it: Scavo Fossile
+  pt: Escavação de Fósseis
+  ja: <ruby>化<rt>か</rt></ruby><ruby>石<rt>せき</rt></ruby><ruby>発<rt>はっ</rt></ruby><ruby>掘<rt>くつ</rt></ruby>
+  ja_romaji: Kaseki Hakkutsu
+  ko: 화석발굴
+  ko_rr:
+  zh-TW: 化石發掘
+  zh-CN: 化石发掘
+text:
+  en: |-
+    Activate this card by discarding 1 card, then target 1 Dinosaur-Type monster in your Graveyard; Special Summon that target. Negate the effects of that monster on the field. When this card leaves the field, destroy that monster. When that monster is destroyed, destroy this card.
+  de: |-
+    Aktiviere diese Karte, indem du 1 Karte abwirfst, und wähle dann 1 Monster vom Typ Dinosaurier in deinem Friedhof; beschwöre das gewählte Ziel als Spezialbeschwörung. Annulliere die Effekte des Monsters auf dem Spielfeld. Wenn diese Karte das Spielfeld verlässt, zerstöre das Monster. Wenn das Monster zerstört wird, zerstöre diese Karte.
+  es: |-
+    Activa esta carta descartando 1 carta, y después selecciona 1 monstruo de Tipo Dinosaurio en tu Cementerio; Invoca ese objetivo de Modo Especial. Niega los efectos de ese monstruo en el Campo. Cuando esta carta deja el Campo, destruye ese monstruo. Cuando ese monstruo es destruido, destruye esta carta.
+  fr: |-
+    Activez cette carte en défaussant 1 carte, puis ciblez 1 monstre de Type Dinosaure dans votre Cimetière ; Invoquez Spécialement la cible. Annulez les effets du monstre sur le Terrain. Lorsque cette carte quitte le Terrain, détruisez le monstre. Lorsque le monstre est détruit, détruisez cette carte.
+  it: |-
+    Attiva questa carta scartando 1 carta, poi scegli come bersaglio 1 mostro di Tipo Dinosauro nel tuo Cimitero; Evoca Specialmente quel bersaglio. Annulla gli effetti di quel mostro sul Terreno. Quando questa carta lascia il Terreno, distruggi quel mostro. Quando quel mostro viene distrutto, distruggi questa carta.
+  pt: |-
+    Ative este card ao descartar 1 card e, depois, escolha 1 monstro do Tipo Dinossauro no seu Cemitério; Invoque o alvo por Invocação-Especial. Negue os efeitos desse monstro no campo. Quando este card deixar o campo, destrua esse monstro. Quando esse monstro for destruído, destrua este card.
+  ja: |-
+    ①：手札を１枚捨て、自分の墓地の恐竜族モンスター１体を対象としてこのカードを発動できる。その恐竜族モンスターを特殊召喚する。②：このカードの①の効果で特殊召喚されたモンスターは、このカードが魔法＆罠ゾーンに存在する限り効果が無効化され、このカードがフィールドから離れた時に破壊される。そのモンスターが破壊された時にこのカードは破壊される。
+  ko: |-
+    ①: 패를 1장 버리고, 자신 묘지의 공룡족 몬스터 1장을 대상으로 하여 이 카드를 발동할 수 있다. 그 공룡족 몬스터를 특수 소환한다. ②: 이 카드의 ①의 효과로 특수 소환된 몬스터는, 이 카드가 마법 & 함정 존에 존재하는 한 효과가 무효화되고, 이 카드가 필드에서 벗어났을 때에 파괴된다. 그 몬스터가 파괴되었을 때에 이 카드는 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    ①：舍弃１张手牌，以自己墓地的１只恐龙族怪兽为对象可以发动此卡。将该恐龙族怪兽特殊召唤。②：只要此卡存在于魔法与陷阱区域，以此卡的①效果被特殊召唤的怪兽的效果无效化，此卡从场上离开时该怪兽将被破坏。该怪兽被破坏时将此卡破坏。
+card_type: Trap
+property: Continuous
+series:
+- Fossil
+images:
+- index: 1
+  image: FossilExcavation-SR04-JP-C.png
+  illustration: FossilExcavation-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: FossilExcavation-SR04-EN-C-1E.png
+  illustration: FossilExcavation-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: POTD-EN058
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SD09-EN036
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-EN165
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR04-EN032
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  de:
+  - set_number: POTD-DE058
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SD09-DE036
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-DE165
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR04-DE032
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: POTD-SP058
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SD09-SP036
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-SP165
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR04-SP032
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: POTD-FR058
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SD09-FR036
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-FR165
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR04-FR032
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: POTD-IT058
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SD09-IT036
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-IT165
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR04-IT032
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT165
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR04-PT032
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  ja:
+  - set_number: POTD-JP058
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SD09-JP036
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: TP18-JP010
+    set_name: Tournament Pack 2011 Vol.2
+    rarities:
+    - Common
+  - set_number: DE01-JP041
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  - set_number: SR04-JP032
+    set_name: "Structure Deck R: Tyranno's Rage"
+    rarities:
+    - Common
+  ko:
+  - set_number: POTD-KR058
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SD09-KR036
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: PR01-KR020
+    set_name: Promotion Pack 2012 Vol.1
+    rarities:
+    - Common
+  - set_number: PC01-KR042
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Rare
+  - set_number: SR04-KR032
+    set_name: "Structure Deck R: Tyranno's Rage"
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL03-SC144
+    set_name: Classic Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 15873
+master_duel_rarity: N

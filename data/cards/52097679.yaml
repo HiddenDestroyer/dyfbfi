@@ -1,0 +1,326 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4811
+password: 52097679
+name:
+  en: Shield & Sword
+  de: Schild und Schwert
+  es: Escudo y Espada
+  fr: Bouclier et Épée
+  it: Scudo e Spada
+  pt: Escudo & Espada
+  ja: <ruby>右<rt>みぎ</rt></ruby><ruby>手<rt>て</rt></ruby>に<ruby>盾<rt>たて</rt></ruby>を<ruby>左<rt>ひだり</rt></ruby><ruby>手<rt>て</rt></ruby>に<ruby>剣<rt>けん</rt></ruby>を
+  ja_romaji: Migite ni Tate o Hidarite ni Ken o
+  ko: 오른손엔 방패 왼손엔 검
+  ko_rr:
+  zh-TW: 右手換盾左手換劍
+  zh-CN: 右手换盾左手换剑
+text:
+  en: |-
+    Switch the original ATK and DEF of all face-up monsters currently on the field, until the end of this turn.
+  de: |-
+    Vertausche bis zum Ende dieses Spielzugs die Grund-ATK und -DEF aller offenen Monster, die sich derzeit auf dem Spielfeld befinden.
+  es: |-
+    Hasta el final de este turno, intercambia el ATK y DEF originales de todos los monstruos boca arriba en el Campo en este momento.
+  fr: |-
+    Jusqu'à la fin de ce tour, échangez l'ATK/DEF d'origine de tous les monstres face recto actuellement sur le Terrain.
+  it: |-
+    Scambia l'ATK e il DEF originali di tutti i mostri scoperti attualmente sul Terreno, fino alla fine di questo turno.
+  pt: |-
+    Até o final deste turno, troque o ATK original com a DEF original de todos os monstros com a face para cima atualmente no campo.
+  ja: |-
+    このカードの発動時にフィールド上に表側表示で存在する全てのモンスターの元々の攻撃力と元々の守備力を、エンドフェイズ時まで入れ替える。
+  ko: |-
+    엔드 페이즈 종료시까지, 이 카드의 발동시에 존재했던 필드 위의 모든 앞면 표시 몬스터의 원래의 공격력과 원래의 수비력을 맞바꾼다.
+  zh-TW:
+  zh-CN: |-
+    这张卡的发动时场上表侧表示存在的全部怪兽的原本攻击力和原本守备力直到结束阶段时交换。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: ShieldSword-BE02-JP-C.jpg
+  illustration: ShieldSword-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: ShieldSword-MRD-EN-R-UE-25thAnniversaryEdition.png
+  illustration: ShieldSword-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: MRD-EN131
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: DB2-EN077
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SD7-EN020
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: BP02-EN130
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-EN014
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: DEM6-EN015
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-EN131
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: MRD-131
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: SDJ-040
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: MRD-E131
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: 26DE-ENA11
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: MRD-G131
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: SDJ-G040
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DB2-DE077
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SD7-DE020
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: BP02-DE130
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-DE014
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: DEM6-DE015
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-DE131
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: 26DE-DEA11
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: PMT-S131
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: BIJ-S040
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DB2-SP077
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: BP02-SP130
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-SP014
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: DEM6-SP015
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-SP131
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: 26DE-SPA11
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: MRD-F131
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: DDJ-F040
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DB2-FR077
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SD7-FR020
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: BP02-FR130
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-FR014
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: DEM6-FR015
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-FR131
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: 26DE-FRA11
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: PMT-I131
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: MIJ-I040
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DB2-IT077
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SD7-IT020
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: BP02-IT130
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-IT014
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: DEM6-IT015
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-IT131
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: 26DE-ITA11
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: PMT-P131
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: DIJ-P040
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: BP02-PT130
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-PT014
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: DEM6-PT015
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: MRD-PT131
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Rare
+  ja:
+  - set_number: ''
+    set_name: Vol.7
+    rarities:
+    - Ultra Rare
+  - set_number: ME-70
+    set_name: Metal Raiders (Japanese)
+    rarities:
+    - Super Rare
+  - set_number: JY-44
+    set_name: 'Structure Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DL4-060
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Rare
+  - set_number: SJ2-023
+    set_name: 'Structure Deck: Joey Volume 2'
+    rarities:
+    - Common
+  - set_number: BE2-JP077
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: SD7-JP020
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: BE02-JP061
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: YAS2-JP044
+    set_name: 'Original Artwork Duel Set: Joey'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: MRD-K131
+    set_name: Metal Raiders
+    rarities:
+    - Rare
+  - set_number: SDJ-KR040
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: BP2-KR077
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: SD7-KR020
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 504751
+master_duel_rarity: R

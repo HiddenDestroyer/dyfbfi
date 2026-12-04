@@ -1,0 +1,89 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6809
+password: 50470982
+name:
+  en: The Paths of Destiny
+  de: Die Wege des Schicksals
+  es: Los Caminos del Destino
+  fr: Les Chemins de la Destinée
+  it: Le Vie del Destino
+  pt: Caminhos do Destino
+  ja: <ruby>運<rt>うん</rt></ruby><ruby>命<rt>めい</rt></ruby>の<ruby>分<rt>わ</rt></ruby>かれ<ruby>道<rt>みち</rt></ruby>
+  ja_romaji: Unmei no Wakaremichi
+  ko: 운명의 갈림길
+  ko_rr:
+  zh-TW: 命運的分岔道
+  zh-CN: 命运的分岔道
+text:
+  en: |-
+    Both players toss a coin once. If a player's result is Heads, they gain 2000 Life Points, and if their result is Tails, they take 2000 damage.
+  de: |-
+    Beide Spieler werfen einmal eine Münze. Falls das Ergebnis eines Spielers Kopf ist, erhöhe seine Life Points um 2000 Punkte, und falls sein Ergebnis Zahl ist, erhält er 2000 Punkte Schaden.
+  es: |-
+    Ambos jugadores lanzan una moneda cada uno al mismo tiempo. Si el resultado del lanzamiento es Cara, ese jugador aumenta sus Life Points en 2000 puntos. Si el resultado es Cruz, el jugador recibe 2000 puntos de daño.
+  fr: |-
+    Chaque joueur lance une pièce une seule fois. Si le résultat d'un joueur est Pile, augmentez ses Life Points de 2000 points; si le résultat est Face, il reçoit 2000 points de dommages.
+  it: |-
+    Entrambi i giocatori lanciano una volta una moneta. Se esce testa, il giocatore aumenta i suoi Life Points di 2000 punti; se esce croce, riceve 2000 punti di danno.
+  pt:
+  ja: |-
+    お互いのプレイヤーはそれぞれコイントスを１回行い、表が出た場合は２０００ライフポイント回復し、裏が出た場合は２０００ポイントダメージを受ける。
+  ko: |-
+    양쪽 플레이어는 각자 코인 토스를 1회씩 실행하여, 앞이 나온 경우는 2000 라이프 포인트를 회복하고, 뒤가 나온 경우는 2000 포인트 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    双方玩家各自进行1次投掷硬币，表出现的场合回复2000基本分，里出现的场合受到2000分伤害。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ThePathsofDestiny-POTD-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: POTD-EN052
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  de:
+  - set_number: POTD-DE052
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  es:
+  - set_number: POTD-SP052
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  fr:
+  - set_number: POTD-FR052
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  it:
+  - set_number: POTD-IT052
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  ja:
+  - set_number: POTD-JP052
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DE01-JP038
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: POTD-KR052
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: PC01-KR039
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12083
+master_duel_rarity: N

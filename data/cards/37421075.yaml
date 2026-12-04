@@ -1,0 +1,80 @@
+konami_id: 9947
+password: 37421075
+name:
+  en: Degen-Force
+  de: Degenkraft
+  es: Degen-Fuerza
+  fr: Force-Dégen
+  it: Degen-Forza
+  pt: Força Degen
+  ja: <ruby>強<rt>きょう</rt></ruby><ruby>制<rt>せい</rt></ruby><ruby>退<rt>たい</rt></ruby><ruby>化<rt>か</rt></ruby>
+  ja_romaji: Kyōsei Taika
+  ko: 강제 퇴화
+  ko_rr:
+  zh-TW: 強制退化
+  zh-CN: 强制退化
+text:
+  en: |-
+    Tribute 1 Level 4 or higher Dinosaur-Type monster; Special Summon 2 Level 3 or lower Reptile-Type monsters from your hand and/or Graveyard.
+  de: |-
+    Biete 1 Monster vom Typ Dinosaurier der Stufe 4 oder höher als Tribut an; beschwöre 2 Monster vom Typ Reptil der Stufe 3 oder niedriger als Spezialbeschwörung von deiner Hand und/oder deinem Friedhof.
+  es: |-
+    Sacrifica 1 monstruo de Tipo Dinosaurio de Nivel 4 o mayor; Invoca de Modo Especial, desde tu mano y/o Cementerio, 2 monstruos de Tipo Reptil de Nivel 3 o menor.
+  fr: |-
+    Sacrifiez 1 monstre de Type Dinosaure de min. Niveau 4 ; Invoquez Spécialement 2 monstres de Type Reptile de max. Niveau 3 depuis votre main et/ou Cimetière.
+  it: |-
+    Offri come Tributo 1 mostro di Tipo Dinosauro di Livello 4 o superiore; Evoca Specialmente 2 mostri di Tipo Rettile di Livello 3 o inferiore dalla tua mano e/o Cimitero.
+  pt:
+  ja: |-
+    自分フィールド上のレベル４以上の恐竜族モンスター１体をリリースして発動する。自分の手札・墓地からレベル３以下の爬虫類族モンスター２体を特殊召喚する。
+  ko: |-
+    자신 필드 위의 레벨 4 이상의 공룡족 몬스터 1장을 릴리스하고 발동한다. 자신의 패 / 묘지에서 레벨 3 이하의 파충류족 몬스터 2장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上1只4星以上的恐龙族怪兽解放发动。从自己的手卡·墓地把2只3星以下的爬虫类族怪兽特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DegenForce-ORCS-EN-C-1E.png
+sets:
+  en:
+  - set_number: ORCS-EN073
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: ORCS-DE073
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  es:
+  - set_number: ORCS-SP073
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  fr:
+  - set_number: ORCS-FR073
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  it:
+  - set_number: ORCS-IT073
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  ja:
+  - set_number: ORCS-JP073
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  ko:
+  - set_number: ORCS-KR073
+    set_name: Order of Chaos
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 194176
+master_duel_rarity: N

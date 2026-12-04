@@ -1,0 +1,118 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8216
+password: 24566654
+name:
+  en: Crimson Fire
+  de: Blutrotes Feuer
+  es: Fuego Crimson
+  fr: Feu de la Colère
+  it: Fuoco Scarlatto
+  pt: Fogo Carmesim
+  ja: クリムゾン・ヘルフレア
+  ja_romaji: Kurimuzon Heru Furea
+  ko: 크림즌 헬 플레어
+  ko_rr:
+  zh-TW: 緋紅地獄火焰
+  zh-CN: 深红地狱火焰
+text:
+  en: |-
+    When your opponent activates a Spell/Trap Card that would inflict damage to you, while you control a "Red Dragon Archfiend": Your opponent takes twice the effect damage you would have taken, instead.
+  de: |-
+    Wenn dein Gegner eine Zauber-/Fallenkarte aktiviert, die dir Schaden zufügen würde, solange du einen „Rotdrachen-Erzunterweltler“ kontrollierst: Dein Gegner erhält stattdessen das Doppelte des Effektschadens, den du erhalten hättest.
+  es: |-
+    Cuando tu adversario activa una Carta Mágica/de Trampa que te infligiría daño, mientras controles un "Dragón Rojo Archidemonio": tu adversario recibe en tu lugar el doble del daño de efecto que hubieras recibido tú.
+  fr: |-
+    Lorsque votre adversaire active une Carte Magie/Piège qui va vous infliger des dommages, tant que vous contrôlez "Dragon Rouge Archdémon" : votre adversaire reçoit le double des dommages d'effet que vous auriez dû recevoir à la place.
+  it: |-
+    Quando il tuo avversario attiva una Carta Magia/Trappola che sta per infliggerti danno, mentre controlli un "Arcidemone Drago Rosso": il tuo avversario subisce il doppio del danno da effetto che avresti subito tu al tuo posto.
+  pt: |-
+    Quando seu oponente ativar um Card de Magia/Armadilha que causaria dano a você, enquanto você controlar um "Dragão Vermelho Arquidemônio": em vez disso, seu oponente sofre duas vezes o dano de efeito que você teria tomado.
+  ja: |-
+    自分フィールド上に「レッド・デーモンズ・ドラゴン」が存在し、自分にダメージを与える魔法・罠カードを相手が発動した時に発動できる。自分が受けるその効果ダメージの代わりに、相手はその数値の倍のダメージを受ける。
+  ko: |-
+    자신 필드 위에 "레드 데몬즈 드래곤"이 앞면 표시로 존재하고, 상대가 데미지를 주는 마법/함정 카드를 발동했을 때 발동할 수 있다. 자신 대신에, 상대는 그 효과 데미지의 두 배의 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上存在“暗红恶魔龙”，且对手发动给予自己伤害的魔法・陷阱卡时可以发动。作为自己受到的该效果伤害的代替，对手受到该数值两倍的伤害。
+card_type: Trap
+property: Counter
+series:
+- Signature move
+images:
+- index: 1
+  image: CrimsonFire-LC5D-EN-R-1E.png
+sets:
+  en:
+  - set_number: RGBT-EN064
+    set_name: Raging Battle
+    rarities:
+    - Common
+  - set_number: LC5D-EN080
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  de:
+  - set_number: RGBT-DE064
+    set_name: Raging Battle
+    rarities:
+    - Common
+  - set_number: LC5D-DE080
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  es:
+  - set_number: RGBT-SP064
+    set_name: Raging Battle
+    rarities:
+    - Common
+  - set_number: LC5D-SP080
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  fr:
+  - set_number: RGBT-FR064
+    set_name: Raging Battle
+    rarities:
+    - Common
+  - set_number: LC5D-FR080
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  it:
+  - set_number: RGBT-IT064
+    set_name: Raging Battle
+    rarities:
+    - Common
+  - set_number: LC5D-IT080
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  pt:
+  - set_number: LC5D-PT080
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  ja:
+  - set_number: RGBT-JP064
+    set_name: Raging Battle
+    rarities:
+    - Common
+  - set_number: DE03-JP150
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: RGBT-KR064
+    set_name: Raging Battle
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25BZ-SC410
+    set_name: Blazing Dominion Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 48966
+master_duel_rarity: N

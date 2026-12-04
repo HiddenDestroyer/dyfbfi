@@ -1,0 +1,80 @@
+konami_id: 9571
+password: 58441120
+name:
+  en: Harmonic Waves
+  de: Harmonische Welle
+  es: Ondas Armónicas
+  fr: Vagues Harmoniques
+  it: Onde Armoniche
+  pt: Ondas Harmônicas
+  ja: <ruby>波<rt>は</rt></ruby><ruby>動<rt>どう</rt></ruby><ruby>共<rt>きょう</rt></ruby><ruby>鳴<rt>めい</rt></ruby>
+  ja_romaji: Hadō Kyōmei
+  ko: 파동 공명
+  ko_rr:
+  zh-TW: 波動共鳴
+  zh-CN: 波动共鸣
+text:
+  en: |-
+    Target 1 face-up monster on the field; it becomes Level 4 until the End Phase.
+  de: |-
+    Wähle 1 offenes Monster auf dem Spielfeld; es wird bis zur End Phase Stufe 4.
+  es: |-
+    Selecciona 1 monstruo boca arriba en el Campo; éste se convierte en Nivel 4 hasta la End Phase.
+  fr: |-
+    Ciblez 1 monstre face recto sur le Terrain ; il devient Niveau 4 jusqu'à la End Phase.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto sul Terreno; esso diventa di Livello 4 fino alla End Phase.
+  pt:
+  ja: |-
+    フィールド上に表側表示で存在するモンスター１体を選択して発動する。選択したモンスターのレベルはエンドフェイズ時まで４になる。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 몬스터 1장을 선택하고 발동한다. 선택한 몬스터의 레벨은 엔드 페이즈시까지 4가 된다.
+  zh-TW:
+  zh-CN: |-
+    选择场上表侧表示存在的1只怪兽发动。选择的怪兽的等级直到结束阶段时变成4星。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: HarmonicWaves-YS11-EN-C-1E.png
+sets:
+  en:
+  - set_number: YS11-EN022
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  de:
+  - set_number: YS11-DE022
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  es:
+  - set_number: YS11-SP022
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  fr:
+  - set_number: YS11-FR022
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  it:
+  - set_number: YS11-IT022
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  ja:
+  - set_number: YSD6-JP022
+    set_name: Starter Deck 2011
+    rarities:
+    - Common
+  ko:
+  - set_number: YSD6-KR022
+    set_name: Starter Deck 2011
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 169466
+master_duel_rarity: N

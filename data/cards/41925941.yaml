@@ -1,0 +1,206 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5310
+password: 41925941
+name:
+  en: Bark of Dark Ruler
+  de: Gebell des Dunklen Herrschers
+  es: Ladrido del Gobernante Oscuro
+  fr: Le Rugissement du Gouverneur des Ténèbres
+  it: Latrato del Sovrano Oscuro
+  pt: Rugido do Governante Sombrio
+  ja: <ruby>冥<rt>めい</rt></ruby><ruby>王<rt>おう</rt></ruby>の<ruby>咆<rt>ほう</rt></ruby><ruby>哮<rt>こう</rt></ruby>
+  ja_romaji: Meiō no Hōkō
+  ko: 명왕의 포효
+  ko_rr:
+  zh-TW: 冥王的咆哮
+  zh-CN: 冥王的咆哮
+text:
+  en: |-
+    If a Fiend monster you control battles, during the Damage Step: Pay LP in multiples of 100, then target the opponent's battling monster; that opponent's monster loses that much ATK and DEF, until the end of this turn.
+  de: |-
+    Falls ein Unterweltler-Monster kämpft, das du kontrollierst, während des Damage Steps: Zahle LP in Vielfachen von 100 und wähle dann das kämpfende Monster des Gegners; jenes Monster des Gegners verliert bis zum Ende dieses Spielzugs so viele ATK und DEF.
+  es: |-
+    Si un monstruo Demonio que controlas batalla, durante el Damage Step: paga LP en múltiplos de 100, y después selecciona el monstruo batallante del adversario; hasta el final de este turno, ese monstruo del adversario pierde esa misma cantidad de ATK y DEF.
+  fr: |-
+    Si un monstre Démon que vous contrôlez combat, durant la Damage Step : payez des LP en multiples de 100, puis ciblez le monstre combattant de l'adversaire ; jusqu'à la fin de ce tour, le monstre de l'adversaire perd autant d'ATK/DEF.
+  it: |-
+    Se un mostro Demone che controlli combatte, durante il Damage Step: paga LP in multipli di 100, poi scegli come bersaglio il mostro dell'avversario che sta combattendo; quel mostro dell'avversario perde quell'ammontare di ATK e DEF, fino alla fine di questo turno.
+  pt: |-
+    Se um monstro Demônio que você controla batalhar, durante a Etapa de Dano: pague PV em múltiplos de 100 e, depois, escolha o monstro que estava batalhando do oponente; até o final deste turno, esse monstro do oponente perde esse valor de ATK e DEF.
+  ja: |-
+    自分フィールド上に存在する悪魔族モンスターが戦闘を行う場合、そのダメージステップ時に１００の倍数のライフポイントを払って発動する。このターンのエンドフェイズ時まで、戦闘を行う相手モンスター１体の攻撃力・守備力は払った数値分ダウンする。
+  ko: |-
+    자신 필드 위의 악마족 몬스터가 전투를 실행할 경우, 그 데미지 스텝시에 발동할 수 있다. 자신의 라이프 포인트(100단위)를 지불하여, 그 수치를 엔드 페이즈까지 상대 몬스터 1장의 공격력/수비력에서 내린다.
+  zh-TW:
+  zh-CN: |-
+    自己场上存在的恶魔族怪兽进行战斗的场合，那个伤害步骤时支付100的倍数的基本分发动。直到这个回合的结束阶段时，进行战斗的1只对方怪兽的攻击力·守备力下降支付的数值。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: BarkofDarkRuler-BE02-JP-C.jpg
+  illustration: BarkofDarkRuler-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: BarkofDarkRuler-SGX3-EN-C-1E.png
+  illustration: BarkofDarkRuler-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: LOD-EN010
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: DB2-EN132
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: TU04-EN010
+    set_name: 'Turbo Pack: Booster Four'
+    rarities:
+    - Rare
+  - set_number: BP03-EN191
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBCB-EN124
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SGX3-ENE20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: LOD-010
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: DB2-DE132
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: TU04-DE010
+    set_name: 'Turbo Pack: Booster Four'
+    rarities:
+    - Rare
+  - set_number: BP03-DE191
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBCB-DE124
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SGX3-DEE20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP132
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: TU04-SP010
+    set_name: 'Turbo Pack: Booster Four'
+    rarities:
+    - Rare
+  - set_number: BP03-SP191
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBCB-SP124
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SGX3-SPE20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR132
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: TU04-FR010
+    set_name: 'Turbo Pack: Booster Four'
+    rarities:
+    - Rare
+  - set_number: BP03-FR191
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBCB-FR124
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SGX3-FRE20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT132
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: TU04-IT010
+    set_name: 'Turbo Pack: Booster Four'
+    rarities:
+    - Rare
+  - set_number: BP03-IT191
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBCB-IT124
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SGX3-ITE20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  pt:
+  - set_number: BP03-PT191
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SGX3-PTE20
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  ja:
+  - set_number: SC-10
+    set_name: Struggle of Chaos
+    rarities:
+    - Common
+  - set_number: DL5-009
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP132
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP104
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR010
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: BP2-KR132
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 4373
+master_duel_rarity: R

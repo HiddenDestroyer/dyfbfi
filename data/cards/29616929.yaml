@@ -1,0 +1,271 @@
+konami_id: 10680
+password: 29616929
+name:
+  en: Traptrix Trap Hole Nightmare
+  de: Fallgruben-Albtraum der Fallenstellerin
+  es: Pesadilla del Agujero Trampa de la Atrapadora
+  fr: Trappe Cauchemar Traptrix
+  it: Buco Trappola Incubo Trappolatrice
+  pt: Buraco Armadilha Pesadelo Armadilhatrix
+  ja: <ruby>蟲<rt>こ</rt></ruby><ruby>惑<rt>わく</rt></ruby>の<ruby>落<rt>お</rt></ruby>とし<ruby>穴<rt>あな</rt></ruby>
+  ja_romaji: Kowaku no Otoshiana
+  ko: 충혹의 함정 속으로
+  ko_rr: Chunghok-ui Hamjeong Sok-euro
+  zh-TW: 蟲惑的落穴
+  zh-CN: 虫惑落穴
+text:
+  en: |-
+    When a monster that was Special Summoned this turn activates its effect on your opponent's field: Negate that effect, and if you do, destroy that card.
+  de: |-
+    Wenn der Effekt eines Monsters, das in diesem Spielzug als Spezialbeschwörung beschworen wurde, auf der Spielfeldseite deines Gegners aktiviert wird: Annulliere jenen Effekt und falls du dies tust, zerstöre jene Karte.
+  es: |-
+    Cuando un monstruo que fue Invocado de Modo Especial este turno activa su efecto en el Campo de tu adversario: niega ese efecto y, si lo haces, destruye esa carta.
+  fr: |-
+    Lorsqu'un monstre qui a été Invoqué Spécialement ce tour active son effet sur le Terrain de votre adversaire : annulez l'effet, et si vous le faites, détruisez la carte.
+  it: |-
+    Quando un mostro che è stato Evocato Specialmente in questo turno attiva il suo effetto sul Terreno del tuo avversario: annulla quell'effetto e, se lo fai, distruggi quella carta.
+  pt: |-
+    Quando um monstro que foi Invocado por Invocação-Especial neste turno ativar seu efeito no campo do seu oponente: negue o efeito e, se isso acontecer, destrua esse card.
+  ja: |-
+    ①：このターンに特殊召喚された相手フィールドのモンスターが効果を発動した時に発動できる。その効果を無効にし破壊する。
+  ko: |-
+    ①: 이 턴에 특수 소환된 상대 필드의 몬스터가 효과를 발동했을 때에 발동할 수 있다. 그 효과를 무효로 하고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：对手场上在此回合被特殊召唤的怪兽发动效果时可以发动。将其效果无效并破坏。
+card_type: Trap
+property: Normal
+series:
+- Trap Hole
+images:
+- index: 1
+  image: TraptrixTrapHoleNightmare-SDBT-EN-C-1E.png
+sets:
+  en:
+  - set_number: JOTL-EN077
+    set_name: Judgment of the Light
+    rarities:
+    - Super Rare
+  - set_number: MP14-EN110
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: AP06-EN003
+    set_name: Astral Pack Six
+    rarities:
+    - Ultimate Rare
+  - set_number: PGL2-EN069
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDMP-EN038
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: SDPL-EN033
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SDBT-EN031
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  de:
+  - set_number: JOTL-DE077
+    set_name: Judgment of the Light
+    rarities:
+    - Super Rare
+  - set_number: MP14-DE110
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: AP06-DE003
+    set_name: Astral Pack Six
+    rarities:
+    - Ultimate Rare
+  - set_number: PGL2-DE069
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDMP-DE038
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: SDPL-DE033
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SDBT-DE031
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  es:
+  - set_number: JOTL-SP077
+    set_name: Judgment of the Light
+    rarities:
+    - Super Rare
+  - set_number: MP14-SP110
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: AP06-SP003
+    set_name: Astral Pack Six
+    rarities:
+    - Ultimate Rare
+  - set_number: PGL2-SP069
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDMP-SP038
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: SDPL-SP033
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SDBT-SP031
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  fr:
+  - set_number: JOTL-FR077
+    set_name: Judgment of the Light
+    rarities:
+    - Super Rare
+  - set_number: MP14-FR110
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: AP06-FR003
+    set_name: Astral Pack Six
+    rarities:
+    - Ultimate Rare
+  - set_number: PGL2-FR069
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDMP-FR038
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: SDPL-FR033
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SDBT-FR031
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  it:
+  - set_number: JOTL-IT077
+    set_name: Judgment of the Light
+    rarities:
+    - Super Rare
+  - set_number: MP14-IT110
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: AP06-IT003
+    set_name: Astral Pack Six
+    rarities:
+    - Ultimate Rare
+  - set_number: PGL2-IT069
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDMP-IT038
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: SDPL-IT033
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SDBT-IT031
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  pt:
+  - set_number: JOTL-PT077
+    set_name: Judgment of the Light
+    rarities:
+    - Super Rare
+  - set_number: MP14-PT110
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: AP06-PT003
+    set_name: Astral Pack Six
+    rarities:
+    - Ultimate Rare
+  - set_number: PGL2-PT069
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDMP-PT038
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: SDPL-PT033
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SDBT-PT031
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  ja:
+  - set_number: JOTL-JP077
+    set_name: Judgment of the Light
+    rarities:
+    - Super Rare
+  - set_number: SD29-JP038
+    set_name: 'Structure Deck: Master of Pendulum'
+    rarities:
+    - Common
+  - set_number: SD33-JP033
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SD45-JP031
+    set_name: 'Structure Deck: Forest of the Traptrix'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: TDS2-JP031
+    set_name: 'Structure Deck: Forest of the Traptrix - The Legend of Duelist Quarter Century Edition'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: JOTL-KR077
+    set_name: Judgment of the Light
+    rarities:
+    - Super Rare
+  - set_number: SD29-KR038
+    set_name: 'Structure Deck: Master of Pendulum'
+    rarities:
+    - Common
+  - set_number: SD33-KR033
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SD45-KR031
+    set_name: 'Structure Deck: Forest of the Traptrix'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: CL02-SC162
+    set_name: Classic Pack 02
+    rarities:
+    - Rare
+  - set_number: HB01-SC020
+    set_name: 'Hundred Battles Deck: Glamour of Traptrix'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 275358
+master_duel_rarity: R

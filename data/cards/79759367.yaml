@@ -1,0 +1,147 @@
+konami_id: 10557
+password: 79759367
+name:
+  en: Madolche Nights
+  de: Magidolce-Nächte
+  es: Noches Magidulces
+  fr: Nuits Magidolce
+  it: Magidolce Notte
+  pt: Noites Magidoce
+  ja: <ruby>魔導人形の夜<rt>マドルチェ・ナイツ</rt></ruby>
+  ja_romaji: Madoruche Naitsu
+  ko: 마돌체 나이츠
+  ko_rr:
+  zh-TW: 魔法甜點・人偶之夜
+  zh-CN: 魔幻甜点玩偶之夜
+text:
+  en: |-
+    When a monster effect is activated, if you have no monsters in your GY: Negate the activation, then if you control "Madolche Puddingcess", shuffle 1 random card from your opponent's hand into the Deck.
+  de: |-
+    Wenn ein Monstereffekt aktiviert wird, falls du keine Monster in deinem Friedhof hast: Annulliere die Aktivierung, dann, falls du „Magidolce Puddzessin“ kontrollierst, mische 1 zufällige Karte von der Hand deines Gegners ins Deck.
+  es: |-
+    Cuando es activado un efecto de monstruo, si no tienes monstruos en tu Cementerio: niega la activación y después, si controlas a "Puddingcess Magidulce", baraja al Deck 1 carta al azar de la mano de tu adversario.
+  fr: |-
+    Lorsque qu'un effet de monstre est activé, si vous n'avez aucun monstre dans votre Cimetière : annulez l'activation, puis si vous contrôlez "Puddingcesse Magidolce", mélangez 1 carte au hasard depuis la main de votre adversaire dans le Deck.
+  it: |-
+    Quando viene attivato l'effetto di un mostro, se non hai mostri nel tuo Cimitero: annulla l'attivazione, poi se controlli "Magidolce Puddingcipessa", mischia 1 carta a caso dalla mano del tuo avversario nel Deck.
+  pt: |-
+    Quando um efeito de monstro for ativado, se você não tiver nenhum monstro no seu Cemitério: negue a ativação e, depois, se você controlar "Pudincesa Magidoce", embaralhe 1 card aleatório da mão do seu oponente no Deck.
+  ja: |-
+    自分の墓地にモンスターが存在しない場合に発動できる。効果モンスターの効果の発動を無効にする。自分フィールド上に「マドルチェ・プディンセス」が存在する場合、さらに相手の手札をランダムに１枚デッキに戻す。
+  ko: |-
+    자신의 묘지에 몬스터가 존재하지 않을 경우에 발동할 수 있다. 효과 몬스터의 효과 발동을 무효로 한다. 자신 필드 위에 "마돌체 푸딩세스"가 존재할 경우, 다시 상대의 패를 무작위로 1장 덱으로 되돌린다.
+  zh-TW: |-
+    我方墓地不存在怪兽的场合可发动。使效果怪兽的效果发动无效。我方场上存在「魔法甜點 布丁公主」的场合，进一步随机将对手的1张手牌返回至牌组。
+  zh-CN: |-
+    ①：自己的墓地不存在怪兽，且怪兽的效果发动时可以发动。将该发动无效。自己场上存在“魔幻甜点・布丁公主”的情况下，进而随机将对手的１张手牌放回牌组。
+card_type: Trap
+property: Counter
+series:
+- Madolche
+images:
+- index: 1
+  image: MadolcheNights-MAGO-EN-R-1E.png
+sets:
+  en:
+  - set_number: LTGY-EN076
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Super Rare
+  - set_number: MP14-EN051
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAGO-EN070
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  de:
+  - set_number: LTGY-DE076
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Super Rare
+  - set_number: MP14-DE051
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAGO-DE070
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  es:
+  - set_number: LTGY-SP076
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Super Rare
+  - set_number: MP14-SP051
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAGO-SP070
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  fr:
+  - set_number: LTGY-FR076
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Super Rare
+  - set_number: MP14-FR051
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAGO-FR070
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  it:
+  - set_number: LTGY-IT076
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Super Rare
+  - set_number: MP14-IT051
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAGO-IT070
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  pt:
+  - set_number: LTGY-PT076
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Super Rare
+  - set_number: MP14-PT051
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAGO-PT070
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  ja:
+  - set_number: LTGY-JP076
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  ko:
+  - set_number: LTGY-KR076
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: LTGY-TC076
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: BB01-SC050
+    set_name: Secret Treasures Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 270767
+master_duel_rarity: R

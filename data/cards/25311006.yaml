@@ -1,0 +1,478 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 15296
+password: 25311006
+name:
+  en: Triple Tactics Talent
+  de: Talent der drei Taktiken
+  es: Talento de Tácticas Triples
+  fr: Talent des Triples Tactiques
+  it: Talento Tattiche Triple
+  pt: Talento da Tática Tripla
+  ja: <ruby>三<rt>さん</rt></ruby><ruby>戦<rt>せん</rt></ruby>の<ruby>才<rt>さい</rt></ruby>
+  ja_romaji: Sansen no Sai
+  ko: 삼전의 재
+  ko_rr: Samjeon-ui Jae
+  zh-TW: 三戰之才
+  zh-CN: 三战之才
+text:
+  en: |-
+    If your opponent has activated a monster effect during your Main Phase this turn: Activate 1 of these effects;
+    ● Draw 2 cards.
+    ● Take control of 1 monster your opponent controls until the End Phase.
+    ● Look at your opponent's hand, and choose 1 card from it to shuffle into the Deck.
+    You can only activate 1 "Triple Tactics Talent" per turn.
+  de: |-
+    Falls dein Gegner in diesem Spielzug während deiner Main Phase einen Monstereffekt aktiviert hat: Aktiviere 1 dieser Effekte;
+    ● Ziehe 2 Karten.
+    ● Übernimm bis zur End Phase die Kontrolle über 1 Monster, das dein Gegner kontrolliert.
+    ● Sieh dir die Hand deines Gegners an und bestimme 1 Karte davon, die ins Deck gemischt wird.
+    Du kannst nur 1 „Talent der drei Taktiken“ pro Spielzug aktivieren.
+  es: |-
+    Si tu adversario ha activado un efecto de monstruo durante tu Main Phase este turno: activa 1 de estos efectos;
+    ● Roba 2 cartas.
+    ● Toma el control de 1 monstruo que controle tu adversario hasta la End Phase.
+    ● Mira la mano de tu adversario, y elige 1 carta de ella para barajarla al Deck.
+    Sólo puedes activar 1 "Talento de Tácticas Triples" por turno.
+  fr: |-
+    Si votre adversaire a activé un effet de monstre durant votre Main Phase ce tour : activez 1 de ces effets ;
+    ● Piochez 2 cartes.
+    ● Jusqu'à la End Phase, prenez le contrôle d'1 monstre contrôlé par votre adversaire.
+    ● Regardez la main de votre adversaire, et choisissez-en 1 carte à mélanger dans le Deck.
+    Vous ne pouvez activer qu'1 "Talent des Triples Tactiques" par tour.
+  it: |-
+    Se il tuo avversario ha attivato l'effetto di un mostro durante la tua Main Phase in questo turno: attiva 1 di questi effetti;
+    ● Pesca 2 carte.
+    ● Prendi il controllo di 1 mostro controllato dal tuo avversario fino alla End Phase.
+    ● Guarda la mano del tuo avversario e seleziona 1 carta da essa da mischiare nel Deck.
+    Puoi attivare solo 1 "Talento Tattiche Triple" per turno.
+  pt: |-
+    Se seu oponente ativou um efeito de monstro durante sua Fase Principal neste turno: ative 1 desses efeitos;
+    ● Compre 2 cards.
+    ● Tome o controle de 1 monstro que seu oponente controla até a Fase Final.
+    ● Olhe a mão do seu oponente e selecione 1 card dela para embaralhar no Deck.
+    Você só pode ativar 1 "Talento da Tática Tripla" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：このターンの自分メインフェイズに相手がモンスターの効果を発動している場合、以下の効果から１つを選択して発動できる。
+    ●自分は２枚ドローする。
+    ●相手フィールドのモンスター１体のコントロールをエンドフェイズまで得る。
+    ●相手の手札を確認し、その内の１枚を選んでデッキに戻す。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 이 턴의 자신 메인 페이즈에 상대가 몬스터 효과를 발동하고 있을 경우, 이하의 효과에서 1개를 선택하여 발동할 수 있다.
+    ●자신은 2장 드로우한다.
+    ●상대 필드의 몬스터 1장의 컨트롤을 엔드 페이즈까지 얻는다.
+    ●상대의 패를 확인하고, 그 중의 1장을 골라 덱으로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：对手在此回合的自己的主要阶段发动过怪兽效果的情况下，可从以下效果中选择1个发动。
+    ●自己抽2张。
+    ●获得对手场上的1只怪兽的控制权直至结束阶段为止。
+    ●确认对手手牌，挑选其中的1张放回牌组。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: TripleTacticsTalent-LAVD-EN-C-1E.png
+sets:
+  en:
+  - set_number: ROTD-EN062
+    set_name: Rise of the Duelist
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  - set_number: MP21-EN143
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MAMA-EN090
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+    - Ultra Rare (Pharaoh's Rare)
+  - set_number: RA01-EN063
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: BLMM-EN170
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-ENS21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: L26D-ENX21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: WI26-EN029
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-ENL22
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  - set_number: LAVD-ENS18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  de:
+  - set_number: ROTD-DE062
+    set_name: Rise of the Duelist
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  - set_number: MP21-DE143
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MAMA-DE090
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+    - Ultra Rare (Pharaoh's Rare)
+  - set_number: RA01-DE063
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: BLMM-DE170
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-DES21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: L26D-DEX21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: WI26-DE029
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-DEL22
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  - set_number: LAVD-DES18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  es:
+  - set_number: ROTD-SP062
+    set_name: Rise of the Duelist
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  - set_number: MP21-SP143
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MAMA-SP090
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+    - Ultra Rare (Pharaoh's Rare)
+  - set_number: RA01-SP063
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: BLMM-SP170
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-SPS21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: L26D-SPX21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: WI26-SP029
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-SPL22
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  - set_number: LAVD-SPS18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: ROTD-FR062
+    set_name: Rise of the Duelist
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  - set_number: MP21-FR143
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MAMA-FR090
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+    - Ultra Rare (Pharaoh's Rare)
+  - set_number: RA01-FR063
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: BLMM-FR170
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-FRS21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: L26D-FRX21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: WI26-FR029
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-FRL22
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  - set_number: LAVD-FRS18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  it:
+  - set_number: ROTD-IT062
+    set_name: Rise of the Duelist
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  - set_number: MP21-IT143
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MAMA-IT090
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+    - Ultra Rare (Pharaoh's Rare)
+  - set_number: RA01-IT063
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: BLMM-IT170
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-ITS21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: L26D-ITX21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: WI26-IT029
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-ITL22
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  - set_number: LAVD-ITS18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: ROTD-PT062
+    set_name: Rise of the Duelist
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  - set_number: MP21-PT143
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Ultra Rare
+  - set_number: MAMA-PT090
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+    - Ultra Rare (Pharaoh's Rare)
+  - set_number: RA01-PT063
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: BLMM-PT170
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-PTS21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: L26D-PTX21
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: WI26-PT029
+    set_name: Winner's Pack 2026-2027
+    rarities:
+    - Ultra Rare
+  - set_number: LAVD-PTL22
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  - set_number: LAVD-PTS18
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: ROTD-JP062
+    set_name: Rise of the Duelist
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Ultimate Rare
+  - set_number: ROTD-JP062
+    set_name: Rise of the Duelist +1 Bonus Pack
+    rarities:
+    - Ultra Rare
+    - Prismatic Secret Rare
+  - set_number: RC04-JP064
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TT01-JPA18
+    set_name: 'Tactical-Try Deck: Decisive Strike Cyber Dragon'
+    rarities:
+    - Common
+  - set_number: TT02-JPA20
+    set_name: 'Tactical-Try Deck: Rescue-ACE'
+    rarities:
+    - Common
+  - set_number: TT02-JPB16
+    set_name: 'Tactical-Try Deck: Exosister'
+    rarities:
+    - Common
+  - set_number: TTP1-JP084
+    set_name: 'Tactical-Try Pack: Dark Magic / HERO / Mikanko'
+    rarities:
+    - Rare
+  - set_number: CH03-JP043
+    set_name: 'THE CHRONICLES DECK DX: Magistus'
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: ROTD-KR062
+    set_name: Rise of the Duelist
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Ultimate Rare
+  - set_number: ROTD-KR062
+    set_name: Rise of the Duelist +1 Bonus Pack
+    rarities:
+    - Ultra Rare
+    - Prismatic Secret Rare
+  - set_number: RC04-KR064
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TT01-KRA18
+    set_name: 'Tactical-Try Deck: Decisive Strike Cyber Dragon'
+    rarities:
+    - Common
+  - set_number: TT02-KRA20
+    set_name: 'Tactical-Try Deck: Rescue-ACE'
+    rarities:
+    - Common
+  - set_number: TT02-KRB16
+    set_name: 'Tactical-Try Deck: Exosister'
+    rarities:
+    - Common
+  - set_number: TTP1-KR084
+    set_name: 'Tactical-Try Pack: Dark Magic / HERO / Mikanko'
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: MGP5-SC050
+    set_name: Mega Pack 05
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  - set_number: BB01-SC141
+    set_name: Secret Treasures Pack
+    rarities:
+    - Super Rare
+    - Quarter Century Secret Rare
+  - set_number: TT02-SCA20
+    set_name: 'Tactical-Try Deck: Rescue-ACE'
+    rarities:
+    - Common
+  - set_number: TT02-SCB16
+    set_name: 'Tactical-Try Deck: Exosister'
+    rarities:
+    - Common
+  - set_number: DBGV-SC055
+    set_name: 'Deck-Build Pack: Glorious Victors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Forbidden
+  ocg: Unlimited
+yugipedia_page_id: 717251
+master_duel_rarity: UR

@@ -1,0 +1,325 @@
+konami_id: 6759
+password: 80921533
+name:
+  en: Mausoleum of the Emperor
+  de: Mausoleum des Kaisers
+  es: Mausoleo del Emperador
+  fr: Mausolée de l'Empereur
+  it: Mausoleo dell'Imperatore
+  pt: Mausoléu do Imperador
+  ja: <ruby>死<rt>し</rt></ruby><ruby>皇<rt>こう</rt></ruby><ruby>帝<rt>てい</rt></ruby>の<ruby>陵<rt>りょう</rt></ruby><ruby>墓<rt>ぼ</rt></ruby>
+  ja_romaji: Shikōtei no Ryōbo
+  ko: 사황제의 능묘
+  ko_rr:
+  zh-TW: 死皇帝之陵墓
+  zh-CN: 死皇帝的陵墓
+text:
+  en: |-
+    During the Main Phase: The turn player can activate these effect(s).
+    ● Pay 1000 LP; immediately after this effect resolves, Normal Summon 1 monster from your hand that requires 1 Tribute, without Tributing.
+    ● Pay 2000 LP; immediately after this effect resolves, Normal Summon 1 monster from your hand that requires 2 Tributes, without Tributing.
+    (This is their one Normal Summon/Set for that turn.)
+  de: |-
+    Während der Main Phase: Der Zugspieler kann diese Effekte aktivieren.
+    ● Zahle 1000 LP; sofort nachdem dieser Effekt aufgelöst wurde, beschwöre 1 Monster, das 1 Tribut erfordert, als Normalbeschwörung von deiner Hand, ohne Tribut anzubieten.
+    ● Zahle 2000 LP; sofort nachdem dieser Effekt aufgelöst wurde, beschwöre 1 Monster, das 2 Tribute erfordert, als Normalbeschwörung von deiner Hand, ohne Tribut anzubieten.
+    (Dies ist seine Normalbeschwörung / sein Setzen für jenen Spielzug.)
+  es: |-
+    Durante la Main Phase: el jugador en turno puede activar este o estos efectos.
+    ● Paga 1000 LP; inmediatamente después de que se resuelva este efecto, Invoca de Modo Normal, desde tu mano, 1 monstruo que requiera 1 Sacrificio, sin Sacrificar.
+    ● Paga 2000 LP; inmediatamente después de que se resuelva este efecto, Invoca de Modo Normal, desde tu mano, 1 monstruo que requiera 2 Sacrificios, sin Sacrificar.
+    (Ésta es su única Invocación Normal/Colocación para ese turno).
+  fr: |-
+    Durant la Main Phase : le joueur du tour peut activer ces effets.
+    ● Payez 1000 LP ; immédiatement après la résolution de cet effet, Invoquez Normalement 1 monstre depuis votre main qui nécessite 1 Sacrifice, sans Sacrifier.
+    ● Payez 2000 LP ; immédiatement après la résolution de cet effet, Invoquez Normalement 1 monstre depuis votre main qui nécessite 2 Sacrifices, sans Sacrifier.
+    (C'est son Invocation/Pose Normale pour ce tour.)
+  it: |-
+    Durante la Main Phase: il giocatore di turno può attivare uno o più di questi effetti.
+    ● Paga 1000 LP; immediatamente dopo che questo effetto si è risolto, Evoca Normalmente dalla tua mano 1 mostro che richiede 1 Tributo, senza offrire Tributi.
+    ● Paga 2000 LP; immediatamente dopo che questo effetto si è risolto, Evoca Normalmente dalla tua mano 1 mostro che richiede 2 Tributi, senza offrire Tributi.
+    (Questa è la sua Evocazione Normale/Posizionamento per quel turno.)
+  pt: |-
+    Durante a Fase Principal: o duelista do turno pode ativar esse(s) efeito(s).
+    ● Pague 1000 PV; imediatamente depois que este efeito resolver, Invoque por Invocação-Normal 1 monstro da sua mão que requer 1 Tributo, sem oferecer Tributo.
+    ● Pague 2000 PV; imediatamente depois que este efeito resolver, Invoque por Invocação-Normal 1 monstro da sua mão que requer 2 Tributos, sem oferecer Tributo.
+    (Essa é sua uma Invocação-Normal/Baixar do turno em questão.)
+  ja: |-
+    ①：お互いのプレイヤーは、自身のメインフェイズに以下の効果から１つを選択して発動できる。
+    ●１０００ＬＰを払って発動できる。１体のリリースを必要とする手札のモンスター１体の、１ターンに１回の通常召喚をリリースなしで行う。
+    ●２０００ＬＰを払って発動できる。２体のリリースを必要とする手札のモンスター１体の、１ターンに１回の通常召喚をリリースなしで行う。
+  ko: |-
+    ①: 양쪽의 플레이어는, 자신 메인 페이즈에 이하의 효과에서 1개를 선택하고 발동할 수 있다.
+    ●1000 LP를 지불하고 발동할 수 있다. 1장의 릴리스를 필요로 하는 패의 몬스터 1장의 통상 소환을, 릴리스 없이 실행한다.
+    ●2000 LP를 지불하고 발동할 수 있다. 2장의 릴리스를 필요로 하는 패의 몬스터 1장의 통상 소환을, 릴리스 없이 실행한다.
+  zh-TW: |-
+    双方玩家可以透过支付升级召唤所必需的怪兽数量×１０００生命点数，从而无须释放即可通常召唤该怪兽。
+  zh-CN: |-
+    ①：双方玩家可在自身的主要阶段从以下效果中选择1个发动。
+    ●支付1000LP可以发动。将手牌的1只、需要解放1只来通常召唤的怪兽，免去解放进行1回合1次的通常召唤。
+    ●支付2000LP可以发动。将手牌的1只、需要解放2只来通常召唤的怪兽，免去解放进行1回合1次的通常召唤。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: MausoleumoftheEmperor-RA03-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: POTD-EN047
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SDRL-EN031
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  - set_number: TU02-EN018
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  - set_number: SDLS-EN030
+    set_name: Lost Sanctuary Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-EN149
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SR03-EN026
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: OP16-EN006
+    set_name: OTS Tournament Pack 16
+    rarities:
+    - Super Rare
+  - set_number: RA03-EN167
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  de:
+  - set_number: POTD-DE047
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SDRL-DE031
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  - set_number: TU02-DE018
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  - set_number: SDLS-DE030
+    set_name: Lost Sanctuary Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-DE149
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SR03-DE026
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: OP16-DE006
+    set_name: OTS Tournament Pack 16
+    rarities:
+    - Super Rare
+  - set_number: RA03-DE167
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  es:
+  - set_number: POTD-SP047
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SDRL-SP031
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  - set_number: TU02-SP018
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  - set_number: SDLS-SP030
+    set_name: Lost Sanctuary Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-SP149
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SR03-SP026
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: OP16-SP006
+    set_name: OTS Tournament Pack 16
+    rarities:
+    - Super Rare
+  - set_number: RA03-SP167
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  fr:
+  - set_number: POTD-FR047
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SDRL-FR031
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  - set_number: TU02-FR018
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  - set_number: SDLS-FR030
+    set_name: Lost Sanctuary Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-FR149
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SR03-FR026
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: OP16-FR006
+    set_name: OTS Tournament Pack 16
+    rarities:
+    - Super Rare
+  - set_number: RA03-FR167
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  it:
+  - set_number: POTD-IT047
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SDRL-IT031
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  - set_number: TU02-IT018
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  - set_number: SDLS-IT030
+    set_name: Lost Sanctuary Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-IT149
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SR03-IT026
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: OP16-IT006
+    set_name: OTS Tournament Pack 16
+    rarities:
+    - Super Rare
+  - set_number: RA03-IT167
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  pt:
+  - set_number: BP02-PT149
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SR03-PT026
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: OP16-PT006
+    set_name: OTS Tournament Pack 16
+    rarities:
+    - Super Rare
+  - set_number: RA03-PT167
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: POTD-JP047
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SD13-JP029
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  - set_number: SD20-JP030
+    set_name: 'Structure Deck: Lost Sanctuary'
+    rarities:
+    - Common
+  - set_number: DE01-JP035
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Super Rare
+  - set_number: SR03-JP026
+    set_name: 'Structure Deck R: Machine Dragon Re-Volt'
+    rarities:
+    - Common
+  - set_number: TH01-JP014
+    set_name: 'Half Deck: Dragon-Type x Fusion Summon'
+    rarities:
+    - Common
+  ko:
+  - set_number: POTD-KR047
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SD13-KR029
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  - set_number: SD20-KR030
+    set_name: 'Structure Deck: Lost Sanctuary'
+    rarities:
+    - Common
+  - set_number: PC01-KR036
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Super Rare
+  - set_number: SR03-KR026
+    set_name: 'Structure Deck R: Machine Dragon Re-Volt'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SP02-TC046
+    set_name: Starter Pack Volume 2
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 24SP-SC321
+    set_name: Entry Pack 2024 Vol.3
+    rarities:
+    - Common
+  - set_number: TH01-SC014
+    set_name: Teaching Deck Dragon x Fusion Summon
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 6989
+master_duel_rarity: R

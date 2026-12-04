@@ -1,0 +1,53 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23902
+password: 64537714
+name:
+  en: The Dark Dragon Lord of Ultum
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ウルトゥムの<ruby>魔<rt>ま</rt></ruby><ruby>竜<rt>りゅう</rt></ruby><ruby>王<rt>おう</rt></ruby>
+  ja_romaji: Urutumu no Maryūō
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    A dragon from another star that awoke from within a sealed underground world. It's a well-known fact even in Dimension Zeta that when you first wake up, you can only exert one-thousandth of your true strength.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    閉ざされた地下世界より目覚めし異星の竜。寝起きでは本来の力を１／１０００しか発揮できないことは、ゼータ次元でも有名な雑学。
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Dragon / Normal
+attribute: EARTH
+level: 8
+atk: 2000
+def: 2000
+images:
+- index: 1
+  image: TheDarkDragonLordofUltum-26TP-JP-SPR.png
+sets:
+  ja:
+  - set_number: 26TP-JP301
+    set_name: Tournament Pack 2026 Vol.3
+    rarities:
+    - Super Parallel Rare
+limit_regulation:
+  tcg: Not yet released
+  ocg: Unlimited
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1230693

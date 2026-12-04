@@ -1,0 +1,69 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 19801
+name:
+  en: Voidvelg Morgenstein
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ヴォイドヴェルグ・モルゲンスタイン
+  ja_romaji: Voidoverugu Morugensutain
+  ko: 보이드베르그 모르겐스타인
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    If your opponent has a face-down monster on their field, equip to 1 face-up Level 7 or higher DARK Attribute Galaxy Type monster on your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手フィールドに裏側表示モンスターがいる場合、自分フィールドの表側表示モンスター（レベル７以上／闇属性／ギャラクシー族）１体に装備できる。
+  ko: |-
+    상대 필드에 뒷면 표시 몬스터가 있을 경우, 자신 필드의 앞면 표시 몬스터(레벨 7 이상 / 어둠 속성 / 갤럭시족) 1장에 장착할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    The equipped monster can attack twice per turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    装備モンスターは１ターンに２回攻撃できる。
+  ko: |-
+    장착 몬스터는 1턴에 2회 공격할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Equip
+series:
+- Voidvelg
+images:
+- index: 1
+  image: VoidvelgMorgenstein-RDHC01-JP-C.png
+sets:
+  ja:
+  - set_number: RD/HC01-JP085
+    set_name: High-Grade Collection
+    rarities:
+    - Common
+    - Super Rare
+  ko:
+  - set_number: RD/HC01-KR079
+    set_name: High-Grade Collection
+    rarities:
+    - Common
+    - Super Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1032130

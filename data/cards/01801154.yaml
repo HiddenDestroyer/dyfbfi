@@ -1,0 +1,134 @@
+konami_id: 6271
+password: 1801154
+name:
+  en: Centrifugal Field
+  de: Zentrifugales Feld
+  es: Campo Centrífugo
+  fr: Un Champ Centrifuge
+  it: Terreno Centrifugo
+  pt: Campo Centrífugo
+  ja: <ruby>遠<rt>えん</rt></ruby><ruby>心<rt>しん</rt></ruby><ruby>分<rt>ぶん</rt></ruby><ruby>離<rt>り</rt></ruby>フィールド
+  ja_romaji: Enshinbunri Fīrudo
+  ko: 원심분리 필드
+  ko_rr:
+  zh-TW: 離心分離力場
+  zh-CN: 离心分离力场
+text:
+  en: |-
+    When a Fusion Monster(s) is destroyed by a card effect and sent to the Graveyard: Its owner targets 1 Fusion Material Monster in their Graveyard that is listed on that Fusion Monster; that player Special Summons that target.
+  de: |-
+    Wenn Fusionsmonster durch einen Karteneffekt zerstört und auf den Friedhof gelegt werden: Ihr Besitzer wählt 1 Fusionsmaterialmonster in seinem Friedhof, das auf dem Fusionsmonster aufgeführt ist; der Spieler beschwört das gewählte Ziel als Fusionsbeschwörung.
+  es: |-
+    Cuando uno o más Monstruos de Fusión son destruidos por efecto de una carta y mandados al Cementerio: su propietario selecciona 1 Monstruo Material de Fusión en su Cementerio listado en el texto de la carta de ese Monstruo de Fusión; ese jugador Invoca de Modo Especial ese objetivo.
+  fr: |-
+    Lorsqu'un ou plusieurs Monstres de Fusion sont détruits par un effet de carte et envoyés au Cimetière : son propriétaire cible 1 Monstre-Matériel de Fusion dans son Cimetière qui est listé sur le Monstre de Fusion ; le joueur Invoque Spécialement la cible.
+  it: |-
+    Quando uno o più Mostri Fusione vengono distrutti dall'effetto di una carta e mandati al Cimitero: il loro proprietario sceglie come bersaglio 1 Mostro Materiale da Fusione indicato su quel Mostro Fusione nel suo Cimitero; quel giocatore Evoca Specialmente quel bersaglio.
+  pt: |-
+    Quando um monstro de Fusão é destruído pelo efeito de um card e enviado para o Cemitério, escolha 1 dos Monstros-Matéria para a Fusão escritos no texto desse Monstro de Fusão do seu Cemitério e Invoque-o, por Invocação-Especial, no seu Campo.
+  ja: |-
+    融合モンスターがカードの効果で破壊され墓地へ送られた時、その融合モンスターに記されている融合素材モンスター１体を自分の墓地から選択し、自分フィールド上に特殊召喚する。
+  ko: |-
+    융합 몬스터가 카드의 효과로 파괴되어 묘지로 보내졌을 때, 그 융합 몬스터에 쓰여 있는 융합 소재 몬스터 1장을 자신의 묘지에서 선택하여, 자신 필드 위에 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    融合怪兽被卡的效果破坏送去墓地时，从自己墓地选择那融合怪兽记述的1只融合素材怪兽，在自己场上特殊召唤。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: CentrifugalField-LCYW-EN-R-1E.png
+sets:
+  en:
+  - set_number: FET-EN045
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-EN165
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: LCYW-EN282
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Rare
+  de:
+  - set_number: FET-DE045
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-DE165
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: LCYW-DE282
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Rare
+  es:
+  - set_number: FET-SP045
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-SP165
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: LCYW-SP282
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Rare
+  fr:
+  - set_number: FET-FR045
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-FR165
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: LCYW-FR282
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Rare
+  it:
+  - set_number: FET-IT045
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-IT165
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: LCYW-IT282
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Rare
+  pt:
+  - set_number: FET-PT045
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  ja:
+  - set_number: FET-JP045
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: EE3-JP165
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: FET-KR045
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: HGP3-KR165
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 557
+master_duel_rarity: N

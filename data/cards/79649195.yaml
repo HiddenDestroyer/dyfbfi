@@ -1,0 +1,114 @@
+konami_id: 5995
+password: 79649195
+name:
+  en: Armor Break
+  de: Rüstung durchbrechen
+  es: Rompe Armadura
+  fr: Fracture d'Armure
+  it: Spezza-Armatura
+  pt: Armadura Rompida
+  ja: アーマーブレイク
+  ja_romaji: Āmābureiku
+  ko: 아머 브레이크
+  ko_rr:
+  zh-TW: 鎧甲爆裂
+  zh-CN: 铠甲爆裂
+text:
+  en: |-
+    Negate the activation of an Equip Spell Card and destroy it.
+  de: |-
+    Annulliere die Aktivierung einer Ausrüstungszauberkarte und zerstöre sie.
+  es: |-
+    Niega la activación de una Carta Mágica de Equipo y destrúyela.
+  fr: |-
+    Annule l'activation d'une Carte Magie d'Equipement et la détruit.
+  it: |-
+    Annulla l'attivazione di una Carta Magia Equipaggiamento e distruggila.
+  pt: |-
+    Anule a activação de um Card de Magia de Equipamento e destrúa-o.
+  ja: |-
+    装備魔法カードの発動を無効にし、それを破壊する。
+  ko: |-
+    장착 마법 카드의 발동을 무효로 하여, 그것을 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    装备魔法卡的发动无效，并把那破坏。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: ArmorBreak-DR2-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR2-EN167
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: AST-055
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  de:
+  - set_number: AST-DE055
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: DR2-DE167
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP055
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: DR2-SP167
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR055
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: DR2-FR167
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT055
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: DR2-IT167
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT055
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  ja:
+  - set_number: 308-055
+    set_name: The Sanctuary in the Sky (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP167
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR055
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: HGP2-KR167
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 18203
+master_duel_rarity: N

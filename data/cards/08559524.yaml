@@ -1,0 +1,154 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 15048
+password: 8559524
+name:
+  en: Resonator Command
+  de: Resonatorkommando
+  es: Mando de Resonador
+  fr: Ordre du Diapason
+  it: Commando Diapason
+  pt: Comandar Ressonador
+  ja: コマンド・リゾネーター
+  ja_romaji: Komando Rizonētā
+  ko: 커맨드 레조네이터
+  ko_rr: Keomaendeu Rejoneiteo
+  zh-TW: 指揮共鳴者
+  zh-CN: 指挥共鸣者
+text:
+  en: |-
+    Discard 1 "Resonator" monster; add 1 Level 4 or lower Fiend monster from your Deck to your hand. You can only activate 1 "Resonator Command" per turn.
+  de: |-
+    Wirf 1 „Resonator“-Monster ab; füge deiner Hand 1 Unterweltler-Monster der Stufe 4 oder niedriger von deinem Deck hinzu. Du kannst nur 1 „Resonatorkommando“ pro Spielzug aktivieren.
+  es: |-
+    Descarta 1 monstruo "Resonador"; añade a tu mano 1 monstruo Demonio de Nivel 4 o menor en tu Deck. Sólo puedes activar 1 "Mando de Resonador" por turno.
+  fr: |-
+    Défaussez 1 monstre "Diapason" ; ajoutez 1 monstre Démon de max. Niveau 4 depuis votre Deck à votre main. Vous ne pouvez activer qu'1 "Ordre du Diapason" par tour.
+  it: |-
+    Scarta 1 mostro "Diapason"; aggiungi 1 mostro Demone di Livello 4 o inferiore dal tuo Deck alla tua mano. Puoi attivare solo 1 "Commando Diapason" per turno.
+  pt: |-
+    Descarte 1 monstro "Ressonador"; adicione 1 monstro Demônio de Nível 4 ou menos do seu Deck à sua mão. Você só pode ativar 1 "Comandar Ressonador" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：手札から「リゾネーター」モンスター１体を捨てて発動できる。デッキからレベル４以下の悪魔族モンスター１体を手札に加える。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 패에서 "레조네이터" 몬스터 1장을 버리고 발동할 수 있다. 덱에서 레벨 4 이하의 악마족 몬스터 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：从手牌将1只“共鸣者”怪兽舍弃可以发动。从牌组将1只等级4以下的恶魔族怪兽加入手牌。
+card_type: Spell
+property: Quick-Play
+series:
+- Resonator
+images:
+- index: 1
+  image: ResonatorCommand-SDCK-EN-C-1E.png
+sets:
+  en:
+  - set_number: ETCO-EN062
+    set_name: Eternity Code
+    rarities:
+    - Common
+  - set_number: MP21-EN077
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SDCK-EN029
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  de:
+  - set_number: ETCO-DE062
+    set_name: Eternity Code
+    rarities:
+    - Common
+  - set_number: MP21-DE077
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SDCK-DE029
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  es:
+  - set_number: ETCO-SP062
+    set_name: Eternity Code
+    rarities:
+    - Common
+  - set_number: MP21-SP077
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SDCK-SP029
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  fr:
+  - set_number: ETCO-FR062
+    set_name: Eternity Code
+    rarities:
+    - Common
+  - set_number: MP21-FR077
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SDCK-FR029
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  it:
+  - set_number: ETCO-IT062
+    set_name: Eternity Code
+    rarities:
+    - Common
+  - set_number: MP21-IT077
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SDCK-IT029
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  pt:
+  - set_number: ETCO-PT062
+    set_name: Eternity Code
+    rarities:
+    - Common
+  - set_number: MP21-PT077
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SDCK-PT029
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  ja:
+  - set_number: ETCO-JP062
+    set_name: Eternity Code
+    rarities:
+    - Common
+  - set_number: SD46-JP029
+    set_name: 'Structure Deck: Pulse of the King'
+    rarities:
+    - Common
+  ko:
+  - set_number: ETCO-KR062
+    set_name: Eternity Code
+    rarities:
+    - Common
+  - set_number: SD46-KR029
+    set_name: 'Structure Deck: Pulse of the King'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP4-SC146
+    set_name: Mega Pack 04
+    rarities:
+    - Common
+  - set_number: SD46-SC029
+    set_name: 'Structure Deck: Pulse of the King'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 697697
+master_duel_rarity: R

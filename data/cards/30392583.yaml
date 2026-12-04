@@ -1,0 +1,135 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11913
+password: 30392583
+name:
+  en: Prediction Ritual
+  de: Wahrsageritual
+  es: Ritual de la Predicción
+  fr: Rituel de la Prédiction
+  it: Rituale Premonitore
+  pt: Ritual de Premonição
+  ja: <ruby>聖<rt>せい</rt></ruby><ruby>占<rt>せん</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>の<ruby>儀<rt>ぎ</rt></ruby><ruby>式<rt>しき</rt></ruby>
+  ja_romaji: Seisenjutsu no Gishiki
+  ko: 성점술의 의식
+  ko_rr:
+  zh-TW: 聖占卜的儀式
+  zh-CN: 圣占术的仪式
+text:
+  en: |-
+    This card is used to Ritual Summon "Prediction Princess Tarotrei". You must also Tribute monsters from your hand or field whose total Levels equal 9 or more. During your Main Phase, except the turn this card was sent to the GY: You can banish this card from your GY; add 1 "Prediction Princess" monster from your Deck to your hand.
+  de: |-
+    Diese Karte wird verwendet, um „Wahrsageprinzessin Tarotrei“ als Ritualbeschwörung zu beschwören. Du musst zusätzlich Monster von deiner Hand oder Spielfeldseite als Tribut anbieten, deren gemeinsame Stufe 9 oder mehr entspricht. Während deiner Main Phase, außer in dem Spielzug, in dem diese Karte auf den Friedhof gelegt wurde: Du kannst diese Karte von deinem Friedhof verbannen; füge deiner Hand 1 „Wahrsageprinzessin“-Monster von deinem Deck hinzu.
+  es: |-
+    Esta carta es usada para Invocar por Ritual a "Princesa de la Predicción Tarotrayo". Además debes Sacrificar monstruos en tu mano o Campo cuyos Niveles totales sean 9 o más. Durante tu Main Phase, excepto en el turno en el que esta carta fue mandada al Cementerio: puedes desterrar esta carta en tu Cementerio; añade a tu mano 1 monstruo "Princesa de la Predicción" en tu Deck.
+  fr: |-
+    Cette carte est utilisée pour Invoquer Rituellement "Tarotrayon, Princesse de la Prédiction". Vous devez aussi Sacrifier des monstres depuis votre main ou Terrain dont le Niveau total est égal à min. 9. Durant votre Main Phase, sauf le tour où cette carte a été envoyée au Cimetière : vous pouvez bannir cette carte depuis votre Cimetière ; ajoutez 1 monstre "Princesse de la Prédiction" depuis votre Deck à votre main.
+  it: |-
+    Questa carta viene utilizzata per Evocare tramite Rituale "Principessa Premonitrice Tarotray". Devi anche offrire come Tributo dalla tua mano o Terreno mostri il cui Livello totale sia pari o superiore a 9. Durante la tua Main Phase, eccetto nel turno in cui questa carta è stata mandata al Cimitero: puoi bandire questa carta dal tuo Cimitero; aggiungi 1 mostro "Principessa Premonitrice" dal tuo Deck alla tua mano.
+  pt: |-
+    Este card é usado para a Invocação-Ritual de "Princesa da Premonição Tarotrei". Você também deve oferecer como Tributo monstros da sua mão ou do campo cuja soma dos Níveis seja igual a 9 ou mais. Durante sua Fase Principal, exceto no turno em que este card foi enviado para o Cemitério: você pode banir este card do seu Cemitério; adicione 1 monstro "Princesa da Premonição" do seu Deck à sua mão.
+  ja: |-
+    「聖占術姫タロットレイ」の降臨に必要。①：自分の手札・フィールドから、レベルの合計が９以上になるようにモンスターをリリースし、手札から「聖占術姫タロットレイ」を儀式召喚する。②：自分メインフェイズに墓地のこのカードを除外して発動できる。デッキから「占術姫」モンスター１体を手札に加える。この効果はこのカードが墓地へ送られたターンには発動できない。
+  ko: |-
+    "성점술공주 타로레이"의 의식 소환에 필요. ①: 자신의 패 / 필드에서, 레벨의 합계가 9 이상이 되도록 몬스터를 릴리스하고, 패에서 "성점술공주 타로레이"를 의식 소환한다. ②: 자신 메인 페이즈에 묘지의 이 카드를 제외하고 발동할 수 있다. 덱에서 "점술공주" 몬스터 1장을 패에 넣는다. 이 효과는 이 카드가 묘지로 보내진 턴에는 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    「圣占术姬 塔罗光巫女」的降临必需。①：从自己的手卡·场上把等级合计直到9以上的怪兽解放，从手卡把「圣占术姬 塔罗光巫女」仪式召唤。②：自己主要阶段把墓地的这张卡除外才能发动。从卡组把1只「占术姬」怪兽加入手卡。这个效果在这张卡送去墓地的回合不能发动。
+card_type: Spell
+property: Ritual
+images:
+- index: 1
+  image: PredictionRitual-DLCS-EN-C-1E.png
+sets:
+  en:
+  - set_number: DRL2-EN036
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: OP02-EN025
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DLCS-EN087
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  de:
+  - set_number: DRL2-DE036
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: OP02-DE025
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DLCS-DE087
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  es:
+  - set_number: DRL2-SP036
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: OP02-SP025
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DLCS-SP087
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  fr:
+  - set_number: DRL2-FR036
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: OP02-FR025
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DLCS-FR087
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  it:
+  - set_number: DRL2-IT036
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: OP02-IT025
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DLCS-IT087
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  pt:
+  - set_number: DRL2-PT036
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: OP02-PT025
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DLCS-PT087
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  ja:
+  - set_number: CPD1-JP036
+    set_name: 'Collectors Pack: Duelist of Destiny Version'
+    rarities:
+    - Common
+  ko:
+  - set_number: CPD1-KR036
+    set_name: 'Collectors Pack: Duelist of Destiny Version'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 347437
+master_duel_rarity: N

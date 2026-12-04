@@ -1,0 +1,130 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10088
+password: 13210191
+name:
+  en: Storm
+  de: Sturm
+  es: Tormenta
+  fr: Tempête
+  it: Tempesta
+  pt: Tempestade
+  ja: <ruby>嵐<rt>あらし</rt></ruby>
+  ja_romaji: Arashi
+  ko: 폭풍
+  ko_rr:
+  zh-TW: 風暴
+  zh-CN: 风暴
+text:
+  en: |-
+    Destroy as many Spells/Traps you control as possible, then destroy as many Spells/Traps your opponent controls as possible, up to the number of cards destroyed by this effect.
+  de: |-
+    Zerstöre so viele Zauber/Fallen, die du kontrollierst, wie möglich, dann zerstöre so viele Zauber/Fallen, die dein Gegner kontrolliert, wie möglich, bis zur Anzahl der durch diesen Effekt zerstörten Karten.
+  es: |-
+    Destruye tantas Mágicas/Trampas que controles como sea posible, y después destruye tantas Mágicas/Trampas que controle tu adversario como sea posible, hasta la cantidad de cartas destruidas por este efecto.
+  fr: |-
+    Détruisez autant de Magies/Pièges que vous contrôlez que possible, puis détruisez un nombre de Magies/Pièges contrôlés par votre adversaire inférieur ou égal au nombre de cartes détruites par cet effet.
+  it: |-
+    Distruggi tante Magie/Trappole che controlli quante possibile, poi distruggi tante Magie/Trappole controllate dal tuo avversario quante possibile, fino al numero di carte distrutte da questo effetto.
+  pt: |-
+    Destrua tantos Cards de Magia/Armadilha que você controla quanto possível e, depois, destrua tantos Cards de Magia/Armadilha que seu oponente controla quanto possível, até o número de cards destruído por este efeito.
+  ja: |-
+    自分フィールド上の魔法・罠カードを全て破壊する。その後、破壊したカードの数だけ相手フィールド上の魔法・罠カードを破壊する。
+  ko: |-
+    자신 필드 위의 마법 / 함정 카드를 전부 파괴한다. 그 후, 파괴한 카드의 수만큼, 상대 필드 위의 마법 / 함정 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上的魔法·陷阱卡全部破坏。那之后，把破坏的卡数量的对方场上的魔法·陷阱卡破坏。
+card_type: Spell
+property: Normal
+series:
+- Cyclone
+images:
+- index: 1
+  image: Storm-SBCB-EN-C-1E.png
+sets:
+  en:
+  - set_number: GAOV-EN065
+    set_name: Galactic Overlord
+    rarities:
+    - Short Print
+  - set_number: AP07-EN023
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: SBCB-EN191
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  de:
+  - set_number: GAOV-DE065
+    set_name: Galactic Overlord
+    rarities:
+    - Short Print
+  - set_number: AP07-DE023
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: SBCB-DE191
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  es:
+  - set_number: GAOV-SP065
+    set_name: Galactic Overlord
+    rarities:
+    - Short Print
+  - set_number: AP07-SP023
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: SBCB-SP191
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: GAOV-FR065
+    set_name: Galactic Overlord
+    rarities:
+    - Short Print
+  - set_number: AP07-FR023
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: SBCB-FR191
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  it:
+  - set_number: GAOV-IT065
+    set_name: Galactic Overlord
+    rarities:
+    - Short Print
+  - set_number: AP07-IT023
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: SBCB-IT191
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: AP07-PT023
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  ja:
+  - set_number: GAOV-JP065
+    set_name: Galactic Overlord
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: GAOV-KR065
+    set_name: Galactic Overlord
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 210998
+master_duel_rarity: N

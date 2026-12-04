@@ -1,0 +1,87 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10210
+password: 36378044
+name:
+  en: Lucky Punch
+  de: Glückstreffer
+  es: Puñetazo Afortunado
+  fr: Coup de Poing Chanceux
+  it: Pugno Fortunato
+  pt: Murro Afortunado
+  ja: ラッキーパンチ
+  ja_romaji: Rakkīpanchi
+  ko: 럭키 펀치
+  ko_rr:
+  zh-TW: 幸運重擊
+  zh-CN: 幸运重击
+text:
+  en: |-
+    Once per turn, when an opponent's monster declares an attack: You can toss a coin 3 times. If the result is 3 heads, draw 3 cards, but if the result is 3 tails, destroy this card. If this face-up card on the field is destroyed: You lose 6000 Life Points.
+  de: |-
+    Einmal pro Spielzug, wenn ein Monster deines Gegners einen Angriff deklariert: Du kannst 3-mal eine Münze werfen. Falls das Ergebnis 3-mal Kopf ist, ziehe 3 Karten, falls das Ergebnis 3-mal Zahl ist, zerstöre diese Karte. Falls diese offene Karte auf dem Spielfeld zerstört wird: Du verlierst 6000 Life Points.
+  es: |-
+    Una vez por turno, cuando un monstruo de tu adversario declara un ataque: puedes lanzar una moneda 3 veces. Si el resultado son 3 Caras, roba 3 cartas, pero si el resultado son 3 Cruces, destruye esta carta. Si esta carta boca arriba en el Campo es destruida: pierde 6000 Life Points.
+  fr: |-
+    Une fois par tour, lorsqu'un monstre de votre adversaire déclare une attaque : vous pouvez lancer une pièce 3 fois. Si le résultat est 3 face, piochez 3 cartes, mais si le résultat est 3 pile, détruisez cette carte. Si cette carte face recto sur le Terrain est détruite : vous perdez 6000 Life Points.
+  it: |-
+    Una volta per turno, quando un mostro dell'avversario dichiara un attacco: puoi lanciare una moneta 3 volte. Se il risultato è 3 volte testa pesca 3 carte, ma se il risultato è 3 volte croce distruggi questa carta. Se questa carta scoperta sul Terreno viene distrutta: perdi 6000 Life Point.
+  pt:
+  ja: |-
+    １ターンに１度、相手モンスターの攻撃宣言時に発動できる。コイントスを３回行い、３回とも表だった場合、自分はデッキからカードを３枚ドローする。３回とも裏だった場合、このカードを破壊する。また、フィールド上に表側表示で存在するこのカードが破壊された場合、自分は６０００ライフポイントを失う。
+  ko: |-
+    1턴에 1번, 상대 몬스터의 공격 선언시에 발동할 수 있다. 코인 토스를 3회 실행하고, 3회 모두 앞면인 경우, 자신은 덱에서 카드를 3장 드로우한다. 3회 모두 뒷면인 경우, 이 카드를 파괴한다. 또한, 필드 위에 앞면 표시로 존재하는 이 카드가 파괴되었을 경우, 자신은 6000 라이프 포인트를 상실한다.
+  zh-TW: |-
+    1回合1次，对手怪兽的攻击宣言时可发动。掷3次硬币，3次均为表面的场合，我方从牌组抽取3张卡牌。3次都是里面的场合，破坏此卡。此外，场上以表侧表示存在的此卡被破坏的场合，我方失去6000生命点数。
+  zh-CN: |-
+    1回合1次，对方怪兽的攻击宣言时才能发动。进行3次投掷硬币，3次都是表的场合，自己从卡组抽3张卡。3次都是里的场合，这张卡破坏。此外，场上表侧表示存在的这张卡被破坏的场合，自己失去6000基本分。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: LuckyPunch-REDU-EN-SP-1E.png
+sets:
+  en:
+  - set_number: REDU-EN080
+    set_name: Return of the Duelist
+    rarities:
+    - Short Print
+  de:
+  - set_number: REDU-DE080
+    set_name: Return of the Duelist
+    rarities:
+    - Short Print
+  es:
+  - set_number: REDU-SP080
+    set_name: Return of the Duelist
+    rarities:
+    - Short Print
+  fr:
+  - set_number: REDU-FR080
+    set_name: Return of the Duelist
+    rarities:
+    - Short Print
+  it:
+  - set_number: REDU-IT080
+    set_name: Return of the Duelist
+    rarities:
+    - Short Print
+  ja:
+  - set_number: REDU-JP080
+    set_name: Return of the Duelist
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: REDU-KR080
+    set_name: Return of the Duelist
+    rarities:
+    - Normal Rare
+  zh-TW:
+  - set_number: REDU-TC080
+    set_name: Return of the Duelist
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 214759
+master_duel_rarity: N

@@ -1,0 +1,136 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6274
+password: 1689516
+name:
+  en: The Big March of Animals
+  de: Der Große Marsch der Tiere
+  es: La Gran Marcha de los Animales
+  fr: La Marche Triomphale des Animaux
+  it: La Grande Marcia degli Animali
+  pt: A Grande Marcha dos Animais
+  ja: <ruby>百<rt>ひゃく</rt></ruby><ruby>獣<rt>じゅう</rt></ruby><ruby>大<rt>だい</rt></ruby><ruby>行<rt>こう</rt></ruby><ruby>進<rt>しん</rt></ruby>
+  ja_romaji: Hyakujū Daikōshin
+  ko: 백수 대행진
+  ko_rr:
+  zh-TW: 百獸大行進
+  zh-CN: 百兽大行进
+text:
+  en: |-
+    All face-up Beast monsters you control gain 200 ATK for each Beast monster you control, until the end of this turn.
+  de: |-
+    Alle offenen Ungeheuer-Monster, die du kontrollierst, erhalten bis zum Ende dieses Spielzugs für jedes Ungeheuer-Monster, das du kontrollierst, 200 ATK.
+  es: |-
+    Hasta el final de este turno, todos los monstruos Bestia boca arriba que controles ganan 200 ATK por cada monstruo Bestia que controles.
+  fr: |-
+    Jusqu'à la fin de ce tour, tous les monstres Bête face recto que vous contrôlez gagnent 200 ATK pour chaque monstre Bête que vous contrôlez.
+  it: |-
+    Tutti i mostri Bestia scoperti che controlli guadagnano 200 ATK per ogni mostro Bestia che controlli, fino alla fine di questo turno.
+  pt: |-
+    Até à End Phase, aumente o ATK de todos os monstros do Tipo Besta no seu Campo com a face para cima em 200 pontos por cada monstro do Tipo Besta no seu Campo.
+  ja: |-
+    自分フィールド上に表側表示で存在する獣族モンスターの攻撃力は、エンドフェイズ時まで自分フィールド上の獣族モンスターの数×２００ポイントアップする。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 야수족 몬스터의 공격력은, 엔드 페이즈시까지 자신 필드 위의 야수족 몬스터의 수 × 200 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的兽族怪兽的攻击力直到结束阶段时上升自己场上的兽族怪兽数量×200的数值。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: TheBigMarchofAnimals-SBCB-EN-C-1E.png
+sets:
+  en:
+  - set_number: FET-EN048
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-EN168
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBCB-EN055
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  de:
+  - set_number: FET-DE048
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-DE168
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBCB-DE055
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  es:
+  - set_number: FET-SP048
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-SP168
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBCB-SP055
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: FET-FR048
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-FR168
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBCB-FR055
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  it:
+  - set_number: FET-IT048
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-IT168
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBCB-IT055
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: FET-PT048
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  ja:
+  - set_number: FET-JP048
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: EE3-JP168
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: FET-KR048
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: HGP3-KR168
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 15525
+master_duel_rarity: N

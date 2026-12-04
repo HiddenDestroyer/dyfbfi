@@ -1,0 +1,81 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 9137
+password: 82361206
+name:
+  en: Tokkosho of Ghost Destroying
+  de: Tokkosho der Geisterzerstörer
+  es: Tokkosho Destructor de Fantasmas
+  fr: Dagues Rituelles d'Exorcisation
+  it: Tokkosho Distruttore di Fantasmi
+  pt: Tokkosho da Destruição de Fantasmas
+  ja: <ruby>霊<rt>れい</rt></ruby><ruby>滅<rt>めつ</rt></ruby><ruby>独<rt>どっ</rt></ruby><ruby>鈷<rt>こ</rt></ruby><ruby>杵<rt>しょ</rt></ruby>
+  ja_romaji: Reimetsu Dokkosho
+  ko: 영멸독고저
+  ko_rr:
+  zh-TW: 靈滅獨鈷杵
+  zh-CN: 灵灭独钴杵
+text:
+  en: |-
+    When the equipped monster inflicts Battle Damage to your opponent, you can select up to 2 monsters in your opponent's Graveyard, and remove them from play.
+  de: |-
+    Wenn das ausgerüstete Monster deinem Gegner Kampfschaden zufügt, kannst du bis zu 2 Monster im Friedhof deines Gegners wählen und aus dem Spiel entfernen.
+  es: |-
+    Cuando el monstruo equipado inflige daño de batalla a tu adversario, puedes seleccionar hasta 2 monstruos en el Cementerio de tu adversario y retirarlos del juego.
+  fr: |-
+    Lorsque le monstre équipé inflige des dommages de combat à votre adversaire, vous pouvez sélectionner jusqu'à 2 monstres dans le Cimetière de votre adversaire et les retirer du jeu.
+  it: |-
+    Quando il mostro equipaggiato infligge danno da combattimento al tuo avversario, puoi scegliere fino a 2 mostri nel Cimitero del tuo avversario e rimuoverli dal gioco.
+  pt:
+  ja: |-
+    装備モンスターが相手ライフに戦闘ダメージを与えた時、相手の墓地に存在するモンスターを２体まで選択してゲームから除外する事ができる。
+  ko: |-
+    장착 몬스터가 상대 라이프에 전투 데미지를 주었을 때, 상대의 묘지에 존재하는 몬스터를 2장까지 선택하고 게임에서 제외할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    装备怪兽给与对方基本分战斗伤害时，可以选择对方墓地存在的最多2只怪兽从游戏中除外。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: TokkoshoofGhostDestroying-STBL-EN-R-1E.jpg
+sets:
+  en:
+  - set_number: STBL-EN060
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  de:
+  - set_number: STBL-DE060
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  es:
+  - set_number: STBL-SP060
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  fr:
+  - set_number: STBL-FR060
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  it:
+  - set_number: STBL-IT060
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  ja:
+  - set_number: STBL-JP060
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  ko:
+  - set_number: STBL-KR060
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 131248
+master_duel_rarity: R

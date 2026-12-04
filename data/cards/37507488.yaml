@@ -1,0 +1,147 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5497
+password: 37507488
+name:
+  en: Relieve Monster
+  de: Monster ablösen
+  es: Relevar al Monstruo
+  fr: Délivrance de Monstre
+  it: Solleva Mostro
+  pt: Socorrer o Monstro
+  ja: モンスターレリーフ
+  ja_romaji: Monsutā Rerīfu
+  ko: 몬스터 릴리프
+  ko_rr:
+  zh-TW: 怪獸救援
+  zh-CN: 怪兽救援
+text:
+  en: |-
+    When an opponent's monster declares an attack: Target 1 monster you control; return that target to the hand, then Special Summon 1 Level 4 monster from your hand.
+  de: |-
+    Wenn ein Monster deines Gegners einen Angriff deklariert: Wähle 1 Monster, das du kontrollierst; gib das gewählte Ziel auf die Hand zurück, dann beschwöre 1 Monster der Stufe 4 als Spezialbeschwörung von deiner Hand.
+  es: |-
+    Cuando un monstruo de tu adversario declara un ataque: selecciona 1 monstruo que controles; devuelve ese objetivo a la mano, y después Invoca de Modo Especial, desde tu mano, 1 monstruo de Nivel 4.
+  fr: |-
+    Lorsqu'un monstre de votre adversaire déclare une attaque : ciblez 1 monstre que vous contrôlez ; renvoyez la cible à la main, puis Invoquez Spécialement 1 monstre de Niveau 4 depuis votre main.
+  it: |-
+    Quando un mostro dell'avversario dichiara un attacco: scegli come bersaglio 1 mostro che controlli; fai ritornare quel bersaglio nella mano, poi Evoca Specialmente 1 mostro di Livello 4 dalla tua mano.
+  pt: |-
+    Quando um monstro do oponente declarar um ataque: escolha 1 monstro que você controla; devolva o alvo para a mão e, depois, Invoque por Invocação-Especial 1 monstro de Nível 4 da sua mão.
+  ja: |-
+    相手モンスターの攻撃宣言時に発動する事ができる。自分フィールド上に存在するモンスター１体を手札に戻し、その後手札からレベル４モンスター１体を特殊召喚する。
+  ko: |-
+    상대 배틀 스텝의 공격 선언시에 발동 가능. 자신의 필드 위 몬스터 1장을 패로 되돌리고, 그 후 패에서 레벨 4 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    对方怪兽的攻击宣言时才能发动。自己场上存在的1只怪兽回到手卡，那之后从手卡把1只4星怪兽特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: RelieveMonster-LCJW-EN-C-1E.png
+sets:
+  en:
+  - set_number: SDDL-EN032
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: LCJW-EN137
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: JUMP-EN021
+    set_name: Limited Edition 1
+    rarities:
+    - Ultra Rare
+  - set_number: JUMP-EN021
+    set_name: Shonen Jump August 2008 subscription bonus
+    rarities:
+    - Ultra Rare
+  - set_number: DLG1-EN094
+    set_name: Dark Legends
+    rarities:
+    - Ultra Rare
+  - set_number: RP01-EN093
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  de:
+  - set_number: RP01-DE093
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDDL-DE032
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: LCJW-DE137
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: SDDL-SP032
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: LCJW-SP137
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: RP01-FR093
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDDL-FR032
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: LCJW-FR137
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: RP01-IT093
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDDL-IT032
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: LCJW-IT137
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT137
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  ja:
+  - set_number: LE4-005
+    set_name: 'Limited Edition 4: Marik Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: TP06-JP012
+    set_name: Tournament Pack 2008 Vol.2
+    rarities:
+    - Common
+  - set_number: SD19-JP031
+    set_name: 'Structure Deck: Dragunity Drive'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD19-KR031
+    set_name: 'Structure Deck: Dragunity Drive'
+    rarities:
+    - Common
+  - set_number: TP06-KR012
+    set_name: Tournament Pack 2010 Vol.6
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16843
+master_duel_rarity: R

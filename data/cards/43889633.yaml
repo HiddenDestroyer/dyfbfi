@@ -1,0 +1,155 @@
+konami_id: 8687
+password: 43889633
+name:
+  en: Forgotten Temple of the Deep
+  de: Vergessener Tempel der Tiefe
+  es: Templo Olvidado de las Profundidades
+  fr: Temple Oublié des Profondeurs
+  it: Tempio Dimenticato degli Abissi
+  pt: Templo Esquecido das Profundezas
+  ja: <ruby>忘<rt>ぼう</rt></ruby><ruby>却<rt>きゃく</rt></ruby>の<ruby>海<rt>かい</rt></ruby><ruby>底<rt>てい</rt></ruby><ruby>神<rt>しん</rt></ruby><ruby>殿<rt>でん</rt></ruby>
+  ja_romaji: Bōkyaku no Kaiteishinden
+  ko: 망각의 해저신전
+  ko_rr:
+  zh-TW: 忘卻的海底神殿
+  zh-CN: 忘却之海底神殿
+text:
+  en: |-
+    While this card is on the field, this card's name becomes "Umi". Once per turn: You can target 1 Level 4 or lower Fish, Sea Serpent or Aqua-Type monster you control; banish that target. During your End Phase: Special Summon the monster(s) banished by this effect.
+  de: |-
+    Solange diese Karte auf dem Spielfeld liegt, wird ihr Name zu „Umi“. Einmal pro Spielzug: Du kannst 1 Monster vom Typ Fisch, Seeschlange oder Aqua der Stufe 4 oder niedriger wählen, das du kontrollierst; verbanne das gewählte Ziel. Während deiner End Phase: Beschwöre die durch diesen Effekt verbannten Monster als Spezialbeschwörung.
+  es: |-
+    Mientras esta carta está en el Campo, su nombre se convierte en "Umi". Una vez por turno: puedes seleccionar 1 monstruo de Tipo Pez, Serpiente Marina o Aqua de Nivel 4 o menor que controles; destierra ese objetivo. Durante tu End Phase: Invoca de Modo Especial a el o los monstruos desterrados por este efecto.
+  fr: |-
+    Tant que cette carte est sur le Terrain, le nom de cette carte devient "Umi". Une fois par tour : vous pouvez cibler 1 monstre de Type Poisson/Serpent de Mer/Aqua de max. Niveau 4 que vous contrôlez ; bannissez la cible. Durant votre End Phase : Invoquez Spécialement les monstres bannis par cet effet.
+  it: |-
+    Mentre questa carta è sul Terreno, il nome di questa carta diventa "Umi". Una volta per turno: puoi scegliere come bersaglio 1 mostro di Tipo Pesce, Serpente Marino o Acqua di Livello 4 o inferiore che controlli; bandisci quel bersaglio. Durante la tua End Phase: Evoca Specialmente i mostri banditi da questo effetto.
+  pt: |-
+    Enquanto este card estiver no campo, o nome deste card se torna "Umi". Uma vez por turno: você pode escolher 1 monstro do Tipo Peixe, Serpente Marinha ou Aqua de Nível 4 ou menos que você controla; bana o alvo. Durante sua Fase Final: Invoque por Invocação-Especial o(s) monstro(s) banido(s) por este efeito.
+  ja: |-
+    このカードがフィールド上に存在する限り、このカードのカード名は「海」として扱う。１ターンに１度、自分フィールド上のレベル４以下の魚族・海竜族・水族モンスター１体を選択してゲームから除外できる。自分のエンドフェイズ時、この効果で除外したモンスターを特殊召喚する。
+  ko: |-
+    이 카드가 필드 위에 존재하는 한, 이 카드의 카드명은 "바다"로 취급한다. 1턴에 1번, 자신 필드 위의 레벨 4 이하의 어류족 / 해룡족 / 물족 몬스터 1장을 선택하고 게임에서 제외할 수 있다. 자신의 엔드 페이즈시, 이 효과로 제외한 몬스터를 특수 소환한다.
+  zh-TW: |-
+    只要此卡存在于场上，此卡的卡牌名称被视为「海」。1回合1次，可选择我方场上1只等级4或以下的鱼族、海龙族、水族怪兽从游戏中除外。我方结束阶段时，特殊召唤因此效果被除外的怪兽。
+  zh-CN: |-
+    ①：此卡只要存在于魔法与陷阱区域，卡名视为“海”。②：1回合1次，以自己场上的1只等级4以下的鱼族・海龙族・水族怪兽为对象可以发动。将该自己的等级4以下的鱼族・海龙族・水族怪兽除外。③：以此卡②效果将怪兽除外的情况下，在自己的结束阶段发动。将该除外状态的怪兽特殊召唤。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: ForgottenTempleoftheDeep-BP03-EN-C-1E.png
+sets:
+  en:
+  - set_number: ABPF-EN076
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  - set_number: SDRE-EN034
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: BP03-EN216
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  de:
+  - set_number: ABPF-DE076
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  - set_number: SDRE-DE034
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: BP03-DE216
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  es:
+  - set_number: ABPF-SP076
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  - set_number: SDRE-SP034
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: BP03-SP216
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  fr:
+  - set_number: ABPF-FR076
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  - set_number: SDRE-FR034
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: BP03-FR216
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  it:
+  - set_number: ABPF-IT076
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  - set_number: SDRE-IT034
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: BP03-IT216
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  pt:
+  - set_number: BP03-PT216
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  ja:
+  - set_number: ABPF-JP076
+    set_name: Absolute Powerforce
+    rarities:
+    - Rare
+  - set_number: SD23-JP033
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+  - set_number: DE04-JP120
+    set_name: Duelist Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: ABPF-KR076
+    set_name: Absolute Powerforce
+    rarities:
+    - Rare
+  - set_number: SD23-KR033
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD23-TC033
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26SP-SC222
+    set_name: Tournament Pack 2026 Vol.2 (Simplified Chinese)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 109170
+master_duel_rarity: N

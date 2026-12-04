@@ -1,0 +1,85 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7629
+password: 75967082
+name:
+  en: Short Circuit
+  de: Kurzschluss
+  es: Cortocircuito
+  fr: Court-Circuit
+  it: Corto Circuito
+  pt: Curto-Circuito
+  ja: <ruby>漏電<rt>ショートサーキット</rt></ruby>
+  ja_romaji: Shōto Sākitto
+  ko: 누전
+  ko_rr:
+  zh-TW: 漏電
+  zh-CN: 漏电
+text:
+  en: |-
+    Activate only if you control 3 or more "Batteryman" monsters. Destroy all cards your opponent controls.
+  de: |-
+    Aktiviere diese Karte nur, falls du 3 oder mehr „Batteriemann“-Monster kontrollierst. Zerstöre alle Karten, die dein Gegner kontrolliert.
+  es: |-
+    Sólo puedes activar esta carta si controlas 3 o más monstruos "Hombre Pila". Destruye todas las cartas que controle tu adversario.
+  fr: |-
+    Activable uniquement si vous contrôlez 3 monstres "Homme-Batterie" ou plus. Détruisez toutes les cartes contrôlées par votre adversaire.
+  it: |-
+    Attiva solo se controlli 3 o più mostri "Uomo Batteria". Distruggi tutte le carte che il tuo avversario controlla.
+  pt:
+  ja: |-
+    自分フィールド上に「電池メン」と名のついたモンスターが３体以上存在する場合に発動できる。相手フィールド上のカードを全て破壊する。
+  ko: |-
+    자신 필드 위에 "전지맨"이라는 이름이 붙은 몬스터가 3장 이상 앞면 표시로 존재할 경우에 발동할 수 있다. 상대 필드 위에 존재하는 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有名字带有「电池人」的怪兽3只以上存在的场合才能发动。对方场上的卡全部破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: ShortCircuit-LODT-EN-C-1E.png
+sets:
+  en:
+  - set_number: LODT-EN056
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  de:
+  - set_number: LODT-DE056
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  es:
+  - set_number: LODT-SP056
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  fr:
+  - set_number: LODT-FR056
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  it:
+  - set_number: LODT-IT056
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ja:
+  - set_number: LODT-JP056
+    set_name: Light of Destruction
+    rarities:
+    - Rare
+  - set_number: DE02-JP146
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR056
+    set_name: Light of Destruction
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 81492
+master_duel_rarity: R

@@ -1,0 +1,80 @@
+konami_id: 8582
+password: 79205581
+name:
+  en: Scrubbed Raid
+  de: Misslungener Überraschungsangriff
+  es: Asalto Descartado
+  fr: Capitulation Forcée
+  it: Incursione Annullata
+  pt: Incursão Cancelada
+  ja: <ruby>強<rt>きょう</rt></ruby><ruby>制<rt>せい</rt></ruby><ruby>終<rt>しゅう</rt></ruby><ruby>了<rt>りょう</rt></ruby>
+  ja_romaji: Kyōsei Shūryō
+  ko: 강제종료
+  ko_rr:
+  zh-TW: 強制結束
+  zh-CN: 强制终了
+text:
+  en: |-
+    During the Battle Phase, you can send 1 card you control to the Graveyard, except this card, to end the Battle Phase.
+  de: |-
+    Während der Battle Phase kannst du 1 Karte, die du kontrollierst, auf den Friedhof legen, außer dieser Karte, um die Battle Phase zu beenden.
+  es: |-
+    Durante la Battle Phase, puedes mandar al Cementerio 1 carta que controles, excepto esta carta, para terminar la Battle Phase.
+  fr: |-
+    Durant la Battle Phase, vous pouvez envoyer 1 carte que vous contrôlez au Cimetière, excepté cette carte, pour terminer la Battle Phase.
+  it: |-
+    Durante la Battle Phase, puoi mandare 1 carta che controlli al Cimitero, eccetto questa carta, per terminare la Battle Phase.
+  pt:
+  ja: |-
+    自分フィールド上に存在するこのカード以外のカード１枚を墓地へ送る事で、このターンのバトルフェイズを終了する。この効果はバトルフェイズ時にのみ発動する事ができる。
+  ko: |-
+    자신 필드 위에 존재하는 이 카드 이외의 카드 1장을 묘지로 보내는 것으로, 이 턴의 배틀 페이즈를 종료한다. 이 효과는 배틀 페이즈시에만 발동할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    可以通过把自己场上存在的这张卡以外的1张卡送去墓地，这个回合的战斗阶段结束。这个效果在战斗阶段时才能发动。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: ScrubbedRaid-DP09-EN-SR-1E.png
+sets:
+  en:
+  - set_number: DP09-EN029
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Super Rare
+  de:
+  - set_number: DP09-DE029
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Super Rare
+  es:
+  - set_number: DP09-SP029
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: DP09-FR029
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Super Rare
+  it:
+  - set_number: DP09-IT029
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: DP09-JP029
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Super Rare
+  ko:
+  - set_number: DP09-KR029
+    set_name: 'Duelist Pack: Yusei 2'
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 100534
+master_duel_rarity: N

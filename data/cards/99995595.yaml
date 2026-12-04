@@ -1,0 +1,149 @@
+konami_id: 7751
+password: 99995595
+name:
+  en: Recycling Batteries
+  de: Batterien-Recycling
+  es: Reciclando Baterías
+  fr: Batteries de Recyclage
+  it: Riciclaggio delle Batterie
+  pt: Reciclar Baterias
+  ja: バッテリーリサイクル
+  ja_romaji: Batterī Risaikuru
+  ko: 배터리 리사이클
+  ko_rr:
+  zh-TW: 電池回收
+  zh-CN: 电池回收
+text:
+  en: |-
+    Target 2 Thunder-Type monsters with 1500 or less ATK in your Graveyard; add those targets to your hand.
+  de: |-
+    Wähle 2 Monster vom Typ Donner mit 1500 oder weniger ATK in deinem Friedhof; füge die gewählten Ziele deiner Hand hinzu.
+  es: |-
+    Selecciona 2 monstruos de Tipo Trueno con 1500 ATK o menos en tu Cementerio; añade a tu mano esos objetivos.
+  fr: |-
+    Ciblez 2 monstres de Type Tonnerre avec max. 1500 ATK dans votre Cimetière ; ajoutez les cibles à votre main.
+  it: |-
+    Scegli come bersaglio 2 mostri di Tipo Tuono con ATK di 1500 o inferiore nel tuo Cimitero; aggiungi quei bersagli alla tua mano.
+  pt: |-
+    Escolha 2 monstros do Tipo Trovão com ATK 1500 ou menos em seu Cemitério; adicione esses alvos à sua mão.
+  ja: |-
+    ①：自分の墓地の攻撃力１５００以下の雷族モンスター２体を対象として発動できる。その雷族モンスターを手札に加える。
+  ko: |-
+    자신의 묘지에 존재하는 공격력 1500 이하의 번개족 몬스터 2장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己墓地的2只攻击力1500以下的雷族怪兽为对象可以发动。将该雷族怪兽加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: RecyclingBatteries-BP03-EN-C-1E.png
+sets:
+  en:
+  - set_number: TDGS-EN061
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: AP02-EN021
+    set_name: Astral Pack Two
+    rarities:
+    - Common
+  - set_number: BP03-EN158
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  de:
+  - set_number: TDGS-DE061
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: AP02-DE021
+    set_name: Astral Pack Two
+    rarities:
+    - Common
+  - set_number: BP03-DE158
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  es:
+  - set_number: TDGS-SP061
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: AP02-SP021
+    set_name: Astral Pack Two
+    rarities:
+    - Common
+  - set_number: BP03-SP158
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  fr:
+  - set_number: TDGS-FR061
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: AP02-FR021
+    set_name: Astral Pack Two
+    rarities:
+    - Common
+  - set_number: BP03-FR158
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  it:
+  - set_number: TDGS-IT061
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: AP02-IT021
+    set_name: Astral Pack Two
+    rarities:
+    - Common
+  - set_number: BP03-IT158
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  pt:
+  - set_number: AP02-PT021
+    set_name: Astral Pack Two
+    rarities:
+    - Common
+  - set_number: BP03-PT158
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  ja:
+  - set_number: TDGS-JP061
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DE03-JP026
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  - set_number: 22TP-JP212
+    set_name: Tournament Pack 2022 Vol.2
+    rarities:
+    - Common
+  ko:
+  - set_number: TDGS-KR061
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CORI-SC099
+    set_name: Chaos Origins
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 29291
+master_duel_rarity: N

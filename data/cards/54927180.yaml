@@ -1,0 +1,87 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 16041
+password: 54927180
+name:
+  en: Fukubiki
+  de: Fukubiki
+  es: Fukubiki
+  fr: Fukubiki
+  it: Fukubiki
+  pt: Fukubiki
+  ja: <ruby>福<rt>ふく</rt></ruby><ruby>悲<rt>び</rt></ruby><ruby>喜<rt>き</rt></ruby>
+  ja_romaji: Fukubiki
+  ko: 복비희
+  ko_rr: Bokbihui
+  zh-TW: 福悲喜
+  zh-CN: 福悲喜
+text:
+  en: |-
+    Each player shuffles their Deck and excavates the top card of their Deck. Add the excavated card with the higher ATK to that player's hand, also send the card with the lower ATK to that player's GY (Spells/Traps, and monsters with ? ATK, are treated as 0). If tied, place those cards on the bottoms of the Decks.
+  de: |-
+    Jeder Spieler mischt sein Deck und gräbt die oberste Karte seines Decks aus. Füge die ausgegrabene Karte mit den höheren ATK der Hand des Spielers hinzu, zusätzlich lege die Karte mit den niedrigeren ATK auf den Friedhof des Spielers. (Zauber/Fallen und Monster mit ? ATK werden als 0 behandelt.) Bei Gleichstand lege die Karten unter die Decks.
+  es: |-
+    Cada jugador baraja su Deck y excava la carta de la parte superior de su Deck. Añade la carta excavada con mayor ATK a la mano de ese jugador, y además, manda la carta con menor ATK al Cementerio de ese jugador (Mágicas/Trampas y monstruos con ? ATK se tratan como 0). Si hay empate, se ponen esas cartas en las partes inferiores de los Decks.
+  fr: |-
+    Chaque joueur mélange son Deck et dévoile la carte du dessus de son Deck. Ajoutez la carte dévoilée avec la plus haute ATK à la main du joueur, et aussi, envoyez la carte avec la plus faible ATK au Cimetière du joueur (les Magies/Pièges et monstres avec ? ATK sont traités comme 0). En cas d'égalité, placez ces cartes au-dessous des Decks.
+  it: |-
+    Ogni giocatore mischia il suo Deck e dissotterra la prima carta del suo Deck. Aggiungi la carta dissotterrata con l'ATK più alto alla mano di quel giocatore, inoltre manda la carta con l'ATK più basso al Cimitero di quel giocatore (le Magie/Trappole e i mostri con ? ATK vengono considerati come 0). In caso di parità, metti quelle carte in fondo ai Deck.
+  pt: |-
+    Cada duelista embaralha seu Deck e escava o card do topo do seu Deck. Adicione o card escavado com o maior ATK à mão desse duelista e, além disso, envie o card com o menor ATK para o Cemitério desse duelista (Magias/Armadilhas e monstros com ATK ? são considerados como 0). Em caso de empate, coloque esses cards no fundo dos Decks.
+  ja: |-
+    ①：お互いのプレイヤーは、デッキをシャッフルし、デッキの一番上のカードをめくってそのカードの攻撃力を確認する（攻撃力？のモンスターまたは魔法・罠カードの場合はその攻撃力を０として扱う）。攻撃力が高い方のカードをそのプレイヤーの手札に加え、攻撃力が低い方のカードを墓地へ送る。攻撃力が同じだった場合、それらのカードをデッキの一番下に戻す。
+  ko: |-
+    ①: 양쪽 플레이어는 덱을 셔플하고 덱 맨 위의 카드를 넘겨 그 카드의 공격력을 확인한다(공격력 ? 의 몬스터 또는 마법 / 함정 카드일 경우에는 그 공격력을 0 으로 취급한다). 공격력이 높은 쪽의 카드를 그 플레이어의 패에 넣고, 공격력이 낮은 쪽의 카드를 묘지로 보낸다. 공격력이 같았을 경우, 그 카드들을 덱 맨 아래로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    ①：双方玩家把卡组洗切，卡组最上面的卡翻开并把那些卡的攻击力确认（攻击力?的怪兽或者魔法·陷阱卡的场合那个攻击力当作0使用）。攻击力较高方的卡加入那个玩家的手卡，攻击力较低方的卡送去墓地。攻击力相同的场合，那些卡回到卡组最下面。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: Fukubiki-LIOV-EN-C-1E.png
+sets:
+  en:
+  - set_number: LIOV-EN080
+    set_name: Lightning Overdrive
+    rarities:
+    - Common
+  de:
+  - set_number: LIOV-DE080
+    set_name: Lightning Overdrive
+    rarities:
+    - Common
+  es:
+  - set_number: LIOV-SP080
+    set_name: Lightning Overdrive
+    rarities:
+    - Common
+  fr:
+  - set_number: LIOV-FR080
+    set_name: Lightning Overdrive
+    rarities:
+    - Common
+  it:
+  - set_number: LIOV-IT080
+    set_name: Lightning Overdrive
+    rarities:
+    - Common
+  pt:
+  - set_number: LIOV-PT080
+    set_name: Lightning Overdrive
+    rarities:
+    - Common
+  ja:
+  - set_number: LIOV-JP080
+    set_name: Lightning Overdrive
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: LIOV-KR080
+    set_name: Lightning Overdrive
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 715024
+master_duel_rarity: R

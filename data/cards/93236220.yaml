@@ -1,0 +1,118 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 13274
+password: 93236220
+name:
+  en: World Legacy Clash
+  de: Aufprall des Weltvermächtnisses
+  es: Conflicto del Legado Mundial
+  fr: Affrontement de l'Héritage du Monde
+  it: Scontro Eredità del Mondo
+  pt: Confronto do Legado Mundial
+  ja: <ruby>星<rt>せい</rt></ruby><ruby>遺<rt>い</rt></ruby><ruby>物<rt>ぶつ</rt></ruby>を<ruby>巡<rt>めぐ</rt></ruby>る<ruby>戦<rt>たたか</rt></ruby>い
+  ja_romaji: Seiibutsu o Meguru Tatakai
+  ko: 성유물을 둘러싼 싸움
+  ko_rr:
+  zh-TW: 圍繞星遺物的戰爭
+  zh-CN: 围绕星遗物的战争
+text:
+  en: |-
+    Banish 1 face-up monster you control (until the End Phase), then target 1 face-up monster your opponent controls; that target loses ATK/DEF equal to the original ATK/DEF of that banished monster.
+  de: |-
+    Verbanne 1 offenes Monster, das du kontrollierst, (bis zur End Phase) und wähle dann 1 offenes Monster, das dein Gegner kontrolliert; das gewählte Ziel verliert ATK/DEF in Höhe der Grund-ATK/-DEF des verbannten Monsters.
+  es: |-
+    Destierra 1 monstruo boca arriba que controles (hasta la End Phase), y después selecciona 1 monstruo boca arriba que controle tu adversario; ese objetivo pierde ATK/DEF igual al ATK/DEF original de ese monstruo desterrado.
+  fr: |-
+    Bannissez 1 monstre face recto que vous contrôlez (jusqu'à la End Phase), puis ciblez 1 monstre face recto contrôlé par votre adversaire ; la cible perd une ATK/DEF égales à l'ATK/DEF d'origine du monstre banni.
+  it: |-
+    Bandisci 1 mostro scoperto che controlli (fino alla End Phase), poi scegli come bersaglio 1 mostro scoperto controllato dal tuo avversario; quel bersaglio perde ATK/DEF pari agli ATK/DEF originali di quel mostro bandito.
+  pt: |-
+    Bana 1 monstro com a face para cima que você controla (até a Fase Final) e, depois, escolha 1 monstro com a face para cima que seu oponente controla; o alvo perde ATK/DEF igual ao ATK/DEF originais desse monstro banido.
+  ja: |-
+    ①：自分フィールドの表側表示モンスター１体をエンドフェイズまで除外し、相手フィールドの表側表示モンスター１体を対象として発動できる。その相手モンスターの攻撃力・守備力は、このカードを発動するために除外したモンスターのそれぞれの元々の数値分ダウンする。
+  ko: |-
+    ①: 자신 필드의 앞면 표시 몬스터 1장을 엔드 페이즈까지 제외하고, 상대 필드의 앞면 표시 몬스터 1장을 대상으로 하여 발동할 수 있다. 그 상대 몬스터의 공격력 / 수비력은, 이 카드를 발동하기 위해 제외한 몬스터 각각의 원래 수치만큼 내린다.
+  zh-TW:
+  zh-CN: |-
+    ①：将自己场上的1只表侧表示怪兽直至结束阶段为止除外，以对手场上的1只表侧表示怪兽为对象可以发动。该对手怪兽的攻击力・守备力分别下降为发动此卡除外的怪兽相应的原本数值。
+card_type: Spell
+property: Quick-Play
+series:
+- World Legacy
+images:
+- index: 1
+  image: WorldLegacyClash-MP18-EN-C-1E.png
+sets:
+  en:
+  - set_number: CIBR-EN058
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-EN140
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: CIBR-DE058
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-DE140
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: CIBR-SP058
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-SP140
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: CIBR-FR058
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-FR140
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: CIBR-IT058
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-IT140
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: CIBR-PT058
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-PT140
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: CIBR-JP058
+    set_name: Circuit Break
+    rarities:
+    - Common
+  ko:
+  - set_number: CIBR-KR058
+    set_name: Circuit Break
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP1-SC087
+    set_name: Mega Pack 01
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 519672
+master_duel_rarity: SR

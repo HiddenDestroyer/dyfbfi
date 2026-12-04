@@ -1,0 +1,138 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11417
+password: 91677585
+name:
+  en: Hi-Five the Sky
+  de: Dem Himmel High Five geben
+  es: Tocar el Cielo
+  fr: Déploie tes Ailes
+  it: Giocarsi Il Tutto Per Tutto
+  pt: Subir aos Céus
+  ja: かっとビング・チャレンジ
+  ja_romaji: Kattobingu Charenji
+  ko: 전력승부 챌린지
+  ko_rr: Jeonryeokseungbu Chaellinji
+  zh-TW: 勇往翔前的挑戰
+  zh-CN: 勇往翔前的挑战
+text:
+  en: |-
+    During your Battle Phase: Target 1 face-up Xyz Monster that attacked this turn; it can make a second attack during this Battle Phase. If it does so using this effect, your opponent cannot activate cards or effects until the end of the Damage Step.
+  de: |-
+    Während deiner Battle Phase: Wähle 1 offenes Xyz-Monster, das in diesem Spielzug angegriffen hat; es kann während dieser Battle Phase einen zweiten Angriff durchführen. Falls es dies mit diesem Effekt tut, kann dein Gegner bis zum Ende des Damage Steps weder Karten noch Effekte aktivieren.
+  es: |-
+    Durante tu Battle Phase: selecciona 1 Monstruo Xyz boca arriba que este turno atacó; durante esta Battle Phase, éste puede hacer un segundo ataque. Si lo hace usando este efecto, tu adversario no puede activar cartas o efectos hasta el final del Damage Step.
+  fr: |-
+    Durant votre Battle Phase : ciblez 1 Monstre Xyz face recto qui a attaqué ce tour ; durant cette Battle Phase, il peut faire une seconde attaque. S'il le fait en utilisant cet effet, votre adversaire ne peut activer ni de cartes ni d'effets jusqu'à la fin de la Damage Step.
+  it: |-
+    Durante la tua Battle Phase: scegli come bersaglio 1 Mostro Xyz scoperto che ha attaccato in questo turno; esso può effettuare un secondo attacco durante questa Battle Phase. Se lo fa utilizzando questo effetto, il tuo avversario non può attivare carte o effetti fino alla fine del Damage Step.
+  pt: |-
+    Durante sua Fase de Batalha: escolha 1 Monstro Xyz com a face para cima que atacou neste turno; ele pode realizar um segundo ataque durante esta Fase de Batalha. Se ele fizer isso usando este efeito, seu oponente não pode ativar cards ou efeitos até o final da Etapa de Dano.
+  ja: |-
+    ①：自分バトルフェイズに、このターン攻撃を行ったＸモンスター１体を対象として発動できる。このバトルフェイズ中、そのモンスターはもう１度だけ攻撃できる。この効果でそのモンスターが攻撃する場合、ダメージステップ終了時まで相手は魔法・罠・モンスターの効果を発動できない。
+  ko: |-
+    ①: 자신 배틀 페이즈에, 이 턴에 공격을 실행한 엑시즈 몬스터 1장을 대상으로 하고 발동할 수 있다. 이 배틀 페이즈 중, 그 몬스터는 1번만 더 공격할 수 있다. 이 효과로 그 몬스터가 공격할 경우, 데미지 스텝 종료시까지 상대는 마법 / 함정 / 몬스터의 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：在自己战斗阶段，以此回合进行过攻击的1只超量怪兽为对象可以发动。此战斗阶段中，该怪兽可再攻击仅1次。该怪兽以此效果攻击的情况下，直至伤害步骤结束时为止，对手不可发动魔法·陷阱·怪兽的效果。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: HiFivetheSky-RA04-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: WSUP-EN030
+    set_name: World Superstars
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA04-EN239
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  de:
+  - set_number: WSUP-DE030
+    set_name: World Superstars
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA04-DE239
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  es:
+  - set_number: WSUP-SP030
+    set_name: World Superstars
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA04-SP239
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  fr:
+  - set_number: WSUP-FR030
+    set_name: World Superstars
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA04-FR239
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  it:
+  - set_number: WSUP-IT030
+    set_name: World Superstars
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA04-IT239
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  pt:
+  - set_number: WSUP-PT030
+    set_name: World Superstars
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: RA04-PT239
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: NECH-JP085
+    set_name: The New Challengers
+    rarities:
+    - Rare
+  - set_number: 20TH-JPB24
+    set_name: 20th Anniversary Duelist Box
+    rarities:
+    - Normal Parallel Rare
+  - set_number: SD42-JP040
+    set_name: 'Structure Deck: Overlay Universe'
+    rarities:
+    - Common
+  ko:
+  - set_number: EP15-KR064
+    set_name: Extra Pack 2015
+    rarities:
+    - Rare
+  - set_number: CHBI-KRB24
+    set_name: Chronicle Binder
+    rarities:
+    - Normal Parallel Rare
+  - set_number: SD42-KR040
+    set_name: 'Structure Deck: Overlay Universe'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD42-SC040
+    set_name: 'Structure Deck: Overlay Universe'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 543233
+master_duel_rarity: R

@@ -1,0 +1,81 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10098
+password: 47247413
+name:
+  en: Return
+  de: Reklamation
+  es: Regreso
+  fr: Retour
+  it: Ritorno
+  pt: Retorno
+  ja: <ruby>差<rt>さ</rt></ruby>し<ruby>戻<rt>もど</rt></ruby>し
+  ja_romaji: Sashimodoshi
+  ko: 반송
+  ko_rr:
+  zh-TW: 退回
+  zh-CN: 退回
+text:
+  en: |-
+    When your opponent adds a card(s) from the Graveyard to their hand: They must shuffle 1 of those cards into their Deck.
+  de: |-
+    Wenn dein Gegner seiner Hand Karten vom Friedhof hinzufügt: Er muss 1 der Karten in sein Deck mischen.
+  es: |-
+    Cuando tu adversario añade a su mano una o más cartas desde el Cementerio: debe barajar al Deck 1 de esas cartas.
+  fr: |-
+    Lorsque votre adversaire ajoute une ou plusieurs cartes depuis le Cimetière à sa main : il doit mélanger 1 de ces cartes dans son Deck.
+  it: |-
+    Quando il tuo avversario aggiunge una o più carte dal Cimitero alla sua mano: deve mischiare 1 di quelle carte nel suo Deck.
+  pt:
+  ja: |-
+    相手が墓地のカードを手札に加えた時に発動できる。相手は手札に加えたそのカード１枚をデッキに戻す。
+  ko: |-
+    상대가 묘지의 카드를 패에 넣었을 때 발동할 수 있다. 상대는 패에 넣은 그 카드 1장을 덱으로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    对方把墓地的卡加入手卡时才能发动。对方让加入手卡的那1张卡回到卡组。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: Return-GAOV-EN-C-1E.png
+sets:
+  en:
+  - set_number: GAOV-EN075
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  de:
+  - set_number: GAOV-DE075
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  es:
+  - set_number: GAOV-SP075
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  fr:
+  - set_number: GAOV-FR075
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  it:
+  - set_number: GAOV-IT075
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  ja:
+  - set_number: GAOV-JP075
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  ko:
+  - set_number: GAOV-KR075
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 211741
+master_duel_rarity: R

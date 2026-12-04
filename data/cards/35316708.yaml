@@ -1,0 +1,139 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4984
+password: 35316708
+name:
+  en: Time Seal
+  de: Zeitsiegel
+  es: Sello Temporal
+  fr: Sceau Temporel
+  it: Sigillo del Tempo
+  pt: Selo Temporal
+  ja: <ruby>刻<rt>とき</rt></ruby>の<ruby>封<rt>ふう</rt></ruby><ruby>印<rt>いん</rt></ruby>
+  ja_romaji: Toki no Fūin
+  ko: 시간봉인
+  ko_rr:
+  zh-TW: 刻之封印
+  zh-CN: 刻之封印
+text:
+  en: |-
+    Skip the Draw Phase of your opponent's next turn.
+  de: |-
+    Überspringe die Draw Phase des nächsten Spielzugs deines Gegners.
+  es: |-
+    Sáltate la Draw Phase del próximo turno de tu adversario.
+  fr: |-
+    Faites sauter la Draw Phase du prochain tour de votre adversaire.
+  it: |-
+    Salta la Draw Phase nel prossimo turno del tuo avversario.
+  pt: |-
+    Pule a Fase de Compra do próximo turno do seu oponente.
+  ja: |-
+    ①：次の相手ドローフェイズをスキップする。
+  ko: |-
+    다음 상대 턴의 드로우 페이즈를 스킵한다.
+  zh-TW:
+  zh-CN: |-
+    下次的对方回合的抽卡阶段跳过。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: TimeSeal-PSV-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DB1-EN071
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-EN007
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  - set_number: PSV-EN007
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: PSV-007
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  - set_number: PSV-E007
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  de:
+  - set_number: PSV-G007
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  - set_number: DB1-DE071
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-DE007
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DB1-SP071
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-SP007
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: SDP-F007
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  - set_number: PSV-FR007
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDF-I007
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  - set_number: PSV-IT007
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: PSV-PT007
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: CA-07
+    set_name: Curse of Anubis (set)
+    rarities:
+    - Common
+  - set_number: DL1-095
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: BE1-JP071
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: SUB1-JP080
+    set_name: Secret Utility Box
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: PSV-K007
+    set_name: Pharaoh's Servant
+    rarities:
+    - Normal Rare
+  - set_number: BP1-KR071
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1761
+master_duel_rarity: UR

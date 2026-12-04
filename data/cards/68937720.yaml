@@ -1,0 +1,162 @@
+konami_id: 10560
+password: 68937720
+name:
+  en: Mind Drain
+  de: Gedankenentzug
+  es: Drenaje Mental
+  fr: Absorption de l'Esprit
+  it: Risucchia Mente
+  pt: Drenar Mente
+  ja: メンタルドレイン
+  ja_romaji: Mentaru Dorein
+  ko: 멘탈 드레인
+  ko_rr: Mental Deurein
+  zh-TW: 心靈抽取
+  zh-CN: 心灵抽取
+text:
+  en: |-
+    Activate this card by paying 1000 LP. Neither player can activate the effects of monsters in the hand.
+  de: |-
+    Aktiviere diese Karte, indem du 1000 LP zahlst. Kein Spieler kann Effekte von Monstern in der Hand aktivieren.
+  es: |-
+    Activa esta carta pagando 1000 LP. Ningún jugador puede activar los efectos de monstruos en la mano.
+  fr: |-
+    Activez cette carte en payant 1000 LP. Aucun joueur ne peut activer les effets des monstres dans la main.
+  it: |-
+    Attiva questa carta pagando 1000 LP. Nessun giocatore può attivare gli effetti dei mostri nella mano.
+  pt: |-
+    Ative este card ao pagar 1000 PV. Nenhum duelista pode ativar os efeitos de monstros na mão.
+  ja: |-
+    １０００ＬＰを払ってこのカードを発動できる。①：このカードが魔法＆罠ゾーンに存在する限り、お互いに手札のモンスターの効果を発動できない。
+  ko: |-
+    1000 LP를 지불하고 이 카드를 발동할 수 있다. ①: 이 카드가 마법 & 함정 존에 존재하는 한, 서로 패의 몬스터 효과를 발동할 수 없다.
+  zh-TW: |-
+    可支付1000点的生命点数发动。只要此卡存在于场上，不可发动手牌的怪兽效果。
+  zh-CN: |-
+    支付1000LP可以发动此卡。①：只要此卡存在于魔法与陷阱区域，双方不可发动手牌的怪兽效果。
+card_type: Trap
+property: Continuous
+series:
+- Drain
+images:
+- index: 1
+  image: MindDrain-SD40-JP-C.png
+  illustration: MindDrain-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: MindDrain-SDFC-EN-C-1E.png
+  illustration: MindDrain-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: LTGY-EN079
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-EN053
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDFC-EN038
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  de:
+  - set_number: LTGY-DE079
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-DE053
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDFC-DE038
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  es:
+  - set_number: LTGY-SP079
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-SP053
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDFC-SP038
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  fr:
+  - set_number: LTGY-FR079
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-FR053
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDFC-FR038
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  it:
+  - set_number: LTGY-IT079
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-IT053
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDFC-IT038
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  pt:
+  - set_number: LTGY-PT079
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-PT053
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDFC-PT038
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  ja:
+  - set_number: LTGY-JP079
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Rare
+  - set_number: SD40-JP038
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  ko:
+  - set_number: LTGY-KR079
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Rare
+  - set_number: SD40-KR038
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: LTGY-TC079
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: UT01-SC059
+    set_name: Utility Selection
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Collector's Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 267775
+master_duel_rarity: R

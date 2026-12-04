@@ -1,0 +1,113 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9926
+password: 43661068
+name:
+  en: Star Light, Star Bright
+  de: Heller Stern, leuchtender Stern
+  es: Luz de Estrella, Estrella Brillante
+  fr: Lumière Brille, Étoile Brille
+  it: Stella Lucente, Stella Brillante
+  pt: Luz Estelar, Brilho Estelar
+  ja: <ruby>星<rt>ほし</rt></ruby>に<ruby>願<rt>ねが</rt></ruby>いを
+  ja_romaji: Hoshi ni Negai o
+  ko: 별에게 소원을
+  ko_rr:
+  zh-TW: 向星辰許願
+  zh-CN: 向星辰许愿
+text:
+  en: |-
+    Target 1 face-up monster you control; all face-up monsters you currently control with an ATK or DEF equal to that monster's become the same Level as that monster, until the End Phase.
+  de: |-
+    Wähle 1 offenes Monster, das du kontrollierst; alle offenen Monster, die du derzeit kontrollierst und die dieselben ATK oder DEF wie das Monster haben, haben bis zur End Phase dieselbe Stufe wie das Monster.
+  es: |-
+    Selecciona 1 monstruo boca arriba que controles; el Nivel de todos los monstruos boca arriba que controles en este momento con un ATK o DEF iguales al de ese monstruo se convierte en el mismo Nivel que el de ese monstruo, hasta la End Phase.
+  fr: |-
+    Ciblez 1 monstre face recto que vous contrôlez ; jusqu'à la End Phase, tous les monstres face recto que vous contrôlez actuellement avec une ATK ou DEF égale à celle du monstre deviennent du même Niveau que le monstre.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto che controlli; tutti i mostri scoperti che controlli attualmente con un ATK o DEF pari a quelli di quel mostro diventano dello stesso Livello di quel mostro, fino alla End Phase.
+  pt: |-
+    Escolha 1 monstro com a face para cima que você controla; até a Fase Final, todos os monstros com a face para cima que você controla atualmente com ATK ou DEF igual ao desse monstro se tornam do mesmo Nível que esse monstro.
+  ja: |-
+    自分フィールド上に表側表示で存在するモンスター１体を選択して発動する。選択したモンスターと同じ攻撃力または同じ守備力を持つ自分フィールド上のモンスターのレベルは、エンドフェイズ時まで選択したモンスターと同じになる。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 몬스터 1장을 선택하고 발동한다. 선택한 몬스터와 같은 공격력 또는 같은 수비력을 가진 자신 필드 위의 몬스터의 레벨은, 엔드 페이즈시까지 선택한 몬스터와 같아진다.
+  zh-TW:
+  zh-CN: |-
+    选择自己场上表侧表示存在的1只怪兽发动。持有和选择的怪兽相同攻击力或者相同守备力的自己场上的怪兽的等级直到结束阶段时变成和选择的怪兽相同。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: StarLightStarBright-SP14-EN-C-1E.png
+sets:
+  en:
+  - set_number: ORCS-EN052
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: SP14-EN034
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  de:
+  - set_number: ORCS-DE052
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: SP14-DE034
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  es:
+  - set_number: ORCS-SP052
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: SP14-SP034
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  fr:
+  - set_number: ORCS-FR052
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: SP14-FR034
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  it:
+  - set_number: ORCS-IT052
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: SP14-IT034
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  pt:
+  - set_number: SP14-PT034
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  ja:
+  - set_number: ORCS-JP052
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  ko:
+  - set_number: ORCS-KR052
+    set_name: Order of Chaos
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 185973
+master_duel_rarity: N

@@ -1,0 +1,68 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 17898
+name:
+  en: Wolftastic Mean Mutt
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ワンダフル<ruby>邪<rt>じゃ</rt></ruby><ruby>犬<rt>けん</rt></ruby>
+  ja_romaji: Wandafuru Jaken
+  ko: 원더풀 사견
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    You have 2 or more face-up Beast-Warrior Type monsters on your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドに表側表示モンスター（獣戦士族）が２体以上いる場合に発動できる。
+  ko: |-
+    자신 필드에 앞면 표시 몬스터(야수전사족)가 2장 이상 있을 경우에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Send the top 4 cards of your Deck to the Graveyard. Then, if you sent 4 Beast-Warrior Type monsters to the Graveyard by this effect, you can make 1 face-up monster on your field gain 1200 ATK until the end of this turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分のデッキの上からカード４枚を墓地へ送る。この効果でモンスター（獣戦士族）が４体墓地へ送られた場合、さらに自分フィールドの表側表示モンスター１体を選んでその攻撃力をターン終了時まで１２００アップできる。
+  ko: |-
+    자신의 덱 위에서 카드 4장을 묘지로 보낸다. 이 효과로 몬스터(야수전사족)가 4장 묘지로 보내졌을 경우, 추가로 자신 필드의 앞면 표시 몬스터 1장을 고르고 그 공격력을 턴 종료시까지 1200 올릴 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Mean Mutt
+images:
+- index: 1
+  image: WolftasticMeanMutt-RDKP10-JP-C.png
+  illustration: WolftasticMeanMutt-G002-JP-VG-artwork.png
+- index: '1.1'
+  image: WolftasticMeanMutt-RDKP10-KR-C.png
+sets:
+  ja:
+  - set_number: RD/KP10-JP050
+    set_name: 'Deck Mod Pack: Requiem of Destruction!!'
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP10-KR050
+    set_name: 'Deck Mod Pack: Requiem of Destruction!!'
+    rarities:
+    - Common
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 717512

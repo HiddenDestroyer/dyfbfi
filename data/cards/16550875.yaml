@@ -1,0 +1,142 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9928
+password: 16550875
+name:
+  en: Inzektor Sword - Zektkaliber
+  de: Insektorschwert - Sektkalibur
+  es: Espada Inzektor - Zektkaliber
+  fr: Épée Inzektor - Zektkalibur
+  it: Zektkaliber - Spada Inzektor
+  pt: Espada Inzektor - Zektkaliber
+  ja: <ruby>甲虫装機<rt>インゼクター</rt></ruby>の<ruby>魔<rt>ま</rt></ruby><ruby>剣<rt>けん</rt></ruby> ゼクトキャリバー
+  ja_romaji: Inzekutā no Maken Zekutokyaribā
+  ko: 인잭터의 마검 잭트칼리버
+  ko_rr:
+  zh-TW: 甲蟲裝機的魔劍 蟲王劍
+  zh-CN: 甲虫装机的魔剑 虫王剑
+text:
+  en: |-
+    Equip only to an "Inzektor" monster. It gains 800 ATK/DEF. If this face-up card on the field is sent to the GY: Target 1 "Inzektor" monster in your GY; add that target to your hand.
+  de: |-
+    Rüste nur ein „Insektor“-Monster mit dieser Karte aus. Es erhält 800 ATK/DEF. Falls diese offene Karte auf dem Spielfeld auf den Friedhof gelegt wird: Wähle 1 „Insektor“-Monster in deinem Friedhof; füge das gewählte Ziel deiner Hand hinzu.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo "Inzektor". Éste gana 800 ATK/DEF. Si esta carta boca arriba en el Campo es mandada al Cementerio: selecciona 1 monstruo "Inzektor" en tu Cementerio; añade ese objetivo a tu mano.
+  fr: |-
+    Équipable uniquement à un monstre "Inzektor". Il gagne 800 ATK/DEF. Si cette carte face recto sur le Terrain est envoyée au Cimetière : ciblez 1 monstre "Inzektor" dans votre Cimetière ; ajoutez la cible à votre main.
+  it: |-
+    Equipaggia solo a un mostro "Inzektor". Esso guadagna 800 ATK/DEF. Se questa carta scoperta sul Terreno viene mandata al Cimitero: scegli come bersaglio 1 mostro "Inzektor" nel tuo Cimitero; aggiungi quel bersaglio alla tua mano.
+  pt: |-
+    Só pode ser equipado a um monstro "Inzektor". Ele ganha 800 de ATK/DEF. Se este card com a face para cima no campo for enviado para o Cemitério: escolha 1 monstro "Inzektor" no seu Cemitério; adicione o alvo à sua mão.
+  ja: |-
+    「甲虫装機」と名のついたモンスターにのみ装備可能。装備モンスターの攻撃力・守備力は８００ポイントアップする。フィールド上に表側表示で存在するこのカードが墓地へ送られた時、自分の墓地の「甲虫装機」と名のついたモンスター１体を選択して手札に加える。
+  ko: |-
+    "인잭터"라는 이름이 붙은 몬스터에만 장착 가능. 장착 몬스터의 공격력 / 수비력은 800 포인트 올린다. 필드 위에 앞면 표시로 존재하는 이 카드가 묘지로 보내졌을 때, 자신 묘지의 "인잭터"라는 이름이 붙은 몬스터 1장을 선택하고 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    名字带有「甲虫装机」的怪兽才能装备。装备怪兽的攻击力·守备力上升800。场上表侧表示存在的这张卡被送去墓地时，选择自己墓地1只名字带有「甲虫装机」的怪兽加入手卡。
+card_type: Spell
+property: Equip
+series:
+- Inzektor
+images:
+- index: 1
+  image: InzektorSwordZektkaliber-GFP2-EN-UR-1E.png
+sets:
+  en:
+  - set_number: ORCS-EN054
+    set_name: Order of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: GRCR-EN056
+    set_name: The Grand Creators
+    rarities:
+    - Rare
+  - set_number: GFP2-EN156
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: ORCS-DE054
+    set_name: Order of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: GRCR-DE056
+    set_name: The Grand Creators
+    rarities:
+    - Rare
+  - set_number: GFP2-DE156
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: ORCS-SP054
+    set_name: Order of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: GRCR-SP056
+    set_name: The Grand Creators
+    rarities:
+    - Rare
+  - set_number: GFP2-SP156
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: ORCS-FR054
+    set_name: Order of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: GRCR-FR056
+    set_name: The Grand Creators
+    rarities:
+    - Rare
+  - set_number: GFP2-FR156
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: ORCS-IT054
+    set_name: Order of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: GRCR-IT056
+    set_name: The Grand Creators
+    rarities:
+    - Rare
+  - set_number: GFP2-IT156
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: OP17-PT030
+    set_name: OTS Tournament Pack 17
+    rarities:
+    - Common
+  - set_number: GRCR-PT056
+    set_name: The Grand Creators
+    rarities:
+    - Rare
+  - set_number: GFP2-PT156
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: ORCS-JP054
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  ko:
+  - set_number: ORCS-KR054
+    set_name: Order of Chaos
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 180216
+master_duel_rarity: SR

@@ -1,0 +1,139 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5112
+password: 54109233
+name:
+  en: Infinite Dismissal
+  de: Unbegrenzte Entlassung
+  es: Despido Infinito
+  fr: Révocation Définitive
+  it: Radiazione Infinita
+  pt: Dispensar Infinito
+  ja: メサイアの<ruby>蟻<rt>あり</rt></ruby><ruby>地<rt>じ</rt></ruby><ruby>獄<rt>ごく</rt></ruby>
+  ja_romaji: Mesaia no Arijigoku
+  ko: 메시아의 개미지옥
+  ko_rr:
+  zh-TW: 救世主的蟻地獄
+  zh-CN: 救世主的蚁地狱
+text:
+  en: |-
+    Level 3 or lower monsters are destroyed during the End Phase of the turn that they are Normal Summoned or Flip Summoned.
+  de: |-
+    Monster der Stufe 3 oder niedriger werden in der End Phase des Spielzugs, in dem sie als Normal- oder Flippbeschwörung beschworen wurden, zerstört.
+  es: |-
+    Los Monstruos de Nivel 3 o inferior son destruidos durante la End Phase del turno en el que son Invocados mediante una Invocación Normal o Invocación de Volteo.
+  fr: |-
+    Tous les monstres de Niveau 3 ou moins Invoqués par Invocation Normale ou Invocation Flip sont détruits à la End Phase de ce tour.
+  it: |-
+    Tutti i mostri di Livello 3 o inferiore evocati tramite Evocazione Normale o Evocazione per Scoperta sono distrutti nella End Phase del turno.
+  pt: |-
+    Monstros de Nível 3 ou menos são destruídos durante a Fase Final do turno em que foram Invocados por Invocação-Normal ou Virar.
+  ja: |-
+    フィールド<ruby>上<rt>じょう</rt></ruby>に<ruby>表<rt>おもて</rt></ruby><ruby>側<rt>がわ</rt></ruby><ruby>表<rt>ひょう</rt></ruby><ruby>示<rt>じ</rt></ruby>で<ruby>存<rt>そん</rt></ruby><ruby>在<rt>ざい</rt></ruby>する<ruby>全<rt>すべ</rt></ruby>てのレベル３<ruby>以<rt>い</rt></ruby><ruby>下<rt>か</rt></ruby>のモンスターは、<ruby>召<rt>しょう</rt></ruby><ruby>喚<rt>かん</rt></ruby>・<ruby>反<rt>はん</rt></ruby><ruby>転<rt>てん</rt></ruby><ruby>召<rt>しょう</rt></ruby><ruby>喚<rt>かん</rt></ruby>したターンのエンドフェイズ<ruby>時<rt>じ</rt></ruby>に<ruby>破<rt>は</rt></ruby><ruby>壊<rt>かい</rt></ruby>される。
+  ko: |-
+    레벨 3 이하의 몬스터는 일반 소환/반전 소환한 턴의 엔드 페이즈에 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的全部3星以下的怪兽在召唤·反转召唤的回合的结束阶段时破坏。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: InfiniteDismissal-PSV-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DB1-EN186
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-EN072
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: PSV-EN072
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: PSV-072
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: PSV-E072
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  de:
+  - set_number: PSV-G072
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: DB1-DE186
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-DE072
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DB1-SP186
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-SP072
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: SDP-F072
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: PSV-FR072
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDF-I072
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: PSV-IT072
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: PSV-PT072
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: TB-22
+    set_name: Thousand Eyes Bible
+    rarities:
+    - Common
+  - set_number: DL3-019
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Common
+  - set_number: BE1-JP186
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP159
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: PSV-K072
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: BP1-KR186
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 8046
+master_duel_rarity: N

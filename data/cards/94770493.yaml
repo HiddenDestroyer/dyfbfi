@@ -1,0 +1,210 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9663
+password: 94770493
+name:
+  en: Double or Nothing!
+  de: Doppelt oder nichts!
+  es: ¡Doble o Nada!
+  fr: Quitte ou Double !
+  it: Lascia o Raddoppia!
+  pt: O Dobro ou Nada!
+  ja: ダブル・アップ・チャンス
+  ja_romaji: Daburu Appu Chansu
+  ko: 더블 업 찬스
+  ko_rr: Deobeul Eop Chanseu
+  zh-TW: 翻倍機會
+  zh-CN: 加倍机会
+text:
+  en: |-
+    When a monster's attack is negated: Target that monster; it can make a second attack during this Battle Phase, and if it does, its ATK is doubled during the Damage Step only.
+  de: |-
+    Wenn der Angriff eines Monsters annulliert wird: Wähle das Monster; es kann während dieser Battle Phase einen zweiten Angriff durchführen, und falls es dies tut, werden seine ATK nur während des Damage Steps verdoppelt.
+  es: |-
+    Cuando el ataque de un monstruo es negado: selecciona ese monstruo; éste puede hacer un segundo ataque durante esta Battle Phase y, si lo hace, su ATK se duplica, sólo durante el Damage Step.
+  fr: |-
+    Lorsqu'une attaque de monstre est annulée : ciblez le monstre ; il peut faire une seconde attaque durant cette Battle Phase, et s'il le fait, son ATK est doublée durant la Damage Step uniquement.
+  it: |-
+    Quando l'attacco di un mostro viene annullato: scegli come bersaglio quel mostro; esso può effettuare un secondo attacco durante questa Battle Phase e, se lo fa, il suo ATK viene raddoppiato solamente durante il Damage Step.
+  pt: |-
+    Quando o ataque de um monstro for negado: escolha esse monstro; ele pode realizar um segundo ataque durante esta Fase de Batalha e, se isso acontecer, seu ATK é dobrado, apenas durante a Etapa de Dano.
+  ja: |-
+    ①：モンスターの攻撃が無効になった時、そのモンスター１体を対象として発動できる。このバトルフェイズ中、そのモンスターはもう１度攻撃できる。この効果でそのモンスターが攻撃するダメージステップの間、そのモンスターの攻撃力は倍になる。
+  ko: |-
+    ①: 몬스터의 공격이 무효가 되었을 때, 그 몬스터 1장을 대상으로 하고 발동할 수 있다. 이 배틀 페이즈 중, 그 몬스터는 1번 더 공격할 수 있다. 이 효과로 그 몬스터가 공격하는 데미지 스텝 동안, 그 몬스터의 공격력은 배가 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：怪兽的攻击被无效时，以该１只怪兽为对象可以发动。此战斗阶段中，该怪兽可再攻击仅１次。该怪兽以此效果攻击的伤害步骤期间，该怪兽的攻击力变为两倍。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: DoubleorNothing-RA04-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: GENF-EN046
+    set_name: Generation Force
+    rarities:
+    - Common
+  - set_number: YS13-EN024
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: DUPO-EN064
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-EN156
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  de:
+  - set_number: GENF-DE046
+    set_name: Generation Force
+    rarities:
+    - Common
+  - set_number: YS13-DE024
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: DUPO-DE064
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-DE156
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  es:
+  - set_number: GENF-SP046
+    set_name: Generation Force
+    rarities:
+    - Common
+  - set_number: YS13-SP024
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: DUPO-SP064
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-SP156
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  fr:
+  - set_number: GENF-FR046
+    set_name: Generation Force
+    rarities:
+    - Common
+  - set_number: YS13-FR024
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: DUPO-FR064
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-FR156
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  it:
+  - set_number: GENF-IT046
+    set_name: Generation Force
+    rarities:
+    - Common
+  - set_number: YS13-IT024
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: DUPO-IT064
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-IT156
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  pt:
+  - set_number: YS13-PT024
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: DUPO-PT064
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-PT156
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: GENF-JP046
+    set_name: Generation Force
+    rarities:
+    - Common
+  - set_number: DP12-JP019
+    set_name: 'Duelist Pack: Yuma'
+    rarities:
+    - Rare
+  - set_number: ST13-JP024
+    set_name: Starter Deck 2013
+    rarities:
+    - Common
+  - set_number: 20TH-JPB23
+    set_name: 20th Anniversary Duelist Box
+    rarities:
+    - Normal Parallel Rare
+  - set_number: SD42-JP030
+    set_name: 'Structure Deck: Overlay Universe'
+    rarities:
+    - Common
+  - set_number: QCCU-JP070
+    set_name: Quarter Century Chronicle side:Unity
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: GENF-KR046
+    set_name: Generation Force
+    rarities:
+    - Common
+  - set_number: DP12-KR019
+    set_name: 'Duelist Pack: Yuma'
+    rarities:
+    - Rare
+  - set_number: ST13-KR024
+    set_name: Starter Deck 2013
+    rarities:
+    - Common
+  - set_number: CHBI-KRB23
+    set_name: Chronicle Binder
+    rarities:
+    - Normal Parallel Rare
+  - set_number: SD42-KR030
+    set_name: 'Structure Deck: Overlay Universe'
+    rarities:
+    - Common
+  - set_number: QCCU-KR070
+    set_name: Quarter Century Chronicle side:Unity
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  zh-CN:
+  - set_number: SD42-SC030
+    set_name: 'Structure Deck: Overlay Universe'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 163347
+master_duel_rarity: N

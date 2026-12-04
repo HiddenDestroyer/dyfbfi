@@ -1,0 +1,129 @@
+konami_id: 12854
+password: 47457347
+name:
+  en: Omega Summon
+  de: Omega-Beschwörung
+  es: Invocación Omega
+  fr: Invocation Oméga
+  it: Evocazione Omega
+  pt: Invocação Ômega
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>法<rt>ほう</rt></ruby><ruby>名<rt>めい</rt></ruby>－「<ruby>大いなる獣<rt>ト・メガ・セリオン</rt></ruby>」
+  ja_romaji: Mahōmei - "To Mega Serion"
+  ko: 마법명－"투 메가 세리온"
+  ko_rr: Mabeopmyeong - "Tu Mega Serion"
+  zh-TW: 魔法名－「大獸」
+  zh-CN: 魔法名－“托梅加瑟利昂”大兽
+text:
+  en: |-
+    Target any number of your banished "Invoked" monsters with different names; Special Summon them in Defense Position.
+  de: |-
+    Wähle eine beliebige Anzahl deiner verbannten „Beschworen“-Monster mit unterschiedlichen Namen; beschwöre sie als Spezialbeschwörung in die Verteidigungsposition.
+  es: |-
+    Selecciona cualquier cantidad de tus monstruos "Invokado/a" desterrados con nombres diferentes; Invócalos de Modo Especial en Posición de Defensa.
+  fr: |-
+    Ciblez un nombre de votre choix de monstres "Invokhé" bannis de noms différents ; Invoquez-les Spécialement en Position de Défense.
+  it: |-
+    Scegli come bersaglio un qualsiasi numero dei tuoi mostri "Invokato" banditi con nomi diversi; Evocali Specialmente in Posizione di Difesa.
+  pt: |-
+    Escolha qualquer número dos seus monstros "Invokado(a)" banidos com nomes diferentes; Invoque-os por Invocação-Especial em Posição de Defesa.
+  ja: |-
+    ①：除外されている自分の「召喚獣」モンスターを任意の数だけ対象として発動できる（同名カードは１枚まで）。そのモンスターを守備表示で特殊召喚する。
+  ko: |-
+    ①: 제외되어 있는 자신의 "소환수" 몬스터를 임의의 수만큼 대상으로 하고 발동할 수 있다(같은 이름의 카드는 1장까지). 그 몬스터를 수비 표시로 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：将任意数量自己被除外的“召唤兽”怪兽为对象可以发动（同名卡最多１张）。以守备表示形式将该怪兽特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: OmegaSummon-SHVA-EN-SR-1E.png
+sets:
+  en:
+  - set_number: FUEN-EN037
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-EN044
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  de:
+  - set_number: FUEN-DE037
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-DE044
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  es:
+  - set_number: FUEN-SP037
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-SP044
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: FUEN-FR037
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-FR044
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  it:
+  - set_number: FUEN-IT037
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-IT044
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: FUEN-PT037
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-PT044
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: SPFE-JP037
+    set_name: 'Booster SP: Fusion Enforcers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SLF1-JP034
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: SPFE-KR037
+    set_name: 'Booster SP: Fusion Enforcers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SLF1-KR034
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: CL03-SC190
+    set_name: Classic Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 478209
+master_duel_rarity: R

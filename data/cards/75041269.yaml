@@ -1,0 +1,208 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6668
+password: 75041269
+name:
+  en: Clock Tower Prison
+  de: Gefängnisuhrturm
+  es: Prisión de la Torre del Reloj
+  fr: Prison de la Tour de l'Horloge
+  it: Prigione della Torre dell'Orologio
+  pt: Prisão da Torre do Relógio
+  ja: <ruby>幽<rt>ゆう</rt></ruby><ruby>獄<rt>ごく</rt></ruby>の<ruby>時<rt>と</rt></ruby><ruby>計<rt>けい</rt></ruby><ruby>塔<rt>とう</rt></ruby>
+  ja_romaji: Yūgoku no Tokeitō
+  ko: 유옥의 시계탑
+  ko_rr: Yuok-ui Sigyetap
+  zh-TW: 幽獄時鐘塔
+  zh-CN: 幽狱时钟塔
+text:
+  en: |-
+    Once per turn, during your opponent's Standby Phase: Place 1 Clock Counter on this card. While this card has 4 or more Clock Counters, you take no battle damage. If this card with 4 or more Clock Counters is destroyed and sent to the GY: Special Summon 1 "Destiny HERO - Dreadmaster" from your hand or Deck.
+  de: |-
+    Einmal pro Spielzug, während der Standby Phase deines Gegners: Lege 1 Uhrzählmarke auf diese Karte. Solange diese Karte 4 oder mehr Uhrzählmarken hat, erhältst du keinen Kampfschaden. Falls diese Karte mit 4 oder mehr Uhrzählmarken zerstört und auf den Friedhof gelegt wird: Beschwöre 1 „Schicksals-HELD - Dreadmaster“ als Spezialbeschwörung von deiner Hand oder deinem Deck.
+  es: |-
+    Una vez por turno, durante la Standby Phase de tu adversario: pon 1 Contador de Reloj en esta carta. Mientras esta carta tenga 4 o más Contadores de Reloj, no recibes daño de batalla. Si esta carta con 4 o más Contadores de Reloj es destruida y mandada al Cementerio: Invoca de Modo Especial, desde tu mano o Deck, 1 "HÉROE del Destino - Dreadmaster".
+  fr: |-
+    Une fois par tour, durant la Standby Phase de votre adversaire : placez 1 Compteur Horloge sur cette carte. Tant que cette carte a min. 4 Compteurs Horloge, vous ne recevez aucun dommage de combat. Si cette carte avec min. 4 Compteurs Horloge est détruite et envoyée au Cimetière : Invoquez Spécialement 1 "Maître de l'Effroi - HÉROS de la Destinée" depuis votre main ou Deck.
+  it: |-
+    Una volta per turno, durante la Standby Phase del tuo avversario: metti 1 Segnalino Orologio su questa carta. Mentre questa carta ha 4 o più Segnalini Orologio, tu non subisci danno da combattimento. Se questa carta con 4 o più Segnalini Orologio viene distrutta e mandata al Cimitero: Evoca Specialmente 1 "Maestro del Terrore - EROE del Destino" dalla tua mano o Deck.
+  pt: |-
+    Uma vez por turno, durante a Fase de Apoio do seu oponente: coloque 1 Marcador de Relógio neste card. Enquanto este card tiver 4 ou mais Marcadores de Relógio, você não sofre dano de batalha. Se este card com 4 ou mais Marcadores de Relógio for destruído e enviado para o Cemitério: Invoque por Invocação-Especial 1 "HERÓI do Destino - Mestre do Horror" da sua mão ou do Deck.
+  ja: |-
+    相手ターンのスタンバイフェイズ時に、このカードに時計カウンターを１個乗せる。時計カウンターの合計が４個以上になった場合、このカードのコントローラーは戦闘ダメージを受けない。時計カウンターが４個以上乗ったこのカードが破壊され墓地へ送られた時、手札またはデッキから「Ｄ－ＨＥＲＯ ドレッドガイ」１体を特殊召喚する。
+  ko: |-
+    ①: 상대 스탠바이 페이즈에 발동한다. 이 카드에 시계 카운터를 1개 놓는다. ②: 이 카드의 시계 카운터가 4개 이상일 경우, 자신이 받는 전투 데미지는 0 이 된다. ③: 시계 카운터가 4개 이상 놓여 있는 이 카드가 파괴되어 묘지로 보내졌을 경우에 발동한다. 패 / 덱에서 "데스티니 히어로 드레드 가이" 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：对手的准备阶段发动。在此卡上放1个时钟计数物。②：此卡的时钟计数物为4个以上的情况下，自己受到的战斗伤害变为0。③：放有4个以上时钟计数物的此卡被破坏并被送至墓地的情况下发动。从手牌・牌组将1只"命运－英雄 恐惧魔侠"特殊召唤。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: ClockTowerPrison-LEHD-EN-C-1E.png
+sets:
+  en:
+  - set_number: EOJ-EN048
+    set_name: Enemy of Justice
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP05-EN016
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Rare
+  - set_number: LCGX-EN141
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: LEHD-ENA19
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  - set_number: UP02-EN041
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: DR04-EN228
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Rare
+  de:
+  - set_number: EOJ-DE048
+    set_name: Enemy of Justice
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP05-DE016
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Rare
+  - set_number: LCGX-DE141
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: LEHD-DEA19
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  - set_number: UP02-DE041
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  es:
+  - set_number: EOJ-SP048
+    set_name: Enemy of Justice
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP05-SP016
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Rare
+  - set_number: LEHD-SPA19
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  - set_number: UP02-SP041
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  fr:
+  - set_number: EOJ-FR048
+    set_name: Enemy of Justice
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP05-FR016
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Rare
+  - set_number: LEHD-FRA19
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  - set_number: UP02-FR041
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  it:
+  - set_number: EOJ-IT048
+    set_name: Enemy of Justice
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP05-IT016
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Rare
+  - set_number: LCGX-IT141
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: LEHD-ITA19
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  - set_number: UP02-IT041
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  pt:
+  - set_number: LEHD-PTA19
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  - set_number: UP02-PT041
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  ja:
+  - set_number: EOJ-JP048
+    set_name: Enemy of Justice
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP05-JP016
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Rare
+  - set_number: EE04-JP228
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Rare
+  ko:
+  - set_number: EOJ-KR048
+    set_name: Enemy of Justice
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DP05-KR016
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Rare
+  - set_number: HGP4-KR228
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Rare
+  - set_number: AE17-KR023
+    set_name: Advanced Event Pack 2022 Vol.1 Version 1
+    rarities:
+    - Common
+  - set_number: AE17-KRS23
+    set_name: Advanced Event Pack 2022 Vol.1 Version 2
+    rarities:
+    - Common
+  - set_number: SYP3-KR078
+    set_name: 'Synergy Pack 03: Heroes Universe'
+    rarities:
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: CL01-SC044
+    set_name: Classic Pack 01
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 9015
+master_duel_rarity: R

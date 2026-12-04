@@ -1,0 +1,134 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 9457
+password: 86827882
+name:
+  en: Nordic Relic Megingjord
+  de: Nordische Reliquie Megingjörd
+  es: Reliquia Nórdica Megingjord
+  fr: Megingjord, Relique Nordique
+  it: Reliquia Nordic Megingjord
+  pt: Relíquia Nórdica Megingjord
+  ja: <ruby>極<rt>きょく</rt></ruby><ruby>星<rt>せい</rt></ruby><ruby>宝<rt>ほう</rt></ruby>メギンギョルズ
+  ja_romaji: Kyokuseihō Megingyoruzu
+  ko: 극성보 메긴교르드
+  ko_rr:
+  zh-TW: 極星寶 梅金吉奧德
+  zh-CN: 极星宝 梅金吉奥德
+text:
+  en: |-
+    Target 1 "Aesir" or "Nordic" monster you control; its ATK/DEF become double its original ATK/DEF, until the end of this turn, but it cannot attack your opponent directly this turn.
+  de: |-
+    Wähle 1 „Der Asen“- oder „Nordisch“-Monster, das du kontrollierst; seine ATK/DEF werden bis zum Ende dieses Spielzugs zum Doppelten seiner Grund-ATK/-DEF, aber es kann deinen Gegner in diesem Spielzug nicht direkt angreifen.
+  es: |-
+    Selecciona 1 monstruo "Aesir" o "Nórdico/a" que controles; hasta el final de este turno, su ATK/DEF se convierten en el doble de su ATK/DEF original, pero no puede atacar a tu adversario directamente este turno.
+  fr: |-
+    Ciblez 1 monstre "Ases" ou "Nordique" que vous contrôlez ; son ATK/DEF deviennent le double de son ATK/DEF d'origine jusqu'à la fin de ce tour, mais il ne peut pas attaquer directement votre adversaire ce tour.
+  it: |-
+    Scegli come bersaglio 1 mostro "Aesir" o "Nordic" che controlli; i suoi ATK/DEF diventano ognuno il doppio dei suoi ATK/DEF originali, fino alla fine di questo turno, ma esso non può attaccare il tuo avversario direttamente in questo turno.
+  pt: |-
+    Escolha 1 monstro "Aesir" ou "Nórdic" que você controla; até o final desde turno, o ATK/DEF dele se tornam o dobro do seu ATK/DEF originais, mas ele não pode atacar diretamente seu oponente neste turno.
+  ja: |-
+    自分フィールド上に表側表示で存在する「極神」または「極星」と名のついたモンスター１体を選択して発動する。エンドフェイズ時まで、選択したモンスターの攻撃力・守備力は元々の数値の倍になる。このターン、選択したモンスターは相手プレイヤーに直接攻撃する事はできない。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "극신" 또는 "극성"이라는 이름이 붙은 몬스터 1장을 선택하고 발동한다. 엔드 페이즈시까지, 선택한 몬스터의 공격력 / 수비력은 원래 수치의 배가 된다. 이 턴에, 선택한 몬스터는 상대 플레이어에게 직접 공격할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    选择自己场上表侧表示存在的1只名字带有「极神」或者「极星」的怪兽发动。直到结束阶段时，选择的怪兽的攻击力·守备力变成原本数值的2倍。这个回合，选择的怪兽不能向对方玩家直接攻击。
+card_type: Trap
+property: Normal
+series:
+- Nordic
+- Nordic Relic
+images:
+- index: 1
+  image: NordicRelicMegingjord-LEHD-EN-C-1E.png
+sets:
+  en:
+  - set_number: STOR-EN088
+    set_name: Storm of Ragnarok
+    rarities:
+    - Secret Rare
+  - set_number: LC5D-EN204
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-ENB28
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  de:
+  - set_number: STOR-DE088
+    set_name: Storm of Ragnarok
+    rarities:
+    - Secret Rare
+  - set_number: LC5D-DE204
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-DEB28
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  es:
+  - set_number: STOR-SP088
+    set_name: Storm of Ragnarok
+    rarities:
+    - Secret Rare
+  - set_number: LC5D-SP204
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-SPB28
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: STOR-FR088
+    set_name: Storm of Ragnarok
+    rarities:
+    - Secret Rare
+  - set_number: LC5D-FR204
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-FRB28
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  it:
+  - set_number: STOR-IT088
+    set_name: Storm of Ragnarok
+    rarities:
+    - Secret Rare
+  - set_number: LC5D-IT204
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-ITB28
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT204
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Rare
+  - set_number: LEHD-PTB28
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: EXP4-JP039
+    set_name: Extra Pack Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: EXP4-KR039
+    set_name: Extra Pack Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 158620
+master_duel_rarity: N

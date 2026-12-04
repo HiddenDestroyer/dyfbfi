@@ -1,0 +1,222 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5331
+password: 31785398
+name:
+  en: Ready for Intercepting
+  de: Bereit zum Abfangen
+  es: Listo para Interceptar
+  fr: Paré à l'Interception
+  it: Pronti all'Intercetto
+  pt: Pronto para Interceptar
+  ja: <ruby>迎<rt>げい</rt></ruby><ruby>撃<rt>げき</rt></ruby><ruby>準<rt>じゅん</rt></ruby><ruby>備<rt>び</rt></ruby>
+  ja_romaji: Geigeki Junbi
+  ko: 요격 준비
+  ko_rr:
+  zh-TW: 迎擊準備
+  zh-CN: 迎击准备
+text:
+  en: |-
+    Target 1 Warrior or Spellcaster monster on the field; change that target to face-down Defense Position.
+  de: |-
+    Wähle 1 Krieger- oder Hexer-Monster auf dem Spielfeld; ändere jenes gewählte Ziel in die verdeckte Verteidigungsposition.
+  es: |-
+    Selecciona 1 monstruo Guerrero o Lanzador de Conjuros en el Campo; cambia ese objetivo a Posición de Defensa boca abajo.
+  fr: |-
+    Ciblez 1 monstre Guerrier ou Magicien sur le Terrain ; changez la cible en Position de Défense face verso.
+  it: |-
+    Scegli come bersaglio 1 mostro Guerriero o Incantatore sul Terreno; metti quel bersaglio coperto in Posizione di Difesa.
+  pt: |-
+    Escolha 1 monstro Guerreiro ou Mago no campo; coloque o alvo com a face para baixo em Posição de Defesa.
+  ja: |-
+    フィールド上に表側表示で存在する戦士族か魔法使い族モンスター１体を裏側守備表示にする。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 전사족이나 마법사족 몬스터 1장을 뒷면 수비 표시로 한다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的1只战士族或魔法师族怪兽变成里侧守备表示。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ReadyforIntercepting-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: LOD-EN031
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: YSD-EN034
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  - set_number: TU08-EN010
+    set_name: 'Turbo Pack: Booster Eight'
+    rarities:
+    - Rare
+  - set_number: BP03-EN192
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBAD-EN044
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: STP2-EN017
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  - set_number: SBC1-ENA19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: LOD-031
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: YSD-DE034
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  - set_number: TU08-DE010
+    set_name: 'Turbo Pack: Booster Eight'
+    rarities:
+    - Rare
+  - set_number: BP03-DE192
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBAD-DE044
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: STP2-DE017
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  - set_number: SBC1-DEA19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: YSD-SP034
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  - set_number: TU08-SP010
+    set_name: 'Turbo Pack: Booster Eight'
+    rarities:
+    - Rare
+  - set_number: BP03-SP192
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBAD-SP044
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: STP2-SP017
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  - set_number: SBC1-SPA19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: YSD-FR034
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  - set_number: TU08-FR010
+    set_name: 'Turbo Pack: Booster Eight'
+    rarities:
+    - Rare
+  - set_number: BP03-FR192
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBAD-FR044
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: STP2-FR017
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  - set_number: SBC1-FRA19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: YSD-IT034
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  - set_number: TU08-IT010
+    set_name: 'Turbo Pack: Booster Eight'
+    rarities:
+    - Rare
+  - set_number: BP03-IT192
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBAD-IT044
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: STP2-IT017
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  - set_number: SBC1-ITA19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: BP03-PT192
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBAD-PT044
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: STP2-PT017
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  - set_number: SBC1-PTA19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: SC-31
+    set_name: Struggle of Chaos
+    rarities:
+    - Common
+  - set_number: DL5-029
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: YSD-JP034
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR031
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 2831
+master_duel_rarity: N

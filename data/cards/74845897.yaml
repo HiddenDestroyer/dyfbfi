@@ -1,0 +1,237 @@
+konami_id: 8350
+password: 74845897
+name:
+  en: Rekindling
+  de: Wiederaufleben
+  es: Reencender
+  fr: Explosion Infernale
+  it: Riaccendere
+  pt: Reacender
+  ja: <ruby>真<rt>しん</rt></ruby><ruby>炎<rt>えん</rt></ruby>の<ruby>爆<rt>ばく</rt></ruby><ruby>発<rt>はつ</rt></ruby>
+  ja_romaji: Shin'en no Bakuhatsu
+  ko: 진염의 폭발
+  ko_rr:
+  zh-TW: 真炎的爆發
+  zh-CN: 真炎的爆发
+text:
+  en: |-
+    Special Summon from your GY as many FIRE monsters as possible with 200 DEF, but banish them during the End Phase of this turn.
+  de: |-
+    Beschwöre so viele FEUER Monster mit 200 DEF wie möglich als Spezialbeschwörung von deinem Friedhof, aber verbanne sie während der End Phase dieses Spielzugs.
+  es: |-
+    Invoca de Modo Especial, desde tu Cementerio, tantos monstruos de FUEGO con 200 DEF como sea posible, pero destiérralos durante la End Phase de este turno.
+  fr: |-
+    Invoquez Spécialement autant de monstres FEU que possible avec 200 DEF depuis votre Cimetière, mais bannissez-les durant la End Phase de ce tour.
+  it: |-
+    Evoca Specialmente dal tuo Cimitero tanti mostri FUOCO con 200 DEF quanti possibile, ma bandiscili durante la End Phase di questo turno.
+  pt: |-
+    Invoque por Invocação-Especial do seu Cemitério tantos monstros de FOGO quanto possível com DEF 200, mas bana-os durante a Fase Final deste turno.
+  ja: |-
+    ①：自分の墓地から守備力２００の炎属性モンスターを可能な限り特殊召喚する。この効果で特殊召喚したモンスターはこのターンのエンドフェイズに除外される。
+  ko: |-
+    ①: 자신 묘지에서 수비력 200 의 화염 속성 몬스터를 가능한 한 특수 소환한다. 이 효과로 특수 소환한 몬스터는 이 턴의 엔드 페이즈에 제외된다.
+  zh-TW: |-
+    从我方墓地尽可能地特殊召唤守备力200的炎属性怪兽。以此效果特殊召唤的怪兽在此回合的结束阶段时从游戏中除外。
+  zh-CN: |-
+    ①：从自己墓地把守备力200的炎属性怪兽尽可能特殊召唤。这个效果特殊召唤的怪兽在这个回合的结束阶段除外。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Rekindling-SR14-EN-C-1E.png
+sets:
+  en:
+  - set_number: ANPR-EN060
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  - set_number: TU03-EN004
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Super Rare
+  - set_number: SDOK-EN024
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-EN053
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: MYFI-EN055
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR14-EN028
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  - set_number: DT07-EN094
+    set_name: Duel Terminal 7b
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: ANPR-DE060
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  - set_number: TU03-DE004
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Super Rare
+  - set_number: SDOK-DE024
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-DE053
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: MYFI-DE055
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR14-DE028
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  es:
+  - set_number: ANPR-SP060
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  - set_number: TU03-SP004
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Super Rare
+  - set_number: SDOK-SP024
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-SP053
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: MYFI-SP055
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR14-SP028
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  fr:
+  - set_number: ANPR-FR060
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  - set_number: TU03-FR004
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Super Rare
+  - set_number: SDOK-FR024
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-FR053
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: MYFI-FR055
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR14-FR028
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  it:
+  - set_number: ANPR-IT060
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  - set_number: TU03-IT004
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Super Rare
+  - set_number: SDOK-IT024
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-IT053
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: MYFI-IT055
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR14-IT028
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  pt:
+  - set_number: SDOK-PT024
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-PT053
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: MYFI-PT055
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR14-PT028
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  ja:
+  - set_number: ANPR-JP060
+    set_name: Ancient Prophecy
+    rarities:
+    - Normal Rare
+  - set_number: DT14-JP044
+    set_name: Duel Terminal - Ouroboros, Wicked Dragon of Destruction!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DE04-JP033
+    set_name: Duelist Edition Volume 4
+    rarities:
+    - Ultra Rare
+  - set_number: SD24-JP024
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  - set_number: 18SP-JP408
+    set_name: Special Pack 20th Anniversary Edition Vol.4
+    rarities:
+    - Common
+    - Super Rare
+  - set_number: SR14-JP028
+    set_name: 'Structure Deck R: Onslaught of the Fire Kings'
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: ANPR-KR060
+    set_name: Ancient Prophecy
+    rarities:
+    - Normal Rare
+  - set_number: SD24-KR024
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  - set_number: SR14-KR028
+    set_name: 'Structure Deck R: Onslaught of the Fire Kings'
+    rarities:
+    - Normal Parallel Rare
+  zh-TW:
+  - set_number: SD24-TC025
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 103897
+master_duel_rarity: UR

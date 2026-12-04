@@ -1,0 +1,130 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8478
+password: 96029574
+name:
+  en: Black Brutdrago
+  de: Schwarzer Brutdrago
+  es: Brutdraco Negro
+  fr: Dragobruto Sombre
+  it: Drago Brutale Nero
+  pt: Brutdrago Preto
+  ja: ブラック・ブルドラゴ
+  ja_romaji: Burakku Burudorago
+  ko: 블랙 브루드라고
+  ko_rr:
+  zh-TW: 黑獸龍
+  zh-CN: 黑色残暴龙
+text:
+  en: |-
+    1 Tuner + 1+ non-Tuner Gemini monsters
+    Once per turn: You can send 1 Gemini monster from your hand to the GY, then target 1 Spell/Trap your opponent controls; destroy it. When this card is destroyed and sent to the GY: You can target 1 Gemini monster in your GY; Special Summon that target and if you do, it becomes an Effect Monster, and gains its effect.
+  de: |-
+    1 Empfänger + 1+ Nicht-Empfänger-Zwillingsmonster
+    Einmal pro Spielzug: Du kannst 1 Zwillingsmonster von deiner Hand auf den Friedhof legen und dann 1 Zauber/Falle wählen, den oder die dein Gegner kontrolliert; zerstöre ihn oder sie. Wenn diese Karte zerstört und auf den Friedhof gelegt wird: Du kannst 1 Zwillingsmonster in deinem Friedhof wählen; beschwöre jenes gewählte Ziel als Spezialbeschwörung und falls du dies tust, wird es zu einem Effektmonster und erhält seinen Effekt.
+  es: |-
+    1 Cantante + 1+ monstruos Géminis que no sean Cantantes
+    Una vez por turno: puedes mandar al Cementerio 1 monstruo Géminis en tu mano, y después seleccionar 1 Mágica/Trampa que controle tu adversario; destrúyela. Cuando esta carta es destruida y mandada al Cementerio: puedes seleccionar 1 monstruo Géminis en tu Cementerio; Invoca ese objetivo de Modo Especial y, si lo haces, se convierte en un Monstruo de Efecto, y gana su efecto.
+  fr: |-
+    1 Syntoniseur + 1+ monstre non-Syntoniseur Gémeau
+    Une fois par tour : vous pouvez envoyer 1 monstre Gémeau depuis votre main au Cimetière, puis ciblez 1 Magie/Piège contrôlé par votre adversaire ; détruisez-le. Lorsque cette carte est détruite et envoyée au Cimetière : vous pouvez cibler 1 monstre Gémeau dans votre Cimetière ; Invoquez Spécialement la cible, et si vous le faites, elle devient un Monstre à Effet et gagne ses effets.
+  it: |-
+    1 Tuner + 1+ mostri Gemello non-Tuner
+    Una volta per turno: puoi mandare 1 mostro Gemello dalla tua mano al Cimitero, poi scegliere come bersaglio 1 Magia/Trappola controllata dal tuo avversario; distruggila. Quando questa carta viene distrutta e mandata al Cimitero: puoi scegliere come bersaglio 1 mostro Gemello nel tuo Cimitero; Evoca Specialmente quel bersaglio e, se lo fai, esso diventa un Mostro con Effetto e guadagna il suo effetto.
+  pt: |-
+    1 Regulador + 1+ monstros Gêmeos não-Reguladores
+    Uma vez por turno: você pode enviar 1 monstro Gêmeos da sua mão para o Cemitério e, depois, escolha 1 Magia/Armadilha que seu oponente controla; destrua-a. Quando este card for destruído e enviado para o Cemitério: você pode escolher 1 monstro Gêmeos no seu Cemitério; Invoque o alvo por Invocação-Especial e, se isso acontecer, ele se torna um Monstro de Efeito e ganha seus efeitos.
+  ja: |-
+    チューナー＋チューナー以外のデュアルモンスター１体以上
+    １ターンに１度、手札からデュアルモンスター１体を墓地へ送って発動できる。相手フィールド上の魔法・罠カード１枚を選択して破壊する。また、このカードが破壊され墓地へ送られた時、自分の墓地のデュアルモンスター１体を選択して特殊召喚できる。この効果で特殊召喚したデュアルモンスターは再度召喚された状態になる。
+  ko: |-
+    튜너 ＋ 튜너 이외의 듀얼 몬스터 1장 이상
+    1턴에 1번, 패에서 듀얼 몬스터 1장을 묘지로 보내는 것으로, 상대 필드 위에 존재하는 마법/함정 카드 1장을 선택하고 파괴한다. 이 카드가 파괴되어 묘지로 보내졌을 때, 자신의 묘지에 존재하는 듀얼 몬스터 1장을 선택하고 특수 소환할 수 있다. 이 효과로 특수 소환한 듀얼 몬스터는 다시 소환된 상태가 된다.
+  zh-TW:
+  zh-CN: |-
+    协调＋协调以外的二重怪兽1只以上
+    ①：1回合1次，从手牌将1只二重怪兽送至墓地，以对手场上的1张魔法・陷阱卡为对象可以发动。将该对手的卡破坏。②：此卡被破坏并被送至墓地时，以自己墓地的1只二重怪兽为对象可以发动。将该怪兽特殊召唤。以此效果特殊召唤的二重怪兽变为被再召唤过1次的状态。
+card_type: Monster
+monster_type_line: Dragon / Synchro / Effect
+attribute: FIRE
+level: 8
+atk: 3000
+def: 2600
+materials: 1 Tuner + 1 or more non-Tuner Gemini monsters
+images:
+- index: 1
+  image: BlackBrutdrago-BLGG-EN-UR-1E.png
+sets:
+  en:
+  - set_number: SOVR-EN043
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  - set_number: BLGG-EN089
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: SOVR-DE043
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  - set_number: BLGG-DE089
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: SOVR-SP043
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  - set_number: BLGG-SP089
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: SOVR-FR043
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  - set_number: BLGG-FR089
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: SOVR-IT043
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  - set_number: BLGG-IT089
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: BLGG-PT089
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: SOVR-JP043
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  - set_number: DE04-JP068
+    set_name: Duelist Edition Volume 4
+    rarities:
+    - Rare
+  ko:
+  - set_number: SOVR-KR043
+    set_name: Stardust Overdrive
+    rarities:
+    - Super Rare
+  zh-CN:
+  - set_number: SGD1-SCF25
+    set_name: Classic Times Deck
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 100664
+master_duel_rarity: SR

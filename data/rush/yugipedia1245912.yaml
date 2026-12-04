@@ -1,0 +1,58 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id:
+name:
+  en: Doubletime Bliss Thief
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ダブルタイム・ブリスシーフ
+  ja_romaji: Daburutaimu Burisu Shīfu
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During a turn you have not activated "Doubletime Bliss Thief".
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Special Summon 1 Level 7 WIND Attribute Psychic Type monster from your Graveyard to your field in face-up Defense Position. Then, you can send the top 3 cards of your Deck to the Graveyard. If you do, you can add to your hand 1 Level 4 or lower WIND Attribute Psychic Type monster or 1 "Psyquip Fusion" from among the cards sent.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Shaman Bandit
+images:
+- index: 1
+  image: DoubletimeBlissThief-RDKP28-JP-OP.png
+sets:
+  ja:
+  - set_number: RD/KP28-JP051
+    set_name: Shaman Bandit of the Ensemble
+    rarities:
+    - Super Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1245912

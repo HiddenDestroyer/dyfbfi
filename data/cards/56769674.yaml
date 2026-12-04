@@ -1,0 +1,161 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5919
+password: 56769674
+name:
+  en: DNA Transplant
+  de: DNA Transplantat
+  es: Transplante de ADN
+  fr: Transplantation d'ADN
+  it: Trapianto di DNA
+  pt: Transplante de DNA
+  ja: ＤＮＡ<ruby>移<rt>い</rt></ruby><ruby>植<rt>しょく</rt></ruby><ruby>手<rt>しゅ</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>
+  ja_romaji: Dīenuē Ishoku Shujutsu
+  ko: DNA 이식 수술
+  ko_rr:
+  zh-TW: DNA移植手術
+  zh-CN: DNA移植手术
+text:
+  en: |-
+    Activate by declaring 1 monster Attribute. All face-up monsters become that Attribute.
+  de: |-
+    Aktiviere diese Karte, indem du 1 Monstereigenschaft benennst. Alle offenen Monster werden zu der Eigenschaft.
+  es: |-
+    Activa esta carta declarando 1 Atributo de monstruo. Todos los monstruos boca arriba se convierten a ese Atributo.
+  fr: |-
+    Activable en déclarant 1 Attribut de monstre. Tous les monstres face recto deviennent de cet Attribut.
+  it: |-
+    Attiva dichiarando 1 Attributo dei mostri. Tutti i mostri scoperti diventano di quell'Attributo.
+  pt: |-
+    Ative ao declarar 1 Atributo de monstro. Todos os monstros com a face para cima se tornam desse Atributo.
+  ja: |-
+    発動時に１種類の属性を宣言する。このカードがフィールド上に存在する限り、フィールド上の全ての表側表示モンスターは自分が宣言した属性になる。
+  ko: |-
+    발동시에 1종류의 속성을 선언한다. 이 카드가 필드 위에 존재하는 한, 필드 위의 모든 앞면 표시 몬스터는 자신이 선언한 속성이 된다.
+  zh-TW:
+  zh-CN: |-
+    发动时宣言1种类的属性。只要这张卡在场上存在，场上的全部表侧表示怪兽变成自己宣言的属性。
+card_type: Trap
+property: Continuous
+series:
+- DNA
+images:
+- index: 1
+  image: DNATransplant-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN109
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN108
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: LCYW-EN292
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: IOC-EN108
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-108
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE109
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE108
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: LCYW-DE292
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: IOC-DE108
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP109
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP108
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: LCYW-SP292
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: IOC-SP108
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR109
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR108
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: LCYW-FR292
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: IOC-FR108
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT109
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT108
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: LCYW-IT292
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: IOC-IT108
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: IOC-PT108
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 307-053
+    set_name: Invader of Darkness (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP109
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR108
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR109
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 13804
+master_duel_rarity: R

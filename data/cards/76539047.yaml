@@ -1,0 +1,119 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6267
+password: 76539047
+name:
+  en: Poison Fangs
+  de: Giftzähne
+  es: Colmillos Envenenados
+  fr: Crocs Empoisonnés
+  it: Fauci Velenose
+  pt: Presas Envenenadas
+  ja: ポイズン・ファング
+  ja_romaji: Poizun Fangu
+  ko: 포이즌 팽
+  ko_rr:
+  zh-TW: 猛毒之牙
+  zh-CN: 猛毒之牙
+text:
+  en: |-
+    Each time a Beast-Type monster inflicts Battle Damage to your opponent, inflict 500 damage to your opponent.
+  de: |-
+    Jedes Mal, wenn ein Monster vom Typ Ungeheuer den Life Points deines Gegners Kampfschaden zufügt, füge den Life Points deines Gegners 500 Punkte Schaden zu.
+  es: |-
+    Cada vez que un monstruo de Tipo Bestia inflige daño de batalla a los Life Points de tu adversario, inflige 500 puntos de daño a los Life Points de tu adversario.
+  fr: |-
+    A chaque fois qu'un monstre de Type Bête inflige des dommages de combat aux Life Points de votre adversaire, infligez 500 points de dommages aux Life Points de votre adversaire.
+  it: |-
+    Ogni volta che un mostro di Tipo Bestia infligge danno da combattimento al tuo avversario, infliggi 500 danni al tuo avversario.
+  pt: |-
+    Cada vez que um monstro do Tipo Besta inflige dano de combate aos Life Points do seu adversário, inflija 500 pontos de dano aos Life Points do seu adversário.
+  ja: |-
+    獣族モンスターが相手プレイヤーに戦闘ダメージを与える度に、相手ライフに５００ポイントダメージを与える。
+  ko: |-
+    야수족 몬스터가 상대 플레이어에게 전투 데미지를 줄 때마다, 상대 라이프에 500 포인트 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    每次兽族怪兽给与对方玩家战斗伤害，给与对方基本分500分伤害。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: PoisonFangs-EE3-JP-C.jpg
+  illustration: PoisonFangs-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: PoisonFangs-DR3-EN-C-UE.png
+  illustration: PoisonFangs-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: FET-EN038
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-EN158
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  de:
+  - set_number: FET-DE038
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-DE158
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  es:
+  - set_number: FET-SP038
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-SP158
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  fr:
+  - set_number: FET-FR038
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-FR158
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  it:
+  - set_number: FET-IT038
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-IT158
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  pt:
+  - set_number: FET-PT038
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  ja:
+  - set_number: FET-JP038
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: EE3-JP158
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: FET-KR038
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: HGP3-KR158
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 7368
+master_duel_rarity: N

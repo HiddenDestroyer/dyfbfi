@@ -1,0 +1,101 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5390
+password: 99173029
+name:
+  en: Spiritual Energy Settle Machine
+  de: Maschine der Ruhigen Geistesenergie
+  es: Máquina de Energía Espiritual
+  fr: Arrangeur d'Énergie Spirituelle
+  it: Energia Spirituale Sistema Macchina
+  pt: Máquina de Colocar Energia Espiritual
+  ja: <ruby>霊<rt>れい</rt></ruby><ruby>子<rt>し</rt></ruby>エネルギー<ruby>固<rt>こ</rt></ruby><ruby>定<rt>てい</rt></ruby><ruby>装<rt>そう</rt></ruby><ruby>置<rt>ち</rt></ruby>
+  ja_romaji: Reishi Enerugī Kotei Sōchi
+  ko: 영혼 에너지 고정장치
+  ko_rr:
+  zh-TW: 靈子能量固定裝置
+  zh-CN: 灵子能量固定装置
+text:
+  en: |-
+    As long as this card remains face-up on the field, all Spirit monsters remain face-up on the field and do not return to their owners' hands during the End Phase even if they are Normal Summoned or flipped face-up. Discard 1 card from your hand during each of your End Phases. If you do not, destroy this card. When this card is removed from the field, all face-up Spirit monsters return to the owners' hands.
+  de: |-
+    Solange diese Karte offen auf dem Spielfeld liegt, kehren offene Spirit-Monster in der End Phase des Spielzugs, in dem sie als Normalbeschwörung beschworen oder aufgedeckt werden, nicht auf die Hand ihrer Besitzer zurück, sondern verbleiben offen auf dem Spielfeld. Wirf in jeder deiner End Phasen 1 Karte aus deiner Hand ab. Falls du dies nicht tust, zerstöre diese Karte. Wenn diese Karte vom Spielfeld entfernt wird, werden alle offenen Spirit-Monster auf dem Spielfeld auf die Hand ihrer Besitzer zurückgegeben.
+  es: |-
+    Mientras esta carta permanezca boca arriba en el Campo, todos los monstruos Spirit permanecen boca arriba en el Campo. Descarta 1 carta de tu mano durante cada una de tus End Phases. Si no descartas, destruye esta carta. Cuando esta carta es retirada del Campo, todos los monstruos Spirit boca arriba vuelven a las manos de sus propietarios.
+  fr: |-
+    Tant que cette carte reste face recto sur le Terrain, tous les monstres Spirit face recto restent sur le Terrain. Défaussez 1 carte de votre main durant chacune de vos End Phases. Si vous ne défaussez pas, détruisez cette carte. De plus, lorsque cette carte est détruite ou retirée du Terrain, tous les monstres Spirit face recto sur le Terrain retournent dans les mains de leur propriétaire.
+  it: |-
+    Fino a quando questa carta resta scoperta sul Terreno, tutti i mostri Spirit restano scoperti sul Terreno e non ritornano in mano ai proprietari durante l'End Phase. Scarta 1 carta dalla tua mano durante ogni tua End Phase. Se non lo fai, distruggi questa carta. Se questa carta viene distrutta o rimossa dal Terreno, tutti i mostri Spirit scoperti ritornano in mano ai proprietari.
+  pt:
+  ja: |-
+    このカードがフィールド上に存在する限り、スピリットモンスターはフィールド上に残り続ける。自分のエンドフェイズ時に手札を１枚捨てる。捨てなければ、このカードを破壊する。また、このカードがフィールド上から離れた時、フィールド上に存在する表側表示のスピリットモンスターは全て持ち主の手札に戻る。
+  ko: |-
+    이 카드가 필드 위에 존재하는 한, 스피릿 몬스터는 필드 위에 계속해서 남는다. 자신의 엔드 페이즈시에 패를 1장 버린다. 버리지 않으면, 이 카드를 파괴한다. 또한, 이 카드가 필드 위에서 벗어났을 때, 필드 위에 존재하는 앞면 표시의 스피릿 몬스터는 전부 주인의 패로 되돌아간다.
+  zh-TW:
+  zh-CN: |-
+    只要这张卡在场上存在，灵魂怪兽继续留在场上。自己的结束阶段时丢弃1张手卡。若不丢弃，这张卡破坏。此外，这张卡从场上离开时，场上存在的表侧表示的灵魂怪兽全部回到持有者手卡。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: SpiritualEnergySettleMachine-DB2-EN-C-UE.png
+sets:
+  en:
+  - set_number: LOD-EN082
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: DB2-EN191
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LOD-082
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: DB2-DE191
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP191
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR191
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT191
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  ja:
+  - set_number: MA-34
+    set_name: Mythological Age
+    rarities:
+    - Common
+  - set_number: DL5-073
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP191
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR082
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: BP2-KR191
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10275
+master_duel_rarity: N

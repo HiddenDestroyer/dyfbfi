@@ -1,0 +1,147 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6135
+password: 88089103
+name:
+  en: The Graveyard in the Fourth Dimension
+  de: Friedhof in der Vierten Dimension
+  es: El Cementerio en la Cuarta Dimensión
+  fr: Le Cimetière de la Quatrième Dimension
+  it: Il Cimitero nella Quarta Dimensione
+  pt: O Cemitério na Quarta Dimensão
+  ja: <ruby>四<rt>よ</rt></ruby><ruby>次<rt>じ</rt></ruby><ruby>元<rt>げん</rt></ruby>の<ruby>墓<rt>はか</rt></ruby>
+  ja_romaji: Yojigen no Haka
+  ko: 사차원의 묘
+  ko_rr:
+  zh-TW: 四次元之墓
+  zh-CN: 四次元之墓
+text:
+  en: |-
+    Add 2 "LV" monsters from your Graveyard to your Deck and shuffle it.
+  de: |-
+    Füge 2 Monster in deinem Friedhof, deren Kartennamen „LV“ enthalten, deinem Deck hinzu und mische dein Deck anschließend.
+  es: |-
+    Añade 2 monstruos en tu Cementerio que tengan "LV" a tu Deck y barájalo.
+  fr: |-
+    Ajoutez 2 monstres de votre Cimetière qui incluent "LV" dans leur nom de carte à votre Deck puis mélangez-le.
+  it: |-
+    Aggiungi 2 mostri nel tuo Cimitero che hanno "LV" nel loro nome al tuo Deck e mischialo.
+  pt: |-
+    Adicione 2 monstros no seu Cemitério que têm "LV" ao seu Deck e embaralhe-o.
+  ja: |-
+    自分の墓地に存在する「ＬＶ」を持つモンスター２体を、自分のデッキに加えてシャッフルする。
+  ko: |-
+    자신의 묘지에 존재하는 "LV"를 가진 몬스터 2장을, 자신의 덱에 넣고 셔플한다.
+  zh-TW:
+  zh-CN: |-
+    自己墓地存在的2只持有「LV」的怪兽加入自己卡组洗切。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: TheGraveyardintheFourthDimension-DR3-EN-C-UE.png
+sets:
+  en:
+  - set_number: SOD-EN044
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: SD1-EN020
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DR3-EN044
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  de:
+  - set_number: SOD-DE044
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: SD1-DE020
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DR3-DE044
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  es:
+  - set_number: SOD-SP044
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: SD1-SP020
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DR3-SP044
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  fr:
+  - set_number: SOD-FR044
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: SD1-FR020
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DR3-FR044
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  it:
+  - set_number: SOD-IT044
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: SD1-IT020
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DR3-IT044
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  pt:
+  - set_number: SOD-PT044
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: SD1-PT020
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  ja:
+  - set_number: SOD-JP044
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: SD1-JP020
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: EE3-JP044
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: SOD-KR044
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: SD1-KR020
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: HGP3-KR044
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 275
+master_duel_rarity: N

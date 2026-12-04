@@ -1,0 +1,114 @@
+konami_id: 6214
+password: 242146
+name:
+  en: Ballista of Rampart Smashing
+  de: Festungsbrecher-Balliste
+  es: Ballista Rompe Fortalezas
+  fr: Baliste Brise-Murailles
+  it: Balista d'Assedio
+  pt: Balista de Destruição de Defesas
+  ja: <ruby>城<rt>じょう</rt></ruby><ruby>壁<rt>へき</rt></ruby><ruby>壊<rt>こわ</rt></ruby>しの<ruby>大<rt>おお</rt></ruby><ruby>槍<rt>やり</rt></ruby>
+  ja_romaji: Jōhekikowashi no Ōyari
+  ko: 성벽 파괴의 대창
+  ko_rr:
+  zh-TW: 破壞城壁的大槍
+  zh-CN: 破坏城壁的大枪
+text:
+  en: |-
+    If the equipped monster attacks a face-down Defense Position monster, it gains 1500 ATK during damage calculation only.
+  de: |-
+    Wenn ein Monster, das mit dieser Karte ausgerüstet wird, ein Monster, das sich verdeckt in Verteidigungsposition befindet, angreift, erhöhe die ATK des ausgerüsteten Monsters um 1500 Punkte.
+  es: |-
+    Si un monstruo equipado con esta carta ataca a un monstruo boca abajo en Posición de Defensa, aumenta el ATK del monstruo equipado en 1500 puntos.
+  fr: |-
+    Si un monstre équipé de cette carte attaque un monstre en Position de Défense face verso, augmentez l'ATK du monstre équipé de 1500 points.
+  it: |-
+    Se un mostro equipaggiato con questa carta attacca un mostro coperto in Posizione di Difesa, aumenta l'ATK del mostro equipaggiato di 1500 punti.
+  pt: |-
+    Se um monstro equipado com este card atacar um monstro em Posição de Defesa com a face para baixo, aumente o ATK do monstro equipado em 1500 pontos.
+  ja: |-
+    装備モンスターが裏側守備表示モンスターを攻撃する場合、装備モンスターの攻撃力は１５００ポイントアップする。
+  ko: |-
+    장착 몬스터가 뒷면 수비 표시 몬스터를 공격할 경우, 장착 몬스터의 공격력은 1500 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    装备怪兽向里侧守备怪兽攻击的场合，装备怪兽的攻击力上升1500。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: BallistaofRampartSmashing-DR3-EN-C-UE.png
+sets:
+  en:
+  - set_number: RDS-EN046
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-EN106
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  de:
+  - set_number: RDS-DE046
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-DE106
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  es:
+  - set_number: RDS-SP046
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-SP106
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  fr:
+  - set_number: RDS-FR046
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-FR106
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  it:
+  - set_number: RDS-IT046
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-IT106
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  pt:
+  - set_number: RDS-PT046
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  ja:
+  - set_number: RDS-JP046
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: EE3-JP106
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: RDS-KR046
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: HGP3-KR106
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 32
+master_duel_rarity: N

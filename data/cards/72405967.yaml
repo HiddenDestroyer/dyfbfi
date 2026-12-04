@@ -1,0 +1,139 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5540
+password: 72405967
+name:
+  en: Royal Tribute
+  de: Königlicher Tribut
+  es: Tributo Real
+  fr: Sacrifice Royal
+  it: Tributo Reale
+  pt: Tributo Real
+  ja: <ruby>王<rt>おう</rt></ruby><ruby>家<rt>け</rt></ruby>の<ruby>生<rt>い</rt></ruby>け<ruby>贄<rt>にえ</rt></ruby>
+  ja_romaji: Ōke no Ikenie
+  ko: 왕가의 제물
+  ko_rr:
+  zh-TW: 王家的牲祭
+  zh-CN: 王家的牲祭
+text:
+  en: |-
+    If you control "Necrovalley": Both players discard any monsters in their hands.
+  de: |-
+    Falls du „Tal der Toten“ kontrollierst: Beide Spieler werfen alle Monster in ihren Händen ab.
+  es: |-
+    Si controlas "Necrovalle": ambos jugadores descartan todos los monstruos en su mano.
+  fr: |-
+    Si vous contrôlez "Vallée Mortuaire" : chaque joueur défausse les monstres dans sa main.
+  it: |-
+    Se controlli "Necrovalle": entrambi i giocatori scartano tutti i mostri che hanno nelle loro mani.
+  pt: |-
+    Este card pode ser activado apenas quando o seu "Necro-Vale" estiver Campo com a face para cima. Ambos os jogadores descartam todos os Cards de Monstro das suas mãos para o Cemitério.
+  ja: |-
+    「王家の眠る谷－ネクロバレー」が自分フィールド上に存在している時に発動する事ができる。お互いの手札にあるモンスターカードを全て墓地に捨てる。
+  ko: |-
+    "왕가의 골짜기－네크로밸리"가 자신 필드 위에 존재하고 있을 때 발동할 수 있다. 서로의 패에 있는 몬스터 카드를 전부 묘지에 버린다.
+  zh-TW:
+  zh-CN: |-
+    「王家长眠之谷」在自己场上存在时才能发动。双方手卡中的怪兽卡全部丢弃去墓地。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: RoyalTribute-LCYW-EN-UR-1E.png
+sets:
+  en:
+  - set_number: DR1-EN039
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL11-EN017
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-EN195
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: PGD-091
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE039
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL11-DE017
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-DE195
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: DR1-SP039
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL11-SP017
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-SP195
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: DR1-FR039
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL11-FR017
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-FR195
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: DR1-IT039
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL11-IT017
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-IT195
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: DR1-PT039
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  ja:
+  - set_number: 301-039
+    set_name: The New Ruler
+    rarities:
+    - Common
+  - set_number: EE1-JP039
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR091
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  - set_number: HGP1-KR039
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 15897
+master_duel_rarity: SR

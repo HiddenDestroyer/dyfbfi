@@ -1,0 +1,65 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 20671
+name:
+  en: Bye-Bye Strawberries
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: イチゴの<ruby>別<rt>わか</rt></ruby>れ
+  ja_romaji: Ichigo no Wakare
+  ko: 딸기의 이별
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    When a monster(s) on your field is destroyed by an opponent's attack or their card effect and you have 5 or more Aqua Type monsters with 100 ATK in your Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドのモンスターが相手の攻撃または相手の効果で破壊された時、自分の墓地にモンスター（水族／攻撃力１００）が５体以上いる場合に発動できる。
+  ko: |-
+    자신 필드의 몬스터가 상대의 공격 또는 상대의 효과로 파괴되었을 때, 자신 묘지에 몬스터(물족 / 공격력 100)가 5장 이상 있을 경우에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Destroy 1 card on your opponent's field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手フィールドのカード１枚を選んで破壊する。
+  ko: |-
+    상대 필드의 카드 1장을 고르고 파괴한다.
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+series:
+- Freshberry
+images:
+- index: 1
+  image: ByeByeStrawberries-RDKP18-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP18-JP062
+    set_name: Dark Matter of Phantoms
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP18-KR062
+    set_name: Dark Matter of Phantoms
+    rarities:
+    - Common
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1067393

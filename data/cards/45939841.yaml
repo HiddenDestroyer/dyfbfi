@@ -1,0 +1,399 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6999
+password: 45939841
+name:
+  en: Twister
+  de: Twister
+  es: Torbellino
+  fr: Tourbillon
+  it: Turbine
+  pt: Tornado
+  ja: ツイスター
+  ja_romaji: Tsuisutā
+  ko: 트위스터
+  ko_rr:
+  zh-TW: 龍卷
+  zh-CN: 龙卷
+text:
+  en: |-
+    Pay 500 LP, then target 1 face-up Spell/Trap on the field; destroy that target.
+  de: |-
+    Zahle 500 LP und wähle dann 1 offene/n Zauber/Falle auf dem Spielfeld; zerstöre jenes gewählte Ziel.
+  es: |-
+    Paga 500 LP, y después selecciona 1 Mágica/Trampa boca arriba en el Campo; destruye ese objetivo.
+  fr: |-
+    Payez 500 LP, puis ciblez 1 Magie/Piège face recto sur le Terrain ; détruisez la cible.
+  it: |-
+    Paga 500 LP, poi scegli come bersaglio 1 Magia/Trappola scoperta sul Terreno; distruggi quel bersaglio.
+  pt: |-
+    Pague 500 PV e, depois, escolha 1 Magia/Armadilha com a face para cima no campo; destrua o alvo.
+  ja: |-
+    ５００ライフポイントを払って発動できる。フィールド上に表側表示で存在する魔法・罠カード１枚を選択して破壊する。
+  ko: |-
+    500 라이프 포인트를 지불하고 발동할 수 있다. 필드 위에 앞면 표시로 존재하는 마법 / 함정 카드 1장을 선택하고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    支付500基本分才能发动。选择场上表侧表示存在的1张魔法·陷阱卡破坏。
+card_type: Spell
+property: Quick-Play
+series:
+- Cyclone
+images:
+- index: 1
+  image: Twister-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: STON-EN042
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP07-EN012
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: 5DS1-EN028
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: SDSC-EN033
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: 5DS2-EN028
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: AP07-EN011
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  - set_number: SBLS-EN042
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Ultra Rare
+  - set_number: SS04-ENA22
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: SS05-ENA23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX1-ENH13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SGX2-ENB17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: SBC1-ENF13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: STON-DE042
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP07-DE012
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: 5DS1-DE028
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: SDSC-DE033
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: 5DS2-DE028
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: AP07-DE011
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  - set_number: SBLS-DE042
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Ultra Rare
+  - set_number: SS04-DEA22
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: SS05-DEA23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX1-DEH13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SGX2-DEB17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: SBC1-DEF13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: STON-SP042
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP07-SP012
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: 5DS1-SP028
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: SDSC-SP033
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: 5DS2-SP028
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: AP07-SP011
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  - set_number: SBLS-SP042
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Ultra Rare
+  - set_number: SS04-SPA22
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: SS05-SPA23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX1-SPH13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SGX2-SPB17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: SBC1-SPF13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: STON-FR042
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP07-FR012
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: 5DS1-FR028
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: SDSC-FR033
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: 5DS2-FR028
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: AP07-FR011
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  - set_number: SBLS-FR042
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Ultra Rare
+  - set_number: SS04-FRA22
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: SS05-FRA23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX1-FRH13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SGX2-FRB17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: SBC1-FRF13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: STON-IT042
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP07-IT012
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: 5DS1-IT028
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: SDSC-IT033
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: 5DS2-IT028
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: AP07-IT011
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  - set_number: SBLS-IT042
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Ultra Rare
+  - set_number: SS04-ITA22
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: SS05-ITA23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX1-ITH13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SGX2-ITB17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: SBC1-ITF13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: AP07-PT011
+    set_name: Astral Pack Seven
+    rarities:
+    - Super Rare
+  - set_number: SBLS-PT042
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Ultra Rare
+  - set_number: SS04-PTA22
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: SS05-PTA23
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SGX1-PTH13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SGX2-PTB17
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: SBC1-PTF13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: STON-JP042
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+  - set_number: SD13-JP030
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  - set_number: DP07-JP014
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: YSD3-JP028
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  - set_number: SD16-JP032
+    set_name: 'Structure Deck: Lord of Magician'
+    rarities:
+    - Common
+  - set_number: YSD4-JP028
+    set_name: Starter Deck 2009
+    rarities:
+    - Common
+  - set_number: YSD5-JP029
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  - set_number: DE01-JP101
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: SD13-KR030
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  - set_number: STON-KR042
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+  - set_number: DP07-KR014
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: ESP2-KR033
+    set_name: Expansion Pack Vol.2
+    rarities:
+    - Ultra Rare
+  - set_number: YSD3-KR028
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  - set_number: SD16-KR032
+    set_name: 'Structure Deck: Lord of Magician'
+    rarities:
+    - Common
+  - set_number: YSD4-KR028
+    set_name: Starter Deck 2009
+    rarities:
+    - Common
+  - set_number: YSD5-KR029
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  - set_number: PC02-KR026
+    set_name: Precious Pack Volume 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 22473
+master_duel_rarity: N

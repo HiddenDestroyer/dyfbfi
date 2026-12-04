@@ -1,0 +1,118 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 14534
+password: 83928661
+name:
+  en: Danger! Feets of Strength!
+  de: Gefahr! Füße der Stärke!
+  es: ¡Peligro! ¡Fuerza en Pie!
+  fr: Danger ! Pieds de Force !
+  it: Pericolo! Piedi Forzuti!
+  pt: Perigo! Péezas de Força!
+  ja: <ruby>未<rt>み</rt></ruby><ruby>界<rt>かい</rt></ruby><ruby>域<rt>いき</rt></ruby><ruby>捕<rt>ほ</rt></ruby><ruby>縛<rt>ばく</rt></ruby><ruby>作<rt>さく</rt></ruby><ruby>戦<rt>せん</rt></ruby>
+  ja_romaji: Mikaiiki Hobaku Sakusen
+  ko: 미계역포박작전
+  ko_rr: Migyeyeokpobakjakjeon
+  zh-TW: 未界域捕縛作戰
+  zh-CN: 未界域捕缚作战
+text:
+  en: |-
+    Equip only to a "Danger!" monster. It gains 800 ATK/DEF. It cannot be destroyed by card effects. It can make up to 2 attacks on monsters during each Battle Phase.
+  de: |-
+    Rüste nur ein „Gefahr!“-Monster mit dieser Karte aus. Es erhält 800 ATK/DEF. Es kann nicht durch Karteneffekte zerstört werden. Es kann während jeder Battle Phase bis zu 2 Angriffe gegen Monster durchführen.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo "¡Peligro!". Éste gana 800 ATK/DEF. Éste no puede ser destruido por efectos de cartas. Éste puede hacer hasta 2 ataques a monstruos durante cada Battle Phase.
+  fr: |-
+    Équipable uniquement à un monstre "Danger !". Il gagne 800 ATK/DEF. Il ne peut pas être détruit par des effets de carte. Il peut faire max. 2 attaques sur des monstres durant chaque Battle Phase.
+  it: |-
+    Equipaggia solo ad un mostro "Pericolo!". Esso guadagna 800 ATK/DEF. Non può essere distrutto dagli effetti delle carte. Può effettuare fino a 2 attacchi su mostri durante ogni Battle Phase.
+  pt: |-
+    Só pode ser equipado a um monstro "Perigo!". Ele ganha 800 de ATK/DEF. Ele não pode ser destruído por efeitos de card. Ele pode realizar até 2 ataques contra monstros durante cada Fase de Batalha.
+  ja: |-
+    「未界域」モンスターにのみ装備可能。①：装備モンスターの攻撃力・守備力は８００アップし、効果では破壊されない。②：装備モンスターは１度のバトルフェイズ中に２回までモンスターに攻撃できる。
+  ko: |-
+    "미계역" 몬스터에만 장착 가능. ①: 장착 몬스터의 공격력 / 수비력은 800 올리고, 효과로는 파괴되지 않는다. ②: 장착 몬스터는 1번의 배틀 페이즈 중에 2회까지 몬스터에 공격할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    仅可装备于"未界域"怪兽。①：装备怪兽的攻击力・守备力上升800，不会因效果被破坏。②：装备怪兽在1次战斗阶段中最多可攻击怪兽2次。
+card_type: Spell
+property: Equip
+series:
+- Danger!
+images:
+- index: 1
+  image: DangerFeetsofStrength-MP20-EN-C-1E.png
+sets:
+  en:
+  - set_number: DANE-EN084
+    set_name: Dark Neostorm
+    rarities:
+    - Rare
+  - set_number: MP20-EN086
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  de:
+  - set_number: DANE-DE084
+    set_name: Dark Neostorm
+    rarities:
+    - Rare
+  - set_number: MP20-DE086
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  es:
+  - set_number: DANE-SP084
+    set_name: Dark Neostorm
+    rarities:
+    - Rare
+  - set_number: MP20-SP086
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  fr:
+  - set_number: DANE-FR084
+    set_name: Dark Neostorm
+    rarities:
+    - Rare
+  - set_number: MP20-FR086
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  it:
+  - set_number: DANE-IT084
+    set_name: Dark Neostorm
+    rarities:
+    - Rare
+  - set_number: MP20-IT086
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  pt:
+  - set_number: DANE-PT084
+    set_name: Dark Neostorm
+    rarities:
+    - Rare
+  - set_number: MP20-PT086
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  ja:
+  - set_number: EP19-JP035
+    set_name: Extra Pack 2019
+    rarities:
+    - Common
+  ko:
+  - set_number: EP19-KR035
+    set_name: Extra Pack 2019
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP3-SC098
+    set_name: Mega Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 608977
+master_duel_rarity: N

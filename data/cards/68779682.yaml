@@ -1,0 +1,118 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 17371
+password: 68779682
+name:
+  en: Labrynth Barrage
+  de: Labrynth-Sperrfeuer
+  es: Andanada del Labrislinto
+  fr: Déferlement Labrynth
+  it: Raffica Labrinto
+  pt: Barragem de Labrinto
+  ja: ラビュリンス・バラージュ
+  ja_romaji: Rabyurinsu Barāju
+  ko: 라뷰린스 버라지
+  ko_rr: Rabyurinseu Beoraji
+  zh-TW: 拉比麗斯・密集火力
+  zh-CN: 拉比丽斯・连环计
+text:
+  en: |-
+    When you activate a Set Normal Trap Card, except "Labrynth Barrage": This effect becomes that Normal Trap's effect when that card is activated, also until the end of your opponent's next turn after this card resolves, your opponent takes no effect damage from your card effects.
+  de: |-
+    Wenn du eine gesetzte Normale Fallenkarte aktivierst, außer „Labrynth-Sperrfeuer“: Dieser Effekt wird derselbe wie der Effekt jener Normalen Falle, wenn jene Karte aktiviert wird, zusätzlich erhält dein Gegner bis zum Ende des nächsten Spielzugs deines Gegners, nachdem diese Karte aufgelöst wurde, keinen Effektschaden von deinen Karteneffekten.
+  es: |-
+    Cuando activas una Carta de Trampa Normal Colocada, excepto "Andanada del Labrislinto": este efecto se convierte en el efecto de esa Trampa Normal cuando esa carta es activada, y además hasta el final del próximo turno de tu adversario después de que esta carta se resuelva, tu adversario no recibe daño de efecto de tus efectos de cartas.
+  fr: |-
+    Lorsque vous activez une Carte Piège Normal Posée ("Déferlement Labrynth" exclu) : cet effet devient l'effet du Piège Normal lorsque la carte est activée, et aussi, jusqu'à la fin du prochain tour de votre adversaire après la résolution de cette carte, votre adversaire ne reçoit aucun dommage d'effet de vos effets de carte.
+  it: |-
+    Quando attivi una Carta Trappola Normale Posizionata, eccetto "Raffica Labrinto": questo effetto diventa l'effetto di quella Trappola Normale quando quella carta viene attivata, inoltre fino alla fine del prossimo turno del tuo avversario dopo che questa carta si è risolta, il tuo avversario non subisce danno da effetto dai tuoi effetti delle carte.
+  pt: |-
+    Quando você ativar um Card de Armadilha Normal Baixado, exceto "Barragem de Labrinto": este efeito se torna o efeito dessa Armadilha Normal quando esse card for ativado e, além disso, até o final do próximo turno do seu oponente depois que este card resolver, seu oponente não sofre dano de efeito dos seus efeitos de card.
+  ja: |-
+    ①：「ラビュリンス・バラージュ」以外のセットされた通常罠カードを自分が発動した時に発動できる。このカードの効果は、その通常罠カード発動時の効果と同じになる。このカードの発動後、次の相手ターンの終了時まで自分の効果で発生する相手への効果ダメージは０になる。
+  ko: |-
+    ①: "라뷰린스 버라지" 이외의 세트된 일반 함정 카드를 자신이 발동했을 때에 발동할 수 있다. 이 카드의 효과는, 그 일반 함정 카드 발동시의 효과와 같아진다. 이 카드의 발동 후, 다음 상대 턴의 종료시까지 자신의 효과로 발생하는 상대에게로의 효과 데미지는 0 이 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己发动"拉比丽斯・连环计"以外的被放置的通常陷阱卡时可以发动。此卡的效果与该通常陷阱卡发动时的效果相同。此卡发动后，直至下一个对手回合结束时为止，因自己的效果对对手造成的效果伤害变为0。
+card_type: Trap
+property: Normal
+series:
+- Labrynth
+images:
+- index: 1
+  image: LabrynthBarrage-MP23-EN-C-1E.png
+sets:
+  en:
+  - set_number: TAMA-EN025
+    set_name: Tactical Masters
+    rarities:
+    - Super Rare
+  - set_number: MP23-EN237
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  de:
+  - set_number: TAMA-DE025
+    set_name: Tactical Masters
+    rarities:
+    - Super Rare
+  - set_number: MP23-DE237
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  es:
+  - set_number: TAMA-SP025
+    set_name: Tactical Masters
+    rarities:
+    - Super Rare
+  - set_number: MP23-SP237
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  fr:
+  - set_number: TAMA-FR025
+    set_name: Tactical Masters
+    rarities:
+    - Super Rare
+  - set_number: MP23-FR237
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  it:
+  - set_number: TAMA-IT025
+    set_name: Tactical Masters
+    rarities:
+    - Super Rare
+  - set_number: MP23-IT237
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  pt:
+  - set_number: TAMA-PT025
+    set_name: Tactical Masters
+    rarities:
+    - Super Rare
+  - set_number: MP23-PT237
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  ja:
+  - set_number: DBTM-JP025
+    set_name: 'Deck-Build Pack: Tactical Masters'
+    rarities:
+    - Super Rare
+  ko:
+  - set_number: DBTM-KR025
+    set_name: 'Deck-Build Pack: Tactical Masters'
+    rarities:
+    - Super Rare
+  zh-CN:
+  - set_number: DBTM-SC025
+    set_name: 'Deck-Build Pack: Tactical Masters'
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 715559
+master_duel_rarity: SR

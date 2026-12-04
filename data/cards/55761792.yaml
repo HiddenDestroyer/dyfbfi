@@ -1,0 +1,254 @@
+konami_id: 4676
+password: 55761792
+name:
+  en: Black Luster Ritual
+  de: Schwarzer-Glanz-Ritual
+  es: Ritual del Brillo Negro
+  fr: Rituel du Lustre Noir
+  it: Rito della Gloria Nera
+  pt: Ritual do Lustro Negro
+  ja: カオスの<ruby>儀<rt>ぎ</rt></ruby><ruby>式<rt>しき</rt></ruby>
+  ja_romaji: Kaosu no Gishiki
+  ko: 카오스의 의식
+  ko_rr: Kaoseu-ui Uisik
+  zh-TW: 混沌的儀式
+  zh-CN: 混沌的仪式
+text:
+  en: |-
+    This card is used to Ritual Summon "Black Luster Soldier". You must also Tribute monsters from your hand or field whose total Levels equal 8 or more.
+  de: |-
+    Diese Karte wird verwendet, um „Schwarz Glänzender Soldat“ als Ritualbeschwörung zu beschwören. Du musst zusätzlich Monster von deiner Hand oder Spielfeldseite als Tribut anbieten, deren gemeinsame Stufe 8 oder mehr entspricht.
+  es: |-
+    Esta carta se usa para la Invocación por Ritual de "Soldado del Brillo Negro". También debes Sacrificar monstruos en tu mano o Campo cuyos Niveles totales sean 8 o más.
+  fr: |-
+    Cette carte est utilisée pour Invoquer Rituellement "Soldat du Lustre Noir". Vous devez aussi Sacrifier des monstres depuis votre main ou Terrain dont le Niveau total est égal à min. 8.
+  it: |-
+    Questa carta viene utilizzata per Evocare tramite Rituale "Glorioso Soldato Nero". Devi anche offrire come Tributo, dalla tua mano o Terreno, mostri il cui Livello totale sia pari o superiore a 8.
+  pt: |-
+    Este card é usado para a Invocação-Ritual de "Soldado do Lustro Negro". Você também deve oferecer como Tributo monstros da sua mão ou do campo cuja soma dos Níveis seja igual a 8 ou mais.
+  ja: |-
+    「カオス・ソルジャー」の降臨に必要。①：自分の手札・フィールドから、レベルの合計が８以上になるようにモンスターをリリースし、手札から「カオス・ソルジャー」を儀式召喚する。
+  ko: |-
+    "카오스 솔저"의 의식 소환에 필요. ①: 자신의 패 / 필드에서, 레벨의 합계가 8 이상이 되도록 몬스터를 릴리스하고, 패에서 "카오스 솔저"를 의식 소환한다.
+  zh-TW:
+  zh-CN: |-
+    “混沌士兵”的降临所必需。①：为使合计等级为８以上，从自己的手牌・场上解放怪兽，从手牌将“混沌士兵”仪式召唤。
+card_type: Spell
+property: Ritual
+series:
+- Chaos
+images:
+- index: 1
+  image: BlackLusterRitual-SS04-EN-C-1E.png
+sets:
+  en:
+  - set_number: SYE-025
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Super Rare
+  - set_number: DPYG-EN022
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Common
+  - set_number: LCYW-EN070
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DPBC-EN007
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: YGLD-ENA36
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SS04-ENA17
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: DT07-EN041
+    set_name: Duel Terminal 7a
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: SYE-DE025
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Super Rare
+  - set_number: DPYG-DE022
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Common
+  - set_number: LCYW-DE070
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-DEA36
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPBC-DE007
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SS04-DEA17
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  es:
+  - set_number: SYE-SP025
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Super Rare
+  - set_number: DPYG-SP022
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Common
+  - set_number: LCYW-SP070
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-SPA36
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPBC-SP007
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SS04-SPA17
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  fr:
+  - set_number: SYE-FR025
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Super Rare
+  - set_number: DPYG-FR022
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Common
+  - set_number: LCYW-FR070
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-FRA36
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPBC-FR007
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SS04-FRA17
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  it:
+  - set_number: SYE-IT025
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Super Rare
+  - set_number: DPYG-IT022
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Common
+  - set_number: LCYW-IT070
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-ITA36
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPBC-IT007
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SS04-ITA17
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  pt:
+  - set_number: SYE-PT025
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Super Rare
+  - set_number: YGLD-PTA36
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPBC-PT007
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SS04-PTA17
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Premium Pack 2 (Japanese)
+    rarities:
+    - Ultra Rare
+  - set_number: ''
+    set_name: Dark Ceremony Edition
+    rarities:
+    - Super Rare
+  - set_number: TP06-JP009
+    set_name: Tournament Pack 2008 Vol.2
+    rarities:
+    - Common
+  - set_number: DT13-JP041
+    set_name: Duel Terminal - Sacred Star Knights!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: 15AY-JPA36
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+  - set_number: DP16-JP007
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: LVP2-JP005
+    set_name: LINK VRAINS Pack 2
+    rarities:
+    - Common
+  ko:
+  - set_number: SYE-KR025
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Super Rare
+  - set_number: DP00-KR021
+    set_name: 'Duelist Pack: Yugi (OCG)'
+    rarities:
+    - Common
+  - set_number: TP06-KR009
+    set_name: Tournament Pack 2010 Vol.6
+    rarities:
+    - Common
+  - set_number: DP16-KR007
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: 15AY-KRA36
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+  - set_number: LVP2-KR005
+    set_name: LINK VRAINS Pack 2
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL03-SC014
+    set_name: Classic Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 1524
+master_duel_rarity: N

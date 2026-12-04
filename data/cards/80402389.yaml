@@ -1,0 +1,136 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8055
+password: 80402389
+name:
+  en: Verdant Sanctuary
+  de: Grünes Heiligtum
+  es: Santuario Verde
+  fr: Sanctuaire Verdoyant
+  it: Santuario Rigoglioso
+  pt: Santuário Verdejante
+  ja: <ruby>大<rt>だい</rt></ruby><ruby>樹<rt>じゅ</rt></ruby><ruby>海<rt>かい</rt></ruby>
+  ja_romaji: Daijukai
+  ko: 대수해
+  ko_rr:
+  zh-TW: 大樹海
+  zh-CN: 大树海
+text:
+  en: |-
+    When a face-up Insect monster is destroyed by battle or card effect and sent to the GY: Its controller can add 1 Insect monster with the same Level as the destroyed monster from their Deck to their hand.
+  de: |-
+    Wenn ein offenes Insekt-Monster durch Kampf oder einen Karteneffekt zerstört und auf den Friedhof gelegt wird: Sein Beherrscher kann seiner Hand 1 Insekt-Monster mit derselben Stufe wie das zerstörte Monster von seinem Deck hinzufügen.
+  es: |-
+    Cuando un monstruo Insecto boca arriba es destruido en batalla o por el efecto de una carta y mandado al Cementerio: su controlador puede añadir a su mano 1 monstruo Insecto en su Deck del mismo Nivel que el monstruo destruido.
+  fr: |-
+    Lorsqu'un monstre Insecte face recto est détruit au combat ou par un effet de carte, et envoyé au Cimetière : son contrôleur peut ajouter 1 monstre Insecte du même Niveau que le monstre détruit depuis son Deck à sa main.
+  it: |-
+    Quando un mostro Insetto scoperto viene distrutto in battaglia o dall'effetto di una carta e mandato al Cimitero: il suo controllore può aggiungere 1 mostro Insetto con lo stesso Livello del mostro distrutto dal suo Deck alla sua mano.
+  pt: |-
+    Quando um monstro Inseto com a face para cima for destruído em batalha ou por um efeito de card e enviado para o Cemitério: seu controlador pode adicionar 1 monstro Inseto com o mesmo Nível que o monstro destruído do seu Deck à sua mão.
+  ja: |-
+    フィールド上に表側表示で存在する昆虫族モンスターが戦闘またはカードの効果によって破壊され墓地へ送られた時、そのモンスターのコントローラーは破壊されたモンスターと同じレベルの昆虫族モンスター１体をデッキから手札に加える事ができる。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 곤충족 몬스터가 파괴되어 묘지로 보내졌을 때, 그 몬스터의 컨트롤러는 파괴된 몬스터와 같은 레벨의 곤충족 몬스터 1장을 덱에서 패에 넣을 수 있다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的昆虫族怪兽被战斗或者卡的效果破坏送去墓地时，那些怪兽的控制者可以把和破坏的怪兽相同等级的1只昆虫族怪兽从卡组加入手卡。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: VerdantSanctuary-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: CRMS-EN060
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: SS03-ENB18
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: SBC1-END15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: CRMS-DE060
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: SS03-DEB18
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: SBC1-DED15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: CRMS-SP060
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: SS03-SPB18
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: SBC1-SPD15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: CRMS-FR060
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: SS03-FRB18
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: SBC1-FRD15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: CRMS-IT060
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: SS03-ITB18
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: SBC1-ITD15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SS03-PTB18
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: SBC1-PTD15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: CRMS-JP060
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: DE03-JP103
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: CRMS-KR060
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 57463
+master_duel_rarity: R

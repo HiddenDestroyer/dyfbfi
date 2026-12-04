@@ -1,0 +1,209 @@
+konami_id: 14410
+password: 57916305
+name:
+  en: Witchcrafter Creation
+  de: Hexwerker-Schöpfung
+  es: Creación Artibruja
+  fr: Création Artisanesorcière
+  it: Creazione Stregartigiana
+  pt: Criação da Fazticeira
+  ja: ウィッチクラフト・クリエイション
+  ja_romaji: Witchikurafuto Kurieishon
+  ko: 위치크래프트 크리에이션
+  ko_rr: Wichikeuraepeuteu Keurieisyeon
+  zh-TW: 魔女工藝 創生
+  zh-CN: 魔女工艺・创生
+text:
+  en: |-
+    Add 1 "Witchcrafter" monster from your Deck to your hand. During your End Phase, if you control a "Witchcrafter" monster, while this card is in your GY: You can add this card to your hand. You can only use 1 "Witchcrafter Creation" effect per turn, and only once that turn.
+  de: |-
+    Füge deiner Hand 1 „Hexwerker“-Monster von deinem Deck hinzu. Während deiner End Phase, falls du ein „Hexwerker“-Monster kontrollierst, solange sich diese Karte in deinem Friedhof befindet: Du kannst diese Karte deiner Hand hinzufügen. Du kannst nur 1 Effekt von „Hexwerker-Schöpfung“ pro Spielzug verwenden und in jenem Spielzug nur einmal.
+  es: |-
+    Añade a tu mano 1 monstruo "Artibruja" en tu Deck. Durante tu End Phase, si controlas un monstruo "Artibruja", mientras esta carta esté en tu Cementerio: puedes añadir esta carta a tu mano. Sólo puedes usar 1 efecto de "Creación Artibruja" por turno, y sólo una vez ese turno.
+  fr: |-
+    Ajoutez 1 monstre "Artisanesorcière" depuis votre Deck à votre main. Durant votre End Phase, si vous contrôlez un monstre "Artisanesorcière", tant que cette carte est dans votre Cimetière : vous pouvez ajouter cette carte à votre main. Vous ne pouvez utiliser qu'1 effet de "Création Artisanesorcière" par tour, et uniquement une fois le tour.
+  it: |-
+    Aggiungi 1 mostro "Stregartigiana" dal tuo Deck alla tua mano. Durante la tua End Phase, se controlli un mostro "Stregartigiana", mentre questa carta è nel tuo Cimitero: puoi aggiungere questa carta alla tua mano. Puoi utilizzare solo 1 effetto di "Creazione Stregartigiana" per turno, e solo una volta in quel turno.
+  pt: |-
+    Adicione 1 monstro "Fazticeira" do seu Deck à sua mão. Durante sua Fase Final, se você controlar um monstro "Fazticeira", enquanto este card estiver no seu Cemitério: você pode adicionar este card à sua mão. Você só pode usar 1 efeito de "Criação da Fazticeira" por turno e apenas uma vez por turno.
+  ja: |-
+    このカード名の①②の効果は１ターンに１度、いずれか１つしか使用できない。①：デッキから「ウィッチクラフト」モンスター１体を手札に加える。②：自分エンドフェイズに、このカードが墓地に存在し、自分フィールドに「ウィッチクラフト」モンスターが存在する場合に発動できる。このカードを手札に加える。
+  ko: |-
+    이 카드명의 ①②의 효과는 1턴에 1번, 어느 쪽이든 1개밖에 사용할 수 없다. ①: 덱에서 "위치크래프트" 몬스터 1장을 패에 넣는다. ②: 자신 엔드 페이즈에, 이 카드가 묘지에 존재하고, 자신 필드에 "위치크래프트" 몬스터가 존재할 경우에 발동할 수 있다. 이 카드를 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的①②效果1回合1次，仅可使用其中1个。①：从牌组将1只“魔女工艺”怪兽加入手牌。②：在自己的结束阶段，此卡存在于墓地，且自己场上存在“魔女工艺”怪兽的情况下可以发动。将此卡加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: WitchcrafterCreation-MAMA-EN-UR-1E.png
+sets:
+  en:
+  - set_number: INCH-EN020
+    set_name: The Infinity Chasers
+    rarities:
+    - Secret Rare
+  - set_number: DUOV-EN096
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-EN225
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Super Rare
+  - set_number: MAMA-EN024
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-EN046
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  de:
+  - set_number: INCH-DE020
+    set_name: The Infinity Chasers
+    rarities:
+    - Secret Rare
+  - set_number: DUOV-DE096
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-DE225
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Super Rare
+  - set_number: MAMA-DE024
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-DE046
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  es:
+  - set_number: INCH-SP020
+    set_name: The Infinity Chasers
+    rarities:
+    - Secret Rare
+  - set_number: DUOV-SP096
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-SP225
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Super Rare
+  - set_number: MAMA-SP024
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-SP046
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  fr:
+  - set_number: INCH-FR020
+    set_name: The Infinity Chasers
+    rarities:
+    - Secret Rare
+  - set_number: DUOV-FR096
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-FR225
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Super Rare
+  - set_number: MAMA-FR024
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-FR046
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  it:
+  - set_number: INCH-IT020
+    set_name: The Infinity Chasers
+    rarities:
+    - Secret Rare
+  - set_number: DUOV-IT096
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-IT225
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Super Rare
+  - set_number: MAMA-IT024
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-IT046
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  pt:
+  - set_number: INCH-PT020
+    set_name: The Infinity Chasers
+    rarities:
+    - Secret Rare
+  - set_number: DUOV-PT096
+    set_name: Duel Overload
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-PT225
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Super Rare
+  - set_number: MAMA-PT024
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-PT046
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  ja:
+  - set_number: DBIC-JP020
+    set_name: 'Deck-Build Pack: Infinity Chasers'
+    rarities:
+    - Super Rare
+  - set_number: SSB1-JP020
+    set_name: Secret Shiny Box
+    rarities:
+    - Normal Parallel Rare
+    - Secret Rare
+  - set_number: RV01-JP039
+    set_name: 'Revolution Booster: Toon / Witchcrafter / Unchained'
+    rarities:
+    - Common
+  ko:
+  - set_number: DBIC-KR020
+    set_name: 'Deck-Build Pack: Infinity Chasers'
+    rarities:
+    - Super Rare
+  - set_number: SSB1-KR020
+    set_name: Secret Shiny Box
+    rarities:
+    - Normal Parallel Rare
+    - Secret Rare
+  - set_number: RV01-KR039
+    set_name: 'Revolution Booster: Toon / Witchcrafter / Unchained'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL02-SC063
+    set_name: Classic Pack 02
+    rarities:
+    - Rare
+  - set_number: RV01-SC039
+    set_name: 'Revolution Booster: Toon / Witchcrafter / Unchained'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 594242
+master_duel_rarity: SR

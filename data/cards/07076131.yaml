@@ -1,0 +1,97 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6620
+password: 7076131
+name:
+  en: Next to be Lost
+  de: Fast verloren sein
+  es: El próximo que se perderá
+  fr: Prochain à Disparaître
+  it: Il Prossimo a Scomparire
+  pt: Próxima Perda
+  ja: ロスト・ネクスト
+  ja_romaji: Rosuto Nekusuto
+  ko: 로스트 넥스트
+  ko_rr:
+  zh-TW: 消失的後人
+  zh-CN: 消失的后人
+text:
+  en: |-
+    Select 1 face-up monster you control. Send 1 card from your Deck to the Graveyard with the same name as the selected card.
+  de: |-
+    Wähle 1 offenes Monster auf deiner Spielfeldseite. Lege 1 Karte, die den gleichen Namen wie das gewählte Monster hat, von deinem Deck auf den Friedhof.
+  es: |-
+    Selecciona 1 monstruo boca arriba en tu Campo. Manda 1 carta que tenga el mismo nombre que la carta seleccionada de tu Deck a tu Cementerio.
+  fr: |-
+    Sélectionnez 1 monstre face recto sur votre Terrain. Envoyez 1 carte de votre Deck au Cimetière avec le même nom de carte que la carte sélectionnée.
+  it: |-
+    Scegli 1 mostro scoperto sul tuo Terreno. Manda 1 carta con lo stesso nome della carta scelta dal tuo Deck al Cimitero.
+  pt:
+  ja: |-
+    自分フィールド上に表側表示で存在するモンスター１体を選択する。自分のデッキから選択したカードと同名カード１枚を墓地へ送る。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 몬스터 1장을 선택한다. 자신의 덱에서 선택한 카드와 같은 이름의 카드 1장을 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    选择自己场上表侧表示存在的1只怪兽。从自己卡组把1张和选择的卡同名卡送去墓地。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: NexttobeLost-EE04-JP-C.jpg
+  illustration: NexttobeLost-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: NexttobeLost-DR04-NA-C-UE.png
+  illustration: NexttobeLost-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: SOI-EN054
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  - set_number: DR04-EN174
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: SOI-DE054
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  es:
+  - set_number: SOI-SP054
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  fr:
+  - set_number: SOI-FR054
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  it:
+  - set_number: SOI-IT054
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  ja:
+  - set_number: SOI-JP054
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  - set_number: EE04-JP174
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: SOI-KR054
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  - set_number: HGP4-KR174
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16185
+master_duel_rarity: N

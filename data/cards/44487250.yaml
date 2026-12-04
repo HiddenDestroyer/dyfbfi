@@ -1,0 +1,131 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10553
+password: 44487250
+name:
+  en: Xyz Block
+  de: Xyz-Blockade
+  es: Bloque Xyz
+  fr: Blocage Xyz
+  it: Blocco Xyz
+  pt: Bloqueio Xyz
+  ja: エクシーズ・ブロック
+  ja_romaji: Ekushīzu Burokku
+  ko: 엑시즈 블록
+  ko_rr:
+  zh-TW: 超量阻擋
+  zh-CN: 超量阻挡
+text:
+  en: |-
+    When your opponent activates a monster effect: Detach 1 Xyz Material from a monster you control; negate the activation, and if you do, destroy that monster.
+  de: |-
+    Wenn dein Gegner einen Monstereffekt aktiviert: Hänge 1 Xyz-Material von einem Monster ab, das du kontrollierst; annulliere die Aktivierung und falls du dies tust, zerstöre das Monster.
+  es: |-
+    Cuando tu adversario activa el efecto de un monstruo: desacopla 1 Material Xyz de un monstruo que controles; niega la activación y, si lo haces, destruye al monstruo que activó el efecto.
+  fr: |-
+    Lorsque votre adversaire active un effet de monstre : détachez 1 Matériel Xyz d'un monstre que vous contrôlez ; annulez l'activation, et si vous le faites, détruisez le monstre.
+  it: |-
+    Quando il tuo avversario attiva l'effetto di un mostro: stacca 1 Materiale Xyz da un mostro che controlli; annulla l'attivazione e, se lo fai, distruggi quel mostro.
+  pt: |-
+    Quando seu oponente ativar um efeito de monstro: desassocie 1 Matéria Xyz de um monstro que você controla; negue a ativação e, se isso acontecer, destrua o monstro do oponente.
+  ja: |-
+    ①：相手がモンスターの効果を発動した時、自分フィールドのＸ素材を１つ取り除いて発動できる。その発動を無効にし破壊する。
+  ko: |-
+    ①: 상대가 몬스터의 효과를 발동했을 때, 자신 필드의 엑시즈 소재를 1개 제거하고 발동할 수 있다. 그 발동을 무효로 하고 파괴한다.
+  zh-TW: |-
+    可移除我方场上的1个超量素材并发动。使对手发动的效果怪兽的效果无效并破坏。
+  zh-CN: |-
+    把自己场上1个XYZ素材取除才能发动。对方发动的效果怪兽的效果的发动无效并破坏。
+card_type: Trap
+property: Counter
+series:
+- Xyz
+images:
+- index: 1
+  image: XyzBlock-MP14-EN-C-1E.png
+sets:
+  en:
+  - set_number: LTGY-EN072
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-EN047
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: LTGY-DE072
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-DE047
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: LTGY-SP072
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-SP047
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: LTGY-FR072
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-FR047
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: LTGY-IT072
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-IT047
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: LTGY-PT072
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-PT047
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: LTGY-JP072
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: 23TP-JP315
+    set_name: Tournament Pack 2023 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: LTGY-KR072
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: AE19-KR012
+    set_name: Advanced Event Pack 2023 Vol.2 Version 1
+    rarities:
+    - Super Rare
+  - set_number: AE19-KRS12
+    set_name: Advanced Event Pack 2023 Vol.2 Version 2
+    rarities:
+    - Super Rare
+  zh-TW:
+  - set_number: LTGY-TC072
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 245877
+master_duel_rarity: N

@@ -1,0 +1,71 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 22852
+name:
+  en: Hungry Onion Rings
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ハングリーオニオン
+  ja_romaji: Hangurī Onion
+  ko: 헝그리 어니언
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During your Main Phase that you Normal or Special Summoned this card.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードを召喚・特殊召喚した自分メインフェイズに発動できる。
+  ko: |-
+    이 카드를 일반 소환 / 특수 소환한 자신 메인 페이즈에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 1 "Takeout Attack" from your Graveyard to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地の「テイク・アタック」１枚を選んで手札に加える。
+  ko: |-
+    자신 묘지의 "테이크 어택" 1장을 고르고 패에 넣는다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Warrior / Effect
+attribute: DARK
+level: 3
+atk: 1200
+def: 900
+series:
+- Hungry
+images:
+- index: 1
+  image: HungryOnionRings-RDKP24-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP24-JP022
+    set_name: Overforce of the Abyss
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP24-KR022
+    set_name: Overforce of the Abyss
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1171431

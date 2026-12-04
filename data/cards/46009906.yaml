@@ -1,0 +1,140 @@
+konami_id: 4314
+password: 46009906
+name:
+  en: Beast Fangs
+  de: Reißzähne
+  es: Colmillos de Bestia
+  fr: Crocs Démoniaques
+  it: Zanne della Bestia
+  pt: Presas de Besta
+  ja: <ruby>猛<rt>もう</rt></ruby><ruby>獣<rt>じゅう</rt></ruby>の<ruby>歯<rt>は</rt></ruby>
+  ja_romaji: Mōjū no Ha
+  ko: 맹수의 이빨
+  ko_rr:
+  zh-TW: 猛獸之齒
+  zh-CN: 猛兽之齿
+text:
+  en: |-
+    A Beast-Type monster equipped with this card increases its ATK and DEF by 300 points.
+  de: |-
+    Ein Monster vom Typ Ungeheuer, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.
+  es: |-
+    Un monstruo de Tipo Bestia equipado con esta carta aumenta su ATK y su DEF en 300 puntos.
+  fr: |-
+    Un monstre de Type Bête équipé de cette carte augmente son ATK et sa DEF de 300 points.
+  it: |-
+    Un mostro di Tipo Bestia equipaggiato con questa carta aumenta i propri ATK e DEF di 300 punti.
+  pt: |-
+    Um monstro do Tipo Besta equipado com este card aumenta o seu ATK e DEF em 300 pontos.
+  ja: |-
+    獣族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。
+  ko: |-
+    야수족만 장착 가능. 장착 몬스터 1장의 공격력과 수비력은 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    兽族才能装备。1只装备怪兽的攻击力和守备力上升300。
+card_type: Spell
+property: Equip
+series:
+- Type Booster
+images:
+- index: 1
+  image: BeastFangs-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: LOB-EN041
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-EN041
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-041
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-E032
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-A041
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  de:
+  - set_number: LOB-G032
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-DE041
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S041
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-SP041
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F032
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-FR041
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C041
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  it:
+  - set_number: LDD-I032
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-IT041
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P041
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-PT041
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.1
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Booster 1
+    rarities:
+    - Rare
+  - set_number: LB-40
+    set_name: Legend of Blue Eyes White Dragon (Japanese)
+    rarities:
+    - Common
+  - set_number: DL2-022
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K041
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 506054
+master_duel_rarity: N

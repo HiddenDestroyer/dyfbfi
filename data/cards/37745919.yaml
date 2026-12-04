@@ -1,0 +1,105 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8204
+password: 37745919
+name:
+  en: Junk Box
+  de: Gerümpelkiste
+  es: Caja de Basura
+  fr: Décharge Robotique
+  it: Scatola dei Rottami
+  pt: Caixa de Sucata
+  ja: ジャンク<ruby>ＢＯＸ<rt>ボックス</rt></ruby>
+  ja_romaji: Janku Bokkusu
+  ko: 정크 BOX
+  ko_rr: Jeongkeu Bakseu
+  zh-TW: 廢品BOX
+  zh-CN: 废品BOX
+text:
+  en: |-
+    Select and Special Summon 1 Level 4 or lower "Morphtronic" monster from your Graveyard. Destroy it during the End Phase.
+  de: |-
+    Wähle 1 „Morphtronisch“-Monster der Stufe 4 oder niedriger in deinem Friedhof und beschwöre es als Spezialbeschwörung. Zerstöre es während der End Phase.
+  es: |-
+    Selecciona e Invoca de Modo Especial, desde tu Cementerio, 1 monstruo "Morfotrónico/a" de Nivel 4 o menor. Destrúyelo durante la End Phase.
+  fr: |-
+    Sélectionnez et Invoquez Spécialement 1 monstre "Morphtronique" de Niveau 4 ou moins depuis votre Cimetière. Détruisez-le durant votre End Phase.
+  it: |-
+    Scegli ed Evoca Specialmente 1 mostro "Morfotronico" di Livello 4 o inferiore dal tuo Cimitero. Distruggilo durante l'End Phase.
+  pt: |-
+    Escolha 1 monstro "Morfotrônico(a)" de Nível 4 ou menos no seu Cemitério; Invoque-o por Invocação-Especial, mas destrua-o durante a Fase Final deste turno.
+  ja: |-
+    ①：自分の墓地のレベル４以下の「Ｄ」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。この効果で特殊召喚したモンスターはこのターンのエンドフェイズに破壊される。
+  ko: |-
+    ①: 자신 묘지의 레벨 4 이하의 "D(디포머)" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 특수 소환한다. 이 효과로 특수 소환한 몬스터는 이 턴의 엔드 페이즈에 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    从自己墓地选择1只4星以下的名字带有「变形斗士」的怪兽特殊召唤。这个效果特殊召唤的怪兽在这个回合的结束阶段时破坏。
+card_type: Spell
+property: Normal
+series:
+- Junk
+images:
+- index: 1
+  image: JunkBox-DP27-JP-C.png
+  illustration: JunkBox-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: JunkBox-RGBT-EN-C-1E.jpg
+  illustration: JunkBox-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: RGBT-EN052
+    set_name: Raging Battle
+    rarities:
+    - Common
+  de:
+  - set_number: RGBT-DE052
+    set_name: Raging Battle
+    rarities:
+    - Common
+  es:
+  - set_number: RGBT-SP052
+    set_name: Raging Battle
+    rarities:
+    - Common
+  fr:
+  - set_number: RGBT-FR052
+    set_name: Raging Battle
+    rarities:
+    - Common
+  it:
+  - set_number: RGBT-IT052
+    set_name: Raging Battle
+    rarities:
+    - Common
+  pt:
+  - set_number: OP22-PT036
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  ja:
+  - set_number: RGBT-JP052
+    set_name: Raging Battle
+    rarities:
+    - Rare
+  - set_number: DE03-JP144
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  - set_number: DP27-JP016
+    set_name: 'Duelist Pack: Duelists of Pyroxene'
+    rarities:
+    - Common
+  ko:
+  - set_number: RGBT-KR052
+    set_name: Raging Battle
+    rarities:
+    - Rare
+  - set_number: DP27-KR016
+    set_name: 'Duelist Pack: Duelists of Pyroxene'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 56873
+master_duel_rarity: N

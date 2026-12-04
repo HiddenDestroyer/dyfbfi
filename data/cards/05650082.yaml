@@ -1,0 +1,232 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 11860
+password: 5650082
+name:
+  en: Storming Mirror Force
+  de: Stürmische Spiegelkraft
+  es: Fuerza de Espejo Arrolladora
+  fr: Force de Miroir Violente
+  it: Forza Riflessa Tempestosa
+  pt: Força do Espelho Tempestuosa
+  ja: <ruby>神<rt>しん</rt></ruby><ruby>風<rt>ぷう</rt></ruby>のバリア －エア・フォース－
+  ja_romaji: Shinpū no Baria -Ea Fōsu-
+  ko: 신풍의 베리어 －에어 포스－
+  ko_rr:
+  zh-TW: 神風屏障－大氣之力－
+  zh-CN: 神风防护罩 －大气之力－
+text:
+  en: |-
+    When an opponent's monster declares an attack: Return all your opponent's Attack Position monsters to the hand.
+  de: |-
+    Wenn ein Monster eines Gegners einen Angriff deklariert: Gib alle Monster deines Gegners in Angriffsposition auf die Hand zurück.
+  es: |-
+    Cuando un monstruo del adversario declara un ataque: devuelve a la mano todos los monstruos en Posición de Ataque de tu adversario.
+  fr: |-
+    Lorsqu'un monstre de l'adversaire déclare une attaque : renvoyez tous les monstres en Position d'Attaque de votre adversaire à la main.
+  it: |-
+    Quando un mostro dell'avversario dichiara un attacco: fai ritornare nella mano tutti i mostri in Posizione di Attacco del tuo avversario.
+  pt: |-
+    Quando um monstro do oponente declarar um ataque: devolva todos os monstros em Posição de Ataque do seu oponente para a mão.
+  ja: |-
+    ①：相手モンスターの攻撃宣言時に発動できる。相手フィールドの攻撃表示モンスターを全て持ち主の手札に戻す。
+  ko: |-
+    ①: 상대 몬스터의 공격 선언시에 발동할 수 있다. 상대 필드의 공격 표시 몬스터를 전부 주인의 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    ①：对手怪兽攻击宣言时可以发动。将对手场上攻击表示的怪兽全部放回手牌。
+card_type: Trap
+property: Normal
+series:
+- Mirror Trap
+images:
+- index: 1
+  image: StormingMirrorForce-STAS-EN-C-1E.png
+sets:
+  en:
+  - set_number: CORE-EN076
+    set_name: Clash of Rebellions
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-EN099
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: LEDD-ENB22
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCL-EN038
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: MAGO-EN096
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: STAS-EN012
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  de:
+  - set_number: CORE-DE076
+    set_name: Clash of Rebellions
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-DE099
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: LEDD-DEB22
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCL-DE038
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: MAGO-DE096
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: STAS-DE012
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  es:
+  - set_number: CORE-SP076
+    set_name: Clash of Rebellions
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-SP099
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: LEDD-SPB22
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCL-SP038
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: MAGO-SP096
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: STAS-SP012
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  fr:
+  - set_number: CORE-FR076
+    set_name: Clash of Rebellions
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-FR099
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: LEDD-FRB22
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCL-FR038
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: MAGO-FR096
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: STAS-FR012
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  it:
+  - set_number: CORE-IT076
+    set_name: Clash of Rebellions
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-IT099
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: LEDD-ITB22
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCL-IT038
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: MAGO-IT096
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: STAS-IT012
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  pt:
+  - set_number: CORE-PT076
+    set_name: Clash of Rebellions
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-PT099
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: LEDD-PTB22
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCL-PT038
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: MAGO-PT096
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: STAS-PT012
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  ja:
+  - set_number: CORE-JP076
+    set_name: Clash of Rebellions
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SD32-JP038
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: 22TP-JP215
+    set_name: Tournament Pack 2022 Vol.2
+    rarities:
+    - Common
+  ko:
+  - set_number: CORE-KR076
+    set_name: Clash of Rebellions
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SD32-KR038
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: ST20-SCP19
+    set_name: Starter Deck 2020 Deck Enhancement Pack
+    rarities:
+    - Super Rare
+  - set_number: SGP1-SC064
+    set_name: Time Leap Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 351217
+master_duel_rarity: SR

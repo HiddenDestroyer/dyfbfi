@@ -1,0 +1,133 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6446
+password: 5606466
+name:
+  en: D.D. Trap Hole
+  de: D.D. Fallgrube
+  es: Agujero Trampa D.D.
+  fr: Trappe D.D.
+  it: Buco Trappola D.D.
+  pt: Buraco Armadilha de uma D.D.
+  ja: <ruby>異<rt>い</rt></ruby><ruby>次<rt>じ</rt></ruby><ruby>元<rt>げん</rt></ruby>の<ruby>落<rt>お</rt></ruby>とし<ruby>穴<rt>あな</rt></ruby>
+  ja_romaji: Ijigen no Otoshiana
+  ko: 이차원의 함정 속으로
+  ko_rr: Ichawon-ui Hamjeong Sok-euro
+  zh-TW: 異次元的落穴
+  zh-CN: 异次元的落穴
+text:
+  en: |-
+    When your opponent Sets exactly 1 monster (and no other cards): Target that Set monster and 1 monster you control; destroy those targets, and if you do, banish them.
+  de: |-
+    Wenn dein Gegner genau 1 Monster (und keine anderen Karten) setzt: Wähle das gesetzte Monster und 1 Monster, das du kontrollierst; zerstöre die gewählten Ziele und falls du dies tust, verbanne sie.
+  es: |-
+    Cuando tu adversario Coloca exactamente 1 monstruo (y ninguna otra carta): selecciona ese monstruo Colocado que controla tu adversario y 1 monstruo que tú controles; destruye esos objetivos y, si lo haces, destiérralos.
+  fr: |-
+    Lorsque votre adversaire Pose exactement 1 monstre (et aucune autre carte) : ciblez le monstre Posé et 1 monstre que vous contrôlez ; détruisez les cibles, et si vous le faites, bannissez-les.
+  it: |-
+    Quando il tuo avversario Posiziona esattamente 1 mostro (e nessun'altra carta): scegli come bersaglio quel mostro Posizionato e 1 mostro che controlli; distruggi quei bersagli e, se lo fai, bandiscili.
+  pt: |-
+    Quando seu oponente Baixar exatamente 1 monstro (e nenhum outro card): escolha esse monstro Baixado e 1 monstro que você controla; destrua os alvos e, se isso acontecer, bana-os.
+  ja: |-
+    相手がモンスター１体を守備表示でセットした時に発動する事ができる。セットしたそのモンスター１体と自分フィールド上のモンスター１体を破壊してゲームから除外する。
+  ko: |-
+    상대가 몬스터 1장을 수비 표시로 세트했을 때 발동할 수 있다. 세트한 그 몬스터 1장과 자신 필드 위의 몬스터 1장을 파괴하고 게임에서 제외한다.
+  zh-TW:
+  zh-CN: |-
+    对方把1只怪兽守备表示盖放时才能发动。盖放的那1只怪兽和自己场上1只怪兽破坏并从游戏中除外。
+card_type: Trap
+property: Normal
+series:
+- D.D.
+- Trap Hole
+images:
+- index: 1
+  image: DDTrapHole-LCJW-EN-C-1E.png
+sets:
+  en:
+  - set_number: CRV-EN057
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: LCJW-EN275
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DR04-EN057
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: CRV-DE057
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: LCJW-DE275
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: CRV-SP057
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: LCJW-SP275
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: CRV-FR057
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: LCJW-FR275
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: CRV-IT057
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: LCJW-IT275
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  pt:
+  - set_number: CRV-PT057
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: LCJW-PT275
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  ja:
+  - set_number: CRV-JP057
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+  - set_number: EE04-JP057
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: CRV-KR057
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: HGP4-KR057
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 2761
+master_duel_rarity: N

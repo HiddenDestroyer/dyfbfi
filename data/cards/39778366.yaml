@@ -1,0 +1,169 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12588
+password: 39778366
+name:
+  en: Union Scramble
+  de: Union-Alarmstart
+  es: Rebatiña de la Unión
+  fr: Union d'Urgence
+  it: Mucchio Unione
+  pt: Avanço da União
+  ja: スクランブル・ユニオン
+  ja_romaji: Sukuranburu Yunion
+  ko: 스크램블 유니온
+  ko_rr:
+  zh-TW: 聯合緊急出動
+  zh-CN: 急动联合
+text:
+  en: |-
+    Target up to 3 of your banished LIGHT Machine Normal Monsters and/or LIGHT Machine Union monsters; Special Summon them. During either player's turn, except the turn this card was sent to the GY: You can banish this card from your GY, then target 1 of your banished LIGHT Machine Normal Monsters or LIGHT Machine Union monsters; return it to the hand. You can only activate 1 "Union Scramble" per turn.
+  de: |-
+    Wähle bis zu 3 deiner verbannten Normalen LICHT Maschine-Monster und/oder LICHT Maschine-Union-Monster; beschwöre sie als Spezialbeschwörung. Während des Spielzugs eines beliebigen Spielers, außer in dem Spielzug, in dem diese Karte auf den Friedhof gelegt wurde: Du kannst diese Karte von deinem Friedhof verbannen und dann 1 deiner verbannten Normalen LICHT Maschine-Monster oder LICHT Maschine-Union-Monster wählen; gib es auf die Hand zurück. Du kannst nur 1 „Union-Alarmstart“ pro Spielzug aktivieren.
+  es: |-
+    Selecciona hasta 3 de tus Monstruos Normales Máquina de LUZ desterrados y/o monstruos de Unión Máquina de LUZ desterrados; Invócalos de Modo Especial. Durante el turno de cualquier jugador, excepto en el turno en el que esta carta fue mandada al Cementerio: puedes desterrar esta carta en tu Cementerio, y después selecciona 1 de tus Monstruos Normales Máquina de LUZ desterrados o monstruos de Unión Máquina de LUZ desterrados; devuélvelo a la mano. Sólo puedes activar 1 "Rebatiña de la Unión" por turno.
+  fr: |-
+    Ciblez max. 3 de vos Monstres Normaux LUMIÈRE Machine et/ou monstres Union LUMIÈRE Machine bannis ; Invoquez-les Spécialement. Durant le tour de chaque joueur, sauf le tour où cette carte a été envoyée au Cimetière : vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez 1 de vos Monstres Normaux LUMIÈRE Machine ou monstres Union LUMIÈRE Machine bannis ; renvoyez-le à la main. Vous ne pouvez activer qu'1 "Union d'Urgence" par tour.
+  it: |-
+    Scegli come bersaglio fino a 3 dei tuoi Mostri Normali LUCE Macchina e/o mostri Unione LUCE Macchina banditi; Evocali Specialmente. Durante il turno di qualsiasi giocatore, eccetto nel turno in cui questa carta è stata mandata al Cimitero: puoi bandire questa carta dal tuo Cimitero, poi scegliere come bersaglio 1 dei tuoi Mostri Normali LUCE Macchina o mostri Unione LUCE Macchina banditi; fallo ritornare nella mano. Puoi attivare solo 1 "Mucchio Unione" per turno.
+  pt: |-
+    Escolha até 3 dos seus Monstros Normais Máquina de LUZ banidos e/ou monstros União Máquina de LUZ; Invoque-os por Invocação-Especial. Durante o turno de qualquer duelista, exceto no turno em que este card foi enviado para o Cemitério: você pode banir este card do seu Cemitério e, depois, escolha 1 dos seus Monstros Normais Máquina de LUZ banidos ou monstros União Máquina de LUZ; devolva-o para a mão. Você só pode ativar 1 "Avanço da União" por turno.
+  ja: |-
+    「スクランブル・ユニオン」は１ターンに１枚しか発動できない。①：除外されている自分の機械族・光属性の、通常モンスターまたはユニオンモンスターを３体まで対象として発動できる。そのモンスターを特殊召喚する。②：墓地のこのカードを除外し、除外されている自分の機械族・光属性の、通常モンスターまたはユニオンモンスター１体を対象として発動できる。そのモンスターを手札に戻す。この効果はこのカードが墓地へ送られたターンには発動できない。
+  ko: |-
+    "스크램블 유니온"은 1턴에 1장밖에 발동할 수 없다. ①: 제외되어 있는 자신의 기계족 / 빛 속성의, 일반 몬스터 또는 유니온 몬스터를 3장까지 대상으로 하고 발동할 수 있다. 그 몬스터를 특수 소환한다. ②: 묘지의 이 카드를 제외하고, 제외되어 있는 자신의 기계족 / 빛 속성의, 일반 몬스터 또는 유니온 몬스터 1장을 대상으로 하여 발동할 수 있다. 그 몬스터를 패로 되돌린다. 이 효과는 이 카드가 묘지로 보내진 턴에는 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。①：以自己除外状态的最多３只机械族・光属性的、通常怪兽或联合怪兽为对象可以发动。将该怪兽特殊召唤。②：从墓地将不是在此回合被送至墓地的此卡除外，以自己除外状态的１只机械族・光属性的、通常怪兽或联合怪兽为对象可以发动。将该怪兽放回手牌。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: UnionScramble-SDKS-JP-NPR.png
+  illustration: UnionScramble-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: UnionScramble-SBC2-NA-C-1E.png
+  illustration: UnionScramble-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: SDKS-EN030
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: MAGO-EN104
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SBCB-EN082
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-EN015
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  - set_number: SBC2-ENB16
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  de:
+  - set_number: SDKS-DE030
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: MAGO-DE104
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SBCB-DE082
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-DE015
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  es:
+  - set_number: SDKS-SP030
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: MAGO-SP104
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SBCB-SP082
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-SP015
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: SDKS-FR030
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: MAGO-FR104
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SBCB-FR082
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-FR015
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  it:
+  - set_number: SDKS-IT030
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: MAGO-IT104
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SBCB-IT082
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-IT015
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: SDKS-PT030
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: MAGO-PT104
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: STP4-PT015
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: SDKS-JP032
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: SDKS-KR032
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DP29-SC039
+    set_name: 'Duelist Pack: Duelists of Brilliance'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 472381
+master_duel_rarity: R

@@ -1,0 +1,143 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5739
+password: 55348096
+name:
+  en: Arsenal Robber
+  de: Räuber der Waffenkammer
+  es: Ladrón del Arsenal
+  fr: Voleur de l'Arsenal
+  it: Ladro dell'Arsenale
+  pt: Ladrão de Arsenáis
+  ja: <ruby>武<rt>ぶ</rt></ruby><ruby>器<rt>き</rt></ruby><ruby>庫<rt>こ</rt></ruby><ruby>荒<rt>あ</rt></ruby>らし
+  ja_romaji: Bukiko Arashi
+  ko: 무기창고 도굴꾼
+  ko_rr:
+  zh-TW: 武器庫盜賊
+  zh-CN: 武器库盗贼
+text:
+  en: |-
+    Your opponent selects 1 Equip Spell Card from his/her Deck and sends it to the Graveyard.
+  de: |-
+    Dein Gegner wählt 1 Ausrüstungszauberkarte aus seinem Deck und legt sie auf den Friedhof.
+  es: |-
+    Tu adversario selecciona 1 Carta Mágica de Equipo de su Deck y la manda al Cementerio.
+  fr: |-
+    Votre adversaire sélectionne 1 Carte Magie d'Équipement de son Deck et l'envoie au Cimetière.
+  it: |-
+    Il tuo avversario sceglie 1 Carta Magia Equipaggiamento dal suo Deck e la manda al Cimitero.
+  pt: |-
+    O seu adversário escolhe 1 Card de Magia de Equipamento do seu próprio Deck e envia-o para o Cemitério.
+  ja: |-
+    相手はデッキから装備魔法カードを１枚選択して墓地へ送る。
+  ko: |-
+    상대는 덱에서 장착 마법 카드를 1장 선택하고 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    对方从卡组选择1张装备魔法卡送去墓地。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ArsenalRobber-EE1-JP-C.jpg
+  illustration: ArsenalRobber-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: ArsenalRobber-DCR-EN-C-UE-25thAnniversaryEdition.png
+  illustration: ArsenalRobber-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DR1-EN210
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-EN048
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-EN048
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: DCR-048
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE210
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-DE048
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-DE048
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP210
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-SP048
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR210
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-FR048
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-FR048
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT210
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-IT048
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-IT048
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT210
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-PT048
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 304-048
+    set_name: Power of the Guardian
+    rarities:
+    - Common
+  - set_number: EE1-JP210
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: DCR-KR048
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: HGP1-KR210
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 15450
+master_duel_rarity: N

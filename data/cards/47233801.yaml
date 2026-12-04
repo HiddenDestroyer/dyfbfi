@@ -1,0 +1,118 @@
+konami_id: 5536
+password: 47233801
+name:
+  en: Dark Snake Syndrome
+  de: Dunkelschlangen-Syndrom
+  es: Síndrome de la Serpiente Oscura
+  fr: Syndrome du Serpent des Ténèbres
+  it: Sindrome Serpente Oscuro
+  pt: Síndroma da Cobra das Trevas
+  ja: <ruby>黒<rt>こく</rt></ruby><ruby>蛇<rt>じゃ</rt></ruby><ruby>病<rt>びょう</rt></ruby>
+  ja_romaji: Kokujabyō
+  ko: 흑사병
+  ko_rr:
+  zh-TW: 黑蛇病
+  zh-CN: 黑蛇病
+text:
+  en: |-
+    During each of your Standby Phases: Inflict damage to both players. This damage begins at 200 and is doubled during each of your following Standby Phases.
+  de: |-
+    Während jeder deiner Standby Phasen: Füge beiden Spielern Schaden zu. Dieser Schaden beginnt bei 200 und wird während jeder deiner folgenden Standby Phasen verdoppelt.
+  es: |-
+    Durante cada una de tus Standby Phases: inflige daño a ambos jugadores. Este daño empieza en 200 puntos y se duplica en cada una de tus siguientes Standby Phases.
+  fr: |-
+    Durant chacune de vos Standby Phases : infligez des dommages à chaque joueur. Les dommages commencent à 200 et sont doublés durant chacune de vos prochaines Standby Phases.
+  it: |-
+    Durante ogni tua Standby Phase: infliggi danno a entrambi i giocatori. Il danno inizia da 200 e viene raddoppiato durante ognuna delle tue successive Standby Phase.
+  pt: |-
+    Inflija dano aos seus e aos Life Points do seu adversário durante cada uma das suas Standby Phases. O primeiro dano começa nos 200 pontos e duplica em cada uma das seguintes Standby Phases.
+  ja: |-
+    自分のスタンバイフェイズ毎にお互いのライフに２００ポイントダメージを与える。２ターン目以降自分のスタンバイフェイズ毎にダメージは倍になる。
+  ko: |-
+    자신의 스텐바이 페이즈마다 서로의 라이프에 200 포인트 데미지를 준다. 2턴째 이후 자신의 스텐바이 페이즈마다 데미지는 배가 된다.
+  zh-TW:
+  zh-CN: |-
+    每次自己的准备阶段给与双方基本分200分伤害。第2回合以后每次自己的准备阶段伤害变成2倍。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: DarkSnakeSyndrome-LCYW-EN-R-1E.jpg
+sets:
+  en:
+  - set_number: DR1-EN035
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: LCYW-EN271
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Rare
+  - set_number: PGD-087
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE035
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: LCYW-DE271
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Rare
+  es:
+  - set_number: DR1-SP035
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: LCYW-SP271
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Rare
+  fr:
+  - set_number: DR1-FR035
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: LCYW-FR271
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Rare
+  it:
+  - set_number: DR1-IT035
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: LCYW-IT271
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Rare
+  pt:
+  - set_number: DR1-PT035
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  ja:
+  - set_number: 301-035
+    set_name: The New Ruler
+    rarities:
+    - Common
+  - set_number: EE1-JP035
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR087
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  - set_number: HGP1-KR035
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16132
+master_duel_rarity: R

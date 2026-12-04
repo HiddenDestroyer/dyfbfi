@@ -1,0 +1,135 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 11157
+password: 81954378
+name:
+  en: Reaper Scythe - Dreadscythe
+  de: Brachialsense
+  es: Guadaña de la Parca - Miedoguadaña
+  fr: La Faux de la Grande Faucheuse
+  it: Falce del Mietitore
+  pt: Foice da Morte - Ceiforror
+  ja: <ruby>死<rt>しに</rt></ruby><ruby>神<rt>がみ</rt></ruby>の<ruby>大<rt>おお</rt></ruby><ruby>鎌<rt>がま</rt></ruby>－デスサイス
+  ja_romaji: Shinigami no Ōgama - Desusaisu
+  ko: 사신의 큰 낫－데스사이스
+  ko_rr:
+  zh-TW: 死神的大鐮－戴思塞斯
+  zh-CN: 死神的大镰－迪斯赛斯
+text:
+  en: |-
+    Equip only to "Guardian Dreadscythe". It gains 500 ATK for each monster in the GYs.
+  de: |-
+    Rüste nur „Wächter Brachialsense“ mit dieser Karte aus. Er erhält 500 ATK für jedes Monster in den Friedhöfen.
+  es: |-
+    Sólo puede ser equipada a "Guardián Miedoguadaña". Éste gana 500 ATK por cada monstruo en los Cementerios.
+  fr: |-
+    Équipable uniquement à "Gardien Assassin à la Faux". Il gagne 500 ATK pour chaque monstre dans les Cimetières.
+  it: |-
+    Equipaggia solo a "Falce del Terrore Guardiana". Esso guadagna 500 ATK per ogni mostro nei Cimiteri.
+  pt: |-
+    Só pode ser equipado a "Guardião Ceiforror". Ele ganha 500 de ATK para cada monstro que estiver em qualquer Cemitério.
+  ja: |-
+    「ガーディアン・デスサイス」にのみ装備可能。①：装備モンスターの攻撃力は、お互いの墓地のモンスターの数×５００アップする。
+  ko: |-
+    "가디언 데스사이스"에만 장착 가능. ①: 장착 몬스터의 공격력은, 서로의 묘지 몬스터의 수 × 500 올린다.
+  zh-TW:
+  zh-CN: |-
+    「守护者·戴思塞斯/ガーディアン・デスサイス」才能装备。①：装备怪兽的攻击力上升双方墓地的怪兽数量×500。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: ReaperScytheDreadscythe-DLCS-EN-C-1E.png
+sets:
+  en:
+  - set_number: DRLG-EN012
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-EN050
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-EN014
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  de:
+  - set_number: DRLG-DE012
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-DE050
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-DE014
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  es:
+  - set_number: DRLG-SP012
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-SP050
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-SP014
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  fr:
+  - set_number: DRLG-FR012
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-FR050
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-FR014
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  it:
+  - set_number: DRLG-IT012
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-IT050
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-IT014
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  pt:
+  - set_number: DRLG-PT012
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-PT050
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-PT014
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  ja:
+  - set_number: CPL1-JP012
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Common
+  ko:
+  - set_number: CPL1-KR012
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10994
+master_duel_rarity: R

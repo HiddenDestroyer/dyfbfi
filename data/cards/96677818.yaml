@@ -1,0 +1,126 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5676
+password: 96677818
+name:
+  en: Spellbook Organization
+  de: Magiebuchsammlung
+  es: Ordenando el Libro de Magia
+  fr: Rangement Livre de Magie
+  it: Organizzazione del Libro di Magia
+  pt: Classificar Livro de Magia
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>導<rt>どう</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>整<rt>せい</rt></ruby><ruby>理<rt>り</rt></ruby>
+  ja_romaji: Madōsho Seiri
+  ko: 마도서 정리
+  ko_rr:
+  zh-TW: 魔導書整理
+  zh-CN: 魔导书整理
+text:
+  en: |-
+    Look at the top 3 cards of your Deck, then return them to the top of the Deck in any order.
+  de: |-
+    Sieh dir die obersten 3 Karten deines Decks an und lege sie dann in beliebiger Reihenfolge auf das Deck zurück.
+  es: |-
+    Mira las 3 cartas superiores de tu Deck, y después devuélvelas a la parte superior del Deck en cualquier orden.
+  fr: |-
+    Regardez les 3 cartes du dessus de votre Deck, puis renvoyez-les au-dessus du Deck dans l'ordre de votre choix.
+  it: |-
+    Guarda le prime 3 carte del tuo Deck, poi falle ritornare in cima al Deck in qualsiasi ordine.
+  pt: |-
+    Veja os 3 cards do topo do seu Deck, arranje-os na ordem desejada, e devolva-os para o topo do Deck. O seu adversário não pode ver os cards.
+  ja: |-
+    自分のデッキの上から３枚カードをめくり好きな順番でデッキの上に戻す。相手はそのカードを確認できない。
+  ko: |-
+    자신의 덱의 위에서 카드를 3장 넘겨 좋아하는 순서대로 덱의 위로 되돌린다. 상대는 그 카드를 확인할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    从自己卡组上面把3张卡翻开用喜欢的顺序回到卡组上面。对方不能把那些卡确认。
+card_type: Spell
+property: Quick-Play
+series:
+- Prophecy
+- Spellbook
+images:
+- index: 1
+  image: SpellbookOrganization-GLD5-EN-C-LE.png
+sets:
+  en:
+  - set_number: DR1-EN148
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: GLD5-EN041
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: MFC-093
+    set_name: Magician's Force
+    rarities:
+    - Short Print
+  de:
+  - set_number: DR1-DE148
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: GLD5-DE041
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP148
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: GLD5-SP041
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR148
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: GLD5-FR041
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT148
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: GLD5-IT041
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT148
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  ja:
+  - set_number: 303-039
+    set_name: Champion of Black Magic
+    rarities:
+    - Common
+  - set_number: SY2-031
+    set_name: 'Structure Deck: Yugi Volume 2'
+    rarities:
+    - Common
+  - set_number: EE1-JP148
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR093
+    set_name: Magician's Force
+    rarities:
+    - Common
+  - set_number: HGP1-KR148
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 13123
+master_duel_rarity: N

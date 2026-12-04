@@ -1,0 +1,147 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4896
+password: 82003859
+name:
+  en: Toll
+  de: Tribut
+  es: Peaje
+  fr: Péage
+  it: Pedaggio
+  pt: Pedágio
+  ja: <ruby>通<rt>つう</rt></ruby><ruby>行<rt>こう</rt></ruby><ruby>税<rt>ぜい</rt></ruby>
+  ja_romaji: Tsūkōzei
+  ko: 통행세
+  ko_rr:
+  zh-TW: 通行稅
+  zh-CN: 通行税
+text:
+  en: |-
+    Each player must pay 500 Life Points to declare an attack.
+  de: |-
+    Jeder Spieler muss 500 Life Points zahlen, um einen Angriff zu deklarieren.
+  es: |-
+    Cada jugador debe pagar 500 Life Points para declarar un ataque.
+  fr: |-
+    Tant que cette carte reste face recto sur le Terrain, vous et votre adversaire ne pouvez attaquer sans payer 500 Life Points pour chacune des attaques des monstres.
+  it: |-
+    Fino a quando questa carta rimane scoperta sul Terreno, sia tu che il tuo avversario per attaccare dovete pagare 500 Life Points per mostro.
+  pt: |-
+    Cada duelista deve pagar 500 PV para declarar um ataque.
+  ja: |-
+    お互いのプレイヤーは５００ライフポイントを払わなければ、攻撃宣言をする事ができない。
+  ko: |-
+    양쪽의 플레이어는 공격을 실행할 경우, 500 라이프 포인트를 지불하고 공격 선언을 해야 한다.
+  zh-TW:
+  zh-CN: |-
+    双方玩家若不支付500基本分，不能攻击宣言。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: Toll-SRL-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DB1-EN019
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-EN034
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: SRL-EN034
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRL-034
+    set_name: Magic Ruler
+    rarities:
+    - Super Short Print
+  - set_number: SRL-034
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: MRL-E034
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  de:
+  - set_number: SRL-G034
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: DB1-DE019
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-DE034
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: SDH-S034
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: DB1-SP019
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-SP034
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F034
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: SRL-FR034
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I034
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: SRL-IT034
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: SRL-PT034
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: MR-34
+    set_name: Magic Ruler (Japanese)
+    rarities:
+    - Rare
+  - set_number: DL1-023
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: BE1-JP019
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP016
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: SRL-K034
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: BP1-KR019
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 3373
+master_duel_rarity: R

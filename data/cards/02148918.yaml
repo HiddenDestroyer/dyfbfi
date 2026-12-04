@@ -1,0 +1,109 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9943
+password: 2148918
+name:
+  en: Armor Ninjitsu Art of Rust Mist
+  de: Rüstungs-Ninjitsu-Kunst des Rostnebels
+  es: Armadura Ninjitsu Arte de la Bruma Oxidante
+  fr: Art Ninjitsu Armure de Brume de Rouille
+  it: Armatura Arte Ninjitsu della Nebbia Ruggine
+  pt: Habilidade Ninjitsu da Névoa Oxidante
+  ja: <ruby>機<rt>き</rt></ruby><ruby>甲<rt>こう</rt></ruby><ruby>忍<rt>にん</rt></ruby><ruby>法<rt>ぽう</rt></ruby>ラスト・ミスト
+  ja_romaji: Kikō Ninpō Rasuto Misuto
+  ko: 기갑인법 러스트 미스트
+  ko_rr:
+  zh-TW: 機甲忍法 銹蝕之霧
+  zh-CN: 机甲忍法・锈蚀之雾
+text:
+  en: |-
+    When a monster(s) is Special Summoned to your opponent's field, if you control a "Ninja" monster: Halve the current ATK of that Special Summoned monster(s).
+  de: |-
+    Wenn ein oder mehr Monster als Spezialbeschwörung auf die Spielfeldseite deines Gegners beschworen werden, falls du ein „Ninja“-Monster kontrollierst: Halbiere die derzeitigen ATK der als Spezialbeschwörung beschworenen Monster.
+  es: |-
+    Cuando uno o más monstruos son Invocados de Modo Especial al Campo de tu adversario, si controlas un monstruo "Ninja": divide a la mitad el ATK en este momento de ese o esos monstruos Invocados de Modo Especial.
+  fr: |-
+    Lorsqu'un ou plusieurs monstres sont Invoqués Spécialement sur le Terrain de votre adversaire, si vous contrôlez un monstre "Ninja" : divisez par deux l'ATK actuelle de ces monstres Invoqués Spécialement.
+  it: |-
+    Quando uno o più mostri vengono Evocati Specialmente sul Terreno del tuo avversario, se controlli un mostro "Ninja": dimezza l'ATK di quei mostri Evocati Specialmente.
+  pt: |-
+    Quando um ou mais monstros forem Invocados por Invocação-Especial no campo do seu oponente, se você controlar um monstro "Ninja": diminua pela metade o ATK atual desse(s) monstro(s) Invocado(s) por Invocação-Especial.
+  ja: |-
+    自分フィールド上に「忍者」と名のついたモンスターが存在し、相手フィールド上にモンスターが特殊召喚された時、その特殊召喚したモンスターの攻撃力を半分にする。
+  ko: |-
+    자신 필드 위에 "첩자"라는 이름이 붙은 몬스터가 존재하고, 상대 필드 위에 몬스터가 특수 소환되었을 때, 그 특수 소환한 몬스터의 공격력을 절반으로 한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有名字带有「忍者」的怪兽存在，对方场上有怪兽特殊召唤时，那些特殊召唤的怪兽的攻击力变成一半。
+card_type: Trap
+property: Continuous
+series:
+- Ninjitsu Art
+images:
+- index: 1
+  image: ArmorNinjitsuArtofRustMist-SHVA-EN-SR-1E.png
+sets:
+  en:
+  - set_number: ORCS-EN069
+    set_name: Order of Chaos
+    rarities:
+    - Super Rare
+  - set_number: SHVA-EN030
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  de:
+  - set_number: ORCS-DE069
+    set_name: Order of Chaos
+    rarities:
+    - Super Rare
+  - set_number: SHVA-DE030
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  es:
+  - set_number: ORCS-SP069
+    set_name: Order of Chaos
+    rarities:
+    - Super Rare
+  - set_number: SHVA-SP030
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: ORCS-FR069
+    set_name: Order of Chaos
+    rarities:
+    - Super Rare
+  - set_number: SHVA-FR030
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  it:
+  - set_number: ORCS-IT069
+    set_name: Order of Chaos
+    rarities:
+    - Super Rare
+  - set_number: SHVA-IT030
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: SHVA-PT030
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: ORCS-JP069
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  ko:
+  - set_number: ORCS-KR069
+    set_name: Order of Chaos
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 187687
+master_duel_rarity: R

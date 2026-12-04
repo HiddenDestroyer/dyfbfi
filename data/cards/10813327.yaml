@@ -1,0 +1,271 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 13634
+password: 10813327
+name:
+  en: Waking the Dragon
+  de: Den Drachen wecken
+  es: Despertando al Dragón
+  fr: Réveil du Dragon
+  it: Risvegliare il Drago
+  pt: Despertar o Dragão
+  ja: やぶ<ruby>蛇<rt>へび</rt></ruby>
+  ja_romaji: Yabuhebi
+  ko: 긁어 부스럼
+  ko_rr: Geulk-eo Buseureom
+  zh-TW: 打草蛇
+  zh-CN: 打草蛇
+text:
+  en: |-
+    If this Set card in its owner's control has left the field because of an opponent's effect, and is now in the GY or banished: You can Special Summon 1 monster from your Deck or Extra Deck.
+  de: |-
+    Falls diese gesetzte Karte, die ihr Besitzer kontrolliert, das Spielfeld durch einen Effekt eines Gegners verlassen hat und jetzt im Friedhof liegt oder verbannt ist: Du kannst 1 Monster als Spezialbeschwörung von deinem Deck oder Extra Deck beschwören.
+  es: |-
+    Si esta carta Colocada controlada por su dueño dejó el Campo por un efecto del adversario, y ahora está en el Cementerio o desterrada: puedes Invocar 1 monstruo de Modo Especial desde tu Deck o Deck Extra.
+  fr: |-
+    Si cette carte Posée contrôlée par son propriétaire a quitté le Terrain à cause d'un effet de l'adversaire et est maintenant dans le Cimetière ou bannie : vous pouvez Invoquer Spécialement 1 monstre depuis votre Deck ou Extra Deck.
+  it: |-
+    Se questa carta Posizionata sotto il controllo del suo proprietario ha lasciato il Terreno a causa di un effetto dell'avversario, e ora è nel Cimitero o bandita: puoi Evocare Specialmente 1 mostro dal tuo Deck o Extra Deck.
+  pt: |-
+    Se este card Baixado sob o controle do seu dono deixou o campo devido a um efeito do oponente e agora estiver no Cemitério ou banido: você pode Invocar por Invocação-Especial 1 monstro do seu Deck ou Deck Adicional.
+  ja: |-
+    ①：セットされているこのカードが相手の効果でフィールドから離れ、墓地へ送られた場合または除外された場合に発動できる。デッキ・ＥＸデッキからモンスター１体を特殊召喚する。
+  ko: |-
+    ①: 세트되어 있는 이 카드가 상대 효과로 필드에서 벗어나, 묘지로 보내졌을 경우 또는 제외되었을 경우에 발동할 수 있다. 덱 / 엑스트라 덱에서 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：被放置的此卡因对手的效果从场上离开、并被送至墓地的情况下，或者是被除外的情况下可以发动。从牌组・额外牌组将1只怪兽特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: WakingtheDragon-SDAZ-EN-C-1E.png
+sets:
+  en:
+  - set_number: FLOD-EN080
+    set_name: Flames of Destruction
+    rarities:
+    - Short Print
+  - set_number: OP08-EN012
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  - set_number: MP19-EN053
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: MYFI-EN060
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SBTK-EN045
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP3-EN014
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SDAZ-EN040
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  de:
+  - set_number: FLOD-DE080
+    set_name: Flames of Destruction
+    rarities:
+    - Short Print
+  - set_number: OP08-DE012
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  - set_number: MP19-DE053
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: MYFI-DE060
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SBTK-DE045
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP3-DE014
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SDAZ-DE040
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  es:
+  - set_number: FLOD-SP080
+    set_name: Flames of Destruction
+    rarities:
+    - Short Print
+  - set_number: OP08-SP012
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  - set_number: MP19-SP053
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: MYFI-SP060
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SBTK-SP045
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP3-SP014
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SDAZ-SP040
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  fr:
+  - set_number: FLOD-FR080
+    set_name: Flames of Destruction
+    rarities:
+    - Short Print
+  - set_number: OP08-FR012
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  - set_number: MP19-FR053
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: MYFI-FR060
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SBTK-FR045
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP3-FR014
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SDAZ-FR040
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  it:
+  - set_number: FLOD-IT080
+    set_name: Flames of Destruction
+    rarities:
+    - Short Print
+  - set_number: OP08-IT012
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  - set_number: MP19-IT053
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: MYFI-IT060
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SBTK-IT045
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP3-IT014
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SDAZ-IT040
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  pt:
+  - set_number: FLOD-PT080
+    set_name: Flames of Destruction
+    rarities:
+    - Short Print
+  - set_number: OP08-PT012
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  - set_number: MP19-PT053
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: MYFI-PT060
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SBTK-PT045
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  - set_number: STP3-PT014
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SDAZ-PT040
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  ja:
+  - set_number: FLOD-JP080
+    set_name: Flames of Destruction
+    rarities:
+    - Normal Rare
+  - set_number: DBMF-JP045
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SD43-JP040
+    set_name: 'Structure Deck: Alba Strike'
+    rarities:
+    - Common
+  - set_number: 26TP-JP110
+    set_name: Tournament Pack 2026 Vol.1
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: FLOD-KR080
+    set_name: Flames of Destruction
+    rarities:
+    - Normal Rare
+  - set_number: DBMF-KR045
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SD43-KR040
+    set_name: 'Structure Deck: Alba Strike'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DBMF-SC045
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SD43-SC040
+    set_name: 'Structure Deck: Alba Strike'
+    rarities:
+    - Common
+  - set_number: LOCH-SC078
+    set_name: 'Limit Over Collection: The Heroes'
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Ultimate Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 548640
+master_duel_rarity: UR

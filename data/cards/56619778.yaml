@@ -1,0 +1,96 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 16430
+password: 56619778
+name:
+  en: Lyrilusc - Bird Strike
+  de: Lyrikliedervogel - Vogelschlag
+  es: Lirilusc - Golpe de Ave
+  fr: Lyrilusc - Coup d'Oiseau
+  it: Lirilusc - Colpo dell'Uccello
+  pt: Lirilusc - Golpe do Pássaro
+  ja: <ruby>ＬＬ<rt>リリカル・ルスキニア</rt></ruby>－バード・ストライク
+  ja_romaji: Ririkaru Rusukinia - Bādo Sutoraiku
+  ko: <ruby>LL<rt>리리컬 루스키니아</rt></ruby>－버드 스트라이크
+  ko_rr: Ririkeol Ruseukinia - Beodeu Seuteuraikeu
+  zh-TW: 抒情歌鴝－鳥擊
+  zh-CN: 抒情歌鸲－鸟击
+text:
+  en: |-
+    If you control a "Lyrilusc" monster: Negate the effects of all face-up monsters your opponent currently controls, until the end of this turn. You can only activate 1 "Lyrilusc - Bird Strike" per turn.
+  de: |-
+    Falls du ein „Lyrikliedervogel“-Monster kontrollierst: Annulliere bis zum Ende dieses Spielzugs die Effekte aller offenen Monster, die dein Gegner derzeit kontrolliert. Du kannst nur 1 „Lyrikliedervogel - Vogelschlag“ pro Spielzug aktivieren.
+  es: |-
+    Si controlas un monstruo "Lirilusc": hasta el final de este turno, niega los efectos de todos los monstruos boca arriba que tu adversario controle en este momento. Sólo puedes activar 1 "Lirilusc - Golpe de Ave" por turno.
+  fr: |-
+    Si vous contrôlez un monstre "Lyrilusc" : jusqu'à la fin de ce tour, annulez les effets de tous les monstres face recto actuellement contrôlés par votre adversaire. Vous ne pouvez activer qu'1 "Lyrilusc - Coup d'Oiseau" par tour.
+  it: |-
+    Se controlli un mostro "Lirilusc": annulla gli effetti di tutti i mostri scoperti attualmente controllati dal tuo avversario, fino alla fine di questo turno. Puoi attivare solo 1 "Lirilusc - Colpo dell'Uccello" per turno.
+  pt: |-
+    Se você controlar um monstro "Lirilusc": até o final deste turno, negue os efeitos de todos os monstros com a face para cima que seu oponente controla atualmente. Você só pode ativar 1 "Lirilusc - Golpe do Pássaro" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドに「ＬＬ」モンスターが存在する場合に発動できる。相手フィールドの全ての表側表示モンスターの効果はターン終了時まで無効化される。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드에 "LL(리리컬 루스키니아)" 몬스터가 존재할 경우에 발동할 수 있다. 상대 필드의 모든 앞면 표시 몬스터의 효과는 턴 종료시까지 무효화된다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：在自己场上有"抒情歌鸲"怪兽存在的情况下可以发动。对手场上所有的表侧表示怪兽的效果直至回合结束时为止无效化。
+card_type: Spell
+property: Normal
+series:
+- Lyrilusc
+images:
+- index: 1
+  image: LyriluscBirdStrike-BROL-EN-ScR-1E.png
+sets:
+  en:
+  - set_number: BROL-EN036
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  de:
+  - set_number: BROL-DE036
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  es:
+  - set_number: BROL-SP036
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  fr:
+  - set_number: BROL-FR036
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  it:
+  - set_number: BROL-IT036
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  pt:
+  - set_number: BROL-PT036
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  ja:
+  - set_number: AC01-JP036
+    set_name: Animation Chronicle 2021
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: AC01-KR036
+    set_name: Animation Chronicle 2021
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DP25-SC057
+    set_name: 'Duelist Pack: Duelists of Whirlwind'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 708356
+master_duel_rarity: N

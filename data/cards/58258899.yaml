@@ -1,0 +1,106 @@
+konami_id: 9525
+password: 58258899
+name:
+  en: TGX300
+  de: TGX300
+  es: TGX300
+  fr: TGX300
+  it: TGX300
+  pt: TGX300
+  ja: ＴＧＸ３００
+  ja_romaji: Tī Jī Ekkusu Surī Handoreddo
+  ko: TGX300
+  ko_rr:
+  zh-TW: TGX300
+  zh-CN: TGX300
+text:
+  en: |-
+    All face-up monsters you control gain 300 ATK for each "T.G." monster you control.
+  de: |-
+    Alle offenen Monster, die du kontrollierst, erhalten 300 ATK für jedes „T.G.“-Monster, das du kontrollierst.
+  es: |-
+    Todos los monstruos boca arriba que controles ganan 300 ATK por cada monstruo "T.G." que controles.
+  fr: |-
+    Tous les monstres face recto que vous contrôlez gagnent 300 ATK pour chaque monstre "T.G." que vous contrôlez.
+  it: |-
+    Tutti i mostri scoperti che controlli guadagnano 300 ATK per ogni mostro "T.G." che controlli.
+  pt: |-
+    Todos os monstros com a face para cima que você controla ganham 300 de ATK para cada monstro "T.G." que você controla.
+  ja: |-
+    自分フィールド上に表側表示で存在する「ＴＧ」と名のついたモンスター１体につき、自分フィールド上に表側表示で存在するモンスターの攻撃力は３００ポイントアップする。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "TG(테크지너스)"라는 이름이 붙은 몬스터 1장당, 자신 필드 위에 앞면 표시로 존재하는 몬스터의 공격력은 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的名字带有「科技属」的怪兽每有1只，自己场上表侧表示存在的怪兽的攻击力上升300。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: TGX300-LC5D-EN-C-1E.png
+sets:
+  en:
+  - set_number: EXVC-EN054
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-EN218
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: EXVC-DE054
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-DE218
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: EXVC-SP054
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-SP218
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: EXVC-FR054
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-FR218
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: EXVC-IT054
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-IT218
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT218
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: EXVC-JP054
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  ko:
+  - set_number: EXVC-KR054
+    set_name: Extreme Victory
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 153109
+master_duel_rarity: N

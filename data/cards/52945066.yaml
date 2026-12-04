@@ -1,0 +1,159 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 14516
+password: 52945066
+name:
+  en: Marincess Wave
+  de: Marinzessin-Welle
+  es: Ola Marincesa
+  fr: Vague Marincesse
+  it: Onda Marincipessa
+  pt: Onda Marincesa
+  ja: <ruby>海晶乙女波動<rt>マリンセス・ウェーブ</rt></ruby>
+  ja_romaji: Marinsesu Wēbu
+  ko: 마린세스 웨이브
+  ko_rr: Marinseseu Weibeu
+  zh-TW: 海晶少女波動
+  zh-CN: 海晶少女波动
+text:
+  en: |-
+    If you control a "Marincess" Link Monster: Target 1 face-up monster your opponent controls; negate that face-up monster's effects until the end of this turn, then, if you control a Link-2 or higher "Marincess" monster, all face-up monsters you currently control are unaffected by your opponent's card effects until the end of this turn. If you control a Link-3 or higher "Marincess" monster, you can activate this card from your hand.
+  de: |-
+    Falls du ein „Marinzessin“-Linkmonster kontrollierst: Wähle 1 offenes Monster, das dein Gegner kontrolliert; annulliere bis zum Ende dieses Spielzugs die Effekte jenes offenen Monsters, dann, falls du ein „Marinzessin“-Monster mit Link-2 oder höher kontrollierst, bleiben alle offenen Monster, die du derzeit kontrollierst, bis zum Ende dieses Spielzugs von den Karteneffekten deines Gegners unberührt. Falls du ein „Marinzessin“-Monster mit Link-3 oder höher kontrollierst, kannst du diese Karte von deiner Hand aktivieren.
+  es: |-
+    Si controlas un Monstruo de Enlace "Marincesa": selecciona 1 monstruo boca arriba que controle tu adversario; hasta el final de este turno, niega los efectos de ese monstruo boca arriba y después, si controlas un monstruo "Marincesa" de Link-2 o mayor, hasta el final de este turno todos los monstruos boca arriba que controles en este momento no son afectados por efectos de cartas de tu adversario. Si controlas un monstruo "Marincesa" de Link-3 o mayor, puedes activar esta carta desde tu mano.
+  fr: |-
+    Si vous contrôlez un Monstre Lien "Marincesse" : ciblez 1 monstre face recto contrôlé par votre adversaire ; annulez les effets du monstre face recto jusqu'à la fin de ce tour, puis, si vous contrôlez un monstre "Marincesse" de min. Link-2, tous les monstres face recto que vous contrôlez actuellement ne sont pas affectés par des effets de carte de votre adversaire jusqu'à la fin de ce tour. Si vous contrôlez un monstre "Marincesse" de min. Link-3, vous pouvez activer cette carte depuis votre main.
+  it: |-
+    Se controlli un Mostro Link "Marincipessa": scegli come bersaglio 1 mostro scoperto controllato dal tuo avversario; annulla gli effetti di quel mostro scoperto fino alla fine di questo turno, poi, se controlli un mostro "Marincipessa" Link-2 o superiore, tutti i mostri scoperti che controlli attualmente sono immuni agli effetti delle carte del tuo avversario fino alla fine di questo turno. Se controlli un mostro "Marincipessa" Link-3 o superiore, puoi attivare questa carta dalla tua mano.
+  pt: |-
+    Se você controlar um Monstro Link "Marincesa": escolha 1 monstro com a face para cima que seu oponente controla; até o final deste turno, negue os efeitos desse monstro com a face para cima e, depois, se você controlar um monstro "Marincesa" de Link-2 ou mais, até o final deste turno, todos os monstros com a face para cima que você controla atualmente não são afetados pelos efeitos de card do seu oponente. Se você controlar um monstro "Marincesa" de Link-3 ou mais, você pode ativar este card da sua mão.
+  ja: |-
+    自分フィールドにリンク３以上の「マリンセス」Ｌモンスターが存在する場合、このカードの発動は手札からもできる。①：自分フィールドに「マリンセス」Ｌモンスターが存在する場合、相手フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターの効果をターン終了時まで無効にする。自分フィールドにリンク２以上の「マリンセス」Ｌモンスターが存在する場合、さらに自分フィールドの全ての表側表示モンスターはターン終了時まで相手の効果を受けない。
+  ko: |-
+    자신 필드에 링크 3 이상의 "마린세스" 몬스터가 존재할 경우, 이 카드의 발동은 패에서도 할 수 있다. ①: 자신 필드에 "마린세스" 링크 몬스터가 존재할 경우, 상대 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터의 효과를 턴 종료시까지 무효로 한다. 자신 필드에 링크 2 이상의 "마린세스" 몬스터가 존재할 경우, 추가로 자신 필드의 모든 앞면 표시 몬스터는 턴 종료시까지, 상대 효과를 받지 않는다.
+  zh-TW:
+  zh-CN: |-
+    自己场上存在连接３以上的“海晶少女”怪兽的情况下，此卡也可从手牌发动。①：自己场上存在“海晶少女”连接怪兽的情况下，以对手场上的１只表侧表示怪兽为对象可以发动。将该怪兽的效果直至回合结束时为止无效。自己场上存在连接２以上的“海晶少女”怪兽的情况下，进而自己场上的所有表侧表示怪兽直至回合结束时为止，不受对手的效果影响。
+card_type: Trap
+property: Normal
+series:
+- Marincess
+images:
+- index: 1
+  image: MarincessWave-LED9-EN-C-1E.png
+sets:
+  en:
+  - set_number: RIRA-EN068
+    set_name: Rising Rampage
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-EN133
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  - set_number: LED9-EN045
+    set_name: 'Legendary Duelists: Duels From the Deep'
+    rarities:
+    - Common
+  de:
+  - set_number: RIRA-DE068
+    set_name: Rising Rampage
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-DE133
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  - set_number: LED9-DE045
+    set_name: 'Legendary Duelists: Duels From the Deep'
+    rarities:
+    - Common
+  es:
+  - set_number: RIRA-SP068
+    set_name: Rising Rampage
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-SP133
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  - set_number: LED9-SP045
+    set_name: 'Legendary Duelists: Duels From the Deep'
+    rarities:
+    - Common
+  fr:
+  - set_number: RIRA-FR068
+    set_name: Rising Rampage
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-FR133
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  - set_number: LED9-FR045
+    set_name: 'Legendary Duelists: Duels From the Deep'
+    rarities:
+    - Common
+  it:
+  - set_number: RIRA-IT068
+    set_name: Rising Rampage
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-IT133
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  - set_number: LED9-IT045
+    set_name: 'Legendary Duelists: Duels From the Deep'
+    rarities:
+    - Common
+  pt:
+  - set_number: RIRA-PT068
+    set_name: Rising Rampage
+    rarities:
+    - Ultra Rare
+  - set_number: MP20-PT133
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  - set_number: LED9-PT045
+    set_name: 'Legendary Duelists: Duels From the Deep'
+    rarities:
+    - Common
+  ja:
+  - set_number: RIRA-JP068
+    set_name: Rising Rampage
+    rarities:
+    - Common
+  - set_number: DP26-JP045
+    set_name: 'Duelist Pack: Duelists of the Abyss'
+    rarities:
+    - Common
+  - set_number: RV02-JP048
+    set_name: 'Revolution Booster: Cubic / Marincess / Ghostrick'
+    rarities:
+    - Common
+    - Secret Rare
+  ko:
+  - set_number: RIRA-KR068
+    set_name: Rising Rampage
+    rarities:
+    - Common
+  - set_number: DP26-KR045
+    set_name: 'Duelist Pack: Duelists of the Abyss'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP3-SC135
+    set_name: Mega Pack 03
+    rarities:
+    - Common
+  - set_number: DP29-SC121
+    set_name: 'Duelist Pack: Duelists of Brilliance'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 598427
+master_duel_rarity: R

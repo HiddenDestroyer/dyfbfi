@@ -1,0 +1,71 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 22882
+name:
+  en: The Eternal Land -Spectrika-
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>悠<rt>ゆう</rt></ruby><ruby>久<rt>きゅう</rt></ruby>の<ruby>郷<rt>さと</rt></ruby>－スペクトリカ－
+  ja_romaji: Yūkyū no Sato -Supekutorika-
+  ko: 유구의 고향－스펙트리카－
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Activate this card if you have 4 or less monsters in your Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードは、自分の墓地のモンスターが４体以下の場合に発動できる。
+  ko: |-
+    이 카드는, 자신 묘지의 몬스터가 4장 이하일 경우에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    While this card is face-up in the Field Zone, if a player would Ritual Summon by the effect of "Endless Partner", they can also use Galaxy Type monsters in their Graveyard as material.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードがフィールドゾーンに表側表示である限り、お互いは「心の友だち」の効果でリチュアル召喚する場合、自身の墓地のモンスター（ギャラクシー族）を素材とする事もできる。
+  ko: |-
+    이 카드가 필드 존에 앞면 표시인 한, 양쪽 플레이어는 "엔드리스 파트너"의 효과로 리추얼 소환할 경우, 자신 묘지의 몬스터(갤럭시족)를 소재로 할 수도 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Field
+series:
+- Moonforce
+images:
+- index: 1
+  image: TheEternalLandSpectrika-RDKP24-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP24-JP052
+    set_name: Overforce of the Abyss
+    rarities:
+    - Common
+  - set_number: RD/B261-JP005
+    set_name: Battle Bonus Pack 2026 Vol.1
+    rarities:
+    - Super Parallel Rare
+  ko:
+  - set_number: RD/KP24-KR052
+    set_name: Overforce of the Abyss
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1163482

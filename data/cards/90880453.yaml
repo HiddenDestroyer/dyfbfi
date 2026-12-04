@@ -1,0 +1,121 @@
+konami_id: 22160
+password: 90880453
+name:
+  en: 'Elfnotes: A Plea for Help'
+  de: 'Elfnoten: Eine Bitte um Hilfe'
+  es: 'Elfnotas: Una Petición de Ayuda'
+  fr: "Notes Elfiques : Un Appel à l'Aide"
+  it: 'Elfnote: Una Richiesta di Aiuto'
+  pt: 'Elfnotas: Um Pedido de Ajuda'
+  ja: エルフェンノーツ～<ruby>再<rt>さい</rt></ruby><ruby>邂<rt>かい</rt></ruby>のテルチェット～
+  ja_romaji: Erufennōtsu ~Saikai no Teruchetto~
+  ko: 엘펜노츠~재해의 테르체토~
+  ko_rr:
+  zh-TW: 耀聖詩章～再會的三重唱～
+  zh-CN: 耀圣诗章～再会的三重唱～
+text:
+  en: |-
+    Your opponent cannot target the monster in your center Main Monster Zone with card effects. This card gains the appropriate effects, based on the Attribute(s) of the monster in your center Main Monster Zone.
+    ● FIRE or EARTH: If your Synchro Monster attacks a Defense Position monster, inflict piercing battle damage to your opponent.
+    ● WATER or WIND: Other face-up Spells/Traps you control cannot be destroyed by your opponent's card effects.
+    ● LIGHT or DARK: You take no battle damage.
+  de: |-
+    Dein Gegner kann das Monster in deiner mittleren Main-Monsterzone nicht als Ziel für Karteneffekte wählen. Diese Karte erhält die entsprechenden Effekte, basierend auf den Eigenschaften des Monsters in deiner mittleren Main-Monsterzone.
+    ● FEUER oder ERDE: Falls dein Synchromonster ein Monster in Verteidigungsposition angreift, füge deinem Gegner durchschlagenden Kampfschaden zu.
+    ● WASSER oder WIND: Andere offene Zauber/Fallen, die du kontrollierst, können nicht durch Karteneffekte deines Gegners zerstört werden.
+    ● LICHT oder FINSTERNIS: Du erhältst keinen Kampfschaden.
+  es: |-
+    Tu adversario no puede seleccionar con efectos de cartas el monstruo en tu Zona de Monstruos Principal central. Esta carta gana los efectos apropiados, basados en el o los Atributos del monstruo en tu Zona de Monstruos Principal central.
+    ● FUEGO o TIERRA: Si tu Monstruo de Sincronía ataca a un monstruo en Posición de Defensa, inflige daño de batalla de penetración a tu adversario.
+    ● AGUA o VIENTO: Las otras Mágicas/Trampas boca arriba que controlas no pueden ser destruidas por efectos de cartas de tu adversario.
+    ● LUZ u OSCURIDAD: No recibes daño de batalla.
+  fr: |-
+    Votre adversaire ne peut pas cibler le monstre dans votre Zone Monstre Main centrale avec des effets de carte. Cette carte gagne les effets appropriés, selon les Attributs du monstre dans votre Zone Monstre Main centrale.
+    ● FEU ou TERRE : Si votre Monstre Synchro attaque un monstre en Position de Défense, infligez des dommages de combat perçants à votre adversaire.
+    ● EAU ou VENT : Les autres Magies/Pièges face recto que vous contrôlez ne peuvent pas être détruits par des effets de carte de votre adversaire.
+    ● LUMIÈRE ou TÉNÈBRES : Vous ne recevez aucun dommage de combat.
+  it: |-
+    Il tuo avversario non può scegliere come bersaglio il mostro nella tua Zona Mostri Main centrale con gli effetti delle carte. Questa carta guadagna gli effetti appropriati, a seconda degli Attributi del mostro nella tua Zona Mostri Main centrale.
+    ● FUOCO o TERRA: Se un tuo Mostro Synchro attacca un mostro in Posizione di Difesa, infliggi danno da combattimento perforante al tuo avversario.
+    ● ACQUA o VENTO: Le altre Magie/Trappole scoperte che controlli non possono essere distrutte dagli effetti delle carte del tuo avversario.
+    ● LUCE o OSCURITÀ: Tu non subisci danno da combattimento.
+  pt: |-
+    Seu oponente não pode escolher o monstro na sua Zona de Monstros Principal central como alvo de efeitos de card. Este card ganha os efeitos apropriados, de acordo com o(s) Atributo(s) do monstro na sua Zona de Monstros Principal central.
+    ● FOGO ou TERRA: Se um Monstro Sincro seu atacar um monstro em Posição de Defesa, cause dano de batalha perfurante ao seu oponente.
+    ● ÁGUA ou VENTO: Outras Magias/Armadilhas com a face para cima que você controla não podem ser destruídas pelos efeitos de card do seu oponente.
+    ● LUZ ou TREVAS: Você não sofre dano de batalha.
+  ja: |-
+    ①：自分の中央のメインモンスターゾーンのモンスターを相手は効果の対象にできない。②：自分の中央のメインモンスターゾーンのモンスターの属性によって、このカードは以下の効果を得る。
+    ●炎・地：自分のＳモンスターが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。
+    ●水・風：自分フィールドの他の表側表示の魔法・罠カードは相手の効果では破壊されない。
+    ●光・闇：自分が受ける戦闘ダメージは０になる。
+  ko: |-
+    ①: 자신의 중앙 메인 몬스터 존의 몬스터를 상대는 효과의 대상으로 할 수 없다. ②: 자신의 중앙 메인 몬스터 존의 몬스터의 속성에 따라, 이 카드는 이하의 효과를 얻는다.
+    ●화염 / 땅: 자신의 싱크로 몬스터가 수비 표시 몬스터를 공격했을 경우, 그 수비력을 공격력이 넘은 만큼만 상대에게 전투 데미지를 준다.
+    ●물 / 바람: 자신 필드의 다른 앞면 표시인 마법 / 함정 카드는 상대의 효과로는 파괴되지 않는다.
+    ●빛 / 어둠: 자신이 받는 전투 데미지는 0 이 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：对手不可将自己中央的主要怪兽区域的怪兽作为效果的对象。②：根据自己中央的主要怪兽区域的怪兽的属性，此卡获得以下效果。
+    ●炎・地：自己的同步怪兽攻击守备表示怪兽的情况下，依攻击力超出该怪兽守备力的数值来给予对手战斗伤害。
+    ●水・风：自己场上其他的表侧表示的魔法・陷阱卡不会因对手的效果被破坏。
+    ●光・暗：自己受到的战斗伤害变为0。
+card_type: Spell
+property: Continuous
+series:
+- Elfnote
+images:
+- index: 1
+  image: ElfnotesAPleaforHelp-BPRO-EN-C-1E.png
+sets:
+  en:
+  - set_number: BPRO-EN057
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  de:
+  - set_number: BPRO-DE057
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  es:
+  - set_number: BPRO-SP057
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  fr:
+  - set_number: BPRO-FR057
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  it:
+  - set_number: BPRO-IT057
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  pt:
+  - set_number: BPRO-PT057
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  ja:
+  - set_number: BPRO-JP057
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  ko:
+  - set_number: BPRO-KR057
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: BPRO-SC057
+    set_name: Burst Protocol
+    rarities:
+    - Common
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1152153
+master_duel_rarity: N

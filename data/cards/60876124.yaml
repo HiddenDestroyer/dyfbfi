@@ -1,0 +1,281 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7080
+password: 60876124
+name:
+  en: Rare Value
+  de: Seltenheitswert
+  es: Valor Raro
+  fr: Grande Valeur
+  it: Valore Raro
+  pt: Valor Raro
+  ja: レア・ヴァリュー
+  ja_romaji: Rea Varyū
+  ko: 레어 밸류
+  ko_rr: Re-eo Baellyu
+  zh-TW: 珍稀價值
+  zh-CN: 珍稀价值
+text:
+  en: |-
+    If you control 2 or more "Crystal Beast" cards in your Spell & Trap Zone: Your opponent chooses 1 "Crystal Beast" card in your Spell & Trap Zone, you send it to the GY, and if you do, you draw 2 cards.
+  de: |-
+    Falls du 2 oder mehr „Kristallungeheuer“-Karten in deiner Zauber- & Fallenzone kontrollierst: Dein Gegner bestimmt 1 „Kristallungeheuer“-Karte in deiner Zauber- & Fallenzone, du legst sie auf den Friedhof und falls du dies tust, ziehst du 2 Karten.
+  es: |-
+    Si controlas 2 o más cartas "Bestia de Cristal" en tu Zona de Magia y Trampas: tu adversario elige 1 carta "Bestia de Cristal" en tu Zona de Magia y Trampas, la mandas al Cementerio y, si lo haces, robas 2 cartas.
+  fr: |-
+    Si vous contrôlez min. 2 cartes "Bête Cristalline" dans votre Zone Magie & Piège : votre adversaire choisit 1 carte "Bête Cristalline" dans votre Zone Magie & Piège, vous l'envoyez au Cimetière, et si vous le faites, vous piochez 2 cartes.
+  it: |-
+    Se controlli 2 o più carte "Bestia Cristallo" nella tua Zona Magie & Trappole: il tuo avversario seleziona 1 carta "Bestia Cristallo" nella tua Zona Magie & Trappole, tu la mandi al Cimitero e, se lo fai, peschi 2 carte.
+  pt: |-
+    Se você controlar 2 ou mais cards "Fera Cristalina" na sua Zona de Magias & Armadilhas: seu oponente seleciona 1 card "Fera Cristalina" na sua Zona de Magias & Armadilhas, envie-o para o Cemitério e, se isso acontecer, compre 2 cards.
+  ja: |-
+    ①：自分の魔法＆罠ゾーンに「宝玉獣」カードが２枚以上存在する場合に発動できる。自分の魔法＆罠ゾーンの「宝玉獣」カード１枚を相手が選ぶ。相手が選んだカードを墓地へ送り、自分はデッキから２枚ドローする。
+  ko: |-
+    ①: 자신의 마법 & 함정 존에 "보옥수" 카드가 2장 이상 존재할 경우에 발동할 수 있다. 자신의 마법 & 함정 존의 "보옥수" 카드 1장을 상대가 고른다. 상대가 고른 카드를 묘지로 보내고, 자신은 덱에서 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己的魔法与陷阱区域的「宝玉兽」卡2张以上存在的场合才能发动。自己的魔法与陷阱区域1张「宝玉兽」卡由对方选出。对方选的卡送去墓地，自己从卡组抽2张。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: RareValue-RA03-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: FOTB-EN033
+    set_name: Force of the Breaker
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: LCGX-EN164
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Super Rare
+  - set_number: RYMP-EN049
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: OP07-EN018
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: LDS1-EN104
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-ENF11
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-EN026
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: RA03-EN182
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  de:
+  - set_number: FOTB-DE033
+    set_name: Force of the Breaker
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: LCGX-DE164
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Super Rare
+  - set_number: RYMP-DE049
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: OP07-DE018
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: LDS1-DE104
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-DEF11
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-DE026
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: RA03-DE182
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  es:
+  - set_number: FOTB-SP033
+    set_name: Force of the Breaker
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: RYMP-SP049
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: OP07-SP018
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: LDS1-SP104
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-SPF11
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-SP026
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: RA03-SP182
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  fr:
+  - set_number: FOTB-FR033
+    set_name: Force of the Breaker
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: RYMP-FR049
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: OP07-FR018
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: LDS1-FR104
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-FRF11
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-FR026
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: RA03-FR182
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  it:
+  - set_number: FOTB-IT033
+    set_name: Force of the Breaker
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: LCGX-IT164
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Super Rare
+  - set_number: RYMP-IT049
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: OP07-IT018
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: LDS1-IT104
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-ITF11
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-IT026
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: RA03-IT182
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  pt:
+  - set_number: OP07-PT018
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: LDS1-PT104
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-PTF11
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-PT026
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: RA03-PT182
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: FOTB-JP033
+    set_name: Force of the Breaker
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DP07-JP016
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Rare
+  - set_number: DE01-JP140
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  - set_number: LGB1-JP015
+    set_name: Legendary Gold Box
+    rarities:
+    - Normal Parallel Rare
+  - set_number: SD44-JP026
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+  ko:
+  - set_number: FOTB-KR033
+    set_name: Force of the Breaker
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DP07-KR016
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Rare
+  - set_number: PC02-KR063
+    set_name: Precious Pack Volume 2
+    rarities:
+    - Common
+  - set_number: LGB1-KR015
+    set_name: Legendary Gold Set
+    rarities:
+    - Normal Parallel Rare
+  - set_number: SD44-KR026
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 20968
+master_duel_rarity: SR

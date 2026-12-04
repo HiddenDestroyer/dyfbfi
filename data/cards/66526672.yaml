@@ -1,0 +1,169 @@
+konami_id: 6070
+password: 66526672
+name:
+  en: Labyrinth of Nightmare
+  de: Labyrinth des Alptraums
+  es: Laberinto de la Pesadilla
+  fr: Labyrinthe du Cauchemar
+  it: Labirinto dell'Incubo
+  pt: Labirinto do Pesadelo
+  ja: <ruby>悪<rt>あく</rt></ruby><ruby>夢<rt>む</rt></ruby>の<ruby>迷<rt>めい</rt></ruby><ruby>宮<rt>きゅう</rt></ruby>
+  ja_romaji: Akumu no Meikyū
+  ko: 악몽의 미궁
+  ko_rr:
+  zh-TW: 惡夢之迷宮
+  zh-CN: 恶梦之迷宫
+text:
+  en: |-
+    Once per turn, during the End Phase: Change the battle positions of all face-up monsters the turn player controls.
+  de: |-
+    Ändere während der End Phase jedes Spielzugs die Positionen aller offenen Monster auf der Spielfeldseite des Spielers, der am Zug ist.
+  es: |-
+    Una vez por turno, durante la End Phase de cada jugador: cambia las posiciones de batalla de todos los monstruos boca arriba que controle el jugador activo.
+  fr: |-
+    Une fois par tour, durant la End Phase de chaque joueur : changez la position de combat de tous les monstres face recto contrôlés par le joueur du tour.
+  it: |-
+    Una volta per turno, durante l'End Phase di ogni giocatore: cambia la posizione di tutti i mostri scoperti che il giocatore di turno controlla.
+  pt: |-
+    Uma vez por turno, durante a Fase Final de cada duelista: mude a posição de batalha de todos os monstros com a face para cima que o duelista do turno controla.
+  ja: |-
+    各ターンのエンドフェイズ時、ターンプレイヤーのフィールド上に表側表示で存在する全てのモンスターの表示形式を変更する。
+  ko: |-
+    각 턴의 엔드 페이즈시, 턴 플레이어의 필드 위에 앞면 표시로 존재하는 모든 몬스터의 표시 형식을 변경한다.
+  zh-TW:
+  zh-CN: |-
+    各回合的结束阶段时，回合玩家的场上表侧表示存在的全部怪兽的表示形式变更。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: LabyrinthofNightmare-SGX2-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR2-EN221
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: BP02-EN183
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SGX2-END20
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: AST-108
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  de:
+  - set_number: AST-DE108
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-DE221
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: BP02-DE183
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SGX2-DED20
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP108
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-SP221
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: BP02-SP183
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SGX2-SPD20
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR108
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-FR221
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: BP02-FR183
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SGX2-FRD20
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT108
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-IT221
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: BP02-IT183
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SGX2-ITD20
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT108
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: BP02-PT183
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SGX2-PTD20
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  ja:
+  - set_number: 309-053
+    set_name: Pharaoh's Inheritance
+    rarities:
+    - Common
+  - set_number: EE2-JP221
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR108
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: HGP2-KR221
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 9249
+master_duel_rarity: N

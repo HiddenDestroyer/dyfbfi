@@ -1,0 +1,119 @@
+konami_id: 20805
+password: 66002986
+name:
+  en: Speedroid Clear Wing Wonder
+  de: Geschwindigkeitsroid Glasflügel-Wunder
+  es: Maravilla Velociroid Ala Transparente
+  fr: Miracle Aile Claire Vitesseroid
+  it: Velociroid Ala Chiara Meraviglia
+  pt: Maravilha Velocidaroide de Asas Transparentes
+  ja: <ruby>ＳＲ<rt>スピードロイド</rt></ruby>／<ruby>ＣＷＷ<rt>クリアウィングワンダー</rt></ruby>
+  ja_romaji: Supīdoroido/Kuria Wingu Wandā
+  ko: SR / CWW
+  ko_rr:
+  zh-TW: 疾行機人 遙控清透翼驚奇
+  zh-CN: 疾行机人 遥控清透翼惊奇
+text:
+  en: |-
+    Target cards your opponent controls, up to the number of different Monster Types among the WIND Synchro Monsters you control; destroy them. If your opponent Special Summons a monster(s) (except during the Damage Step): You can banish this card from your GY, then target 1 WIND Synchro Monster you control; banish it, then return it to the field. You can only use each effect of "Speedroid Clear Wing Wonder" once per turn.
+  de: |-
+    Wähle Karten, die dein Gegner kontrolliert, bis zur Anzahl der unterschiedlichen Monstertypen unter den WIND Synchromonstern, die du kontrollierst; zerstöre sie. Falls dein Gegner ein oder mehr Monster als Spezialbeschwörung beschwört (außer während des Damage Steps): Du kannst diese Karte von deinem Friedhof verbannen und dann 1 WIND Synchromonster wählen, das du kontrollierst; verbanne es, dann lege es aufs Spielfeld zurück. Du kannst jeden Effekt von „Geschwindigkeitsroid Glasflügel-Wunder“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Selecciona cartas que controle tu adversario, hasta el número de Tipos de Monstruo diferentes entre los Monstruos de Sincronía de VIENTO que controlas; destrúyelas. Si tu adversario Invoca de Modo Especial uno o más monstruos (excepto durante el Damage Step): puedes desterrar esta carta en tu Cementerio, y después selecciona 1 Monstruo de Sincronía de VIENTO que controles; destiérralo, y después devuélvelo al Campo. Sólo puedes usar cada efecto de "Maravilla Velociroid Ala Transparente" una vez por turno.
+  fr: |-
+    Ciblez un nombre de cartes contrôlées par votre adversaire, inférieur ou égal au nombre de Types de Monstre différents parmi les Monstres Synchro VENT que vous contrôlez ; détruisez-les. Si votre adversaire Invoque Spécialement un ou plusieurs monstres (sauf durant la Damage Step) : vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez 1 Monstre Synchro VENT que vous contrôlez ; bannissez-le, puis renvoyez-le sur le Terrain. Vous ne pouvez utiliser chaque effet de "Miracle Aile Claire Vitesseroid" qu'une fois par tour.
+  it: |-
+    Scegli come bersaglio carte controllate dal tuo avversario, fino al numero di Tipi di Mostro diversi tra i Mostri Synchro VENTO che controlli; distruggile. Se il tuo avversario Evoca Specialmente uno o più mostri (eccetto durante il Damage Step): puoi bandire questa carta dal tuo Cimitero, poi scegliere come bersaglio 1 Mostro Synchro VENTO che controlli; bandiscilo, poi fallo ritornare sul Terreno. Puoi utilizzare ogni effetto di "Velociroid Ala Chiara Meraviglia" una sola volta per turno.
+  pt: |-
+    Escolha cards que seu oponente controla, até o número de Tipos de Monstro diferentes entre os Monstros Sincro de VENTO que você controla; destrua-os. Se seu oponente Invocar um ou mais monstros por Invocação-Especial (exceto durante a Etapa de Dano): você pode banir este card do seu Cemitério e, depois, escolha 1 Monstro Sincro de VENTO que você controla; bana-o e, depois, devolva-o para o campo. Você só pode usar cada efeito de "Maravilha Velocidaroide de Asas Transparentes" uma vez por turno.
+  ja: |-
+    このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドの風属性Ｓモンスターの種族の種類の数まで、相手フィールドのカードを対象として発動できる。そのカードを破壊する。②：相手がモンスターを特殊召喚した場合、墓地のこのカードを除外し、自分フィールドの風属性Ｓモンスター１体を対象として発動できる。そのモンスターを除外する。その後、この効果で除外したモンスターはフィールドに戻る。
+  ko: |-
+    이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. ①: 자신 필드의 바람 속성 싱크로 몬스터 종족의 종류의 수까지, 상대 필드의 카드를 대상으로 하고 발동할 수 있다. 그 카드를 파괴한다. ②: 상대가 몬스터를 특수 소환했을 경우, 묘지의 이 카드를 제외하고, 자신 필드의 바람 속성 싱크로 몬스터 1장을 대상으로 하여 발동할 수 있다. 그 몬스터를 제외한다. 그 후, 이 효과로 제외한 몬스터는 필드로 되돌아간다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的①②效果1回合仅可各使用1次。①：以自己场上的风属性同步怪兽的种族的种类数为上限，以对手场上的卡为对象可以发动。将该卡破坏。②：对手将怪兽特殊召唤的情况下，将墓地的此卡除外，以自己场上的1只风属性同步怪兽为对象可以发动。将该怪兽除外。然后，将以此效果除外的怪兽放回场上。
+card_type: Trap
+property: Normal
+series:
+- Clear Wing
+- roid
+- Speedroid
+images:
+- index: 1
+  image: SpeedroidClearWingWonder-LAVD-EN-C-1E.png
+sets:
+  en:
+  - set_number: SUDA-EN068
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  - set_number: LAVD-ENS23
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  de:
+  - set_number: SUDA-DE068
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  - set_number: LAVD-DES23
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  es:
+  - set_number: SUDA-SP068
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  - set_number: LAVD-SPS23
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: SUDA-FR068
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  - set_number: LAVD-FRS23
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  it:
+  - set_number: SUDA-IT068
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  - set_number: LAVD-ITS23
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: SUDA-PT068
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  - set_number: LAVD-PTS23
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: SUDA-JP068
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  ko:
+  - set_number: SUDA-KR068
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SUDA-SC068
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1079062
+master_duel_rarity: N

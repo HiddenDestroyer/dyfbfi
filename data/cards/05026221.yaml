@@ -1,0 +1,116 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 11279
+password: 5026221
+name:
+  en: Stellarnova Wave
+  de: Sternennova-Welle
+  es: Oleada Novaestelar
+  fr: Stellnova Vague
+  it: Onda Stellnova
+  pt: Onda Novastelar
+  ja: <ruby>神<rt>しん</rt></ruby><ruby>星<rt>せい</rt></ruby>なる<ruby>波<rt>は</rt></ruby><ruby>動<rt>どう</rt></ruby>
+  ja_romaji: Shinsei-naru Hadō
+  ko: 신성한 파동
+  ko_rr:
+  zh-TW: 神星波動
+  zh-CN: 神星之波动
+text:
+  en: |-
+    Once per turn, during your Main Phase or your opponent's Battle Phase: You can Special Summon 1 "tellarknight" monster from your hand.
+  de: |-
+    Einmal pro Spielzug, während deiner Main Phase oder der Battle Phase deines Gegners: Du kannst 1 „Sternritter“-Monster als Spezialbeschwörung von deiner Hand beschwören.
+  es: |-
+    Una vez por turno, durante tu Main Phase o la Battle Phase de tu adversario: puedes Invocar de Modo Especial, desde tu mano, 1 monstruo "telcaballero".
+  fr: |-
+    Une fois par tour, durant votre Main Phase ou la Battle Phase de votre adversaire : vous pouvez Invoquer Spécialement 1 monstre "tellchevalier" depuis votre main.
+  it: |-
+    Una volta per turno, durante la tua Main Phase o la Battle Phase del tuo avversario: puoi Evocare Specialmente 1 mostro "tellcavaliere" dalla tua mano.
+  pt: |-
+    Uma vez por turno, durante sua Fase Principal ou a Fase de Batalha do seu oponente: você pode Invocar por Invocação-Especial 1 monstro "Cavaleirost" da sua mão.
+  ja: |-
+    ①：１ターンに１度、自分メインフェイズ及び相手バトルフェイズにのみ、この効果を発動できる。手札から「テラナイト」モンスター１体を特殊召喚する。
+  ko: |-
+    ①: 1턴에 1번, 자신 메인 페이즈 및 상대 배틀 페이즈에만, 이 효과를 발동할 수 있다. 패에서 "테라나이트" 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：１回合１次，仅在自己的主要阶段及对手的战斗阶段，可以发动此效果。从手牌将１只“星骑士”怪兽特殊召唤。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: StellarnovaWave-MP15-EN-C-1E.png
+sets:
+  en:
+  - set_number: DUEA-EN070
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  - set_number: MP15-EN112
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: DUEA-DE070
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  - set_number: MP15-DE112
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: DUEA-SP070
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  - set_number: MP15-SP112
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: DUEA-FR070
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  - set_number: MP15-FR112
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: DUEA-IT070
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  - set_number: MP15-IT112
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: DUEA-PT070
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  - set_number: MP15-PT112
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: DUEA-JP070
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  ko:
+  - set_number: DUEA-KR070
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL04-SC189
+    set_name: Classic Pack 04
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 334266
+master_duel_rarity: N

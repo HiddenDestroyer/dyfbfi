@@ -1,0 +1,89 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6916
+password: 98444741
+name:
+  en: Accumulated Fortune
+  de: Angehäufte Reichtümer
+  es: Fortuna Acumulada
+  fr: Fortune Accumulée
+  it: Fortuna Accumulata
+  pt: Fortuna Acumulada
+  ja: <ruby>積<rt>つ</rt></ruby>み<ruby>上<rt>あ</rt></ruby>げる<ruby>幸<rt>こう</rt></ruby><ruby>福<rt>ふく</rt></ruby>
+  ja_romaji: Tsumi Ageru Kōfuku
+  ko: 쌓아 올리는 행복
+  ko_rr:
+  zh-TW: 累積的幸福
+  zh-CN: 积累的幸福
+text:
+  en: |-
+    Activate only as Chain Link 4 or higher. Draw 2 cards. You cannot activate this card if multiple cards/effects with the same name are in that Chain.
+  de: |-
+    Aktiviere nur als Kettenglied 4 oder höher. Ziehe 2 Karten. Du kannst diese Karte nicht aktivieren, falls mehrere Karten/Effekte mit demselben Namen in dieser Kette sind.
+  es: |-
+    Activa esta carta sólo como Eslabón de Cadena 4 o más alto. Roba 2 cartas. Esta carta no puede activarse si múltiples cartas o efectos con el mismo nombre fueron activados en esa Cadena.
+  fr: |-
+    Activable uniquement en tant que Block Chaîne 4 ou supérieur. Piochez 2 cartes. Vous ne pouvez pas activer cette carte s'il y a plusieurs cartes/effets avec le même nom dans cette Chaîne.
+  it: |-
+    Attiva questa carta solo come Anello 4 o più di una Catena. Pesca 2 carte. Non puoi attivare questa carta se più di una carta/effetto con lo stesso nome è stata attivata in quella catena.
+  pt:
+  ja: |-
+    チェーン４以降に発動できる。デッキからカードを２枚ドローする。同一チェーン上に複数回同名カードの効果が発動している場合、このカードは発動できない。
+  ko: |-
+    체인 4 이상에 발동할 수 있다. 덱에서 카드를 2장 드로우한다. 동일한 체인 위에 여러 번 같은 이름의 카드 효과가 발동하고 있을 경우, 이 카드는 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    连锁4以后才能发动。从卡组抽2张卡。同一连锁上有复数次同名卡的效果发动的场合，这张卡不能发动。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: AccumulatedFortune-CDIP-EN-C-UE.png
+sets:
+  en:
+  - set_number: CDIP-EN057
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  de:
+  - set_number: CDIP-DE057
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  es:
+  - set_number: CDIP-SP057
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  fr:
+  - set_number: CDIP-FR057
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  it:
+  - set_number: CDIP-IT057
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  ja:
+  - set_number: CDIP-JP057
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: DE01-JP072
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: CDIP-KR057
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: PC01-KR074
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 13243
+master_duel_rarity: SR

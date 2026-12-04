@@ -1,0 +1,139 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5911
+password: 95214051
+name:
+  en: Jade Insect Whistle
+  de: Jade Insektenpfeife
+  es: Silbato de Jade de Insectos
+  fr: Appeau à Insectes en Jade
+  it: Whistle Insetto di Giada
+  pt: Apito de Inseto de Jade
+  ja: <ruby>翡<rt>ひ</rt></ruby><ruby>翠<rt>すい</rt></ruby>の<ruby>蟲<rt>むし</rt></ruby><ruby>笛<rt>ぶえ</rt></ruby>
+  ja_romaji: Hisui no Mushibue
+  ko: 비취 호루라기
+  ko_rr:
+  zh-TW: 翡翠的蟲笛
+  zh-CN: 翡翠的虫笛
+text:
+  en: |-
+    Your opponent selects 1 Insect-Type Monster from their Deck. After shuffling the Deck, place the card on top of the Deck.
+  de: |-
+    Dein Gegner wählt 1 Monster vom Typ Insekt aus seinem Deck. Nachdem das Deck gemischt wurde, wird die gewählte Karte oben auf seinem Deck platziert.
+  es: |-
+    Tu adversario selecciona 1 monstruo de Tipo Insecto de su Deck, baraja el Deck y coloca la carta en la parte superior del Deck.
+  fr: |-
+    Votre adversaire sélectionne 1 Monstre de Type Insecte de son Deck. Après avoir mélangé le Deck, placez la carte au-dessus du Deck.
+  it: |-
+    Il tuo avversario sceglie 1 Mostro di Tipo Insetto dal suo Deck. Dopo aver mischiato il Deck, metti la carta in cima al Deck.
+  pt: |-
+    Seu oponente seleciona 1 monstro Inseto do Deck dele. Depois de embaralhar o Deck, coloque o card no topo do Deck.
+  ja: |-
+    相手プレイヤーはデッキから昆虫族モンスター１体を選択し、デッキをシャッフルした後そのカードをデッキの一番上に置く。
+  ko: |-
+    상대 플레이어는 덱에서 곤충족 몬스터 1장을 선택하여, 덱을 셔플한 후 그 카드를 덱의 맨 위에 놓는다.
+  zh-TW:
+  zh-CN: |-
+    对方玩家从卡组选择1只昆虫族怪兽，卡组洗切后把那张卡在卡组最上面放置。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: JadeInsectWhistle-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN101
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN100
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: IOC-EN100
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-100
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE101
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE100
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: IOC-DE100
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP101
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP100
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: IOC-SP100
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR101
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR100
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: IOC-FR100
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT101
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT100
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: IOC-IT100
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: IOC-PT100
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 307-045
+    set_name: Invader of Darkness (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP101
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR100
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR101
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12373
+master_duel_rarity: N

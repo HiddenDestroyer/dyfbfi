@@ -1,0 +1,322 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5435
+password: 4861205
+name:
+  en: Call of the Mummy
+  de: Ruf der Mumie
+  es: Llamada de la Momia
+  fr: L'Appel de la Momie
+  it: Richiamo della Mummia
+  pt: Chamado da Múmia
+  ja: ミイラの<ruby>呼<rt>よ</rt></ruby>び<ruby>声<rt>ごえ</rt></ruby>
+  ja_romaji: Miira no Yobigoe
+  ko: 미라가 부르는 소리
+  ko_rr: Miraga Bureu-neun Sori
+  zh-TW: 木乃伊的呼聲
+  zh-CN: 木乃伊的呼声
+text:
+  en: |-
+    Once per turn: You can Special Summon 1 Zombie monster from your hand. You must control no monsters to activate and to resolve this effect.
+  de: |-
+    Einmal pro Spielzug: Du kannst 1 Zombie-Monster als Spezialbeschwörung von deiner Hand beschwören. Du darfst keine Monster kontrollieren, um diesen Effekt zu aktivieren und aufzulösen.
+  es: |-
+    Una vez por turno: puedes Invocar de Modo Especial, desde tu mano, 1 monstruo Zombi. No debes controlar monstruos para activar y resolver este efecto.
+  fr: |-
+    Une fois par tour : vous pouvez Invoquer Spécialement 1 monstre Zombie depuis votre main. Vous ne devez contrôler aucun monstre pour activer et résoudre cet effet.
+  it: |-
+    Una volta per turno: puoi Evocare Specialmente 1 mostro Zombie dalla tua mano. Non devi controllare nessun mostro per attivare e risolvere questo effetto.
+  pt: |-
+    Uma vez por turno: você pode Invocar por Invocação-Especial 1 monstro Zumbi da sua mão. Você não pode controlar nenhum monstro para ativar e resolver este efeito.
+  ja: |-
+    ①：１ターンに１度、自分メインフェイズに発動できる。手札からアンデット族モンスター１体を特殊召喚する。この効果は自分フィールドにモンスターが存在しない場合に発動と処理ができる。
+  ko: |-
+    ①: 1턴에 1번, 자신 메인 페이즈에 발동할 수 있다. 패에서 언데드족 몬스터 1장을 특수 소환한다. 이 효과는 자신 필드에 몬스터가 존재하지 않을 경우에 발동과 처리를 할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：1回合1次，自己主要阶段才能发动。从手卡把1只不死族怪兽特殊召唤。这个效果在自己场上没有怪兽存在的场合才能发动和处理。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: CalloftheMummy-SGX3-EN-C-1E.png
+sets:
+  en:
+  - set_number: SD2-EN022
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: DB2-EN235
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDZW-EN024
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: GLD5-EN040
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: LCJW-EN212
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DL17-EN015
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-EN146
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR07-EN028
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SGX3-ENC14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: PGD-038
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  de:
+  - set_number: SD2-DE022
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: DB2-DE235
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDZW-DE024
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: GLD5-DE040
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: LCJW-DE212
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DL17-DE015
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-DE146
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR07-DE028
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SGX3-DEC14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  es:
+  - set_number: SD2-SP022
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: DB2-SP235
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDZW-SP024
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: GLD5-SP040
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: LCJW-SP212
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DL17-SP015
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-SP146
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR07-SP028
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SGX3-SPC14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  fr:
+  - set_number: SD2-FR022
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: DB2-FR235
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDZW-FR024
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: GLD5-FR040
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: LCJW-FR212
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DL17-FR015
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-FR146
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR07-FR028
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SGX3-FRC14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  it:
+  - set_number: SD2-IT022
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: DB2-IT235
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDZW-IT024
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: GLD5-IT040
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: LCJW-IT212
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DL17-IT015
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-IT146
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR07-IT028
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SGX3-ITC14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  pt:
+  - set_number: SD2-PT022
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: LCJW-PT212
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DL17-PT015
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-PT146
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SR07-PT028
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SGX3-PTC14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  ja:
+  - set_number: PH-37
+    set_name: Pharaonic Guardian (Japanese)
+    rarities:
+    - Common
+  - set_number: DL5-122
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: SD2-JP022
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: BE2-JP235
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: SD15-JP025
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: BE02-JP192
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: SR07-JP028
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR038
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  - set_number: SD2-KR022
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: BP2-KR235
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: ESP2-KR047
+    set_name: Expansion Pack Vol.2
+    rarities:
+    - Common
+  - set_number: SD15-KR025
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: SR07-KR028
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 2239
+master_duel_rarity: N

@@ -1,0 +1,169 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4325
+password: 36607978
+name:
+  en: Mystical Moon
+  de: Mystischer Mond
+  es: Luna Mística
+  fr: Lune Mystique
+  it: Luna Mistica
+  pt: Lua Mística
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>性<rt>しょう</rt></ruby>の<ruby>月<rt>つき</rt></ruby>
+  ja_romaji: Mashō no Tsuki
+  ko: 마성의 달
+  ko_rr:
+  zh-TW: 魔性之月
+  zh-CN: 魔性之月
+text:
+  en: |-
+    Equip only to a Beast-Warrior-Type monster. It gains 300 ATK and DEF.
+  de: |-
+    Rüste nur ein Monster vom Typ Ungeheuer-Krieger mit dieser Karte aus. Es erhält 300 ATK und DEF.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo de Tipo Guerrero Bestia. Éste gana 300 ATK y DEF.
+  fr: |-
+    Équipable uniquement à un monstre de Type Bête-Guerrier. Il gagne 300 ATK/DEF.
+  it: |-
+    Equipaggia solo a un mostro di Tipo Guerriero-Bestia. Esso guadagna 300 ATK e DEF.
+  pt: |-
+    Só pode ser equipado a um monstro do Tipo Besta-Guerreira. Ele ganha 300 de ATK e DEF.
+  ja: |-
+    獣戦士族モンスターにのみ装備可能。装備モンスターの攻撃力・守備力は３００ポイントアップする。
+  ko: |-
+    야수전사족 몬스터에만 장착 가능. ①: 장착 몬스터의 공격력 / 수비력은 300 올린다.
+  zh-TW:
+  zh-CN: |-
+    兽战士族怪兽才能装备。装备怪兽的攻击力·守备力上升300。
+card_type: Spell
+property: Equip
+series:
+- Type Booster
+images:
+- index: 1
+  image: MysticalMoon-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: LOB-EN094
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: YGLD-ENA30
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LOB-EN094
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-094
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-E074
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-A094
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  de:
+  - set_number: LOB-G074
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: YGLD-DEA30
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LOB-DE094
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S094
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: YGLD-SPA30
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LOB-SP094
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F074
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: YGLD-FRA30
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LOB-FR094
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C094
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  it:
+  - set_number: LDD-I074
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: YGLD-ITA30
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LOB-IT094
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P094
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: YGLD-PTA30
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LOB-PT094
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.3
+    rarities:
+    - Common
+  - set_number: PG-33
+    set_name: Phantom God
+    rarities:
+    - Rare
+  - set_number: DL2-063
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  - set_number: 15AY-JPA30
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K094
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: 15AY-KRA30
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 506431
+master_duel_rarity: N

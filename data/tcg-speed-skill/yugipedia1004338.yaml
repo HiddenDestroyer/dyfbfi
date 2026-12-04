@@ -1,0 +1,80 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name:
+  en: Iron Grit
+  de: Eiserner Mut
+  es: Con Valor de Hierro
+  fr: Cran de Fer
+  it:
+  pt:
+  ja:
+  ja_romaji:
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+type_line: Joey / Skill
+activation:
+  en: |-
+    At the start of the Duel, flip this card over.
+  de: |-
+    Drehe diese Karte um, wenn du diese Fähigkeit aktivierst.
+  es: |-
+    Al comienzo del Duelo, voltea esta carta.
+  fr: |-
+    Au début du Duel, retournez cette carte.
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    "Gearfried the Iron Knight(s)" you control are unaffected by card effects.
+  de: |-
+    „Gerfried, Eisenritter“, die du kontrollierst, bleiben von Karteneffekten unberührt.
+  es: |-
+    Los "Gearfried el Caballero de Hierro" que controles no son afectados por efectos de cartas.
+  fr: |-
+    "Gearfried le Chevalier de Fer" que vous contrôlez n'est pas affecté par des effets de carte.
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+character: Joey Wheeler
+image_front: IronGrit-SBC1-EN-C-1E.png
+image_back: JoeyWheeler-SkillCard-EN-Back-2.png
+sets:
+  en:
+  - set_number: SBC1-ENS02
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: SBC1-DES02
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: SBC1-SPS02
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: SBC1-FRS02
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: SBC1-ITS02
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SBC1-PTS02
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+yugipedia_page_id: 1004338

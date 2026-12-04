@@ -1,0 +1,80 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id:
+password:
+name:
+  en: Happiña! Papaparty!!
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ハッピィニャ！パパパーティー！！
+  ja_romaji: Happyinya! Papapātī!!
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN: 嗨皮呐！派派派对！！
+text:
+  en: |-
+    1 "Piña" monster + 1+ Tokens
+    If this card is Fusion Summoned: You can target cards on the field up to the number of Tokens used as its material; return them to the hand. When your opponent activates a card or effect that does not target any cards in the field or GY (Quick Effect): You can Tribute 1 Token; negate that effect, then you can place this card in your Pendulum Zone. You can only use each effect of "Happiña! Papaparty!!" once per turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN: |-
+    “皮呐”怪兽＋衍生物1只以上
+    此卡名的①②怪兽效果1回合仅可各使用1次。①：此卡融合召唤的情况下，以作为其融合素材的衍生物的数量为上限，以场上的卡为对象可以发动。将该卡放回手牌。②：对手发动以场上或墓地的卡为对象的效果以外的效果时，解放自己场上的1只衍生物可以发动。将该效果无效。然后，可将此卡放在自己的灵摆区域。
+card_type: Monster
+monster_type_line: Illusion / Fusion / Pendulum / Effect
+attribute: DARK
+level: 8
+atk: 2400
+def: 0
+pendulum_scale: 0
+pendulum_effect:
+  en: |-
+    Gains these effects based on the number of "Happiña Tokens" on the field.
+    ● 2+: Your "Piña" Effect Monsters cannot be destroyed by battle.
+    ● 4+: Once per turn: You can add 1 "Piña" card from your Deck, GY, or banishment to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN: |-
+    ①：根据场上的“嗨皮呐碎彩衍生物”的数量，此卡获得以下效果。
+    ●2只以上：自己的“皮呐”效果怪兽不会因战斗被破坏。
+    ●4只以上：1回合1次，在自己的主要阶段可以发动。将自己牌组・墓地・除外状态的1张“皮呐”卡加入手牌。
+materials: 1 "Piña" monster + 1 or more Tokens
+series:
+- Piña
+images:
+- index: 1
+  image: HappiñaPapaparty-PASO-JP-OP.png
+sets:
+  ja:
+  - set_number: PASO-JP031
+    set_name: Pride and Soul
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: PASO-SC031
+    set_name: Pride and Soul
+    rarities:
+limit_regulation:
+  tcg: Not yet released
+  ocg: Not yet released
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1248673

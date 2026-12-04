@@ -1,0 +1,89 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 16269
+password: 22454453
+name:
+  en: Jar of Generosity
+  de: Krug der Großzügigkeit
+  es: Jarra de la Generosidad
+  fr: Jarre de Générosité
+  it: Giara della Generosità
+  pt: Jarra da Generosidade
+  ja: <ruby>謙<rt>けん</rt></ruby><ruby>虚<rt>きょ</rt></ruby>な<ruby>瓶<rt>かめ</rt></ruby>
+  ja_romaji: Kenkyo na Kame
+  ko: 겸허한 단지
+  ko_rr: Gyeomheohan Danji
+  zh-TW: 謙虛之瓶
+  zh-CN: 谦虚之瓶
+text:
+  en: |-
+    Place 1 card from your hand on either the top or bottom of the Deck.
+  de: |-
+    Lege 1 Karte von deiner Hand auf oder unters Deck.
+  es: |-
+    Pon en la parte superior o inferior del Deck 1 carta en tu mano.
+  fr: |-
+    Placez 1 carte depuis votre main soit au-dessus soit au-dessous du Deck.
+  it: |-
+    Metti 1 carta dalla tua mano in cima oppure in fondo al Deck.
+  pt: |-
+    Coloque 1 card da sua mão no topo ou no fundo do Deck.
+  ja: |-
+    ①：自分は手札を１枚選んでデッキの一番上または一番下に戻す。
+  ko: |-
+    ①: 자신은 패를 1장 고르고 덱의 맨 위 또는 맨 아래로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己选1张手卡回到卡组最上面或者最下面。
+card_type: Trap
+property: Normal
+series:
+- Greed
+images:
+- index: 1
+  image: JarofGenerosity-DAMA-EN-C-1E.png
+sets:
+  en:
+  - set_number: DAMA-EN080
+    set_name: Dawn of Majesty
+    rarities:
+    - Common
+  de:
+  - set_number: DAMA-DE080
+    set_name: Dawn of Majesty
+    rarities:
+    - Common
+  es:
+  - set_number: DAMA-SP080
+    set_name: Dawn of Majesty
+    rarities:
+    - Common
+  fr:
+  - set_number: DAMA-FR080
+    set_name: Dawn of Majesty
+    rarities:
+    - Common
+  it:
+  - set_number: DAMA-IT080
+    set_name: Dawn of Majesty
+    rarities:
+    - Common
+  pt:
+  - set_number: DAMA-PT080
+    set_name: Dawn of Majesty
+    rarities:
+    - Common
+  ja:
+  - set_number: DAMA-JP080
+    set_name: Dawn of Majesty
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: DAMA-KR080
+    set_name: Dawn of Majesty
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 715458
+master_duel_rarity: N

@@ -1,0 +1,381 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5530
+password: 58577036
+name:
+  en: Reasoning
+  de: Gedankengang
+  es: Razonamiento
+  fr: Raisonnement
+  it: Ragionando
+  pt: Raciocínio
+  ja: <ruby>名<rt>めい</rt></ruby><ruby>推<rt>すい</rt></ruby><ruby>理<rt>り</rt></ruby>
+  ja_romaji: Meisuiri
+  ko: 명추리
+  ko_rr: Myeongchuri
+  zh-TW: 名推理
+  zh-CN: 名推理
+text:
+  en: |-
+    Your opponent declares a monster Level from 1 to 12. Excavate cards from the top of your Deck until you excavate a monster that can be Normal Summoned/Set, then, if that monster is the same Level as the one declared by your opponent, send all excavated cards to the GY. If not, Special Summon the excavated monster, also send the remaining cards to the GY.
+  de: |-
+    Dein Gegner deklariert eine Monsterstufe von 1 bis 12. Grabe die obersten Karten deines Decks aus, bis du ein Monster ausgräbst, das als Normalbeschwörung beschworen/gesetzt werden kann, dann, falls jenes Monster dieselbe Stufe hat wie die von deinem Gegner deklarierte, lege alle ausgegrabenen Karten auf den Friedhof. Falls nicht, beschwöre das ausgegrabene Monster als Spezialbeschwörung, zusätzlich lege die übrigen Karten auf den Friedhof.
+  es: |-
+    Tu adversario declara un Nivel de monstruo de 1 a 12. Excava cartas de la parte superior de tu Deck hasta excavar un monstruo que pueda ser Invocado de Modo Normal/Colocado y después, si ese monstruo es del mismo Nivel que el declarado por tu adversario, manda al Cementerio todas las cartas excavadas. Si no, Invoca de Modo Especial el monstruo excavado, y además manda al Cementerio el resto de las cartas.
+  fr: |-
+    Votre adversaire déclare un Niveau de monstre de 1 à 12. Dévoilez des cartes du dessus de votre Deck jusqu'à dévoiler un monstre qui est Invocable/Posable Normalement, puis, si le monstre est du même Niveau que celui déclaré par votre adversaire, envoyez toutes les cartes dévoilées au Cimetière. Sinon, Invoquez Spécialement le monstre dévoilé, et aussi, envoyez les cartes restantes au Cimetière.
+  it: |-
+    Il tuo avversario dichiara un Livello di mostro da 1 a 12. Dissotterra carte dalla cima del tuo Deck fino a quando non dissotterri un mostro che può essere Evocato Normalmente/Posizionato, poi, se quel mostro è dello stesso Livello di quello dichiarato dal tuo avversario, manda al Cimitero tutte le carte dissotterrate. Se non lo è, Evoca Specialmente il mostro dissotterrato, inoltre manda le carte rimanenti al Cimitero.
+  pt: |-
+    Seu oponente declara um Nível de monstro de 1 a 12. Escave cards do topo do seu Deck até escavar um monstro que possa ser Invocado por Invocação-Normal/Baixado e, depois, se esse monstro for do mesmo Nível que o declarado pelo seu oponente, envie todos os cards escavados para o Cemitério. Caso contrário, Invoque o monstro escavado por Invocação-Especial e, além disso, envie os cards restantes para o Cemitério.
+  ja: |-
+    ①：相手は１～１２までの任意のレベルを宣言する。通常召喚可能なモンスターが出るまで自分のデッキの上からカードをめくり、そのモンスターのレベルが宣言されたレベルと同じ場合、めくったカードを全て墓地へ送る。違った場合、そのモンスターを特殊召喚し、残りのめくったカードは全て墓地へ送る。
+  ko: |-
+    ①: 상대는 1~12 까지의 임의의 레벨을 선언한다. 통상 소환 가능한 몬스터가 나올 때까지 자신의 덱 위에서 카드를 넘기고, 그 몬스터의 레벨이 선언된 레벨과 같을 경우, 넘긴 카드를 전부 묘지로 보낸다. 다를 경우, 그 몬스터를 특수 소환하고, 남은 넘긴 카드는 전부 묘지로 보낸다.
+  zh-TW: |-
+    对手宣言1～12的任意等级。我方从我方牌组的上方依序翻阅卡牌，直到出现能够通常召唤的怪兽为止。该怪兽与宣言等级相同的场合，翻阅的卡牌全部送入墓地。若不相同的场合，特殊召唤该怪兽，并将翻阅的除此以外的卡牌全部送入墓地。
+  zh-CN: |-
+    ①：对手宣言１～１２为止的任意等级。从自己的牌组上面翻开卡，直至翻到可通常召唤的怪兽为止，该怪兽的等级与被宣言的等级相同的情况下，将所翻开的卡全部送至墓地。不同的情况下，将该怪兽特殊召唤，并将剩余的所翻开的卡全部送至墓地。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Reasoning-RA01-EN-SR-1E.png
+sets:
+  en:
+  - set_number: DR1-EN029
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDDC-EN031
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-EN139
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: AP04-EN023
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: SP14-EN041
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: PGL3-EN080
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDPL-EN027
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: RA01-EN052
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: PGD-081
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE029
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDDC-DE031
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-DE139
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: AP04-DE023
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: SP14-DE041
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: PGL3-DE080
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDPL-DE027
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: RA01-DE052
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  es:
+  - set_number: DR1-SP029
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDDC-SP031
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-SP139
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: AP04-SP023
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: SP14-SP041
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: PGL3-SP080
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDPL-SP027
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: RA01-SP052
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  fr:
+  - set_number: DR1-FR029
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDDC-FR031
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-FR139
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: AP04-FR023
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: SP14-FR041
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: PGL3-FR080
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDPL-FR027
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: RA01-FR052
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  it:
+  - set_number: DR1-IT029
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDDC-IT031
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-IT139
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: AP04-IT023
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: SP14-IT041
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: PGL3-IT080
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDPL-IT027
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: RA01-IT052
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  pt:
+  - set_number: DR1-PT029
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: BP02-PT139
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: AP04-PT023
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: SP14-PT041
+    set_name: Star Pack 2014
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: PGL3-PT080
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDPL-PT027
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: RA01-PT052
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  ja:
+  - set_number: 301-029
+    set_name: The New Ruler
+    rarities:
+    - Common
+  - set_number: EE1-JP029
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: SD22-JP030
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  - set_number: SD33-JP028
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SR12-JP029
+    set_name: 'Structure Deck R: Lost Sanctuary'
+    rarities:
+    - Common
+  - set_number: RC04-JP053
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: PGD-KR081
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  - set_number: HGP1-KR029
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: SD22-KR030
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  - set_number: AE07-KR011
+    set_name: Advanced Event Pack 2015 Vol.1
+    rarities:
+    - Super Rare
+  - set_number: SD33-KR028
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SR12-KR029
+    set_name: 'Structure Deck R: Lost Sanctuary'
+    rarities:
+    - Common
+  - set_number: RC04-KR053
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  zh-TW:
+  - set_number: SD22-TC028
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: ST21-SCP12
+    set_name: Starter Deck 2021 Special Pack
+    rarities:
+    - Super Rare
+  - set_number: TM02-SC100
+    set_name: 'Theme Pack: Undead Rondo'
+    rarities:
+    - Common
+  - set_number: 23RC-SC051
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+limit_regulation:
+  tcg: Limited
+  ocg: Unlimited
+yugipedia_page_id: 15568
+master_duel_rarity: SR

@@ -1,0 +1,122 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7602
+password: 56052205
+name:
+  en: Unifrog
+  de: Einhornfrosch
+  es: UniRANA
+  fr: Grenouille Licorne
+  it: UniRANA
+  pt: Unissapo
+  ja: <ruby>貫<rt>かん</rt></ruby>ガエル
+  ja_romaji: Kangaeru
+  ko: 뿔 개구리
+  ko_rr:
+  zh-TW: 貫青蛙
+  zh-CN: 贯青蛙
+text:
+  en: |-
+    Can attack directly. When this card inflicts battle damage to your opponent by a direct attack: You can target 1 Spell/Trap your opponent controls; destroy that target. You must control a face-up "Frog" monster other than "Unifrog" to activate and to resolve this effect.
+  de: |-
+    Kann direkt angreifen. Wenn diese Karte deinem Gegner Kampfschaden durch einen direkten Angriff zufügt: Du kannst 1 Zauber/Falle wählen, den oder die dein Gegner kontrolliert; zerstöre jenes gewählte Ziel. Du musst ein offenes „Frosch“-Monster kontrollieren, außer „Einhornfrosch“, um diesen Effekt zu aktivieren und aufzulösen.
+  es: |-
+    Puede atacar directamente. Cuando esta carta inflige daño de batalla a tu adversario por un ataque directo: puedes seleccionar 1 Mágica/Trampa que controle tu adversario; destruye ese objetivo. Debes controlar un monstruo "RANA" boca arriba que no sea "UniRANA" para activar y resolver este efecto.
+  fr: |-
+    Peut attaquer directement. Lorsque cette carte inflige des dommages de combat à votre adversaire par une attaque directe : vous pouvez cibler 1 Magie/Piège contrôlé par votre adversaire ; détruisez la cible. Vous devez contrôler un monstre "Grenouille" face recto ("Grenouille Licorne" exclu) pour activer et résoudre cet effet.
+  it: |-
+    Può attaccare direttamente. Quando questa carta infligge danno da combattimento al tuo avversario con un attacco diretto: puoi scegliere come bersaglio 1 Magia/Trappola controllata dal tuo avversario; distruggi quel bersaglio. Devi controllare un mostro "RANA" scoperto diverso da "UniRANA" per attivare e risolvere questo effetto.
+  pt: |-
+    Pode atacar diretamente. Quando este card causar dano de batalha ao seu oponente em um ataque direto: você pode escolher 1 Magia/Armadilha que seu oponente controla; destrua o alvo. Você deve controlar um monstro "Sapo" com a face para cima que não seja "Unissapo" para ativar e resolver este efeito.
+  ja: |-
+    このカードは相手プレイヤーに直接攻撃できる。このカードが直接攻撃によって相手ライフに戦闘ダメージを与えた時、自分フィールド上に「貫ガエル」以外の「ガエル」と名のついたモンスターが存在する場合、相手フィールド上の魔法・罠カード１枚を選択して破壊できる。
+  ko: |-
+    이 카드는 상대 플레이어를 직접 공격할 수 있다. 이 카드가 직접 공격에 성공했을 때, 자신 필드 위에 "뿔 개구리" 이외의 "개구리"라는 이름이 붙은 몬스터가 존재할 경우, 상대 필드 위의 마법/함정 카드 1장을 파괴할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：此卡可直接攻击。②：此卡以直接攻击给予对手战斗伤害时，以对手场上的1张魔法・陷阱卡为对象可以发动（此效果自己场上存在“贯青蛙”以外的“青蛙”怪兽才能发动和处理）。将该对手的卡破坏。
+card_type: Monster
+monster_type_line: Aqua / Effect
+attribute: WATER
+level: 2
+atk: 400
+def: 400
+series:
+- Frog
+images:
+- index: 1
+  image: Unifrog-MAMS-EN-UR-1E.png
+sets:
+  en:
+  - set_number: LODT-EN029
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: MAMS-EN066
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: LODT-DE029
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: MAMS-DE066
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: LODT-SP029
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: MAMS-SP066
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: LODT-FR029
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: MAMS-FR066
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: LODT-IT029
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: MAMS-IT066
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: MAMS-PT066
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: LODT-JP029
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: DE02-JP129
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR029
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26BZ-SC143
+    set_name: Chaos Origins Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 81809
+master_duel_rarity: R

@@ -1,0 +1,258 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7002
+password: 74117290
+name:
+  en: Dark World Dealings
+  de: Geschäfte mit der Finsteren Welt
+  es: Tratos del Mundo Oscuro
+  fr: Transactions du Monde Ténébreux
+  it: Affari del Mondo Oscuro
+  pt: Negócios do Mundo Negro
+  ja: <ruby>暗<rt>あん</rt></ruby><ruby>黒<rt>こく</rt></ruby><ruby>界<rt>かい</rt></ruby>の<ruby>取<rt>とり</rt></ruby><ruby>引<rt>ひき</rt></ruby>
+  ja_romaji: Ankokukai no Torihiki
+  ko: 암흑계의 거래
+  ko_rr: Amheukgye-ui Georae
+  zh-TW: 暗黑界的買賣
+  zh-CN: 暗黑界的交易
+text:
+  en: |-
+    Each player draws 1 card, then each player discards 1 card.
+  de: |-
+    Jeder Spieler zieht 1 Karte, dann wirft jeder Spieler 1 Karte ab.
+  es: |-
+    Cada jugador roba 1 carta, y después cada jugador descarta 1 carta.
+  fr: |-
+    Chaque joueur pioche 1 carte, puis chaque joueur défausse 1 carte.
+  it: |-
+    Ogni giocatore pesca 1 carta, poi ogni giocatore scarta 1 carta.
+  pt: |-
+    Cada duelista compra 1 card e, depois, cada duelista descarta 1 card.
+  ja: |-
+    ①：お互いはそれぞれデッキから１枚ドローする。その後、ドローしたプレイヤーは自身の手札を１枚選んで捨てる。
+  ko: |-
+    ①: 양쪽 플레이어는 각각 덱에서 1장 드로우한다. 그 후, 드로우한 플레이어는 자신의 패를 1장 고르고 버린다.
+  zh-TW: |-
+    双方玩家各从牌组抽取1张卡牌，之后挑选1张手牌舍弃。
+  zh-CN: |-
+    ①：双方各抽1张。然后，抽了牌的玩家挑选自身的1张手牌舍弃。
+card_type: Spell
+property: Normal
+series:
+- Dark World
+images:
+- index: 1
+  image: DarkWorldDealings-SR13-EN-C-1E.png
+sets:
+  en:
+  - set_number: STON-EN038
+    set_name: Strike of Neos
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: CP07-EN010
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Rare
+  - set_number: SDGU-EN026
+    set_name: Gates of the Underworld Structure Deck
+    rarities:
+    - Common
+  - set_number: LCJW-EN251
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-EN054
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR13-EN027
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  de:
+  - set_number: STON-DE038
+    set_name: Strike of Neos
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: CP07-DE010
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Rare
+  - set_number: SDGU-DE026
+    set_name: Gates of the Underworld Structure Deck
+    rarities:
+    - Common
+  - set_number: LCJW-DE251
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-DE054
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR13-DE027
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  es:
+  - set_number: STON-SP038
+    set_name: Strike of Neos
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: SDGU-SP026
+    set_name: Gates of the Underworld Structure Deck
+    rarities:
+    - Common
+  - set_number: LCJW-SP251
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-SP054
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR13-SP027
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  fr:
+  - set_number: STON-FR038
+    set_name: Strike of Neos
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: CP07-FR010
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Rare
+  - set_number: SDGU-FR026
+    set_name: Gates of the Underworld Structure Deck
+    rarities:
+    - Common
+  - set_number: LCJW-FR251
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-FR054
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR13-FR027
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  it:
+  - set_number: STON-IT038
+    set_name: Strike of Neos
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: CP07-IT010
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Rare
+  - set_number: SDGU-IT026
+    set_name: Gates of the Underworld Structure Deck
+    rarities:
+    - Common
+  - set_number: LCJW-IT251
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-IT054
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR13-IT027
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT251
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-PT054
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SR13-PT027
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  ja:
+  - set_number: STON-JP038
+    set_name: Strike of Neos
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: SD21-JP025
+    set_name: "Structure Deck: Devil's Gate"
+    rarities:
+    - Common
+  - set_number: DE01-JP098
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  - set_number: 18TP-JP210
+    set_name: Tournament Pack 2018 Vol.2
+    rarities:
+    - Common
+  - set_number: DBMF-JP044
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SR13-JP027
+    set_name: "Structure Deck R: Devil's Gate"
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: STON-KR038
+    set_name: Strike of Neos
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: SD21-KR025
+    set_name: "Structure Deck: Devil's Gate"
+    rarities:
+    - Common
+  - set_number: PC02-KR023
+    set_name: Precious Pack Volume 2
+    rarities:
+    - Ultra Rare
+  - set_number: DBMF-KR044
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SR13-KR027
+    set_name: "Structure Deck R: Devil's Gate"
+    rarities:
+    - Normal Parallel Rare
+  zh-TW:
+  - set_number: SP03-TC042
+    set_name: Starter Pack Volume 3
+    rarities:
+    - Common
+  - set_number: SD21-TC024
+    set_name: "Structure Deck: Devil's Gate"
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DBMF-SC044
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SGD1-SCD12
+    set_name: Classic Times Deck
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 22157
+master_duel_rarity: SR

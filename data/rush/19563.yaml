@@ -1,0 +1,67 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 19563
+name:
+  en: Dragonic Force
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ドラゴニック・フォース
+  ja_romaji: Doragonikku Fōsu
+  ko: 드래고닉 포스
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Shuffle 3 Dragon Type monsters from your Graveyard into the Deck.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地のモンスター（ドラゴン族）３体をデッキに戻して発動できる。
+  ko: |-
+    자신 묘지의 몬스터(드래곤족) 3장을 덱으로 되돌리고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Choose 1 face-up monster on your field. This turn, that monster gains 900 ATK, and your opponent cannot activate Trap Cards when it declares an attack. Then, you can Special Summon 1 "Dragonic Slayer" from your Graveyard to your field in face-up Defense Position.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドの表側表示モンスター１体を選ぶ。このターン、そのモンスターの攻撃力は９００アップし、そのモンスターの攻撃宣言時に相手は罠カードを発動できない。さらに、自分の墓地の「ドラゴニック・スレイヤー」１体を選んで自分フィールドに表側守備表示で特殊召喚できる。
+  ko: |-
+    자신 필드의 앞면 표시 몬스터 1장을 고른다. 이 턴에, 그 몬스터의 공격력은 900 올리고, 그 몬스터의 공격 선언시에 상대는 함정 카드를 발동할 수 없다. 추가로, 자신 묘지의 "드래고닉 슬레이어" 1장을 고르고 자신 필드에 앞면 수비 표시로 특수 소환할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: DragonicForce-RDMRP2-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/MRP2-JP034
+    set_name: Megaroad Pack 2
+    rarities:
+    - Super Rare
+  ko:
+  - set_number: RD/MRP2-KR034
+    set_name: Megaroad Pack 2
+    rarities:
+    - Super Rare
+  - set_number: RD/EV09-KR016
+    set_name: Rush Duel Event Pack 2026 Vol.1
+    rarities:
+    - Common
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1002005

@@ -1,0 +1,141 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 13284
+password: 27664101
+name:
+  en: Link Restart
+  de: Link-Neustart
+  es: Reinicio del Enlace
+  fr: Redémarrage du Lien
+  it: Riavvio Link
+  pt: Recomeço Link
+  ja: リンク・リスタート
+  ja_romaji: Rinku Risutāto
+  ko: 링크 리스타트
+  ko_rr:
+  zh-TW: 連結重啟
+  zh-CN: 连接重启
+text:
+  en: |-
+    When a Spell/Trap Card, or monster effect, is activated that would inflict damage to you: Negate the activation, and if you do, Special Summon 1 Link Monster from your GY.
+  de: |-
+    Wenn eine Zauber-/Fallenkarte oder ein Monstereffekt aktiviert wird, die oder der dir Schaden zufügen würde: Annulliere die Aktivierung und falls du dies tust, beschwöre 1 Linkmonster als Spezialbeschwörung von deinem Friedhof.
+  es: |-
+    Cuando es activada una Carta Mágica/de Trampa, o efecto de monstruo que fuera a infligirte daño: niega la activación y, si lo haces, Invoca de Modo Especial, desde tu Cementerio, 1 Monstruo de Enlace.
+  fr: |-
+    Lorsqu'une Carte Magie/Piège ou un effet de monstre qui va vous infliger des dommages est activé : annulez l'activation, et si vous le faites, Invoquez Spécialement 1 Monstre Lien depuis votre Cimetière.
+  it: |-
+    Quando viene attivata una Carta Magia/Trappola, o l'effetto di un mostro, che sta per infliggerti danno: annulla l'attivazione e, se lo fai, Evoca Specialmente 1 Mostro Link dal tuo Cimitero.
+  pt: |-
+    Quando um Card de Magia/Armadilha ou efeito de monstro for ativado que causaria dano a você: negue a ativação e, se isso acontecer, Invoque por Invocação-Especial 1 Monstro Link do seu Cemitério.
+  ja: |-
+    ①：自分にダメージを与えるモンスターの効果・魔法・罠カードが発動した時に発動できる。その発動を無効にし、自分の墓地からリンクモンスター１体を選んで特殊召喚する。
+  ko: |-
+    ①: 자신에게 데미지를 주는 몬스터의 효과 / 마법 / 함정 카드가 발동했을 때에 발동할 수 있다. 그 발동을 무효로 하고, 자신 묘지에서 링크 몬스터 1장을 골라 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：给与自己伤害的怪兽的效果·魔法·陷阱卡发动时才能发动。那个发动无效，从自己墓地选1只连接怪兽特殊召唤。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: LinkRestart-MP18-EN-C-1E.png
+sets:
+  en:
+  - set_number: CIBR-EN068
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: SP18-EN050
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-EN148
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: CIBR-DE068
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: SP18-DE050
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-DE148
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: CIBR-SP068
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: SP18-SP050
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-SP148
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: CIBR-FR068
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: SP18-FR050
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-FR148
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: CIBR-IT068
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: SP18-IT050
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-IT148
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: CIBR-PT068
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: SP18-PT050
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-PT148
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: CIBR-JP068
+    set_name: Circuit Break
+    rarities:
+    - Common
+  ko:
+  - set_number: CIBR-KR068
+    set_name: Circuit Break
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 443843
+master_duel_rarity: N

@@ -1,0 +1,204 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 11170
+password: 269012
+name:
+  en: Mound of the Bound Creator
+  de: Hügel des gebundenen Schöpfers
+  es: Montículo del Creador de Vínculos
+  fr: Chaînes d'Entrave du Dieu
+  it: Monte del Creatore di Legami
+  pt: Colina do Criador Aprisionado
+  ja: <ruby>神<rt>かみ</rt></ruby><ruby>縛<rt>しば</rt></ruby>りの<ruby>塚<rt>つか</rt></ruby>
+  ja_romaji: Kamishibari no Tsuka
+  ko: 신을 묶는 묘
+  ko_rr: Sin-eun Muk-neun Myo
+  zh-TW: 縛神之塚
+  zh-CN: 神缚之冢
+text:
+  en: |-
+    Level 10 or higher monsters on the field cannot be targeted or destroyed by card effects. If a Level 10 or higher monster destroys a monster by battle and sends it to the GY: The player who controlled the destroyed monster takes 1000 damage. When this card on the field is destroyed by card effect and sent to the GY: You can add 1 DIVINE monster from your Deck to your hand.
+  de: |-
+    Monster der Stufe 10 oder höher auf dem Spielfeld können weder als Ziel für Karteneffekte gewählt noch durch diese zerstört werden. Falls ein Monster der Stufe 10 oder höher ein Monster durch Kampf zerstört und auf den Friedhof legt: Der Spieler, der das zerstörte Monster kontrolliert hat, erhält 1000 Schaden. Wenn diese Karte auf dem Spielfeld durch einen Karteneffekt zerstört und auf den Friedhof gelegt wird: Du kannst deiner Hand 1 GÖTTLICH Monster von deinem Deck hinzufügen.
+  es: |-
+    Los monstruos de Nivel 10 o mayor en el Campo no pueden ser seleccionados o destruidos por efectos de cartas. Si un monstruo de Nivel 10 o mayor destruye un monstruo en batalla y lo manda al Cementerio: el jugador que controlaba el monstruo destruido recibe 1000 puntos de daño. Cuando esta carta en el Campo es destruida por efecto de una carta y mandada al Cementerio: puedes añadir a tu mano 1 monstruo de DIVINIDAD en tu Deck.
+  fr: |-
+    Les monstres de min. Niveau 10 sur le Terrain ne peuvent être ni ciblés ni détruits par des effets de carte. Si un monstre de min. Niveau 10 détruit un monstre au combat et l'envoie au Cimetière : le joueur qui contrôlait le monstre détruit reçoit 1000 points de dommages. Lorsque cette carte sur le Terrain est détruite par un effet de carte et envoyée au Cimetière : vous pouvez ajouter 1 monstre DIVIN depuis votre Deck à votre main.
+  it: |-
+    I mostri di Livello 10 o superiore sul Terreno non possono essere scelti come bersaglio o distrutti dagli effetti delle carte. Se un mostro di Livello 10 o superiore distrugge un mostro in battaglia e lo manda al Cimitero: il giocatore che controllava il mostro distrutto subisce 1000 danni. Quando questa carta sul Terreno viene distrutta dall'effetto di una carta e mandata al Cimitero: puoi aggiungere 1 mostro DIVINO dal tuo Deck alla tua mano.
+  pt: |-
+    Monstros de Nível 10 ou mais no campo não podem ser escolhidos como alvo ou destruídos por efeitos de card. Se um monstro de Nível 10 ou mais destruir um monstro em batalha e enviá-lo para o Cemitério: o duelista que controlava o monstro destruído sofre 1000 de dano. Quando este card no campo for destruído por um efeito de card e enviado para o Cemitério: você pode adicionar 1 monstro DIVINO do seu Deck à sua mão.
+  ja: |-
+    ①：フィールドのレベル１０以上のモンスターは効果の対象にならず、効果では破壊されない。②：自分または相手のレベル１０以上のモンスターが戦闘でモンスターを破壊し墓地へ送った場合に発動する。破壊されたモンスターのコントローラーは１０００ダメージを受ける。③：フィールドのこのカードが効果で破壊され墓地へ送られた時に発動できる。デッキから神属性モンスター１体を手札に加える。
+  ko: |-
+    ①: 필드의 레벨 10 이상의 몬스터는 효과의 대상이 되지 않으며, 효과로는 파괴되지 않는다. ②: 필드의 레벨 10 이상의 몬스터가 전투로 몬스터를 파괴하고 묘지로 보냈을 경우에 발동한다. 파괴된 몬스터의 컨트롤러는 1000 데미지를 받는다. ③: 필드의 이 카드가 효과로 파괴되어 묘지로 보내졌을 때에 발동할 수 있다. 덱에서 신 속성 몬스터 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    ①：场上等级10以上的怪兽不会因效果被破坏，双方不可将其作为效果的对象。②：等级10以上的怪兽战斗破坏怪兽并将其送至墓地的情况下发动。被破坏的怪兽的控制者受到1000伤害。③：场上的此卡因效果被破坏并被送至墓地时可以发动。从牌组将1只神属性怪兽加入手牌。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: MoundoftheBoundCreator-LED7-EN-R-1E.png
+sets:
+  en:
+  - set_number: DRLG-EN025
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DRL3-EN053
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: SDSA-EN026
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: DLCS-EN027
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: LED7-EN053
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  de:
+  - set_number: DRLG-DE025
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DRL3-DE053
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: SDSA-DE026
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: DLCS-DE027
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: LED7-DE053
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  es:
+  - set_number: DRLG-SP025
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DRL3-SP053
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: SDSA-SP026
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: DLCS-SP027
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: LED7-SP053
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  fr:
+  - set_number: DRLG-FR025
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DRL3-FR053
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: SDSA-FR026
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: DLCS-FR027
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: LED7-FR053
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  it:
+  - set_number: DRLG-IT025
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DRL3-IT053
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: SDSA-IT026
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: DLCS-IT027
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: LED7-IT053
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  pt:
+  - set_number: DRLG-PT025
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DRL3-PT053
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: SDSA-PT026
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: DLCS-PT027
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: LED7-PT053
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  ja:
+  - set_number: CPL1-JP025
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Rare
+  - set_number: SD38-JP026
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+  - set_number: 23TP-JP113
+    set_name: Tournament Pack 2023 Vol.1
+    rarities:
+    - Common
+  ko:
+  - set_number: CPL1-KR025
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Rare
+  - set_number: SD38-KR026
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD38-SC026
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+  - set_number: 26SP-SC319
+    set_name: Tournament Pack 2026 Vol.3 (Simplified Chinese)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 19289
+master_duel_rarity: SR

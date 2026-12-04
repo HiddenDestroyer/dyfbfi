@@ -1,0 +1,137 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11154
+password: 42776960
+name:
+  en: Relay Soul
+  de: Seelenwechsel
+  es: Relevo de Alma
+  fr: Relais d'Âme
+  it: Passaggio d'Anima
+  pt: Permutar Alma
+  ja: <ruby>魂<rt>たましい</rt></ruby>のリレー
+  ja_romaji: Tamashī no Rirē
+  ko: 영혼의 릴레이
+  ko_rr:
+  zh-TW: 魂之接力
+  zh-CN: 魂之接力
+text:
+  en: |-
+    Special Summon 1 monster from your hand. While it is face-up on your field, you take no damage. When it leaves the field, your opponent wins the Duel.
+  de: |-
+    Beschwöre 1 Monster als Spezialbeschwörung von deiner Hand. Solange es offen auf deiner Spielfeldseite liegt, erhältst du keinen Schaden. Wenn es das Spielfeld verlässt, gewinnt dein Gegner das Duell.
+  es: |-
+    Invoca 1 monstruo de Modo Especial desde tu mano. Mientras éste esté boca arriba en tu Campo, no recibes daño. Cuando éste deja el Campo, tu adversario gana el Duelo.
+  fr: |-
+    Invoquez Spécialement 1 monstre depuis votre main. Tant qu'il est face recto sur votre Terrain, vous ne recevez aucun dommage. Lorsqu'il quitte le Terrain, votre adversaire gagne le Duel.
+  it: |-
+    Evoca Specialmente 1 mostro dalla tua mano. Mentre esso è scoperto sul tuo Terreno, non subisci nessun danno. Quando esso lascia il Terreno, il tuo avversario vince il Duello.
+  pt: |-
+    Invoque por Invocação-Especial 1 monstro da sua mão. Enquanto ele estiver com a face para cima no seu campo, você não sofre dano. Quando ele deixar o campo, seu oponente vence o Duelo.
+  ja: |-
+    ①：手札からモンスター１体を特殊召喚する。この効果で特殊召喚したモンスターが自分フィールドに表側表示で存在する限り、自分が受ける全てのダメージは０になる。そのモンスターがフィールドから離れた時に相手はデュエルに勝利する。
+  ko: |-
+    ①: 패에서 몬스터 1장을 특수 소환한다. 이 효과로 특수 소환한 몬스터가 자신 필드에 앞면 표시로 존재하는 한, 자신이 받는 모든 데미지는 0 이 된다. 그 몬스터가 필드에서 벗어났을 때에 상대는 듀얼에서 승리한다.
+  zh-TW:
+  zh-CN: |-
+    ①：从手卡把1只怪兽特殊召唤。只要这个效果特殊召唤的怪兽在自己场上表侧表示存在，自己受到的全部伤害变成0。那只怪兽从场上离开时对方决斗胜利。
+card_type: Trap
+property: Normal
+series:
+- Duel winner
+images:
+- index: 1
+  image: RelaySoul-DLCS-EN-C-1E.png
+sets:
+  en:
+  - set_number: DRLG-EN008
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-EN048
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-EN010
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  de:
+  - set_number: DRLG-DE008
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-DE048
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-DE010
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  es:
+  - set_number: DRLG-SP008
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-SP048
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-SP010
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  fr:
+  - set_number: DRLG-FR008
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-FR048
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-FR010
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  it:
+  - set_number: DRLG-IT008
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-IT048
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-IT010
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  pt:
+  - set_number: DRLG-PT008
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: DRL3-PT048
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DLCS-PT010
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  ja:
+  - set_number: CPL1-JP008
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Common
+  ko:
+  - set_number: CPL1-KR008
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 21566
+master_duel_rarity: SR

@@ -1,0 +1,131 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4877
+password: 24668830
+name:
+  en: Germ Infection
+  de: Keiminfektion
+  es: Infección de Germenes
+  fr: Infection Microbienne
+  it: Infezione di Germi
+  pt: Infecção de Germes
+  ja: <ruby>細<rt>さい</rt></ruby><ruby>菌<rt>きん</rt></ruby><ruby>感<rt>かん</rt></ruby><ruby>染<rt>せん</rt></ruby>
+  ja_romaji: Saikin Kansen
+  ko: 세균감염
+  ko_rr:
+  zh-TW: 細菌感染
+  zh-CN: 细菌感染
+text:
+  en: |-
+    The ATK of a non Machine-Type monster equipped with this card is decreased by 300 points at each of its Standby Phases.
+  de: |-
+    Ein Monster, das nicht vom Typ Maschine ist und mit dieser Karte ausgerüstet wird, verringert seine ATK in jeder Standby Phase des Spielers, der die Keiminfektion kontrolliert, um 300 Punkte.
+  es: |-
+    El ATK de un monstruo que no sea del Tipo Máquina equipado con esta carta disminuye en 300 puntos en cada una de tus Standby Phases.
+  fr: |-
+    Cette carte ne peut équiper qu'un monstre d'un Type autre que Machine. L'ATK de ce monstre équipé avec cette carte diminue de 300 points à chacune des Standby Phases du contrôleur de "Infection Microbienne".
+  it: |-
+    Questa carta non può equipaggiare mostri di Tipo Macchina. L'ATK di un mostro equipaggiato con questa carta diminuisce di 300 punti durante ciascuna Standby Phase del controllore di "Infezione di Germi".
+  pt: |-
+    O ATK de um monstro que não seja do Tipo Máquina equipado com este card, é diminuido em 300 pontos a cada uma das Standby Phases do controlador deste card.
+  ja: |-
+    機械族以外のモンスターのみ装備可能。装備モンスターの攻撃力は自分のスタンバイフェイズ毎に３００ポイントダウンする。
+  ko: |-
+    기계족 이외의 몬스터만 장착 가능. 장착 몬스터의 공격력은 자신의 스텐바이 페이즈마다 300 포인트 내린다.
+  zh-TW:
+  zh-CN: |-
+    机械族以外的怪兽才能装备。装备怪兽的攻击力在每次自己的准备阶段下降300。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: GermInfection-MRD-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: MRD-EN136
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-EN136
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRD-136
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-E136
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  de:
+  - set_number: MRD-G136
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-DE136
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: PMT-S136
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-SP136
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MRD-F136
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-FR136
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: PMT-I136
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-IT136
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: PMT-P136
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-PT136
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.7
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Booster 7
+    rarities:
+    - Rare
+  - set_number: ME-75
+    set_name: Metal Raiders (Japanese)
+    rarities:
+    - Common
+  - set_number: DL4-065
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+  ko:
+  - set_number: MRD-K136
+    set_name: Metal Raiders
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 5596
+master_duel_rarity: N

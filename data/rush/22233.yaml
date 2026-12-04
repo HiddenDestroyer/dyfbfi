@@ -1,0 +1,86 @@
+konami_id: 22233
+name:
+  en: Dedicated Gaia The Fierce Knight
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>洗<rt>せん</rt></ruby><ruby>礼<rt>れい</rt></ruby>の<ruby>暗<rt>あん</rt></ruby><ruby>黒<rt>こく</rt></ruby><ruby>騎<rt>き</rt></ruby><ruby>士<rt>し</rt></ruby>ガイア
+  ja_romaji: Senrei no Ankokukishi Gaia
+  ko: 세례의 암흑 기사 가이아
+  ko_rr:
+  zh-TW:
+  zh-CN:
+summoning_condition:
+  en: |-
+    This card's name becomes "Gaia The Fierce Knight" while in the hand or Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    手札または墓地にいるこのカードのカード名は「暗黒騎士ガイア」になる。
+  ko: |-
+    패 또는 묘지에 있는 이 카드의 카드명은 "암흑 기사 가이아"가 된다.
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During your Main Phase that you Normal or Special Summoned this card.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードを召喚・特殊召喚した自分メインフェイズに発動できる。
+  ko: |-
+    이 카드를 일반 소환 / 특수 소환한 자신 메인 페이즈에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 1 "Black Luster Ritual" from your Graveyard to your hand. Then, you can increase this card's Level by 1 until the end of this turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地の「カオスの儀式」１枚を選んで手札に加える。その後、このカードのレベルをターン終了時まで１上げる事ができる。
+  ko: |-
+    자신 묘지의 "카오스의 의식" 1장을 고르고 패에 넣는다. 그 후, 이 카드의 레벨을 턴 종료시까지 1 올릴 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Warrior / Effect
+attribute: EARTH
+level: 7
+atk: 2300
+def: 2100
+series:
+- Black Luster Soldier
+images:
+- index: 1
+  image: DedicatedGaiaTheFierceKnight-RDORP3-JP-UR.png
+sets:
+  ja:
+  - set_number: RD/ORP3-JP032
+    set_name: Over Rush Pack 3
+    rarities:
+    - Ultra Rare
+    - Over Rush Rare
+  ko:
+  - set_number: RD/ORP3-KR032
+    set_name: Over Rush Pack 3
+    rarities:
+    - Ultra Rare
+    - Over Rush Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1142408

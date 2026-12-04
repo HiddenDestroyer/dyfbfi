@@ -1,0 +1,184 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7151
+password: 81191584
+name:
+  en: Recurring Nightmare
+  de: Ewiger Albtraum
+  es: Pesadilla Recurrente
+  fr: Cauchemar Récurrent
+  it: Incubo Ricorrente
+  pt: Pesadelo Recorrente
+  ja: <ruby>悪<rt>あく</rt></ruby><ruby>夢<rt>む</rt></ruby><ruby>再<rt>ふたた</rt></ruby>び
+  ja_romaji: Akumu Futatabi
+  ko: 악몽 재발
+  ko_rr: Akmong Jaebal
+  zh-TW: 惡夢再臨
+  zh-CN: 噩梦再临
+text:
+  en: |-
+    Target 2 DARK monsters with 0 DEF in your GY; add those targets to your hand.
+  de: |-
+    Wähle 2 FINSTERNIS Monster mit 0 DEF in deinem Friedhof; füge die gewählten Ziele deiner Hand hinzu.
+  es: |-
+    Selecciona 2 monstruos de OSCURIDAD con 0 DEF en tu Cementerio; añade esos objetivos a tu mano.
+  fr: |-
+    Ciblez 2 monstres TÉNÈBRES avec 0 DEF dans votre Cimetière ; ajoutez les cibles à votre main.
+  it: |-
+    Scegli come bersaglio 2 mostri OSCURITÀ con DEF 0 nel tuo Cimitero; aggiungi quei bersagli alla tua mano.
+  pt: |-
+    Escolha 2 monstros de TREVAS com DEF 0 no seu Cemitério; adicione esses alvos à sua mão.
+  ja: |-
+    ①：自分の墓地の守備力０の闇属性モンスター２体を対象として発動できる。その闇属性モンスターを手札に加える。
+  ko: |-
+    ①: 자신 묘지의 수비력 0 의 어둠 속성 몬스터 2장을 대상으로 하고 발동할 수 있다. 그 어둠 속성 몬스터를 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己墓地2只守备力0的暗属性怪兽为对象可以发动。将该暗属性怪兽加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: RecurringNightmare-SR06-EN-C-1E.png
+sets:
+  en:
+  - set_number: FOTB-EN066
+    set_name: Force of the Breaker
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-EN041
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  - set_number: OP06-EN019
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: SR06-EN023
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  de:
+  - set_number: FOTB-DE066
+    set_name: Force of the Breaker
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-DE041
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  - set_number: OP06-DE019
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: SR06-DE023
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  es:
+  - set_number: FOTB-SP066
+    set_name: Force of the Breaker
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-SP041
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  - set_number: OP06-SP019
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: SR06-SP023
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  fr:
+  - set_number: FOTB-FR066
+    set_name: Force of the Breaker
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-FR041
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  - set_number: OP06-FR019
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: SR06-FR023
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  it:
+  - set_number: FOTB-IT066
+    set_name: Force of the Breaker
+    rarities:
+    - Secret Rare
+  - set_number: GLD4-IT041
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  - set_number: OP06-IT019
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: SR06-IT023
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  pt:
+  - set_number: OP06-PT019
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: SR06-PT023
+    set_name: 'Structure Deck: Lair of Darkness'
+    rarities:
+    - Common
+  ja:
+  - set_number: SD12-JP014
+    set_name: 'Structure Deck: Curse of Darkness'
+    rarities:
+    - Common
+  - set_number: SD21-JP026
+    set_name: "Structure Deck: Devil's Gate"
+    rarities:
+    - Common
+  - set_number: DS13-JPD26
+    set_name: 'Duelist Set: Version Dark Returner'
+    rarities:
+    - Common
+  - set_number: SD30-JP029
+    set_name: 'Structure Deck: Pendulum Domination'
+    rarities:
+    - Common
+  - set_number: SR06-JP023
+    set_name: 'Structure Deck R: Curse of the Dark'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD21-KR026
+    set_name: "Structure Deck: Devil's Gate"
+    rarities:
+    - Common
+  - set_number: DS13-KRD26
+    set_name: 'Duelist Set: Version Dark Returner'
+    rarities:
+    - Common
+  - set_number: SD30-KR029
+    set_name: 'Structure Deck: Pendulum Domination'
+    rarities:
+    - Common
+  - set_number: SR06-KR023
+    set_name: 'Structure Deck R: Curse of the Dark'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SCTP-SC080
+    set_name: Entry Pack Volume 5
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 20412
+master_duel_rarity: SR

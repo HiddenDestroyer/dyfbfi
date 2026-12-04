@@ -1,0 +1,301 @@
+konami_id: 12978
+password: 73468603
+name:
+  en: Set Rotation
+  de: Setzrotation
+  es: Rotación del Equipo
+  fr: Rotation de Plateau
+  it: Rotazione del Set
+  pt: Rotação de Cenário
+  ja: <ruby>盆<rt>ぼん</rt></ruby><ruby>回<rt>まわ</rt></ruby>し
+  ja_romaji: Bonmawashi
+  ko: 무대회전
+  ko_rr: Mudaehoejeon
+  zh-TW: 布景旋轉
+  zh-CN: 布景旋转
+text:
+  en: |-
+    Set 2 Field Spells with different names from your Deck on the field (1 on your field, and 1 on your opponent's field). While either of those cards remain Set on the field, neither player can activate or Set other Field Spells.
+  de: |-
+    Setze 2 Spielfeldzauber mit unterschiedlichen Namen von deinem Deck aufs Spielfeld (1 auf deine und 1 auf die Spielfeldseite deines Gegners). Solange mindestens eine jener Karten gesetzt auf dem Spielfeld verbleibt, kann kein Spieler andere Spielfeldzauber aktivieren oder setzen.
+  es: |-
+    Coloca en el Campo 2 Mágicas de Campo con nombres diferentes en tu Deck (1 en tu Campo y 1 en el Campo de tu adversario). Mientras cualquiera de esas cartas permanezca Colocada en el Campo, ningún jugador puede activar o Colocar otras Mágicas de Campo.
+  fr: |-
+    Posez 2 Magies de Terrain de noms différents depuis votre Deck sur le Terrain (1 sur votre Terrain et 1 sur le Terrain de votre adversaire). Tant qu'une de ces cartes reste Posée sur le Terrain, aucun joueur ne peut ni activer ni Poser d'autres Magies de Terrain.
+  it: |-
+    Posiziona 2 Magie Terreno con nomi diversi dal tuo Deck sul Terreno (1 sul tuo Terreno e 1 sul Terreno del tuo avversario). Mentre una qualsiasi di quelle carte rimane Posizionata sul Terreno, nessun giocatore può attivare o Posizionare altre Magie Terreno.
+  pt: |-
+    Baixe 2 Magias de Campo com nomes diferentes do seu Deck no campo (1 no seu campo e 1 no campo do seu oponente). Enquanto qualquer um desses cards permanecer Baixado no campo, nenhum duelista pode ativar ou Baixar outras Magias de Campo.
+  ja: |-
+    ①：デッキからカード名が異なるフィールド魔法カード２枚を選び、その内の１枚を自分フィールドにセットし、もう１枚を相手フィールドにセットする。この効果でセットしたカードのいずれかがフィールドゾーンにセットされている限り、お互いに他のフィールド魔法カードを発動・セットできない。
+  ko: |-
+    ①: 덱에서 카드명이 다른 필드 마법 카드 2장을 골라, 그 중의 1장을 자신 필드에 세트하고, 나머지 1장을 상대 필드에 세트한다. 이 효과로 세트한 카드 중 어느 것이 필드 존에 세트되어 있는 한, 서로는 다른 필드 마법 카드를 발동 / 세트할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：从牌组挑选２张卡名不同的场地魔法卡，将其中１张放置在自己场上，另１张放置在对手场上。只要有以此效果放置的卡仍被放置在场地区域，双方不可发动・放置其他的场地魔法卡。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: SetRotation-RA03-EN-SR-1E.png
+sets:
+  en:
+  - set_number: MACR-EN064
+    set_name: Maximum Crisis
+    rarities:
+    - Short Print
+  - set_number: OP06-EN009
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: MP18-EN019
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDSA-EN025
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: MAGO-EN153
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA03-EN065
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP02-EN045
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  de:
+  - set_number: MACR-DE064
+    set_name: Maximum Crisis
+    rarities:
+    - Short Print
+  - set_number: OP06-DE009
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: MP18-DE019
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDSA-DE025
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: MAGO-DE153
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA03-DE065
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP02-DE045
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  es:
+  - set_number: MACR-SP064
+    set_name: Maximum Crisis
+    rarities:
+    - Short Print
+  - set_number: OP06-SP009
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: MP18-SP019
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDSA-SP025
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: MAGO-SP153
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA03-SP065
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP02-SP045
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  fr:
+  - set_number: MACR-FR064
+    set_name: Maximum Crisis
+    rarities:
+    - Short Print
+  - set_number: OP06-FR009
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: MP18-FR019
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDSA-FR025
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: MAGO-FR153
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA03-FR065
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP02-FR045
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  it:
+  - set_number: MACR-IT064
+    set_name: Maximum Crisis
+    rarities:
+    - Short Print
+  - set_number: OP06-IT009
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: MP18-IT019
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDSA-IT025
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: MAGO-IT153
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA03-IT065
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP02-IT045
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  pt:
+  - set_number: MACR-PT064
+    set_name: Maximum Crisis
+    rarities:
+    - Short Print
+  - set_number: OP06-PT009
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: MP18-PT019
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SDSA-PT025
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: MAGO-PT153
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA03-PT065
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP02-PT045
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  ja:
+  - set_number: MACR-JP064
+    set_name: Maximum Crisis
+    rarities:
+    - Normal Rare
+  - set_number: SD33-JP030
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SD38-JP025
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+  - set_number: 25WP-JP205
+    set_name: Winner's Pack 2025 Vol.2
+    rarities:
+    - Ultra Parallel Rare
+  ko:
+  - set_number: MACR-KR064
+    set_name: Maximum Crisis
+    rarities:
+    - Normal Rare
+  - set_number: SD33-KR030
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: SD38-KR025
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+  - set_number: AE23-KRS03
+    set_name: Advanced Event Pack 2025 Vol.2 Version 2
+    rarities:
+    - Secret Rare
+  zh-CN:
+  - set_number: SD38-SC025
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+  - set_number: BB01-SC139
+    set_name: Secret Treasures Pack
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+limit_regulation:
+  tcg: Limited
+  ocg: Limited
+yugipedia_page_id: 480274
+master_duel_rarity: UR

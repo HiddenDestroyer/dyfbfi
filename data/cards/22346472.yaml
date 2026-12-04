@@ -1,0 +1,205 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9570
+password: 22346472
+name:
+  en: Blustering Winds
+  de: Heulender Wind
+  es: Vientos Huracanados
+  fr: Vent Époustouflant
+  it: Venti di Bufera
+  pt: Ventos Turbulentos
+  ja: <ruby>破<rt>は</rt></ruby><ruby>天<rt>てん</rt></ruby><ruby>荒<rt>こう</rt></ruby>な<ruby>風<rt>かぜ</rt></ruby>
+  ja_romaji: Hatenkō na Kaze
+  ko: 전대미문의 바람
+  ko_rr:
+  zh-TW: 破天荒暴風
+  zh-CN: 破天荒暴风
+text:
+  en: |-
+    Target 1 face-up monster you control; it gains 1000 ATK and DEF until your next Standby Phase.
+  de: |-
+    Wähle 1 offenes Monster, das du kontrollierst; es erhält bis zu deiner nächsten Standby Phase 1000 ATK und DEF.
+  es: |-
+    Selecciona 1 monstruo boca arriba que controles; éste gana 1000 ATK y DEF hasta tu próxima Standby Phase.
+  fr: |-
+    Ciblez 1 monstre face recto que vous contrôlez ; jusqu'à votre prochaine Standby Phase, il gagne 1000 ATK/DEF.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto che controlli; esso guadagna 1000 ATK e DEF fino alla tua prossima Standby Phase.
+  pt: |-
+    Escolha 1 monstro com a face para cima que você controla; ele ganha 1000 de ATK e DEF até sua próxima Fase de Apoio.
+  ja: |-
+    自分フィールド上に表側表示で存在するモンスター１体を選択して発動できる。選択したモンスターの攻撃力・守備力は、次の自分のスタンバイフェイズ時まで１０００ポイントアップする。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 몬스터 1장을 선택하고 발동한다. 선택한 몬스터의 공격력 / 수비력은, 다음 자신의 스텐바이 페이즈시까지 1000 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    选择自己场上表侧表示存在的1只怪兽才能发动。选择的怪兽的攻击力·守备力直到下次的自己的准备阶段时上升1000。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: BlusteringWinds-DEM2-EN-C-UE-Reprint.png
+sets:
+  en:
+  - set_number: YS11-EN021
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  - set_number: YS12-EN019
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: YS13-EN022
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: BP02-EN163
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DEM2-EN017
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  de:
+  - set_number: YS11-DE021
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  - set_number: YS12-DE019
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: YS13-DE022
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: BP02-DE163
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DEM2-DE017
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  es:
+  - set_number: YS11-SP021
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  - set_number: YS12-SP019
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: YS13-SP022
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: BP02-SP163
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DEM2-SP017
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  fr:
+  - set_number: YS11-FR021
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  - set_number: YS12-FR019
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: YS13-FR022
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: BP02-FR163
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DEM2-FR017
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  it:
+  - set_number: YS11-IT021
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  - set_number: YS12-IT019
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: YS13-IT022
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: BP02-IT163
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DEM2-IT017
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  pt:
+  - set_number: YS13-PT022
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: BP02-PT163
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DEM2-PT017
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  ja:
+  - set_number: YSD6-JP021
+    set_name: Starter Deck 2011
+    rarities:
+    - Common
+  - set_number: DP12-JP017
+    set_name: 'Duelist Pack: Yuma'
+    rarities:
+    - Rare
+  - set_number: ST12-JP019
+    set_name: Starter Deck 2012
+    rarities:
+    - Common
+  - set_number: ST13-JP022
+    set_name: Starter Deck 2013
+    rarities:
+    - Common
+  ko:
+  - set_number: YSD6-KR021
+    set_name: Starter Deck 2011
+    rarities:
+    - Common
+  - set_number: DP12-KR017
+    set_name: 'Duelist Pack: Yuma'
+    rarities:
+    - Rare
+  - set_number: ST12-KR019
+    set_name: Starter Deck 2012
+    rarities:
+    - Common
+  - set_number: ST13-KR022
+    set_name: Starter Deck 2013
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 169013
+master_duel_rarity: N

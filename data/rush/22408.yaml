@@ -1,0 +1,65 @@
+konami_id: 22408
+name:
+  en: Draco the Healer
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>手<rt>て</rt></ruby><ruby>当<rt>あ</rt></ruby>てドラコ
+  ja_romaji: Teate Dorako
+  ko: 테아테 드라코
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Change 2 High Dragon and/or Dragon Type Attack Position monsters on your field to face-up Defense Position.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドの攻撃表示モンスター（ハイドラゴン族・ドラゴン族）を合計２体表側守備表示にして発動できる。
+  ko: |-
+    자신 필드의 공격 표시 몬스터(하이드래곤족・드래곤족)를 합계 2장 앞면 수비 표시로 하고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Gain 200 LP. Then you can change the battle position of up to 2 monsters on your opponent's field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分は２００ＬＰ回復する。その後、相手フィールドのモンスターを２体まで選んで表示形式を変更できる。
+  ko: |-
+    자신은 200 LP 회복한다. 그 후, 상대 필드의 몬스터를 2장까지 고르고 표시 형식을 변경할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Dragon / Effect
+attribute: LIGHT
+level: 1
+atk: 0
+def: 1400
+series:
+- Draco
+images:
+- index: 1
+  image: DracotheHealer-RDKP23-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP23-JP003
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP23-KR003
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Common
+yugipedia_page_id: 1152711

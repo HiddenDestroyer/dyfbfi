@@ -1,0 +1,204 @@
+konami_id: 5135
+password: 58621589
+name:
+  en: Shadow of Eyes
+  de: Augenschatten
+  es: Sombra de Ojos
+  fr: L'Ombre des Yeux
+  it: Ombra degli Occhi
+  pt: Sombra dos Olhos
+  ja: <ruby>誘<rt>ゆう</rt></ruby><ruby>惑<rt>わく</rt></ruby>のシャドウ
+  ja_romaji: Yūwaku no Shadou
+  ko: 유혹의 섀도우
+  ko_rr:
+  zh-TW: 誘惑的魅影
+  zh-CN: 诱惑眼影
+text:
+  en: |-
+    When a monster(s) is Set on your opponent's field: Target 1 of those Set monsters; change that Set monster to face-up Attack Position. (Flip Effects are not activated.)
+  de: |-
+    Wenn ein oder mehr Monster auf die Spielfeldseite deines Gegners gesetzt werden: Wähle 1 der gesetzten Monster; ändere das gesetzte Monster in die offene Angriffsposition. (Flippeffekte werden nicht aktiviert.)
+  es: |-
+    Cuando uno o más monstruos son Colocados en el Campo de tu adversario: selecciona 1 de esos monstruos Colocados; cambia ese monstruo Colocado a Posición de Ataque boca arriba. (Los Efectos de Volteo no se activan).
+  fr: |-
+    Lorsqu'un ou plusieurs monstres sont Posés sur le Terrain de votre adversaire : ciblez 1 de ces monstres Posés ; changez le monstre Posé en Position d'Attaque face recto. (Les Effets Flip ne sont pas activés.)
+  it: |-
+    Quando uno o più mostri vengono Posizionati sul Terreno del tuo avversario: scegli come bersaglio 1 di quei mostri Posizionati; metti scoperto in Posizione di Attacco quel mostro Posizionato. (Gli Effetti Scoperta non si attivano.)
+  pt: |-
+    Quando um ou mais monstros forem Baixados no campo do seu oponente: escolha 1 desses monstros Baixados; coloque esse monstro Baixado com a face para cima em Posição de Ataque. (Efeitos de Virar não são ativados.)
+  ja: |-
+    相手フィールド上にモンスターがセットされた時に発動する事ができる。そのセットされたモンスター１体を表側攻撃表示にする。（この時、リバース効果モンスターの効果は発動しない。）
+  ko: |-
+    상대 몬스터가 수비 표시로 세트되었을 때, 발동 가능. 그 몬스터를 앞면 공격 표시로 한다(이때, 리버스 효과 몬스터의 효과는 발동하지 않는다).
+  zh-TW:
+  zh-CN: |-
+    ①：怪兽被放置至对手场上时，以其中1只为对象可以发动。将该被放置的怪兽改成表侧攻击表示。此时，反转怪兽的效果不会发动。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ShadowofEyes-BE01-JP-C.png
+  illustration: ShadowofEyes-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: ShadowofEyes-PSV-EN-C-UE-25thAnniversaryEdition.png
+  illustration: ShadowofEyes-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DB1-EN189
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-EN075
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: LCJW-EN109
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS02-ENC17
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: PSV-EN075
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: PSV-075
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: DT01-EN097
+    set_name: Duel Terminal 1
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: PSV-E075
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  de:
+  - set_number: PSV-G075
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: DB1-DE189
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LCJW-DE109
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS02-DEC17
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: PSV-DE075
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DB1-SP189
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LCJW-SP109
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS02-SPC17
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: PSV-SP075
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: SDP-F075
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: LCJW-FR109
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS02-FRC17
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: PSV-FR075
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDF-I075
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: LCJW-IT109
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS02-ITC17
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: PSV-IT075
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT109
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS02-PTC17
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: PSV-PT075
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: TB-25
+    set_name: Thousand Eyes Bible
+    rarities:
+    - Rare
+  - set_number: DL3-022
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Common
+  - set_number: BE1-JP189
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: DT02-JP047
+    set_name: Duel Terminal - Invasion of Worms!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: BE01-JP162
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: PSV-K075
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: BP1-KR189
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26BZ-SC312
+    set_name: Immortal Phoenix Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 8079
+master_duel_rarity: N

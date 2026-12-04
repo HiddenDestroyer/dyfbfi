@@ -1,0 +1,94 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12231
+password: 71069715
+name:
+  en: D/D Reroll
+  de: D/D Neu erstellen
+  es: D/D Reroll
+  fr: D/D Reroll
+  it: D/D Reroll
+  pt: D/D Rerrolagem
+  ja: <ruby>Ｄ<rt>ディー</rt></ruby><ruby>Ｄ<rt>ディー</rt></ruby>リビルド
+  ja_romaji: Dīdī Ribirudo
+  ko: <ruby>DD<rt>디디</rt></ruby> 리빌드
+  ko_rr:
+  zh-TW: DD重建
+  zh-CN: DD 重设
+text:
+  en: |-
+    "Dark Contract" cards you control cannot be destroyed by your opponent's card effects. You can banish this card from your Graveyard, then target up to 3 of your other banished "D/D" cards; shuffle them into the Deck.
+  de: |-
+    „Dunkler Vertrag“-Karten, die du kontrollierst, können nicht durch Karteneffekte deines Gegners zerstört werden. Du kannst diese Karte von deinem Friedhof verbannen und dann bis zu 3 deiner anderen verbannten „D/D“-Karten wählen; mische sie ins Deck.
+  es: |-
+    Las cartas "Contrato Oscuro" que controlas no pueden ser destruidas por efectos de cartas de tu adversario. Puedes desterrar esta carta en tu Cementerio, y después seleccionar hasta 3 de tus otras cartas "D/D" desterradas; barájalas al Deck.
+  fr: |-
+    Les cartes "Contrat des Ténèbres" que vous contrôlez ne peuvent pas être détruites par des effets de carte de votre adversaire. Vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez max. 3 de vos autres cartes "D/D" bannies ; mélangez-les dans le Deck.
+  it: |-
+    Le carte "Contratto Oscuro" che controlli non possono essere distrutte dagli effetti delle carte del tuo avversario. Puoi bandire questa carta dal tuo Cimitero, poi scegliere come bersaglio fino a 3 delle tue altre carte "D/D" bandite; mischiale nel Deck.
+  pt: |-
+    Cards "Pacto Obscuro" que você controla não podem ser destruídos por efeitos de card do seu oponente. Você pode banir este card do seu Cemitério e, depois, escolher até 3 dos seus outros cards "D/D" banidos; embaralhe-os no Deck.
+  ja: |-
+    ①：このカードが魔法＆罠ゾーンに存在する限り、自分フィールドの「契約書」カードは相手の効果では破壊されない。②：墓地のこのカードを除外し、このカード以外の除外されている自分の「ＤＤ」カードを３枚まで対象として発動できる。そのカードをデッキに戻す。
+  ko: |-
+    ①: 이 카드가 마법 & 함정 존에 존재하는 한, 자신 필드의 "계약서" 카드는 상대의 효과로는 파괴되지 않는다. ②: 묘지의 이 카드를 제외하고, 이 카드 이외의 제외되어 있는 자신의 "DD(디디)" 카드를 3장까지 대상으로 하여 발동할 수 있다. 그 카드를 덱으로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要此卡存在于魔法与陷阱区域，自己场上的“契约书”卡不会因对手的效果被破坏。②：将墓地的此卡除外，以自己除外状态的最多3张其他“DD”卡为对象可以发动。将该卡放回牌组。
+card_type: Trap
+property: Continuous
+series:
+- D/D
+images:
+- index: 1
+  image: DDReroll-SDPD-EN-C-1E.png
+sets:
+  en:
+  - set_number: SDPD-EN032
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  de:
+  - set_number: SDPD-DE032
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: SDPD-SP032
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: SDPD-FR032
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: SDPD-IT032
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  pt:
+  - set_number: SDPD-PT032
+    set_name: Pendulum Domination Structure Deck
+    rarities:
+    - Common
+  ja:
+  - set_number: SD30-JP033
+    set_name: 'Structure Deck: Pendulum Domination'
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: SD30-KR033
+    set_name: 'Structure Deck: Pendulum Domination'
+    rarities:
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: 25BZ-SC346
+    set_name: Burst Protocol Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 372391
+master_duel_rarity: N

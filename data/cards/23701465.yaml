@@ -1,0 +1,159 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5846
+password: 23701465
+name:
+  en: Primal Seed
+  de: Frühe Saat
+  es: Semilla Primigenia
+  fr: Germe Primitif
+  it: Seme Primordiale
+  pt: Semente Primária
+  ja: <ruby>原<rt>げん</rt></ruby><ruby>初<rt>しょ</rt></ruby>の<ruby>種<rt>たね</rt></ruby>
+  ja_romaji: Gensho no Tane
+  ko: 원초의 종
+  ko_rr:
+  zh-TW: 原初之種
+  zh-CN: 原初之种
+text:
+  en: |-
+    If there is a "Black Luster Soldier - Envoy of the Beginning" or "Chaos Emperor Dragon - Envoy of the End" on the field: Target 2 of your banished cards; add both those targets to your hand.
+  de: |-
+    Falls sich ein „Schwarz Glänzender Soldat - Gesandter des Anfangs“ oder „Chaos-Imperatordrache - Gesandter des Endes“ auf dem Spielfeld befindet: Wähle 2 deiner verbannten Karten; füge die beiden gewählten Ziele deiner Hand hinzu.
+  es: |-
+    Si hay un "Soldado del Brillo Negro - Enviado del Principio" o "Dragón Emperador del Caos - Enviado del Fin" en el Campo: selecciona 2 de tus cartas desterradas; añade a tu mano ambos objetivos.
+  fr: |-
+    S'il y a "Soldat du Lustre Noir - Émissaire du Commencement" ou "Dragon Empereur du Chaos - Émissaire de l'Achèvement" sur le Terrain : ciblez 2 de vos cartes bannies ; ajoutez les cibles à votre main.
+  it: |-
+    Se c'è un "Glorioso Soldato Nero - Emissario dell'Inizio" o "Drago Imperatore del Chaos - Emissario della Fine" sul Terreno: scegli come bersaglio 2 delle tue carte bandite; aggiungi entrambe alla tua mano.
+  pt: |-
+    Se houver "Soldado do Lustro Negro - Enviado do Princípio" ou "Dragão Imperador do Caos - Enviado do Fim" no campo: escolha 2 dos seus cards banidos; adicione os dois alvos à sua mão.
+  ja: |-
+    「カオス・ソルジャー －開闢の使者－」または「混沌帝龍 －終焉の使者－」がフィールド上に存在する場合に発動する事ができる。ゲームから除外された自分のカード２枚を自分の手札に加える。
+  ko: |-
+    "카오스 솔저 －개벽－" 또는 "카오스 엠페러 드래곤 －종언－"이 필드 위에 존재할 경우에 발동할 수 있다. 게임에서 제외된 자신의 카드 2장을 자신의 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    「混沌战士 -开辟的使者-」或者「混沌帝龙 -终焉的使者-」在场上存在的场合才能发动。从游戏中除外的2张自己的卡加入自己手卡。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: PrimalSeed-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN042
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN042
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: TU07-EN008
+    set_name: 'Turbo Pack: Booster Seven'
+    rarities:
+    - Rare
+  - set_number: IOC-EN042
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-042
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE042
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE042
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: TU07-DE008
+    set_name: 'Turbo Pack: Booster Seven'
+    rarities:
+    - Rare
+  - set_number: IOC-DE042
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP042
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP042
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: TU07-SP008
+    set_name: 'Turbo Pack: Booster Seven'
+    rarities:
+    - Rare
+  - set_number: IOC-SP042
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR042
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR042
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: TU07-FR008
+    set_name: 'Turbo Pack: Booster Seven'
+    rarities:
+    - Rare
+  - set_number: IOC-FR042
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT042
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT042
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: TU07-IT008
+    set_name: 'Turbo Pack: Booster Seven'
+    rarities:
+    - Rare
+  - set_number: IOC-IT042
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: IOC-PT042
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 306-042
+    set_name: Controller of Chaos
+    rarities:
+    - Common
+  - set_number: EE2-JP042
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR042
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR042
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Limited
+yugipedia_page_id: 12385
+master_duel_rarity: UR

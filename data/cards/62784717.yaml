@@ -1,0 +1,84 @@
+konami_id: 7641
+password: 62784717
+name:
+  en: Tour of Doom
+  de: Reise ins Verderben
+  es: Paseo de la Perdición
+  fr: Visite de la Faucheuse
+  it: Viaggio del Destino
+  pt: Passeio da Perdição
+  ja: <ruby>死<rt>しに</rt></ruby><ruby>神<rt>がみ</rt></ruby>の<ruby>巡<rt>じゅん</rt></ruby><ruby>遊<rt>ゆう</rt></ruby>
+  ja_romaji: Shinigami no Jun'yū
+  ko: 사신의 순유
+  ko_rr:
+  zh-TW: 死神的巡遊
+  zh-CN: 死神的巡游
+text:
+  en: |-
+    During your opponent's Standby Phase, toss a coin: ● Heads: Your opponent cannot Normal or Flip Summon until the End Phase. ● Tails: You cannot Normal or Flip Summon during your next turn.
+  de: |-
+    Während der Standby Phase deines Gegners, wirf eine Münze. ● Kopf: Dein Gegner kann bis zur End Phase keine Monster als Normal- oder Flippbeschwörung beschwören. ● Zahl: Du kannst während deines nächsten Spielzugs keine Monster als Normal- oder Flippbeschwörung beschwören.
+  es: |-
+    Durante la Standby Phase de tu adversario, lanza una moneda: ● Cara: Tu adversario no puede Invocar de Modo Normal o por Volteo hasta la End Phase. ● Cruz: No puedes Invocar de Modo Normal o por Volteo durante tu próximo turno.
+  fr: |-
+    Durant la Standby Phase de votre adversaire, lancez une pièce : ● Face : Votre adversaire ne peut pas faire d'Invocation Normale ni d'Invocation Flip jusqu'à la End Phase. ● Pile : Vous ne pouvez pas faire d'Invocation Normale ni d'Invocation Flip durant votre prochain tour.
+  it: |-
+    Durante la Standby Phase del tuo avversario, lancia una moneta: ● Testa: Il tuo avversario non può Evocare tramite Evocazione Normale o Posizionare fino alla End Phase. ● Croce: Tu non puoi Evocare tramite Evocazione Normale o Posizionare nel tuo prossimo turno.
+  pt:
+  ja: |-
+    相手ターンのスタンバイフェイズ時にコイントスを１回行い以下の効果を適用する。●表：相手はエンドフェイズ時まで召喚・反転召喚する事ができない。●裏：自分は次の自分のターン召喚・反転召喚する事ができない。
+  ko: |-
+    상대 턴의 스텐바이 페이즈시에 코인 토스를 1회 실행하고 이하의 효과를 적용한다.
+    ●앞 : 상대는 엔드 페이즈시까지 일반 소환/반전 소환을 할 수 없다.
+    ●뒤 : 자신은 다음 자신의 턴에 일반 소환/반전 소환을 할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    对方回合的准备阶段时进行1次投掷硬币让以下效果适用。
+    ●表：对方直到结束阶段时不能召唤·反转召唤。
+    ●里：自己在下次的自己回合不能召唤·反转召唤。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: TourofDoom-LODT-EN-C-UE.png
+sets:
+  en:
+  - set_number: LODT-EN068
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  de:
+  - set_number: LODT-DE068
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  es:
+  - set_number: LODT-SP068
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  fr:
+  - set_number: LODT-FR068
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  it:
+  - set_number: LODT-IT068
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ja:
+  - set_number: LODT-JP068
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR068
+    set_name: Light of Destruction
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 83992
+master_duel_rarity: N

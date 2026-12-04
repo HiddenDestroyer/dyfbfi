@@ -1,0 +1,150 @@
+konami_id: 15305
+password: 29354228
+name:
+  en: Dogmatika Encounter
+  de: Dogmatika-Begegnung
+  es: Enfrentamiento Dogmátik
+  fr: Confrontation Dogmatika
+  it: Incontro Dogmatika
+  pt: Encontro Dogmatika
+  ja: ドラグマ・エンカウンター
+  ja_romaji: Doraguma Enkauntā
+  ko: 드래그마 인카운터
+  ko_rr: Deuraegeuma Inkaunteo
+  zh-TW: 教導・邂逅
+  zh-CN: 教导邂逅
+text:
+  en: |-
+    Activate 1 of these effects;
+    ● Special Summon 1 "Dogmatika" monster or "Fallen of Albaz" from your hand.
+    ● Add to your hand or Special Summon 1 "Dogmatika" monster or "Fallen of Albaz" from your GY.
+    You can only activate 1 "Dogmatika Encounter" per turn.
+  de: |-
+    Aktiviere 1 dieser Effekte;
+    ● Beschwöre 1 „Dogmatika“-Monster oder „Gefallener von Albaz“ als Spezialbeschwörung von deiner Hand.
+    ● Füge deiner Hand hinzu oder beschwöre als Spezialbeschwörung 1 „Dogmatika“-Monster oder „Gefallener von Albaz“ von deinem Friedhof.
+    Du kannst nur 1 „Dogmatika-Begegnung“ pro Spielzug aktivieren.
+  es: |-
+    Activa 1 de estos efectos;
+    ● Invoca de Modo Especial, desde tu mano, 1 monstruo "Dogmátik" o "Caído de Albaz".
+    ● Añade a tu mano o Invoca de Modo Especial 1 monstruo "Dogmátik" o "Caído de Albaz" desde tu Cementerio.
+    Sólo puedes activar 1 "Enfrentamiento Dogmátik" por turno.
+  fr: |-
+    Activez 1 de ces effets ;
+    ● Invoquez Spécialement 1 "Albaz le Déchu" ou monstre "Dogmatika" depuis votre main.
+    ● Ajoutez à votre main ou Invoquez Spécialement 1 "Albaz le Déchu" ou monstre "Dogmatika" depuis votre Cimetière.
+    Vous ne pouvez activer qu'1 "Confrontation Dogmatika" par tour.
+  it: |-
+    Attiva 1 di questi effetti;
+    ● Evoca Specialmente 1 mostro "Dogmatika" o "Caduto di Albaz" dalla tua mano.
+    ● Aggiungi alla tua mano o Evoca Specialmente 1 mostro "Dogmatika" o "Caduto di Albaz" dal tuo Cimitero.
+    Puoi attivare solo 1 "Incontro Dogmatika" per turno.
+  pt: |-
+    Ative 1 desses efeitos;
+    ● Invoque por Invocação-Especial 1 monstro "Dogmatika" ou "Caído de Arbaz" da sua mão.
+    ● Adicione à sua mão ou Invoque por Invocação-Especial 1 monstro "Dogmatika" ou "Caído de Arbaz" do seu Cemitério.
+    Você só pode ativar 1 "Encontro Dogmatika" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：以下の効果から１つを選択して発動できる。
+    ●手札から「ドラグマ」モンスターか「アルバスの落胤」１体を特殊召喚する。
+    ●自分の墓地から「ドラグマ」モンスターか「アルバスの落胤」１体を選び、手札に加えるか特殊召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 이하의 효과에서 1개를 선택하고 발동할 수 있다.
+    ●패에서 "드래그마" 몬스터 또는 "알버스의 낙윤" 1장을 특수 소환한다.
+    ●자신 묘지에서 "드래그마" 몬스터 또는 "알버스의 낙윤" 1장을 고르고, 패에 넣거나 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。①：可从以下效果中选择１个发动。
+    ●从手牌将１只“教导”怪兽或“阿尔白斯之落胤”特殊召唤。
+    ●从自己的墓地挑选１只“教导”怪兽或“阿尔白斯之落胤”，加入手牌或特殊召唤。
+card_type: Trap
+property: Normal
+series:
+- Counter
+- Dogmatika
+images:
+- index: 1
+  image: DogmatikaEncounter-MP21-EN-C-1E.png
+sets:
+  en:
+  - set_number: ROTD-EN071
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-EN148
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  de:
+  - set_number: ROTD-DE071
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-DE148
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  es:
+  - set_number: ROTD-SP071
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-SP148
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  fr:
+  - set_number: ROTD-FR071
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-FR148
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  it:
+  - set_number: ROTD-IT071
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-IT148
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  pt:
+  - set_number: ROTD-PT071
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-PT148
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  ja:
+  - set_number: ROTD-JP071
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: CF01-JP012
+    set_name: 'Complete File: Story of White'
+    rarities:
+    - Ultra Rare
+  - set_number: 25YJ-JPN02
+    set_name: Story of White Duel Set
+    rarities:
+    - Ultra Parallel Rare
+  ko:
+  - set_number: ROTD-KR071
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP5-SC056
+    set_name: Mega Pack 05
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 714594
+master_duel_rarity: N

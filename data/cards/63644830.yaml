@@ -1,0 +1,154 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 15291
+password: 63644830
+name:
+  en: Melffy Hide-and-Seek
+  de: Melffy-Verstecken
+  es: El Escondite Melffy
+  fr: Cache-Cache Melffy
+  it: Nascondino Melffy
+  pt: Esconde-esconde Melffy
+  ja: メルフィーのかくれんぼ
+  ja_romaji: Merufī no Kakurenbo
+  ko: 메르피의 숨바꼭질
+  ko_rr: Melpi-ui Seumbakkokjil
+  zh-TW: 梅爾菲的捉迷藏
+  zh-CN: 梅尔菲躲猫猫
+text:
+  en: |-
+    The first time each Beast monster you control would be destroyed by card effect each turn, it is not destroyed. You can target 3 Beast monsters in your GY with different names; shuffle them into the Deck, then draw 1 card. You can only use this effect of "Melffy Hide-and-Seek" once per turn.
+  de: |-
+    Das erste Mal in jedem Spielzug, dass jedes Ungeheuer-Monster, das du kontrollierst, durch einen Karteneffekt zerstört würde, wird es nicht zerstört. Du kannst 3 Ungeheuer-Monster mit unterschiedlichen Namen in deinem Friedhof wählen; mische sie ins Deck, dann ziehe 1 Karte. Du kannst diesen Effekt von „Melffy-Verstecken“ nur einmal pro Spielzug verwenden.
+  es: |-
+    La primera vez que cada monstruo Bestia que controlas fuera a ser destruido por un efecto de carta cada turno, no es destruido. Puedes seleccionar 3 monstruos Bestia con nombres diferentes en tu Cementerio; barájalos al Deck, y después roba 1 carta. Sólo puedes usar este efecto de "El Escondite Melffy" una vez por turno.
+  fr: |-
+    La première fois que chaque monstre Bête que vous contrôlez va être détruit par un effet de carte chaque tour, il n'est pas détruit. Vous pouvez cibler 3 monstres Bête dans votre Cimetière de noms différents ; mélangez-les dans le Deck, puis piochez 1 carte. Vous ne pouvez utiliser cet effet de "Cache-Cache Melffy" qu'une fois par tour.
+  it: |-
+    La prima volta che ogni mostro Bestia che controlli sta per essere distrutto dall'effetto di una carta ogni turno, non viene distrutto. Puoi scegliere come bersaglio 3 mostri Bestia con nomi diversi nel tuo Cimitero; mischiali nel Deck, poi pesca 1 carta. Puoi utilizzare questo effetto di "Nascondino Melffy" una sola volta per turno.
+  pt: |-
+    Na primeira vez que cada monstro Besta que você controla seria destruído por um efeito de card a cada turno, ele não é destruído. Você pode escolher 3 monstros Besta no seu Cemitério com nomes diferentes; embaralhe-os no Deck e, depois, compre 1 card. Você só pode usar este efeito de "Esconde-esconde Melffy" uma vez por turno.
+  ja: |-
+    このカード名の②の効果は１ターンに１度しか使用できない。①：自分フィールドの獣族モンスターはそれぞれ１ターンに１度だけ効果では破壊されない。②：自分の墓地の獣族モンスター３体を対象として発動できる（同名カードは１枚まで）。そのモンスターをデッキに戻す。その後、自分は１枚ドローする。
+  ko: |-
+    이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 자신 필드의 야수족 몬스터는 각각 1턴에 1번만 효과로는 파괴되지 않는다. ②: 자신 묘지의 야수족 몬스터 3장을 대상으로 하고 발동할 수 있다(같은 이름의 카드는 1장까지). 그 몬스터를 덱으로 되돌린다. 그 후, 자신은 1장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的②效果１回合仅可使用１次。①：自己场上的兽族怪兽１回合各仅１次，不会因效果被破坏。②：以自己墓地的３只兽族怪兽为对象可以发动（同名卡最多１张）。将该怪兽加入牌组洗牌。然后自己从牌组抽１张。
+card_type: Spell
+property: Continuous
+series:
+- Melffy
+images:
+- index: 1
+  image: MelffyHideandSeek-MP24-EN-UR-1E.png
+sets:
+  en:
+  - set_number: ROTD-EN057
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-EN140
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: MP24-EN151
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: ROTD-DE057
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-DE140
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: MP24-DE151
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: ROTD-SP057
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-SP140
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: MP24-SP151
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: ROTD-FR057
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-FR140
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: MP24-FR151
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: ROTD-IT057
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-IT140
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: MP24-IT151
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: ROTD-PT057
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: MP21-PT140
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: MP24-PT151
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: ROTD-JP057
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: QCCU-JP179
+    set_name: Quarter Century Chronicle side:Unity
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: ROTD-KR057
+    set_name: Rise of the Duelist
+    rarities:
+    - Common
+  - set_number: QCCU-KR179
+    set_name: Quarter Century Chronicle side:Unity
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  zh-CN:
+  - set_number: MGP5-SC047
+    set_name: Mega Pack 05
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 715866
+master_duel_rarity: N

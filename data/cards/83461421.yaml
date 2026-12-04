@@ -1,0 +1,138 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 12165
+password: 83461421
+name:
+  en: Pendulum Storm
+  de: Pendelsturm
+  es: Tormenta del Péndulo
+  fr: Tempête Pendule
+  it: Tempesta Pendulum
+  pt: Tempestade Pêndulo
+  ja: ペンデュラム・ストーム
+  ja_romaji: Pendyuramu Sutōmu
+  ko: 펜듈럼 스톰
+  ko_rr:
+  zh-TW: 鐘擺風暴
+  zh-CN: 灵摆风暴
+text:
+  en: |-
+    Destroy as many cards in the Pendulum Zones as possible, then you can destroy 1 Spell/Trap your opponent controls.
+  de: |-
+    Zerstöre so viele Karten in den Pendelzonen wie möglich, dann kannst du 1 Zauber/Falle zerstören, den oder die dein Gegner kontrolliert.
+  es: |-
+    Destruye tantas cartas en las Zonas de Péndulo como sea posible, y después puedes destruir 1 Mágica/Trampa que controle tu adversario.
+  fr: |-
+    Détruisez autant de cartes dans les Zones Pendule que possible, puis vous pouvez détruire 1 Magie/Piège contrôlé par votre adversaire.
+  it: |-
+    Distruggi tante carte nelle Zone Pendulum quante possibile, poi puoi distruggere 1 Magia/Trappola controllata dal tuo avversario.
+  pt: |-
+    Destrua tantos cards nas Zonas de Pêndulo quanto possível e, depois, você pode destruir 1 Magia/Armadilha que seu oponente controla.
+  ja: |-
+    ①：お互いのＰゾーンのカードを全て破壊する。その後、相手フィールドの魔法・罠カード１枚を選んで破壊できる。
+  ko: |-
+    ①: 서로의 펜듈럼 존의 카드를 전부 파괴한다. 그 후, 상대 필드의 마법 / 함정 카드 1장을 고르고 파괴할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：双方的灵摆区域的卡全部破坏。那之后，可以选对方场上1张魔法·陷阱卡破坏。
+card_type: Spell
+property: Normal
+series:
+- Pendulum
+- Cyclone
+images:
+- index: 1
+  image: PendulumStorm-LEDD-EN-C-1E.png
+sets:
+  en:
+  - set_number: BOSH-EN057
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: PEVO-EN035
+    set_name: Pendulum Evolution
+    rarities:
+    - Super Rare
+  - set_number: LEDD-ENC19
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  de:
+  - set_number: BOSH-DE057
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: PEVO-DE035
+    set_name: Pendulum Evolution
+    rarities:
+    - Super Rare
+  - set_number: LEDD-DEC19
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  es:
+  - set_number: BOSH-SP057
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: PEVO-SP035
+    set_name: Pendulum Evolution
+    rarities:
+    - Super Rare
+  - set_number: LEDD-SPC19
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: BOSH-FR057
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: PEVO-FR035
+    set_name: Pendulum Evolution
+    rarities:
+    - Super Rare
+  - set_number: LEDD-FRC19
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  it:
+  - set_number: BOSH-IT057
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: PEVO-IT035
+    set_name: Pendulum Evolution
+    rarities:
+    - Super Rare
+  - set_number: LEDD-ITC19
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: BOSH-PT057
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: PEVO-PT035
+    set_name: Pendulum Evolution
+    rarities:
+    - Super Rare
+  - set_number: LEDD-PTC19
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: BOSH-JP057
+    set_name: Breakers of Shadow
+    rarities:
+    - Rare
+  ko:
+  - set_number: BOSH-KR057
+    set_name: Breakers of Shadow
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 430270
+master_duel_rarity: N

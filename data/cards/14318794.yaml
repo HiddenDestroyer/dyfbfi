@@ -1,0 +1,95 @@
+konami_id: 5312
+password: 14318794
+name:
+  en: Life Absorbing Machine
+  de: Lebenabsorbierende Maschine
+  es: Máquina Absorbe Vidas
+  fr: Absorbeur de Vie
+  it: Macchina Assorbi Vita
+  pt: Máquina de Absorção Vital
+  ja: <ruby>生<rt>せい</rt></ruby><ruby>命<rt>めい</rt></ruby><ruby>吸<rt>きゅう</rt></ruby><ruby>収<rt>しゅう</rt></ruby><ruby>装<rt>そう</rt></ruby><ruby>置<rt>ち</rt></ruby>
+  ja_romaji: Seimei Kyūshū Sōchi
+  ko: 생명흡수장치
+  ko_rr:
+  zh-TW: 生命吸收裝置
+  zh-CN: 生命吸收装置
+text:
+  en: |-
+    During your Standby Phase, gain Life Points equal to half of the total Life Points you paid during your last turn.
+  de: |-
+    Während deiner Standby Phase erhältst du Life Points in Höhe der Hälfte der Life Points, die du während deines letzten Spielzugs gezahlt hast.
+  es: |-
+    Durante tu Standby Phase, gana Life Points equivalentes a la mitad del total de Life Points que pagaste durante tu último turno.
+  fr: |-
+    Durant chacune de vos Standby Phases, gagnez un nombre de Life Points égal à la moitié du total des Life Points que vous avez payés durant votre tour précédent.
+  it: |-
+    Durante la tua Standby Phase, guadagni Life Points pari alla metà del totale dei Life Points che hai pagato durante il tuo ultimo turno.
+  pt:
+  ja: |-
+    自分のスタンバイフェイズ毎に、直前の自分のターンに払ったライフポイントの半分が回復する。
+  ko: |-
+    자신의 스텐바이 페이즈마다, 직전의 자신의 턴에 지불한 라이프 포인트의 절반을 회복한다.
+  zh-TW:
+  zh-CN: |-
+    每次自己的准备阶段，回复之前的自己回合支付的基本分的一半。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: LifeAbsorbingMachine-DL5-JP-C.jpg
+  illustration: LifeAbsorbingMachine-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: LifeAbsorbingMachine-CP07-EN-C-UE.png
+  illustration: LifeAbsorbingMachine-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: LOD-EN012
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: CP07-EN013
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  - set_number: LOD-012
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: CP07-DE013
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  fr:
+  - set_number: CP07-FR013
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  it:
+  - set_number: CP07-IT013
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  ja:
+  - set_number: SC-12
+    set_name: Struggle of Chaos
+    rarities:
+    - Common
+  - set_number: PE-53
+    set_name: 'Structure Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: DL5-011
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR012
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 4412
+master_duel_rarity: N

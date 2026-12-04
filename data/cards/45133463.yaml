@@ -1,0 +1,81 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8681
+password: 45133463
+name:
+  en: Call of the Reaper
+  de: Ruf des Sensenmanns
+  es: Llamada de la Parca
+  fr: Appel de la Faucheuse
+  it: Richiamo del Mietitore
+  pt: Chamado do Ceifador
+  ja: <ruby>死<rt>しに</rt></ruby><ruby>神<rt>がみ</rt></ruby>の<ruby>呼<rt>よ</rt></ruby>び<ruby>声<rt>ごえ</rt></ruby>
+  ja_romaji: Shinigami no Yobigoe
+  ko: 사신의 부르는 소리
+  ko_rr:
+  zh-TW: 死神的呼聲
+  zh-CN: 死神的呼声
+text:
+  en: |-
+    Activate only when a monster(s) is Special Summoned from your Graveyard. Select and Special Summon 1 "Supay" or 1 "Fire Ant Ascator" from your Graveyard.
+  de: |-
+    Aktiviere diese Karte nur, wenn Monster als Spezialbeschwörung von deinem Friedhof beschworen werden. Wähle 1 „Supay“ oder 1 „Feuerameise Ascator“ in deinem Friedhof und beschwöre ihn oder sie als Spezialbeschwörung.
+  es: |-
+    Sólo puedes activar esta carta cuando un monstruo es Invocado de Modo Especial desde tu Cementerio. Selecciona e Invoca de Modo Especial, desde tu Cementerio, 1 "Supay" o 1 "Hormiga de Fuego Ascator".
+  fr: |-
+    Activable uniquement lorsqu'un monstre est Invoqué Spécialement depuis votre Cimetière. Sélectionnez et Invoquez Spécialement 1 "Supay" ou 1 "Fourmi de Feu Ascator" depuis votre Cimetière.
+  it: |-
+    Attiva solo quando uno o pià mostri vengono Evocati Specialmente dal tuo Cimitero. Scegli ed Evoca Specialmente 1 "Supay" o 1 "Formica di Fuoco Ascator" dal tuo Cimitero.
+  pt:
+  ja: |-
+    自分の墓地からモンスターが特殊召喚された時に発動できる。自分の墓地に存在する「スーパイ」または「赤蟻アスカトル」１体を選択して特殊召喚する。
+  ko: |-
+    자신의 묘지에서 몬스터가 특수 소환되었을 때 발동할 수 있다. 자신의 묘지에 존재하는 "수파이" 또는 "붉은 개미 아스카톨" 1장을 선택하고 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    从自己墓地有怪兽特殊召唤时才能发动。选择自己墓地存在的1只「苏帕伊」或者「赤蚁」特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: CalloftheReaper-ABPF-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: ABPF-EN070
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  de:
+  - set_number: ABPF-DE070
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  es:
+  - set_number: ABPF-SP070
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  fr:
+  - set_number: ABPF-FR070
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  it:
+  - set_number: ABPF-IT070
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  ja:
+  - set_number: ABPF-JP070
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  ko:
+  - set_number: ABPF-KR070
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 112398
+master_duel_rarity: N

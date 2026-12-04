@@ -1,0 +1,134 @@
+konami_id: 4349
+password: 76103675
+name:
+  en: Sparks
+  de: Funken
+  es: Chispas
+  fr: Étincelles
+  it: Scintille
+  pt: Faíscas
+  ja: <ruby>火<rt>ひ</rt></ruby>の<ruby>粉<rt>こ</rt></ruby>
+  ja_romaji: Hinoko
+  ko: 스파크
+  ko_rr:
+  zh-TW: 火花
+  zh-CN: 火花
+text:
+  en: |-
+    Inflict 200 points of damage to your opponent's Life Points.
+  de: |-
+    Füge den Life Points deines Gegners 200 Punkte Schaden zu.
+  es: |-
+    Inflige 200 puntos de daño a los Life Points de tu adversario.
+  fr: |-
+    Inflige 200 points de dommages aux Life Points de votre adversaire.
+  it: |-
+    Infliggi 200 punti di danno ai Life Points del tuo avversario.
+  pt: |-
+    Inflija 200 pontos de dano aos Life Points do seu adversário.
+  ja: |-
+    <ruby>相<rt>あい</rt></ruby><ruby>手<rt>て</rt></ruby>ライフに２００ポイントダメージを<ruby>与<rt>あた</rt></ruby>える。
+  ko: |-
+    상대의 라이프 포인트에 200 포인트의 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    给与对方基本分200分伤害。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Sparks-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: LOB-EN055
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-EN055
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-055
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-E044
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-A055
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  de:
+  - set_number: LOB-G044
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-DE055
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S055
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-SP055
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F044
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-FR055
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C055
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  it:
+  - set_number: LDD-I044
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-IT055
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P055
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-PT055
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.1
+    rarities:
+    - Common
+  - set_number: LB-54
+    set_name: Legend of Blue Eyes White Dragon (Japanese)
+    rarities:
+    - Common
+  - set_number: DL2-036
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K055
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 544
+master_duel_rarity: N

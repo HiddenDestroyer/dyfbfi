@@ -1,0 +1,87 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 11730
+password: 70083592
+name:
+  en: Suture Rebirth
+  de: Flick-Wiedergeburt
+  es: Renacimiento de Sutura
+  fr: Renaissance par Sutures
+  it: Rinascita Sutura
+  pt: Sutura do Renascimento
+  ja: <ruby>縫<rt>ほう</rt></ruby><ruby>合<rt>ごう</rt></ruby><ruby>蘇<rt>そ</rt></ruby><ruby>生<rt>せい</rt></ruby>
+  ja_romaji: Hōgō Sosei
+  ko: 봉합소생
+  ko_rr:
+  zh-TW: 縫合重生
+  zh-CN: 缝合苏生
+text:
+  en: |-
+    Target 1 "Fluffal" or "Frightfur" monster in your Graveyard; Special Summon it, but its effects are negated. You can only activate 1 "Suture Rebirth" per turn.
+  de: |-
+    Wähle 1 „Kuscheltier“- oder „Schreckenspelz“-Monster in deinem Friedhof; beschwöre es als Spezialbeschwörung, aber seine Effekte werden annulliert. Du kannst nur 1 „Flick-Wiedergeburt“ pro Spielzug aktivieren.
+  es: |-
+    Selecciona 1 monstruo "Peluchanimal" o "Atemorizante" en tu Cementerio; Invócalo de Modo Especial, pero sus efectos son negados. Sólo puedes activar 1 "Renacimiento de Sutura" por turno.
+  fr: |-
+    Ciblez 1 monstre "Peluchimal" ou "Frourreur" dans votre Cimetière ; Invoquez-le Spécialement, mais ses effets sont annulés. Vous ne pouvez activer qu'1 "Renaissance par Sutures" par tour.
+  it: |-
+    Scegli come bersaglio 1 mostro "Fluffal" o "Pellicciaspavento" nel tuo Cimitero; Evocalo Specialmente, ma i suoi effetti sono annullati. Puoi attivare solo 1 "Rinascita Sutura" per turno.
+  pt: |-
+    Escolha 1 monstro "Fofanimal" ou "Peladura" no seu Cemitério; Invoque-o por Invocação-Especial, mas seus efeitos são negados. Você só pode ativar 1 "Sutura do Renascimento" por turno.
+  ja: |-
+    「縫合蘇生」は１ターンに１枚しか発動できない。①：自分の墓地の、「ファーニマル」モンスターまたは「デストーイ」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化される。
+  ko: |-
+    "봉합소생"은 1턴에 1장밖에 발동할 수 없다. ①: 자신 묘지의, "퍼니멀" 몬스터 또는 "데스완구" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 특수 소환한다. 이 효과로 특수 소환한 몬스터의 효과는 무효화된다.
+  zh-TW:
+  zh-CN: |-
+    「縫合蘇生」在1回合只能发动1张。①：以自己墓地1只「ファーニマル」怪兽或者「デストーイ」怪兽为对象才能发动。那只怪兽特殊召唤。这个效果特殊召唤的怪兽的效果无效化。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: SutureRebirth-CROS-EN-R-1E.png
+sets:
+  en:
+  - set_number: CROS-EN055
+    set_name: Crossed Souls
+    rarities:
+    - Rare
+  de:
+  - set_number: CROS-DE055
+    set_name: Crossed Souls
+    rarities:
+    - Rare
+  es:
+  - set_number: CROS-SP055
+    set_name: Crossed Souls
+    rarities:
+    - Rare
+  fr:
+  - set_number: CROS-FR055
+    set_name: Crossed Souls
+    rarities:
+    - Rare
+  it:
+  - set_number: CROS-IT055
+    set_name: Crossed Souls
+    rarities:
+    - Rare
+  pt:
+  - set_number: CROS-PT055
+    set_name: Crossed Souls
+    rarities:
+    - Rare
+  ja:
+  - set_number: CROS-JP055
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  ko:
+  - set_number: CROS-KR055
+    set_name: Crossed Souls
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 332588
+master_duel_rarity: N

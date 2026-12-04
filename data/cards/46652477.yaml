@@ -1,0 +1,169 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7010
+password: 46652477
+name:
+  en: The Transmigration Prophecy
+  de: Die Auswanderungsprophezeiung
+  es: La Profecía de la Transmigración
+  fr: La Prophétie de la Transmigration
+  it: La Profezia della Trasmigrazione
+  pt: A Profecia da Transmigração
+  ja: <ruby>転<rt>てん</rt></ruby><ruby>生<rt>せい</rt></ruby>の<ruby>予<rt>よ</rt></ruby><ruby>言<rt>げん</rt></ruby>
+  ja_romaji: Tensei no Yogen
+  ko: 전생의 예언
+  ko_rr: Jeonsaeng-ui Ye-eon
+  zh-TW: 轉生之預言
+  zh-CN: 转生之预言
+text:
+  en: |-
+    Target 2 cards in the GY(s); shuffle those targets into the Deck(s).
+  de: |-
+    Wähle 2 Karten in beliebigen Friedhöfen; mische die gewählten Ziele in die Decks.
+  es: |-
+    Selecciona 2 cartas en cualquier Cementerio o ambos; baraja esos objetivos de vuelta en los Decks respectivos.
+  fr: |-
+    Ciblez 2 cartes dans le(s) Cimetière(s) ; mélangez les cibles dans le Deck de leur propriétaire.
+  it: |-
+    Scegli come bersaglio 2 carte in uno o più Cimiteri; mischia quei bersagli nei rispettivi Deck.
+  pt: |-
+    Escolha 2 cards em quaisquer Cemitérios; embaralhe os alvos no(s) Deck(s).
+  ja: |-
+    ①：お互いの墓地のカードを合計２枚対象として発動できる。そのカードを持ち主のデッキに戻す。
+  ko: |-
+    ①: 서로 묘지의 카드를 합계 2장 대상으로 하고 발동할 수 있다. 그 카드를 주인의 덱으로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    ①：可以双方墓地的卡合计2张为对象发动。该卡放回持有者的牌组中。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: TheTransmigrationProphecy-SDSB-EN-C-1E.png
+sets:
+  en:
+  - set_number: STON-EN054
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SDGU-EN037
+    set_name: Gates of the Underworld Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSB-EN035
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  de:
+  - set_number: STON-DE054
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SDGU-DE037
+    set_name: Gates of the Underworld Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSB-DE035
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  es:
+  - set_number: STON-SP054
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SDGU-SP037
+    set_name: Gates of the Underworld Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSB-SP035
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  fr:
+  - set_number: STON-FR054
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SDGU-FR037
+    set_name: Gates of the Underworld Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSB-FR035
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  it:
+  - set_number: STON-IT054
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SDGU-IT037
+    set_name: Gates of the Underworld Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSB-IT035
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  pt:
+  - set_number: SDSB-PT035
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  ja:
+  - set_number: STON-JP054
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+  - set_number: SD21-JP036
+    set_name: "Structure Deck: Devil's Gate"
+    rarities:
+    - Common
+  - set_number: DE01-JP108
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Rare
+  - set_number: DS13-JPL38
+    set_name: 'Duelist Set: Version Lightning Star'
+    rarities:
+    - Common
+  - set_number: SD35-JP035
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  ko:
+  - set_number: STON-KR054
+    set_name: Strike of Neos
+    rarities:
+    - Rare
+  - set_number: SD21-KR036
+    set_name: "Structure Deck: Devil's Gate"
+    rarities:
+    - Common
+  - set_number: DS13-KRL38
+    set_name: 'Duelist Set: Version Lightning Star'
+    rarities:
+    - Common
+  - set_number: PC02-KR033
+    set_name: Precious Pack Volume 2
+    rarities:
+    - Super Rare
+  - set_number: SD35-KR035
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD35-SC035
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 22421
+master_duel_rarity: SR

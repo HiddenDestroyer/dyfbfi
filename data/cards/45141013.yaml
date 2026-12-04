@@ -1,0 +1,241 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 9139
+password: 45141013
+name:
+  en: Heat Wave
+  de: Hitzewelle
+  es: Oleada de Calor
+  fr: Onde de Chaleur
+  it: Onda di Calore
+  pt: Onda de Calor
+  ja: <ruby>大<rt>だい</rt></ruby><ruby>熱<rt>ねっ</rt></ruby><ruby>波<rt>ぱ</rt></ruby>
+  ja_romaji: Daineppa
+  ko: 대열파
+  ko_rr: Daeyeolpa
+  zh-TW: 大熱波
+  zh-CN: 大热波
+text:
+  en: |-
+    At the start of your Main Phase 1: Neither player can Normal or Special Summon Effect Monsters, until your next Draw Phase.
+  de: |-
+    Am Beginn deiner Main Phase 1: Kein Spieler kann bis zu deiner nächsten Draw Phase Effektmonster als Normal- oder Spezialbeschwörung beschwören.
+  es: |-
+    Al comienzo de tu Main Phase 1: hasta tu próxima Draw Phase, ningún jugador puede Invocar Monstruos de Efecto de Modo Normal o Especial.
+  fr: |-
+    Au début de votre Main Phase 1 : jusqu'à votre prochaine Draw Phase, aucun joueur ne peut Invoquer ni Normalement ni Spécialement de Monstres à Effet.
+  it: |-
+    All'inizio della tua Main Phase 1: nessun giocatore può Evocare Normalmente o Specialmente Mostri con Effetto, fino alla tua prossima Draw Phase.
+  pt: |-
+    No começo da sua Fase Principal 1: até sua próxima Fase de Compra, nenhum duelista pode Invocar Monstros de Efeito por Invocação-Normal ou Especial.
+  ja: |-
+    ①：自分メインフェイズ１開始時に発動できる。次の自分ドローフェイズまで、お互いに効果モンスターを召喚・特殊召喚できない。
+  ko: |-
+    ①: 자신 메인 페이즈 1 개시시에 발동할 수 있다. 다음 자신 드로우 페이즈까지, 서로 효과 몬스터를 일반 소환 / 특수 소환할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：在自己的主要阶段１开始时可以发动。直至下个自己的抽牌阶段为止，双方不可召唤・特殊召唤效果怪兽。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: HeatWave-UP01-EN-SR-LE.png
+  illustration: HeatWave-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: HeatWave-RA03-EN-SR-1E.png
+  illustration: HeatWave-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: STBL-EN061
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  - set_number: SS03-ENA23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: STP5-EN028
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA03-EN058
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-EN014
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Super Rare
+  de:
+  - set_number: STBL-DE061
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  - set_number: SS03-DEA23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: STP5-DE028
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA03-DE058
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-DE014
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Super Rare
+  es:
+  - set_number: STBL-SP061
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  - set_number: SS03-SPA23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: STP5-SP028
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA03-SP058
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-SP014
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: STBL-FR061
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  - set_number: SS03-FRA23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: STP5-FR028
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA03-FR058
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-FR014
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Super Rare
+  it:
+  - set_number: STBL-IT061
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  - set_number: SS03-ITA23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: STP5-IT028
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA03-IT058
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-IT014
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: SS03-PTA23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: STP5-PT028
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: RA03-PT058
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-PT014
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: STBL-JP061
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  - set_number: SD39-JP028
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+  - set_number: TDS1-JP028
+    set_name: 'Structure Deck: Masters of the Spiritual Arts - The Legend of Duelist Quarter Century Edition'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: STBL-KR061
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  - set_number: SD39-KR028
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD39-SC028
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+  - set_number: 24SP-SC322
+    set_name: Entry Pack 2024 Vol.3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 131207
+master_duel_rarity: SR

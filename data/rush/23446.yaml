@@ -1,0 +1,86 @@
+konami_id: 23446
+name:
+  en: Star Replete of the Star Sanctuary
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>星<rt>せい</rt></ruby><ruby>域<rt>いき</rt></ruby>のスター・リプリート
+  ja_romaji: Seiiki no Sutā Ripurīto
+  ko: 별나라의 스타 리플리트
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During your Main Phase that you Special Summoned this card, shuffle 2 monsters from your Graveyard into the Deck.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードを特殊召喚した自分メインフェイズに、自分の墓地のモンスター２体をデッキに戻して発動できる。
+  ko: |-
+    이 카드를 특수 소환한 자신 메인 페이즈에, 자신 묘지의 몬스터 2장을 덱으로 되돌리고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Destroy up to 2 Spell/Trap Cards on your opponent's field. Then, this card inflicts piercing battle damage this turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手フィールドの魔法・罠カードを２枚まで選んで破壊する。さらにこのターン、このカードの攻撃は貫通する。
+  ko: |-
+    상대 필드의 마법 / 함정 카드를 2장까지 고르고 파괴한다. 추가로 이 턴에, 이 카드의 공격은 관통한다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Dragon / Fusion / Effect
+attribute: LIGHT
+level: 8
+atk: 2800
+def: 2800
+materials:
+  en: |-
+    "Star Replete" + 1 Normal Monster
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    「スター・リプリート」＋通常モンスター
+  ko: |-
+    "스타 리플리트" ＋ 일반 몬스터
+  zh-TW:
+  zh-CN:
+series:
+- Priage
+images:
+- index: 1
+  image: StarRepleteoftheStarSanctuary-RDAP03-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/AP03-JP015
+    set_name: 'Advance Pack: Union Base'
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/AP03-KR015
+    set_name: 'Advance Pack: Union Base'
+    rarities:
+    - Super Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1203873

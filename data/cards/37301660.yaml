@@ -1,0 +1,43 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 21580
+password: 37301660
+name:
+  en: WINDS OF VICTORY
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ja_romaji:
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    The equipped monster gains 300 ATK, also it becomes WIND.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: WINDSOFVICTORY-NKC1-EN-PScR-LE.png
+sets:
+  en:
+  - set_number: NKC1-EN001
+    set_name: Nike collaboration cards
+    rarities:
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Not yet released
+yugipedia_page_id: 1136887

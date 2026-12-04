@@ -1,0 +1,59 @@
+konami_id:
+name:
+  en: Felt the Virtuous Lamb
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>善<rt>ぜん</rt></ruby><ruby>良<rt>りょう</rt></ruby>なる<ruby>仔<rt>こ</rt></ruby><ruby>羊<rt>ひつじ</rt></ruby> フェルト
+  ja_romaji: Zenryōnaru Kohitsuji Feruto
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During the turn you Normal Summoned this card, send the top card of your Deck to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Until the end of your opponent's next turn, neither player takes battle damage from battles involving this card. Then, if your opponent activated a Trap Card this turn, you can Set 1 non-Legend Trap Card from either Graveyard to your Spell & Trap Zone. If you do, you can only declare an attack once this turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Beast / Effect
+attribute: LIGHT
+level: 4
+atk: 0
+def: 500
+images:
+- index: 1
+  image: FelttheVirtuousLamb-RDSJMP-JP-OP.png
+sets:
+  ja:
+  - set_number: RD/SJMP-JP071
+    set_name: Saikyō Jump February 2027 promotional card
+    rarities:
+    - Normal Parallel Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1245672

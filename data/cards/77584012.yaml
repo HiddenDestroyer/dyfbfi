@@ -1,0 +1,115 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8528
+password: 77584012
+name:
+  en: Pseudo Space
+  de: Pseudoraum
+  es: Seudoespacio
+  fr: Pseudo Espace
+  it: Pseudo Spazio
+  pt: Pseudo Espaço
+  ja: <ruby>擬<rt>ぎ</rt></ruby><ruby>似<rt>じ</rt></ruby><ruby>空<rt>くう</rt></ruby><ruby>間<rt>かん</rt></ruby>
+  ja_romaji: Gijikūkan
+  ko: 유사공간
+  ko_rr:
+  zh-TW: 模擬空間
+  zh-CN: 拟似空间
+text:
+  en: |-
+    Once per turn: You can banish 1 Field Spell Card from your Graveyard; until the End Phase, this card's name becomes that card's original name, and replace this effect with that card's original effects.
+  de: |-
+    Einmal pro Spielzug: Du kannst 1 Spielfeldzauberkarte von deinem Friedhof verbannen; bis zur End Phase wird der Name dieser Karte gleich dem Grund-Namen der Karte und ersetze diesen Effekt durch die Grund-Effekte der Karte.
+  es: |-
+    Una vez por turno: puedes desterrar 1 Carta Mágica de Campo en tu Cementerio; hasta la End Phase, el nombre de esta carta se convierte en el nombre original de esa carta, y reemplaza este efecto con los efectos originales de esa carta.
+  fr: |-
+    Une fois par tour : vous pouvez bannir 1 Carte Magie de Terrain depuis votre Cimetière ; jusqu'à la End Phase, le nom de cette carte devient le nom d'origine de la carte, et remplacez cet effet avec les effets d'origine de la carte.
+  it: |-
+    Una volta per turno: puoi bandire 1 Carta Magia Terreno dal tuo Cimitero; fino alla End Phase, il nome di questa carta diventa il nome originale di quella carta, e sostituisci questo effetto con gli effetti originali di quella carta.
+  pt: |-
+    Uma vez por turno: você pode banir 1 Card de Magia de Campo do seu Cemitério; até a Fase Final, o nome deste card se torna o nome original desse card e substitua este efeito pelos efeitos originais desse card.
+  ja: |-
+    ①：１ターンに１度、自分の墓地からフィールド魔法カード１枚を除外して発動できる。エンドフェイズまで、このカードは除外したカードと同名カードとして扱い、同じ効果を得る。
+  ko: |-
+    ①: 1턴에 1번, 자신의 묘지에서 필드 마법 카드 1장을 제외하고 발동할 수 있다. 엔드 페이즈까지, 이 카드는 제외한 카드와 같은 이름의 카드로 취급하고, 같은 효과를 얻는다.
+  zh-TW:
+  zh-CN: |-
+    ①：1回合1次，从自己墓地把1张场地魔法卡除外才能发动。直到结束阶段，这张卡当作和除外的卡同名卡使用，得到相同效果。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: PseudoSpace-SR03-EN-C-1E.png
+sets:
+  en:
+  - set_number: ANPR-EN087
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  - set_number: SR03-EN027
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  de:
+  - set_number: ANPR-DE087
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  - set_number: SR03-DE027
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: ANPR-SP087
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  - set_number: SR03-SP027
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: ANPR-FR087
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  - set_number: SR03-FR027
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: ANPR-IT087
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  - set_number: SR03-IT027
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  pt:
+  - set_number: SR03-PT027
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  ja:
+  - set_number: EXP3-JP018
+    set_name: Extra Pack Volume 3
+    rarities:
+    - Normal Rare
+  - set_number: SR03-JP027
+    set_name: 'Structure Deck R: Machine Dragon Re-Volt'
+    rarities:
+    - Common
+  ko:
+  - set_number: EXP3-KR018
+    set_name: Extra Pack Volume 3
+    rarities:
+    - Normal Rare
+  - set_number: SR03-KR027
+    set_name: 'Structure Deck R: Machine Dragon Re-Volt'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 105716
+master_duel_rarity: SR

@@ -1,0 +1,98 @@
+konami_id: 20476
+password: 28103028
+name:
+  en: Ignihorse Dragonis
+  de: Zündpferd Dragonis
+  es: Dragonis Fuegocaballo
+  fr: Ignicheval Dragonis
+  it: Ignicavallo Dragonis
+  pt: Cavaligni Dragonis
+  ja: イグニホース・ドラゴニス
+  ja_romaji: Igunihōsu Doragonisu
+  ko: 이그니호스 드라고니스
+  ko_rr:
+  zh-TW: 火馬天龍
+  zh-CN: 火马天龙
+text:
+  en: |-
+    This draco-horse races across the sea, boiling the water's surface while keeping its own flames from going out. Its dream is to set foot one day upon its homeland.
+  de: |-
+    Dieses Drachopferd stürmt über das Meer und bringt die Wasseroberfläche zum Kochen, während es dafür sorgt, dass seine Flammen nicht erlöschen. Es träumt davon, eines Tages durch sein Heimatland zu galoppieren.
+  es: |-
+    Este dracocaballo corre sobre el mar, hirviendo la superficie del agua mientras evita que sus llamas se apaguen. Su sueño es un día poder pisar su tierra natal.
+  fr: |-
+    Ce dragocheval galope sur les mers, faisant bouillir la surface de l'eau afin d'éviter l'extinction de ses propres flammes. Son rêve est de pouvoir poser un jour ses sabots sur sa terre natale.
+  it: |-
+    Questo draco-cavallo corre sul mare, mandando in ebollizione la superficie dell'acqua ed evitando che le sue stesse fiamme si estinguano. Il suo sogno è di mettere piede, un giorno, nella sua terra d'origine.
+  pt: |-
+    Este cavalo-draco corre pelo mar, fervendo a superfície da água ao mesmo tempo que impede que suas próprias chamas se apaguem. Seu sonho é um dia voltar a colocar os pés em sua terra natal.
+  ja: |-
+    煮えたぎる大海の上を、縦横無尽に駆け回る竜馬。自らの火を絶やさぬ為、今日も水面を走り続ける。故郷の土を踏める日を夢見て。
+  ko: |-
+    끓어오르는 대해 위를 종횡무진 질주하는 용마. 자신의 불꽃을 꺼뜨리지 않기 위해, 오늘도 수면을 달린다. 고향의 땅을 밟을 날을 꿈꾸며.
+  zh-TW:
+  zh-CN: |-
+    在沸腾的大海上纵横驰骋的龙马。为了不让自己的火熄灭，今天仍旧在水面上奔驰。梦想着踏上故土的那一天。
+card_type: Monster
+monster_type_line: Sea Serpent / Normal
+attribute: FIRE
+level: 7
+atk: 2400
+def: 1000
+images:
+- index: 1
+  image: IgnihorseDragonis-CORI-EN-C-1E.png
+sets:
+  en:
+  - set_number: CORI-EN097
+    set_name: Chaos Origins
+    rarities:
+    - Common
+  de:
+  - set_number: CORI-DE097
+    set_name: Chaos Origins
+    rarities:
+    - Common
+  es:
+  - set_number: CORI-SP097
+    set_name: Chaos Origins
+    rarities:
+    - Common
+  fr:
+  - set_number: CORI-FR097
+    set_name: Chaos Origins
+    rarities:
+    - Common
+  it:
+  - set_number: CORI-IT097
+    set_name: Chaos Origins
+    rarities:
+    - Common
+  pt:
+  - set_number: CORI-PT097
+    set_name: Chaos Origins
+    rarities:
+    - Common
+  ja:
+  - set_number: 24TP-JP301
+    set_name: Tournament Pack 2024 Vol.3
+    rarities:
+    - Super Parallel Rare
+  ko:
+  - set_number: 25PP-KRB02
+    set_name: Premium Pack 2025 2nd Wave
+    rarities:
+    - Common
+    - Normal Parallel Rare
+    - Super Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: NE02-SC134
+    set_name: 'Nature Pack: Courageous Zoodiacs'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1066670
+master_duel_rarity: SR

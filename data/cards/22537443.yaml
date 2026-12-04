@@ -1,0 +1,141 @@
+konami_id: 5007
+password: 22537443
+name:
+  en: Sebek's Blessing
+  de: Sebeks Segen
+  es: La Bendición de Sebek
+  fr: Bénédiction de Sebek
+  it: Benedizione di Sebek
+  pt: Benção de Sebek
+  ja: セベクの<ruby>祝<rt>しゅく</rt></ruby><ruby>福<rt>ふく</rt></ruby>
+  ja_romaji: Sebeku no Shukufuku
+  ko: 세베크의 축복
+  ko_rr: Sebekeu-ui Chukbok
+  zh-TW: 塞貝克的祝福
+  zh-CN: 塞贝克的祝福
+text:
+  en: |-
+    If your monster inflicts battle damage to your opponent by a direct attack: Gain the same amount of LP.
+  de: |-
+    Falls dein Monster deinem Gegner Kampfschaden durch einen direkten Angriff zufügt: Du erhältst dieselbe Menge LP.
+  es: |-
+    Si tu monstruo inflige daño de batalla a tu adversario con un ataque directo: gana la misma cantidad de LP.
+  fr: |-
+    Si votre monstre inflige des dommages de combat à votre adversaire par une attaque directe : gagnez le même montant de LP.
+  it: |-
+    Se un tuo mostro infligge danno da combattimento al tuo avversario con un attacco diretto: guadagni lo stesso ammontare di LP.
+  pt: |-
+    Se um monstro seu causar dano de batalha ao seu oponente em um ataque direto: ganhe o mesmo valor de PV.
+  ja: |-
+    ①：自分のモンスターが直接攻撃によって相手に戦闘ダメージを与えた時に発動できる。その数値分だけ自分のＬＰを回復する。
+  ko: |-
+    ①: 자신 몬스터가 직접 공격에 의해 상대에게 전투 데미지를 주었을 때에 발동할 수 있다. 그 수치만큼만 자신의 LP를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己怪兽直接攻击给与对方战斗伤害时才能发动。自己基本分回复那个数值。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: SebeksBlessing-SS01-EN-C-1E.png
+sets:
+  en:
+  - set_number: PCJ-EN002
+    set_name: 'Yu-Gi-Oh! Power of Chaos: Joey the Passion promotional cards'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SD09-EN020
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: SS01-ENB14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  de:
+  - set_number: PCJ-DE002
+    set_name: 'Yu-Gi-Oh! Power of Chaos: Joey the Passion promotional cards'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SD09-DE020
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: SS01-DEB14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  es:
+  - set_number: PCJ-SP002
+    set_name: 'Yu-Gi-Oh! Power of Chaos: Joey the Passion promotional cards'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SD09-SP020
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: SS01-SPB14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  fr:
+  - set_number: PCJ-FR002
+    set_name: 'Yu-Gi-Oh! Power of Chaos: Joey the Passion promotional cards'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SD09-FR020
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: SS01-FRB14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  it:
+  - set_number: PCJ-IT002
+    set_name: 'Yu-Gi-Oh! Power of Chaos: Joey the Passion promotional cards'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SD09-IT020
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: SS01-ITB14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  pt:
+  - set_number: SS01-PTB14
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  ja:
+  - set_number: G4-06
+    set_name: 'Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist: Jonouchi Deck promotional cards'
+    rarities:
+    - Ultra Rare
+  - set_number: SD09-JP020
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: 15AX-JPY47
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+  ko:
+  - set_number: SD09-KR020
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: 15AX-KRY47
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 7372
+master_duel_rarity: N

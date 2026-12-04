@@ -1,0 +1,81 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7910
+password: 79707116
+name:
+  en: Paralyzing Chain
+  de: Lähmende Kette
+  es: Cadena Paralizante
+  fr: Chaîne de Paralysie
+  it: Catena Paralizzante
+  pt: Corrente Paralisante
+  ja: パラライズ・チェーン
+  ja_romaji: Pararaizu Chēn
+  ko: 패럴라이즈 체인
+  ko_rr:
+  zh-TW: 麻痺鏈條
+  zh-CN: 麻痹锁链
+text:
+  en: |-
+    When a card(s) is sent from your opponent's Deck to the Graveyard by a card effect, inflict 300 damage to your opponent.
+  de: |-
+    Wenn Karten vom Deck deines Gegners durch einen Karteneffekt auf den Friedhof gelegt werden, füge deinem Gegner 300 Schaden zu.
+  es: |-
+    Cuando una(s) carta(s) es(son) mandada(s) desde el Deck de tu adversario al Cementerio por efecto de una carta, inflige 300 puntos de daño a tu adversario.
+  fr: |-
+    Lorsqu'une ou plusieurs cartes sont envoyées depuis le Deck de votre adversaire au Cimetière par l'effet d'une carte, infligez 300 points de dommage à votre adversaire.
+  it: |-
+    Quando una o più carte vengono mandate dal Deck dell'avversario al Cimitero per effetto di una carta, infliggi 300 danni al tuo avversario.
+  pt:
+  ja: |-
+    カードの効果によって相手のデッキからカードが墓地へ送られる度に、相手ライフに３００ポイントダメージを与える。
+  ko: |-
+    카드의 효과에 의해서 상대의 덱에서 카드가 묘지로 보내질 때마다, 상대 라이프에 300 포인트 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    每次卡的效果从对方卡组把卡送去墓地，给与对方基本分300分伤害。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: ParalyzingChain-CSOC-EN-R-1E.jpg
+sets:
+  en:
+  - set_number: CSOC-EN054
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  de:
+  - set_number: CSOC-DE054
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  es:
+  - set_number: CSOC-SP054
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  fr:
+  - set_number: CSOC-FR054
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  it:
+  - set_number: CSOC-IT054
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  ja:
+  - set_number: CSOC-JP054
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  ko:
+  - set_number: CSOC-KR054
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 38277
+master_duel_rarity: N

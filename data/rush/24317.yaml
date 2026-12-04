@@ -1,0 +1,58 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 24317
+name:
+  en: Enemy Controller
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: エネミーコントローラー
+  ja_romaji:
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During a turn you have not activated "Enemy Controller".
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分が「エネミーコントローラー」を発動していないターンに発動できる。
+  ko:
+  zh-TW:
+  zh-CN:
+effect_types:
+- Multi-Choice
+effect:
+  en: |-
+    ●Change the battle position of 1 face-up monster on your opponent's field. ●Send 1 monster from your field to the Graveyard. Then, take control of 1 face-up monster on your opponent's field that is not in Maximum Mode until the End Phase. This turn, that monster cannot attack.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    ●相手フィールドの表側表示モンスター１体を選んで表示形式を変更する。●自分フィールドのモンスター１体を選んで墓地へ送る。その後、マキシマムモードではない相手フィールドの表側表示モンスター１体を選び、そのコントロールをエンドフェイズまで得る。このターン、そのモンスターは攻撃できない。
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: EnemyController-RDSJMP-JP-NPR.png
+sets:
+  ja:
+  - set_number: RD/SJMP-JP070
+    set_name: Saikyō Jump January 2027 promotional card
+    rarities:
+    - Normal Parallel Rare
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1238833

@@ -1,0 +1,132 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8370
+password: 32207100
+name:
+  en: A Major Upset
+  de: Eine bedeutende Störung
+  es: Un Trastorno Mayor
+  fr: Grosse Colère
+  it: Una Grave Sconfitta
+  pt: Um Grande Distúrbio
+  ja: <ruby>大<rt>おお</rt></ruby><ruby>番<rt>ばん</rt></ruby><ruby>狂<rt>くる</rt></ruby>わせ
+  ja_romaji: Ōbankuruwase
+  ko: 대이변
+  ko_rr:
+  zh-TW: 大爆冷門
+  zh-CN: 大爆冷门
+text:
+  en: |-
+    Tribute 1 face-up Attack Position Level 2 or lower monster; return all Level 7 or higher Special Summoned monsters to the hand.
+  de: |-
+    Biete 1 Monster der Stufe 2 oder niedriger in offener Angriffsposition als Tribut an; gib alle als Spezialbeschwörung beschworenen Monster der Stufe 7 oder höher auf die Hand zurück.
+  es: |-
+    Sacrifica 1 monstruo en Posición de Ataque boca arriba de Nivel 2 o menor; devuelve a la mano todos los monstruos Invocados de Modo Especial de Nivel 7 o mayor.
+  fr: |-
+    Sacrifiez 1 monstre de max. Niveau 2 en Position d'Attaque face recto ; renvoyez tous les monstres Invoqués Spécialement de min. Niveau 7 à la main.
+  it: |-
+    Offri come Tributo 1 mostro di Livello 2 o inferiore in Posizione di Attacco scoperto; fai ritornare nella mano tutti i mostri di Livello 7 o superiore Evocati Specialmente.
+  pt: |-
+    Ofereça como Tributo 1 monstro com a face para cima em Posição de Ataque de Nível 2 ou menos; devolva para a mão todos os monstros de Nível 7 ou mais Invocados por Invocação-Especial.
+  ja: |-
+    自分フィールド上に表側攻撃表示で存在するレベル２以下のモンスター１体をリリースして発動する。フィールド上に表側表示で存在するレベル７以上の特殊召喚したモンスターを全て持ち主の手札に戻す。
+  ko: |-
+    자신 필드 위에 앞면 공격 표시로 존재하는 레벨 2 이하의 몬스터 1장을 릴리스하고 발동한다. 필드 위에 앞면 표시로 존재하는 레벨 7 이상의 특수 소환한 몬스터를 전부 주인의 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上表侧攻击表示存在的1只2星以下的怪兽解放发动。场上表侧表示存在的7星以上的特殊召唤的怪兽全部回到持有者手卡。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: AMajorUpset-STP5-EN-C-UE.png
+sets:
+  en:
+  - set_number: ANPR-EN080
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  - set_number: SBSC-EN045
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: STP5-EN032
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  de:
+  - set_number: ANPR-DE080
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  - set_number: SBSC-DE045
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: STP5-DE032
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  es:
+  - set_number: ANPR-SP080
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  - set_number: SBSC-SP045
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: STP5-SP032
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  fr:
+  - set_number: ANPR-FR080
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  - set_number: SBSC-FR045
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: STP5-FR032
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  it:
+  - set_number: ANPR-IT080
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  - set_number: SBSC-IT045
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: STP5-IT032
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  pt:
+  - set_number: SBSC-PT045
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: STP5-PT032
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  ja:
+  - set_number: ANPR-JP080
+    set_name: Ancient Prophecy
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: ANPR-KR080
+    set_name: Ancient Prophecy
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 102604
+master_duel_rarity: R

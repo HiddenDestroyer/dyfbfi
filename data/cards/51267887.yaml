@@ -1,0 +1,162 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4332
+password: 51267887
+name:
+  en: Raise Body Heat
+  de: Körpertemperatur erhöhen
+  es: Elevar el Calor Corporal
+  fr: Élévateur de Chaleur Corporelle
+  it: Alza Calore Corporeo
+  pt: Aumentar a Temperatura Corporal
+  ja: <ruby>体<rt>たい</rt></ruby><ruby>温<rt>おん</rt></ruby>の<ruby>上<rt>じょう</rt></ruby><ruby>昇<rt>しょう</rt></ruby>
+  ja_romaji: Taion no Jōshō
+  ko: 체온 상승
+  ko_rr:
+  zh-TW: 體溫上升
+  zh-CN: 体温上升
+text:
+  en: |-
+    Equip only to a Dinosaur monster. It gains 300 ATK/DEF.
+  de: |-
+    Rüste nur ein Dinosaurier-Monster mit dieser Karte aus. Es erhält 300 ATK/DEF.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo Dinosaurio. Éste gana 300 ATK/DEF.
+  fr: |-
+    Équipable uniquement à un monstre Dinosaure. Il gagne 300 ATK/DEF.
+  it: |-
+    Equipaggia solo a un mostro Dinosauro. Esso guadagna 300 ATK/DEF.
+  pt: |-
+    Só pode ser equipado a um monstro Dinossauro. Ele ganha 300 de ATK/DEF.
+  ja: |-
+    恐竜族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。
+  ko: |-
+    공룡족만 장착 가능. 장착 몬스터 1장의 공격력과 수비력은 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    恐龙族才能装备。1只装备怪兽的攻击力和守备力上升300。
+card_type: Spell
+property: Equip
+series:
+- Type Booster
+images:
+- index: 1
+  image: RaiseBodyHeat-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: LOB-EN097
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SS03-ENA17
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: LOB-EN097
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-097
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-E077
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-A097
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  de:
+  - set_number: LOB-G077
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SS03-DEA17
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: LOB-DE097
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S097
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SS03-SPA17
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: LOB-SP097
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F077
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SS03-FRA17
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: LOB-FR097
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C097
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Super Short Print
+  it:
+  - set_number: LDD-I077
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SS03-ITA17
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: LOB-IT097
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P097
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SS03-PTA17
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: LOB-PT097
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.2
+    rarities:
+    - Rare
+  - set_number: PG-36
+    set_name: Phantom God
+    rarities:
+    - Rare
+  - set_number: DL2-066
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K097
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 506479
+master_duel_rarity: N

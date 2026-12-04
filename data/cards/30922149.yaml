@@ -1,0 +1,115 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11864
+password: 30922149
+name:
+  en: Side Effects?
+  de: Nebenwirkungen?
+  es: ¿Efectos Colaterales?
+  fr: Effets Secondaires ?
+  it: Effetti Collaterali?
+  pt: Efeitos Colaterais?
+  ja: <ruby>副<rt>ふく</rt></ruby><ruby>作<rt>さ</rt></ruby><ruby>用<rt>よう</rt></ruby>？
+  ja_romaji: Fukusayō?
+  ko: 부작용?
+  ko_rr:
+  zh-TW: 副作用？
+  zh-CN: 副作用？
+text:
+  en: |-
+    Your opponent draws 1 to 3 cards, then you gain 2000 LP for each card they drew with this effect.
+  de: |-
+    Dein Gegner zieht 1 bis 3 Karten, dann erhältst du 2000 LP für jede Karte, die er durch diesen Effekt gezogen hat.
+  es: |-
+    Tu adversario roba de 1 a 3 cartas, y después tú ganas 2000 LP por cada carta que robó por este efecto.
+  fr: |-
+    Votre adversaire pioche 1 à 3 cartes, puis vous gagnez 2000 LP pour chaque carte qu'il a piochée avec cet effet.
+  it: |-
+    Il tuo avversario pesca da 1 a 3 carte, poi tu guadagni 2000 LP per ogni carta che ha pescato con questo effetto.
+  pt: |-
+    Seu oponente compra de 1 a 3 cards e, depois, você ganha 2000 PV para cada card que ele comprou com este efeito.
+  ja: |-
+    ①：相手はデッキから１～３枚までの任意の枚数ドローする。その後、自分はこの効果で相手がドローした数×２０００ＬＰ回復する。
+  ko: |-
+    ①: 상대는 덱에서 1~3장까지의 임의의 매수만큼 드로우한다. 그 후, 자신은 이 효과로 상대가 드로우한 수 × 2000 LP 회복한다.
+  zh-TW:
+  zh-CN: |-
+    ①：对方从卡组抽出1～3张的任意数量。那之后，自己回复这个效果让对方抽出的数量×2000基本分。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SideEffects-CORE-JP-NR.png
+  illustration: SideEffects-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: SideEffects-MP16-EN-C-1E.png
+  illustration: SideEffects-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: CORE-EN080
+    set_name: Clash of Rebellions
+    rarities:
+    - Short Print
+  - set_number: MP16-EN096
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: CORE-DE080
+    set_name: Clash of Rebellions
+    rarities:
+    - Short Print
+  - set_number: MP16-DE096
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: CORE-SP080
+    set_name: Clash of Rebellions
+    rarities:
+    - Short Print
+  - set_number: MP16-SP096
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: CORE-FR080
+    set_name: Clash of Rebellions
+    rarities:
+    - Short Print
+  - set_number: MP16-FR096
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: CORE-IT080
+    set_name: Clash of Rebellions
+    rarities:
+    - Short Print
+  - set_number: MP16-IT096
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: CORE-PT080
+    set_name: Clash of Rebellions
+    rarities:
+    - Short Print
+  - set_number: MP16-PT096
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: CORE-JP080
+    set_name: Clash of Rebellions
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: CORE-KR080
+    set_name: Clash of Rebellions
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 352342
+master_duel_rarity: R

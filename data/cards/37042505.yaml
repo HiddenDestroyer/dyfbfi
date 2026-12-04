@@ -1,0 +1,104 @@
+konami_id: 15350
+password: 37042505
+name:
+  en: Everlasting Alloy
+  de: Unvergängliche Legierung
+  es: Aleación Eterna
+  fr: Alliage Éternel
+  it: Lega Perenne
+  pt: Liga Eterna
+  ja: <ruby>不<rt>ふ</rt></ruby><ruby>朽<rt>きゅう</rt></ruby>の<ruby>特<rt>とく</rt></ruby><ruby>殊<rt>しゅ</rt></ruby><ruby>合<rt>ごう</rt></ruby><ruby>金<rt>きん</rt></ruby>
+  ja_romaji: Fukyū no Tokushu Gōkin
+  ko: 불후의 특수합금
+  ko_rr: Bulhu-ui Toksuhapgeum
+  zh-TW: 不朽的特殊合金
+  zh-CN: 不朽的特殊合金
+text:
+  en: |-
+    If you control "Jinzo": Activate 1 of these effects;
+    ● All Machine monsters you currently control cannot be destroyed by your opponent's card effects, until the end of this turn.
+    ● When a card or effect is activated that targets a Machine monster(s) you control: Negate that effect.
+  de: |-
+    Falls du „Jinzo“ kontrollierst: Aktiviere 1 dieser Effekte;
+    ● Alle Maschine-Monster, die du derzeit kontrollierst, können bis zum Ende dieses Spielzugs nicht durch Karteneffekte deines Gegners zerstört werden.
+    ● Wenn eine Karte oder ein Effekt aktiviert wird, die oder der ein oder mehr Maschine-Monster als Ziel wählt, die du kontrollierst: Annulliere den Effekt.
+  es: |-
+    Si controlas un "Jinzo": activa 1 de estos efectos;
+    ● Hasta el final de este turno todos los monstruos Máquina que controles en este momento no pueden ser destruidos por efectos de cartas de tu adversario.
+    ● Cuando es activada una carta o efecto que selecciona uno o más monstruos Máquina que controles: niega ese efecto.
+  fr: |-
+    Si vous contrôlez "Jinzo" : activez 1 de ces effets ;
+    ● Jusqu'à la fin de ce tour, tous les monstres Machine que vous contrôlez actuellement ne peuvent pas être détruits par des effets de carte de votre adversaire.
+    ● Lorsqu'une carte ou un effet qui cible un ou plusieurs monstres Machine que vous contrôlez est activé : annulez l'effet.
+  it: |-
+    Se controlli "Jinzo": attiva 1 di questi effetti;
+    ● Tutti i mostri Macchina che controlli attualmente non possono essere distrutti dagli effetti delle carte del tuo avversario, fino alla fine di questo turno.
+    ● Quando viene attivata una carta o un effetto che sceglie come bersaglio uno o più mostri Macchina che controlli: annulla quell'effetto.
+  pt: |-
+    Se você controlar "Jinzo": ative 1 desses efeitos;
+    ● Até o final deste turno, todos os monstros Máquina que você controla atualmente não podem ser destruídos pelos efeitos de card do seu oponente.
+    ● Quando um card ou efeito for ativado que escolha como alvo um ou mais monstros Máquina que você controla: negue o efeito.
+  ja: |-
+    ①：自分フィールドに「人造人間－サイコ・ショッカー」が存在する場合、以下の効果から１つを選択して発動できる。
+    ●自分フィールドの全ての機械族モンスターはターン終了時まで、相手の効果では破壊されない。
+    ●自分フィールドの機械族モンスターを対象とする魔法・罠・モンスターの効果が発動した時に発動できる。その効果を無効にする。
+  ko: |-
+    ①: 자신 필드에 "인조인간 －사이코 쇼커－"가 존재할 경우, 이하의 효과에서 1개를 선택하고 발동할 수 있다.
+    ●자신 필드의 모든 기계족 몬스터는 턴 종료시까지, 상대 효과로는 파괴되지 않는다.
+    ●자신 필드의 기계족 몬스터를 대상으로 하는 마법 / 함정 / 몬스터의 효과가 발동했을 때에 발동할 수 있다. 그 효과를 무효로 한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上有「人造人-念力震慑者」存在的场合，可以从以下效果选择1个发动。
+    ●自己场上的全部机械族怪兽直到回合结束时不会被对方的效果破坏。
+    ●自己场上的机械族怪兽为对象的魔法·陷阱·怪兽的效果发动时才能发动。那个效果无效。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: EverlastingAlloy-LED7-EN-R-1E.png
+sets:
+  en:
+  - set_number: LED7-EN037
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  de:
+  - set_number: LED7-DE037
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  es:
+  - set_number: LED7-SP037
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  fr:
+  - set_number: LED7-FR037
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  it:
+  - set_number: LED7-IT037
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  pt:
+  - set_number: LED7-PT037
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Rare
+  ja:
+  - set_number: DP24-JP037
+    set_name: 'Duelist Pack: Duelists of Gloom'
+    rarities:
+    - Rare
+  ko:
+  - set_number: DP24-KR037
+    set_name: 'Duelist Pack: Duelists of Gloom'
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 714822
+master_duel_rarity: R

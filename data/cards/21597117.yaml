@@ -1,0 +1,262 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5915
+password: 21597117
+name:
+  en: A Hero Emerges
+  de: Die Geburt eines Helden
+  es: Un Héroe Emerge
+  fr: Un Héros Surgit
+  it: Emerge un Eroe
+  pt: Um Herói Aparece
+  ja: ヒーロー<ruby>見<rt>けん</rt></ruby><ruby>参<rt>ざん</rt></ruby>
+  ja_romaji: Hīrō Kenzan
+  ko: 영웅 출현
+  ko_rr:
+  zh-TW: 英雄登場
+  zh-CN: 英雄拜访
+text:
+  en: |-
+    When an opponent's monster declares an attack: Your opponent chooses 1 random card from your hand, then if it is a monster that can be Special Summoned, Special Summon it. Otherwise, send it to the GY.
+  de: |-
+    Wenn ein Monster eines Gegners einen Angriff deklariert: Dein Gegner bestimmt 1 zufällige Karte von deiner Hand, dann, falls es ein Monster ist, das als Spezialbeschwörung beschworen werden kann, beschwöre es als Spezialbeschwörung. Lege sie andernfalls auf den Friedhof.
+  es: |-
+    Cuando un monstruo del adversario declara un ataque: tu adversario elige al azar 1 carta en tu mano y después, si es un monstruo que puede ser Invocado de Modo Especial, Invócalo de Modo Especial. Si no lo es, mándalo al Cementerio.
+  fr: |-
+    Lorsqu'un monstre de l'adversaire déclare une attaque : votre adversaire choisit 1 carte au hasard depuis votre main, puis si c'est un monstre qui peut être Invoqué Spécialement, Invoquez-le Spécialement. Sinon, envoyez-la au Cimetière.
+  it: |-
+    Quando un mostro dell'avversario dichiara un attacco: il tuo avversario seleziona 1 carta a caso dalla tua mano, poi se è un mostro che può essere Evocato Specialmente, Evocalo Specialmente. Altrimenti, mandalo al Cimitero.
+  pt: |-
+    Quando um monstro do oponente declarar um ataque: seu oponente seleciona 1 card aleatório da sua mão e, depois, se for um monstro que possa ser Invocado por Invocação-Especial, Invoque-o por Invocação-Especial. Caso contrário, envie-o para o Cemitério.
+  ja: |-
+    ①：相手モンスターの攻撃宣言時に発動できる。自分の手札１枚を相手がランダムに選ぶ。それがモンスターだった場合、自分フィールドに特殊召喚し、違った場合は墓地へ送る。
+  ko: |-
+    ①: 상대 몬스터의 공격 선언시에 발동할 수 있다. 자신의 패 1장을 상대가 무작위로 고른다. 그것이 몬스터였을 경우, 자신 필드에 특수 소환하고, 다를 경우는 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    ①：对方怪兽的攻击宣言时才能发动。自己1张手卡由对方随机选。那是怪兽的场合，在自己场上特殊召唤，不是的场合送去墓地。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: AHeroEmerges-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN105
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DP1-EN025
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: IOC-EN104
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: BP02-EN179
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YS14-EN036
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: SGX1-ENA19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-EN104
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-104
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: DT02-EN048
+    set_name: Duel Terminal 2
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: DR2-DE105
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DP1-DE025
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: IOC-DE104
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: BP02-DE179
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YS14-DE036
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: SGX1-DEA19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-DE104
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP105
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DP1-SP025
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: IOC-SP104
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: BP02-SP179
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YS14-SP036
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: SGX1-SPA19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-SP104
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR105
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DP1-FR025
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: IOC-FR104
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: BP02-FR179
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YS14-FR036
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: SGX1-FRA19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-FR104
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT105
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DP1-IT025
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: IOC-IT104
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: BP02-IT179
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YS14-IT036
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: SGX1-ITA19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-IT104
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: BP02-PT179
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YS14-PT036
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: SGX1-PTA19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-PT104
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 307-049
+    set_name: Invader of Darkness (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP105
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: DP1-JP025
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: DT03-JP048
+    set_name: Duel Terminal - Justice Strikes Back!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: ST14-JP036
+    set_name: Starter Deck 2014
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR104
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR105
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: DP1-KR025
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: ST14-KR036
+    set_name: Starter Deck 2014
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 2624
+master_duel_rarity: N

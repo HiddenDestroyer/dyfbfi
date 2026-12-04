@@ -1,0 +1,115 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6065
+password: 4869446
+name:
+  en: Judgment of the Desert
+  de: Abrechnung der Wüste
+  es: Juicio del Desierto
+  fr: Jugement du Désert
+  it: Giudizio del Deserto
+  pt: Julgamento do Deserto
+  ja: <ruby>砂<rt>さ</rt></ruby><ruby>漠<rt>ばく</rt></ruby>の<ruby>裁<rt>さば</rt></ruby>き
+  ja_romaji: Sabaku no Sabaki
+  ko: 사막의 심판
+  ko_rr:
+  zh-TW: 沙漠的制裁
+  zh-CN: 沙漠的制裁
+text:
+  en: |-
+    The Battle Positions of face-up monsters that are flipped face-up after activation of this card cannot be changed, except with a card effect.
+  de: |-
+    Die Positionen offener Monster, die nach der Aktivierung dieser Karte aufgedeckt werden, können nicht geändert werden.
+  es: |-
+    Las posiciones de batalla de los monstruos boca arriba que son volteados boca arriba despúes de la activación de esta carta no pueden ser cambiadas.
+  fr: |-
+    Les positions de combat des monstres qui sont retournés face recto après l'activation de cette carte ne peuvent pas être changées.
+  it: |-
+    Le posizioni dei mostri scoperti che vengono scoperti dopo l'attivazione di questa carta non possono essere cambiate.
+  pt: |-
+    As posições de batalha dos monstros com a face para cima, que foram virados para cima depois da activação deste card, não podem ser mudadas.
+  ja: |-
+    表側表示になったモンスターの表示形式は変更できない。
+  ko: |-
+    앞면 표시가 된 몬스터의 표시 형식은 변경할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    变成表侧表示的怪兽的表示形式不能变更。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: JudgmentoftheDesert-DR2-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR2-EN216
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: AST-103
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  de:
+  - set_number: AST-DE103
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-DE216
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP103
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-SP216
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR103
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-FR216
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT103
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-IT216
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT103
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  ja:
+  - set_number: 309-048
+    set_name: Pharaoh's Inheritance
+    rarities:
+    - Common
+  - set_number: EE2-JP216
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR103
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: HGP2-KR216
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16485
+master_duel_rarity: N

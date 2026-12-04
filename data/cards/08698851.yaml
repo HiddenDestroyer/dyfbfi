@@ -1,0 +1,122 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6952
+password: 8698851
+name:
+  en: D - Counter
+  de: D - Gegenschlag
+  es: D- Contragolpe
+  fr: Contre Attaque D
+  it: Contrattacco - D
+  pt: Resposta-D
+  ja: <ruby>Ｄ<rt>ディー</rt></ruby>－カウンター
+  ja_romaji: Dī - Kauntā
+  ko: D－카운터
+  ko_rr:
+  zh-TW: D－反擊
+  zh-CN: D－计数物
+text:
+  en: |-
+    When a face-up "Destiny HERO" monster you control is targeted for an attack: Destroy the attacking monster.
+  de: |-
+    Wenn ein offenes „Schicksals-HELD“-Monster, das du kontrollierst, als Ziel für einen Angriff gewählt wird: Zerstöre das angreifende Monster.
+  es: |-
+    Cuando un monstruo "HÉROE del Destino" boca arriba que controlas es seleccionado para un ataque: destruye el monstruo atacante.
+  fr: |-
+    Lorsqu'un monstre "HÉROS de la Destinée" face recto que vous contrôlez est ciblé par une attaque : détruisez le monstre attaquant.
+  it: |-
+    Quando un mostro "EROE del Destino" scoperto che controlli viene scelto come bersaglio per un attacco: distruggi il mostro attaccante.
+  pt: |-
+    Quando um monstro "HERÓI do Destino" com a face para cima que você controla for escolhido como alvo de um ataque: destrua o monstro atacante.
+  ja: |-
+    自分フィールド上に表側表示で存在する「Ｄ－ＨＥＲＯ」と名のついたモンスターが攻撃対象に選択された時に発動する事ができる。攻撃モンスターを破壊する。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "데스티니 히어로"라는 이름이 붙은 몬스터가 공격 대상으로 선택되었을 때 발동할 수 있다. 공격 몬스터를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的名字带有「命运英雄」的怪兽被选择作为攻击对象时才能发动。攻击怪兽破坏。
+card_type: Trap
+property: Normal
+series:
+- Counter
+images:
+- index: 1
+  image: DCounter-SGX1-EN-C-1E.png
+sets:
+  en:
+  - set_number: DP05-EN029
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Super Rare
+  - set_number: LCGX-EN153
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: SGX1-ENB19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  de:
+  - set_number: DP05-DE029
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Super Rare
+  - set_number: LCGX-DE153
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: SGX1-DEB19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  es:
+  - set_number: DP05-SP029
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Super Rare
+  - set_number: SGX1-SPB19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: DP05-FR029
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Super Rare
+  - set_number: SGX1-FRB19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  it:
+  - set_number: DP05-IT029
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Super Rare
+  - set_number: LCGX-IT153
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: SGX1-ITB19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: SGX1-PTB19
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: DP05-JP029
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Super Rare
+  ko:
+  - set_number: DP05-KR029
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 18830
+master_duel_rarity: N

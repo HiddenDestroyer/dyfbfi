@@ -1,0 +1,145 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7470
+password: 5562461
+name:
+  en: Dark Illusion
+  de: Finstere Illusion
+  es: Ilusión Oscura
+  fr: Illusion des Ténèbres
+  it: Illusione Oscura
+  pt: Ilusão Sombria
+  ja: <ruby>闇<rt>やみ</rt></ruby>の<ruby>幻<rt>げん</rt></ruby><ruby>影<rt>えい</rt></ruby>
+  ja_romaji: Yami no Gen'ei
+  ko: 어둠의 환영
+  ko_rr:
+  zh-TW: 闇之幻影
+  zh-CN: 暗之幻影
+text:
+  en: |-
+    When a Spell/Trap Card, or monster effect, is activated that targets a DARK monster on the field: Negate the activation, and if you do, destroy that card.
+  de: |-
+    Wenn eine Zauber-/Fallenkarte oder ein Monstereffekt aktiviert wird, die oder der ein FINSTERNIS Monster auf dem Spielfeld als Ziel wählt: Annulliere die Aktivierung und falls du dies tust, zerstöre die Karte.
+  es: |-
+    Cuando es activada una Carta Mágica/de Trampa, o efecto de monstruo, que seleccione un monstruo de OSCURIDAD en el Campo: niega la activación y, si lo haces, destruye esa carta.
+  fr: |-
+    Lorsqu'une Carte Magie/Piège ou un effet de monstre qui cible un monstre TÉNÈBRES sur le Terrain est activé : annulez l'activation, et si vous le faites, détruisez la carte.
+  it: |-
+    Quando viene attivata una Carta Magia/Trappola, o l'effetto di un mostro, che sceglie come bersaglio un mostro OSCURITÀ sul Terreno: annulla l'attivazione e, se lo fai, distruggi quella carta.
+  pt: |-
+    Quando um Card de Magia/Armadilha ou efeito de monstro, for ativado que escolha como alvo um monstro de TREVAS no campo: negue a ativação e, se isso acontecer, destrua esse card.
+  ja: |-
+    フィールド上に表側表示で存在する闇属性モンスターを対象にする効果モンスターの効果・魔法・罠カードの発動を無効にし破壊する。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 어둠 속성 몬스터를 대상으로 하는 효과 몬스터의 효과 / 마법 / 함정 카드의 발동을 무효로 하고 파괴한다.
+  zh-TW: |-
+    使以场上以表侧表示存在的暗属性怪兽为对象的效果怪兽的效果、魔法、陷阱卡的发动无效并破坏。
+  zh-CN: |-
+    以场上表侧表示存在的暗属性怪兽为对象的效果怪兽的效果·魔法·陷阱卡的发动无效并破坏。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: DarkIllusion-DESO-EN-SR-1E.png
+sets:
+  en:
+  - set_number: PTDN-EN071
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: SDMA-EN036
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  - set_number: DESO-EN060
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  de:
+  - set_number: PTDN-DE071
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: SDMA-DE036
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  - set_number: DESO-DE060
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  es:
+  - set_number: PTDN-SP071
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: SDMA-SP036
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  - set_number: DESO-SP060
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: PTDN-FR071
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: SDMA-FR036
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  - set_number: DESO-FR060
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  it:
+  - set_number: PTDN-IT071
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: SDMA-IT036
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  - set_number: DESO-IT060
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: DESO-PT060
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: PTDN-JP071
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: DE02-JP103
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  - set_number: DS13-JPD34
+    set_name: 'Duelist Set: Version Dark Returner'
+    rarities:
+    - Common
+  ko:
+  - set_number: PTDN-KR071
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: DS13-KRD34
+    set_name: 'Duelist Set: Version Dark Returner'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD21-TC040
+    set_name: "Structure Deck: Devil's Gate"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 67258
+master_duel_rarity: R

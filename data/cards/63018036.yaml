@@ -1,0 +1,81 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8208
+password: 63018036
+name:
+  en: Iron Core Immediate Disposal
+  de: Eilige Entsorgung des Eisenkerns
+  es: Descarte Inmediato del Núcleo de Hierro
+  fr: Élimination Immédiate du Noyau d'Énergie
+  it: Eliminazione Immediata del Nucleo di Ferro
+  pt: Eliminação Instantânea do Núcleo de Ferro
+  ja: <ruby>緊<rt>きん</rt></ruby><ruby>急<rt>きゅう</rt></ruby><ruby>鋼<rt>こう</rt></ruby><ruby>核<rt>かく</rt></ruby><ruby>処<rt>しょ</rt></ruby><ruby>分<rt>ぶん</rt></ruby>
+  ja_romaji: Kinkyū Kōkaku Shobun
+  ko: 긴급 강철핵 처분
+  ko_rr:
+  zh-TW: 緊急鋼核處分
+  zh-CN: 紧急钢核处分
+text:
+  en: |-
+    Select and send 1 "Iron Core of Koa'ki Meiru" from your Deck to your Graveyard.
+  de: |-
+    Wähle 1 „Eisenkern von Koa'ki Meiru“ von deinem Deck und lege ihn auf deinen Friedhof.
+  es: |-
+    Selecciona y manda 1 "Núcleo de Hierro de Koa'ki Meiru" desde tu Deck a tu Cementerio.
+  fr: |-
+    Sélectionnez et envoyez 1 "Noyau d'Énergie Koa'ki Meiru" depuis votre Deck à votre Cimetière.
+  it: |-
+    Scegli 1 "Nucleo di Ferro di Koa'ki Meiru" dal tuo Deck e mandalo al tuo Cimitero
+  pt:
+  ja: |-
+    自分のデッキから「コアキメイルの鋼核」１枚を選択して墓地へ送る。
+  ko: |-
+    자신의 덱에서 "코아키메일의 강철핵" 1장을 선택하고 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    从自己卡组选择1张「核成兽的钢核」送去墓地。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: IronCoreImmediateDisposal-RGBT-EN-C-1E.png
+sets:
+  en:
+  - set_number: RGBT-EN056
+    set_name: Raging Battle
+    rarities:
+    - Common
+  de:
+  - set_number: RGBT-DE056
+    set_name: Raging Battle
+    rarities:
+    - Common
+  es:
+  - set_number: RGBT-SP056
+    set_name: Raging Battle
+    rarities:
+    - Common
+  fr:
+  - set_number: RGBT-FR056
+    set_name: Raging Battle
+    rarities:
+    - Common
+  it:
+  - set_number: RGBT-IT056
+    set_name: Raging Battle
+    rarities:
+    - Common
+  ja:
+  - set_number: RGBT-JP056
+    set_name: Raging Battle
+    rarities:
+    - Common
+  ko:
+  - set_number: RGBT-KR056
+    set_name: Raging Battle
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 51454
+master_duel_rarity: N

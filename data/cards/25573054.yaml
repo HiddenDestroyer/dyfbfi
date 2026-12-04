@@ -1,0 +1,163 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6407
+password: 25573054
+name:
+  en: Transcendent Wings
+  de: Transzendente Flügel
+  es: Alas Trascendentes
+  fr: Ailes Transcendantes
+  it: Ali Trascendentali
+  pt: Asas Transcendentais
+  ja: <ruby>進<rt>しん</rt></ruby><ruby>化<rt>か</rt></ruby>する<ruby>翼<rt>つばさ</rt></ruby>
+  ja_romaji: Shinkasuru Tsubasa
+  ko: 진화하는 날개
+  ko_rr:
+  zh-TW: 進化之翼
+  zh-CN: 进化之翼
+text:
+  en: |-
+    Send 1 face-up or face-down "Winged Kuriboh" you control and 2 cards from your hand to the GY; Special Summon 1 "Winged Kuriboh LV10" from your hand or Deck.
+  de: |-
+    Lege 1 offenen oder verdeckten „Geflügelter Kuriboh“, den du kontrollierst, und 2 Karten von deiner Hand auf den Friedhof; beschwöre 1 „Geflügelter Kuriboh LV10“ als Spezialbeschwörung von deiner Hand oder deinem Deck.
+  es: |-
+    Manda al Cementerio 1 "Kuriboh Alado" en tu Campo y 2 cartas de tu mano. Invoca mediante una Invocación Especial 1 "Kuriboh Alado LV10" de tu mano o Deck.
+  fr: |-
+    Envoyez 1 "Kuriboh Ailé" face recto ou face verso que vous contrôlez et 2 cartes depuis votre main au Cimetière ; Invoquez Spécialement 1 "Kuriboh Ailé LV10" depuis votre main ou Deck.
+  it: |-
+    Manda 1 "Kuriboh Alato" che controlli e 2 carte dalla tua mano al Cimitero; Evoca Specialmente 1 "Kuriboh Alato LV10" dalla tua mano o Deck.
+  pt: |-
+    Envie para o Cemitério 1 "Kuriboh Alado" do seu Campo e 2 cards da sua mão. Invoque, por Invocação-Especial, 1 "Kuriboh Alado LV10" da sua mão ou do seu Deck.
+  ja: |-
+    自分フィールド上に存在する「ハネクリボー」１体と手札２枚を墓地に送る。「ハネクリボー ＬＶ１０」１体を手札またはデッキから特殊召喚する。
+  ko: |-
+    자신 필드 위에 존재하는 "날개 크리보" 1장과 패 2장을 묘지로 보낸다. "날개 크리보 LV10" 1장을 패 또는 덱에서 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：将自己场上的1只“羽翼库里波”与2张手牌送至墓地可以发动。从手牌・牌组将1只“羽翼库里波 LV10”特殊召唤。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: TranscendentWings-AC19-EN-SR-1E.png
+sets:
+  en:
+  - set_number: CRV-EN045
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-EN018
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-EN079
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: AC19-EN022
+    set_name: Yu-Gi-Oh! Advent Calendar (2019)
+    rarities:
+    - Super Rare
+  - set_number: DR04-EN045
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: CRV-DE045
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-DE018
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-DE079
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: AC19-DE022
+    set_name: Yu-Gi-Oh! Advent Calendar (2019)
+    rarities:
+    - Super Rare
+  es:
+  - set_number: CRV-SP045
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-SP018
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  fr:
+  - set_number: CRV-FR045
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-FR018
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: AC19-FR022
+    set_name: Yu-Gi-Oh! Advent Calendar (2019)
+    rarities:
+    - Super Rare
+  it:
+  - set_number: CRV-IT045
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-IT018
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-IT079
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  pt:
+  - set_number: CRV-PT045
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  ja:
+  - set_number: CRV-JP045
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+  - set_number: DP1-JP018
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: EE04-JP045
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: CRV-KR045
+    set_name: Cybernetic Revolution
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-KR018
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: HGP4-KR045
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26BZ-SC134
+    set_name: Chaos Origins Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1881
+master_duel_rarity: N

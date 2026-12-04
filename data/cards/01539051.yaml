@@ -1,0 +1,124 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7619
+password: 1539051
+name:
+  en: Space Gift
+  de: Weltraumgeschenk
+  es: Regalo Espacial
+  fr: Cadeau Spatial
+  it: Dono Spaziale
+  pt: Presente do Espaço
+  ja: スペーシア・ギフト
+  ja_romaji: Supēshia Gifuto
+  ko: 스페이시어 기프트
+  ko_rr:
+  zh-TW: 空間禮物
+  zh-CN: 空间礼物
+text:
+  en: |-
+    Draw 1 card for each different "Neo-Spacian" name on the monsters you control.
+  de: |-
+    Ziehe 1 Karte für jeden unterschiedlichen „Neo-Weltraum“-Namen auf den Monstern, die du kontrollierst.
+  es: |-
+    Roba 1 carta por cada nombre "Neo Espacial" diferente en los monstruos que controles.
+  fr: |-
+    Piochez 1 carte pour chaque monstre "Néo-Spacien" de nom différent que vous contrôlez.
+  it: |-
+    Pesca 1 carta per ogni nome "Neo-Spaziale" diverso che compare sui mostri che controlli.
+  pt: |-
+    Compre 1 card para cada nome diferente dentre os monstros "Neoespacial" que você controla.
+  ja: |-
+    自分フィールド上に表側表示で存在する「<ruby>Ｎ<rt>ネオスペーシアン</rt></ruby>」と名のついたモンスター１種類につき、自分のデッキからカードを１枚ドローする。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "네오 스페이시언"이라는 이름이 붙은 몬스터 1종류당, 자신의 덱에서 카드를 1장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：在自己场上有“新空间人”怪兽存在的情况下可以发动。依自己场上“新空间人”怪兽种类的数量，自己从牌组抽牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: SpaceGift-OP08-EN-SR-UE.png
+sets:
+  en:
+  - set_number: LODT-EN046
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: LCGX-EN104
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: OP08-EN010
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  de:
+  - set_number: LODT-DE046
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: LCGX-DE104
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: OP08-DE010
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  es:
+  - set_number: LODT-SP046
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: OP08-SP010
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: LODT-FR046
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: OP08-FR010
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  it:
+  - set_number: LODT-IT046
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: LCGX-IT104
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: OP08-IT010
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: OP08-PT010
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: LODT-JP046
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR046
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL03-SC039
+    set_name: Classic Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 69640
+master_duel_rarity: R

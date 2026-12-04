@@ -1,0 +1,185 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6675
+password: 191749
+name:
+  en: Hero Flash!!
+  de: Hero Blitz!!
+  es: Flash Hero!!
+  fr: Flash Hero !!
+  it: Hero Flash!!
+  pt: Relâmpago de Heroísmo!!
+  ja: ヒーローフラッシュ！！
+  ja_romaji: Hīrō Furasshu!!
+  ko: 히어로 플래시!!
+  ko_rr:
+  zh-TW: 英雄閃光！！
+  zh-CN: 英雄闪光！！
+text:
+  en: |-
+    Banish "H - Heated Heart", "E - Emergency Call", "R - Righteous Justice" and "O - Oversoul" from your GY; Special Summon 1 "Elemental HERO" Normal Monster from your Deck. All "Elemental HERO" Normal Monsters you currently control can attack your opponent directly this turn.
+  de: |-
+    Verbanne „H - Heißes Herz“, „E - Eiliger Notruf“, „R - Rechtschaffenes Urteil“ und „O - Oberseele“ von deinem Friedhof; beschwöre 1 Normales „Elementar-HELD“-Monster als Spezialbeschwörung von deinem Deck. Alle Normalen „Elementar-HELD“-Monster, die du derzeit kontrollierst, können deinen Gegner in diesem Spielzug direkt angreifen.
+  es: |-
+    Destierra "H- Corazón Ardiente", "E- Llamada de Emergencia", "R- Justicia Honesta" y "O- Sobrealma" en tu Cementerio; Invoca de Modo Especial, desde tu Deck, 1 Monstruo Normal "HÉROE Elemental". Este turno, todos los Monstruos Normales "HÉROE Elemental" que controles en este momento pueden atacar a tu adversario directamente.
+  fr: |-
+    Bannissez "H - Cœur Passionné", "E - Appel de Détresse", "R - Justice Vertueuse" et "O - Au-delà de l'Âme" depuis votre Cimetière ; Invoquez Spécialement 1 Monstre Normal "HÉROS Élémentaire" depuis votre Deck. Ce tour, tous les Monstres Normaux "HÉROS Élémentaire" que vous contrôlez actuellement peuvent attaquer directement votre adversaire.
+  it: |-
+    Bandisci "H - Ho il Cuore in Fiamme", "E - Emergenza", "R - Retta Giustizia" e "O - Oltre l'Anima" dal tuo Cimitero; Evoca Specialmente 1 Mostro Normale "EROE Elementale" dal tuo Deck. Tutti i Mostri Normali "EROE Elementale" che controlli attualmente possono attaccare il tuo avversario direttamente in questo turno.
+  pt: |-
+    Bana "H - Coração Ardente", "E - Chamada de Emergência", "R - Justiça Honrada" e "O - Sobrealma" do seu Cemitério; Invoque por Invocação-Especial 1 Monstro Normal "HERÓI do Elemento" do seu Deck. Todos os Monstros Normais "HERÓI do Elemento" que você controla atualmente podem atacar seu oponente diretamente neste turno.
+  ja: |-
+    自分の墓地の「Ｈ－ヒートハート」「Ｅ－エマージェンシーコール」「Ｒ－ライトジャスティス」「Ｏ－オーバーソウル」をゲームから除外して発動する。自分のデッキから「Ｅ・ＨＥＲＯ」と名のついた通常モンスター１体を特殊召喚する。このターン自分フィールド上の「Ｅ・ＨＥＲＯ」と名のついた通常モンスターは、相手プレイヤーに直接攻撃をする事ができる。
+  ko: |-
+    자신 묘지의 "H－히트 하트" "E－이멀전시 콜" "R－라이트 저스티스" "O－오버소울"을 게임에서 제외하고 발동한다. 자신의 덱에서 "엘리멘틀 히어로"라는 이름이 붙은 일반 몬스터 1장을 특수 소환한다. 이 턴에 자신 필드 위의 "엘리멘틀 히어로"라는 이름이 붙은 일반 몬스터는 상대 플레이어에게 직접 공격을 할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    把自己墓地的「H-火热之心」「E-紧急呼唤」「R-正义审判」「O-超越灵魂」从游戏中除外发动。从自己卡组把1只名字带有「元素英雄」的通常怪兽特殊召唤。这个回合自己场上的名字带有「元素英雄」的通常怪兽可以直接攻击对方玩家。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: HeroFlash-LDS3-EN-C-1E.png
+sets:
+  en:
+  - set_number: EOJ-EN042
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-EN020
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: LCGX-EN092
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-EN027
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDS3-EN111
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: DR04-EN222
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: EOJ-DE042
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-DE020
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: LCGX-DE092
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-DE027
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDS3-DE111
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  es:
+  - set_number: EOJ-SP042
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-SP020
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: RYMP-SP027
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDS3-SP111
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  fr:
+  - set_number: EOJ-FR042
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-FR020
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: RYMP-FR027
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDS3-FR111
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  it:
+  - set_number: EOJ-IT042
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-IT020
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: LCGX-IT092
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-IT027
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDS3-IT111
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  pt:
+  - set_number: LDS3-PT111
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  ja:
+  - set_number: EOJ-JP042
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+  - set_number: DP03-JP020
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: EE04-JP222
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: EOJ-KR042
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP03-KR020
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: HGP4-KR222
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 15073
+master_duel_rarity: N

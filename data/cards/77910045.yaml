@@ -1,0 +1,105 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5311
+password: 77910045
+name:
+  en: Fatal Abacus
+  de: Tödlicher Abakus
+  es: Ábaco Fatal
+  fr: Abacus Fatal
+  it: Pallottoliere Fatale
+  pt: Ábaco Fatal
+  ja: <ruby>死の演算盤<rt>デス・カリキュレーター</rt></ruby>
+  ja_romaji: Desu Karikyurētā
+  ko: 죽음의 주판
+  ko_rr:
+  zh-TW: 死之演算盤
+  zh-CN: 死之演算盘
+text:
+  en: |-
+    Each time 1 monster is sent from the field to the Graveyard, inflict 500 points of damage per card to the respective card owner's Life Points.
+  de: |-
+    Jedesmal, wenn eine Monsterkarte vom Spielfeld auf den Friedhof gelegt wird, erhält der Besitzer der Karte 500 Punkte Schaden pro Karte.
+  es: |-
+    Cada vez que un monstruo es mandado del Campo al Cementerio, el propietario de esa carta recibe 500 puntos de daño por carta.
+  fr: |-
+    À chaque fois qu'1 Carte Monstre est envoyée du Terrain au Cimetière, son propriétaire reçoit 500 points de dommages par carte à ses Life Points.
+  it: |-
+    Ogni volta che 1 Carta Mostro viene mandata dal Terreno al Cimitero, il suo proprietario riceve 500 punti di danno per ogni carta ai suoi Life Points.
+  pt:
+  ja: |-
+    フィールド上に存在するモンスターが墓地へ送られる度に、そのモンスターの持ち主は１枚につき５００ポイントダメージを受ける。
+  ko: |-
+    필드 위의 몬스터가 묘지로 보내질 때마다, 그 카드의 주인은 1장당 500 포인트 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    每次场上存在的怪兽被送去墓地，那些怪兽的持有者受到每1只500分伤害。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: FatalAbacus-DB2-EN-C-UE.png
+sets:
+  en:
+  - set_number: LOD-EN011
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  - set_number: DB2-EN133
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LOD-011
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  de:
+  - set_number: DB2-DE133
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP133
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR133
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT133
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  ja:
+  - set_number: SC-11
+    set_name: Struggle of Chaos
+    rarities:
+    - Rare
+  - set_number: DL5-010
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP133
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP105
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR011
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  - set_number: BP2-KR133
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 4390
+master_duel_rarity: R

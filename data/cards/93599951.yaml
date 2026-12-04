@@ -1,0 +1,141 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5227
+password: 93599951
+name:
+  en: Dark Spirit of the Silent
+  de: Dunkler Geist der Stille
+  es: Espíritu Oscuro de los Silenciosos
+  fr: Esprit Noir du Silence
+  it: Spirito Oscuro del Silenzio
+  pt: Espírito Negro dos Silênciosos
+  ja: <ruby>沈<rt>ちん</rt></ruby><ruby>黙<rt>もく</rt></ruby>の<ruby>邪悪霊<rt>ダーク・スピリット</rt></ruby>
+  ja_romaji: Chinmoku no Dāku Supiritto
+  ko: 침묵의 사악령
+  ko_rr:
+  zh-TW: 沉默的邪惡靈
+  zh-CN: 沉默的邪恶灵
+text:
+  en: |-
+    Activate only when an opponent's monster declares an attack. Negate that attack, and select another face-up monster your opponent controls. That monster attacks instead. (If it is in face-up Defense Position, change it to Attack Position.)
+  de: |-
+    Aktiviere diese Karte nur, wenn ein Monster deines Gegners angreift. Annulliere den Angriff und wähle 1 anderes offenes Monster, das dein Gegner kontrolliert. Das Monster greift stattdessen an. (Falls es sich in offener Verteidigungsposition befindet, ändere es in die Angriffsposition.)
+  es: |-
+    Activa esta carta sólo cuando un monstruo de tu adversario declare un ataque. Niega el ataque, y selecciona otro monstruo boca arriba que controle tu adversario. Éste ataca en lugar del anterior. (Si el monstruo seleccionado está en Posición de Defensa boca arriba, cambia su posición de batalla a Posición de Ataque.)
+  fr: |-
+    Activable uniquement lorsqu'un monstre de votre adversaire déclare une attaque. Annulez cette attaque et sélectionnez un autre monstre face recto contrôlé par votre adversaire. Ce monstre attaque à la place (s'il est en Position de Défense face recto, changez-le en Position d'Attaque).
+  it: |-
+    Attiva solo quando un mostro del tuo avversario dichiara un attacco. Annulla l'attacco e scegli un altro mostro scoperto controllato dal tuo avversario. Quel mostro attacca al suo posto. (Se è scoperto in Posizione di Difesa, mettilo in Posizione di Attacco.)
+  pt:
+  ja: |-
+    このカードは相手のバトルステップ時にのみ発動する事ができる。攻撃モンスター１体の攻撃を無効にし、相手フィールド上に表側表示で存在する他のモンスター１体を選択して代わりに攻撃させる。（選択したモンスターが守備表示の場合は攻撃表示にする。）
+  ko: |-
+    상대 배틀 스텝에만 발동할 수 있다. 공격 몬스터 1장의 공격을 무효로 하여, 상대의 다른 앞면 표시 몬스터 1장을 대신 공격시킨다(대상이 수비 표시일 경우에는 공격 표시로 한다).
+  zh-TW:
+  zh-CN: |-
+    这张卡只能在对方的战斗步骤时才能发动。把1只攻击怪兽的攻击无效，选择对方场上表侧表示存在的1只其他的怪兽代替攻击。（选择的怪兽是守备表示的场合变成攻击表示。）
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DarkSpiritoftheSilent-RP02-EN-C-UE.png
+sets:
+  en:
+  - set_number: LON-EN079
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  - set_number: DB2-EN013
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: RP02-EN044
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: LON-079
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  - set_number: LON-E079
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  de:
+  - set_number: LON-G079
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  - set_number: DB2-DE013
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: RP02-DE044
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP013
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: RP02-SP044
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  fr:
+  - set_number: LDC-F079
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  - set_number: DB2-FR013
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: RP02-FR044
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  it:
+  - set_number: LDI-I079
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  - set_number: DB2-IT013
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: RP02-IT044
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  ja:
+  - set_number: LN-28
+    set_name: Labyrinth of Nightmare (Japanese)
+    rarities:
+    - Rare
+  - set_number: DL3-111
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Common
+  - set_number: BE2-JP013
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP013
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LON-KR079
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Super Rare
+  - set_number: BP2-KR013
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 3248
+master_duel_rarity: N

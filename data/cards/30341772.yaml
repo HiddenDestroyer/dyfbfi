@@ -1,0 +1,89 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10456
+password: 30341772
+name:
+  en: Utopia Buster
+  de: Utopia-Rakete
+  es: Buster Utopía
+  fr: Destructeur Utopie
+  it: Spacca Utopia
+  pt: Utopia Buster
+  ja: ホープ・バスター
+  ja_romaji: Hōpu Basutā
+  ko: 호프 버스터
+  ko_rr:
+  zh-TW: 霍普爆破砲
+  zh-CN: 希望爆破炮
+text:
+  en: |-
+    If you control a "Utopia" monster: Destroy the 1 face-up monster your opponent controls that has the lowest ATK (your choice, if tied), and if you do, inflict damage to your opponent equal to the destroyed monster's ATK on the field.
+  de: |-
+    Falls du ein „Utopia“-Monster kontrollierst: Zerstöre das 1 offene Monster, das dein Gegner kontrolliert, das die niedrigsten ATK hat, (bei Gleichstand bestimmst du eins) und falls du dies tust, füge deinem Gegner Schaden in Höhe der ATK des zerstörten Monsters auf dem Spielfeld zu.
+  es: |-
+    Si controlas un monstruo "Utopía": destruye el monstruo boca arriba que controle tu adversario que tenga el ATK más bajo (si hay empate, tú eliges) y, si lo haces, inflige daño a tu adversario igual al ATK del monstruo destruido en el Campo.
+  fr: |-
+    Si vous contrôlez un monstre "Utopie" : détruisez le monstre face recto contrôlé par votre adversaire avec la plus faible ATK (en cas d'égalité, vous choisissez), et si vous le faites, infligez des dommages à votre adversaire égaux à l'ATK du monstre détruit sur le Terrain.
+  it: |-
+    Se controlli un mostro "Utopia": distruggi 1 mostro scoperto controllato dal tuo avversario con l'ATK minore (in caso di parità, scegli tu) e, se lo fai, infliggi al tuo avversario danno pari all'ATK sul Terreno del mostro distrutto.
+  pt: |-
+    Se você controlar um monstro "Utopia": destrua o 1 monstro com a face para cima que seu oponente controla com o menor ATK (em caso de empate, você escolhe) e, se isso acontecer, cause dano ao seu oponente igual ao ATK que o monstro destruído tinha no campo.
+  ja: |-
+    自分フィールド上に「希望皇ホープ」と名のついたモンスターが存在する場合に発動できる。相手フィールド上の攻撃力が一番低いモンスター１体を破壊し、破壊したモンスターの攻撃力分のダメージを相手ライフに与える。
+  ko: |-
+    자신 필드 위에 "유토피아"라는 이름이 붙은 몬스터가 존재할 경우에 발동할 수 있다. 상대 필드 위의 공격력이 가장 낮은 몬스터 1장을 파괴하고, 파괴한 몬스터의 공격력만큼의 데미지를 상대 라이프에 준다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有名字带有「希望皇 霍普」的怪兽存在的场合才能发动。对方场上1只攻击力最低的怪兽破坏，给与对方基本分破坏的怪兽的攻击力数值的伤害。
+card_type: Spell
+property: Normal
+series:
+- Utopic
+images:
+- index: 1
+  image: UtopiaBuster-PGLD-EN-GScR-1E.png
+sets:
+  en:
+  - set_number: PGLD-EN009
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  de:
+  - set_number: PGLD-DE009
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  es:
+  - set_number: PGLD-SP009
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  fr:
+  - set_number: PGLD-FR009
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  it:
+  - set_number: PGLD-IT009
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  pt:
+  - set_number: PGLD-PT009
+    set_name: Premium Gold
+    rarities:
+    - Gold Secret Rare
+  ja:
+  - set_number: PP15-JP010
+    set_name: Premium Pack 15
+    rarities:
+    - Secret Rare
+  ko:
+  - set_number: PP08-KR045
+    set_name: Premium Pack Vol.8
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 217829
+master_duel_rarity: SR

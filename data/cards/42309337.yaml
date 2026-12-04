@@ -1,0 +1,117 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7236
+password: 42309337
+name:
+  en: Counter Counter
+  de: Konterkonter
+  es: Contra Contra
+  fr: Anti-Contre
+  it: Anti-Contrasto
+  pt: Contrarresposta
+  ja: カウンター・カウンター
+  ja_romaji: Kauntā Kauntā
+  ko: 카운터 카운터
+  ko_rr:
+  zh-TW: 反擊反擊
+  zh-CN: 反击反击
+text:
+  en: |-
+    Negate the activation of a Counter Trap Card, and destroy it.
+  de: |-
+    Annulliere die Aktivierung einer Konterfallenkarte und zerstöre sie.
+  es: |-
+    Niega la activación de una Carta de Trampa de Contraefecto y destrúyela.
+  fr: |-
+    Annulez l'activation d'une Carte Contre-Piège et détruisez-la.
+  it: |-
+    Annulla l'attivazione di una Carta Contro-Trappola e distruggila.
+  pt: |-
+    Quando um Card de Armadilha de Resposta for ativado: negue a ativação e, se isso acontecer, destrua esse card.
+  ja: |-
+    カウンター罠カードの発動を無効にし破壊する。
+  ko: |-
+    카운터 함정의 발동을 무효로 하고, 그것을 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    反击陷阱卡的发动无效并破坏。
+card_type: Trap
+property: Counter
+series:
+- Counter
+images:
+- index: 1
+  image: CounterCounter-CP07-EN-C-UE.png
+sets:
+  en:
+  - set_number: TAEV-EN080
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: CP07-EN020
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  de:
+  - set_number: TAEV-DE080
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: CP07-DE020
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  es:
+  - set_number: TAEV-SP080
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  fr:
+  - set_number: TAEV-FR080
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: CP07-FR020
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  it:
+  - set_number: TAEV-IT080
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: CP07-IT020
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  pt:
+  - set_number: OP23-PT035
+    set_name: OTS Tournament Pack 23
+    rarities:
+    - Common
+  ja:
+  - set_number: TAEV-JP080
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SD14-JP037
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+  - set_number: DE02-JP032
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: TAEV-KR080
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SD14-KR037
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 512604
+master_duel_rarity: N

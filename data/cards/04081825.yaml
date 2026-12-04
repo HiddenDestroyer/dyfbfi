@@ -1,0 +1,141 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9536
+password: 4081825
+name:
+  en: Chaos Infinity
+  de: Chaos-Unendlichkeit
+  es: Infinidad del Caos
+  fr: Chaos Infini
+  it: Infinità del Chaos
+  pt: Infinidade do Caos
+  ja: カオス・インフィニティ
+  ja_romaji: Kaosu Infiniti
+  ko: 카오스 인피니티
+  ko_rr: Kaoseu Inpiniti
+  zh-TW: 混沌無限
+  zh-CN: 混沌无限
+text:
+  en: |-
+    Change as many Defense Position monsters on the field as possible to face-up Attack Position, then Special Summon 1 "Meklord" monster from your Deck or GY, but its effects are negated, also it is destroyed during the End Phase.
+  de: |-
+    Ändere so viele Monster in Verteidigungsposition auf dem Spielfeld wie möglich in die offene Angriffsposition, dann beschwöre 1 „Meklord“-Monster als Spezialbeschwörung von deinem Deck oder Friedhof, aber seine Effekte werden annulliert, zusätzlich wird es während der End Phase zerstört.
+  es: |-
+    Cambia tantos monstruos en Posición de Defensa en el Campo a Posición de Ataque boca arriba como sea posible, y después Invoca de Modo Especial, desde tu Deck o Cementerio, 1 monstruo "Meklord", pero sus efectos son negados, y además es destruido durante la End Phase.
+  fr: |-
+    Changez autant de monstres en Position de Défense sur le Terrain que possible en Position d'Attaque face recto, puis Invoquez Spécialement 1 monstre "Meklord" depuis votre Deck ou Cimetière, mais ses effets sont annulés, et aussi, il est détruit durant la End Phase.
+  it: |-
+    Metti scoperti in Posizione di Attacco tanti mostri in Posizione di Difesa sul Terreno quanti possibile, poi, Evoca Specialmente 1 mostro "Meklord" dal tuo Deck o Cimitero, ma i suoi effetti sono annullati, inoltre esso viene distrutto durante la End Phase.
+  pt: |-
+    Coloque com a face para cima em Posição de Ataque tantos monstros que estão em Posição de Defesa no campo quanto possível e, depois, Invoque por Invocação-Especial 1 monstro "Senhormek" do seu Deck ou Cemitério, mas seus efeitos são negados e, além disso, ele é destruído durante a Fase Final.
+  ja: |-
+    ①：フィールドの守備表示モンスターを全て表側攻撃表示にする。その後、自分のデッキ・墓地から「機皇」モンスター１体を選んで特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化され、エンドフェイズに破壊される。
+  ko: |-
+    ①: 필드의 수비 표시 몬스터를 전부 앞면 공격 표시로 한다. 그 후, 자신의 덱 / 묘지에서 "기황" 몬스터 1장을 고르고 특수 소환한다. 이 효과로 특수 소환한 몬스터의 효과는 무효화되고, 엔드 페이즈에 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    场上守备表示存在的怪兽全部变成表侧攻击表示。并且，从自己的卡组或者墓地把1只名字带有「机皇」的怪兽特殊召唤。这个效果特殊召唤的怪兽的效果无效化，结束阶段时破坏。
+card_type: Trap
+property: Normal
+series:
+- Chaos
+images:
+- index: 1
+  image: ChaosInfinity-LED7-EN-C-1E.png
+sets:
+  en:
+  - set_number: EXVC-EN065
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: LC5D-EN174
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-EN030
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  de:
+  - set_number: EXVC-DE065
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: LC5D-DE174
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-DE030
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  es:
+  - set_number: EXVC-SP065
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: LC5D-SP174
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-SP030
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  fr:
+  - set_number: EXVC-FR065
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: LC5D-FR174
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-FR030
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  it:
+  - set_number: EXVC-IT065
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: LC5D-IT174
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-IT030
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT174
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-PT030
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  ja:
+  - set_number: EXVC-JP065
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: DP24-JP030
+    set_name: 'Duelist Pack: Duelists of Gloom'
+    rarities:
+    - Common
+  ko:
+  - set_number: EXVC-KR065
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: DP24-KR030
+    set_name: 'Duelist Pack: Duelists of Gloom'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 160499
+master_duel_rarity: R

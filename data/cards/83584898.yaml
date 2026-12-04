@@ -1,0 +1,110 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9134
+password: 83584898
+name:
+  en: Darkworld Shackles
+  de: Finsterfesseln
+  es: Grilletes del Oscuro
+  fr: Boulet des Ténèbres
+  it: Catene degli Abissi
+  pt: Grilhões do Mundo das Trevas
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>界<rt>かい</rt></ruby>の<ruby>足<rt>あし</rt></ruby><ruby>枷<rt>かせ</rt></ruby>
+  ja_romaji: Makai no Ashikase
+  ko: 마계의 족쇄
+  ko_rr:
+  zh-TW: 魔界的腳鐐
+  zh-CN: 魔界的脚镣
+text:
+  en: |-
+    The equipped monster cannot attack, also its ATK and DEF become 100. During each of your Standby Phases: Inflict 500 damage to the controller of the equipped monster.
+  de: |-
+    Das ausgerüstete Monster kann nicht angreifen und seine ATK und DEF werden zu 100. Während jeder deiner Standby Phasen: Füge dem Beherrscher des ausgerüsteten Monsters 500 Schaden zu.
+  es: |-
+    El monstruo equipado no puede atacar, y además su ATK y DEF se convierten en 100. Durante cada una de tus Standby Phases: inflige 500 puntos de daño al controlador del monstruo equipado.
+  fr: |-
+    Le monstre équipé ne peut pas attaquer, et aussi, son ATK/DEF deviennent 100. Durant chacune de vos Standby Phases : infligez 500 points de dommages au contrôleur du monstre équipé.
+  it: |-
+    Il mostro equipaggiato non può attaccare, e inoltre i suoi ATK e DEF diventano 100. Durante ogni tua Standby Phase: infliggi 500 danni al controllore del mostro equipaggiato.
+  pt:
+  ja: |-
+    ①：装備モンスターは攻撃できず、攻撃力・守備力は１００になる。②：自分スタンバイフェイズに発動する。装備モンスターのコントローラーに５００ダメージを与える。
+  ko: |-
+    장착 몬스터는 공격할 수 없으며, 공격력/수비력은 100 이 된다. 또한, 자신의 스텐바이 페이즈마다, 장착 몬스터의 컨트롤러에게 500 포인트 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    装备怪兽不能攻击，攻击力·守备力变成100。此外，每次自己的准备阶段，给与装备怪兽的控制者500分伤害。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: DarkworldShackles-BP01-EN-C-1E.png
+sets:
+  en:
+  - set_number: STBL-EN057
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: BP01-EN083
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  de:
+  - set_number: STBL-DE057
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: BP01-DE083
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  es:
+  - set_number: STBL-SP057
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: BP01-SP083
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  fr:
+  - set_number: STBL-FR057
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: BP01-FR083
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  it:
+  - set_number: STBL-IT057
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: BP01-IT083
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  ja:
+  - set_number: STBL-JP057
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: DR02-JPA20
+    set_name: Duel Royale Deck Set EX Round 2
+    rarities:
+    - Common
+  ko:
+  - set_number: STBL-KR057
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 131332
+master_duel_rarity: R

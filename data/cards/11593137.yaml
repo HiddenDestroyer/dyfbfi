@@ -1,0 +1,163 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8855
+password: 11593137
+name:
+  en: Chaos Trap Hole
+  de: Chaos-Fallgrube
+  es: Agujero Trampa del Caos
+  fr: Trappe du Chaos
+  it: Buco Trappola del Chaos
+  pt: Buraco Armadilha Caótico
+  ja: <ruby>混沌の落とし穴<rt>カオス・ホール</rt></ruby>
+  ja_romaji: Kaosu Hōru
+  ko: 혼돈의 함정 속으로
+  ko_rr:
+  zh-TW: 混沌的落穴
+  zh-CN: 混沌的落穴
+text:
+  en: |-
+    When a LIGHT or DARK monster(s) would be Summoned: Pay 2000 LP; negate the Summon of the LIGHT and DARK monster(s), and if you do, banish it.
+  de: |-
+    Wenn ein oder mehr LICHT oder FINSTERNIS Monster beschworen würden: Zahle 2000 LP; annulliere die Beschwörung der LICHT und FINSTERNIS Monster und falls du dies tust, verbanne sie.
+  es: |-
+    Cuando fueran a ser Invocados uno o más monstruos de LUZ u OSCURIDAD: paga 2000 LP; niega la Invocación de el o los monstruos de LUZ y OSCURIDAD y, si lo haces, destiérralos.
+  fr: |-
+    Lorsqu'un ou plusieurs monstres LUMIÈRE ou TÉNÈBRES vont être Invoqués : payez 2000 LP ; annulez l'Invocation des monstres LUMIÈRE et TÉNÈBRES, et si vous le faites, bannissez-les.
+  it: |-
+    Quando stanno per essere Evocati uno o più mostri LUCE o OSCURITÀ: paga 2000 LP; annulla l'Evocazione dei mostri LUCE e OSCURITÀ e, se lo fai, bandiscili.
+  pt: |-
+    Quando um ou mais monstros de LUZ ou de TREVAS seriam Invocados: pague 2000 PV; negue a Invocação dos monstros de LUZ e de TREVAS e, se isso acontecer, bana-o.
+  ja: |-
+    ２０００ライフポイントを払って発動できる。光属性または闇属性モンスターの召喚・反転召喚・特殊召喚を無効にしゲームから除外する。
+  ko: |-
+    2000 라이프 포인트를 지불하고 발동한다. 빛 속성 및 어둠 속성 몬스터의 일반 소환/반전 소환/특수 소환을 무효로 하여 게임에서 제외한다.
+  zh-TW:
+  zh-CN: |-
+    支付2000基本分才能发动。光属性或者暗属性怪兽的召唤·反转召唤·特殊召唤无效并从游戏中除外。
+card_type: Trap
+property: Counter
+series:
+- Hole
+- Chaos
+images:
+- index: 1
+  image: ChaosTrapHole-SGX3-EN-C-1E.png
+sets:
+  en:
+  - set_number: TSHD-EN080
+    set_name: The Shining Darkness
+    rarities:
+    - Short Print
+  - set_number: LCJW-EN278
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP03-EN012
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SGX3-ENI35
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  de:
+  - set_number: TSHD-DE080
+    set_name: The Shining Darkness
+    rarities:
+    - Short Print
+  - set_number: LCJW-DE278
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP03-DE012
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SGX3-DEI35
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  es:
+  - set_number: TSHD-SP080
+    set_name: The Shining Darkness
+    rarities:
+    - Short Print
+  - set_number: LCJW-SP278
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP03-SP012
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SGX3-SPI35
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  fr:
+  - set_number: TSHD-FR080
+    set_name: The Shining Darkness
+    rarities:
+    - Short Print
+  - set_number: LCJW-FR278
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP03-FR012
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SGX3-FRI35
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  it:
+  - set_number: TSHD-IT080
+    set_name: The Shining Darkness
+    rarities:
+    - Short Print
+  - set_number: LCJW-IT278
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP03-IT012
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SGX3-ITI35
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT278
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP03-PT012
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  - set_number: SGX3-PTI35
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  ja:
+  - set_number: TSHD-JP080
+    set_name: The Shining Darkness
+    rarities:
+    - Normal Rare
+  - set_number: DE04-JP157
+    set_name: Duelist Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: TSHD-KR080
+    set_name: The Shining Darkness
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 127957
+master_duel_rarity: N

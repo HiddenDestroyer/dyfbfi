@@ -1,0 +1,220 @@
+konami_id: 11850
+password: 31222701
+name:
+  en: Wavering Eyes
+  de: Wirre Augen
+  es: Ojos Indecisos
+  fr: Yeux d'Hésitation
+  it: Occhi Esitanti
+  pt: Olhos Hesitantes
+  ja: <ruby>揺<rt>ゆ</rt></ruby>れる<ruby>眼<rt>まな</rt></ruby><ruby>差<rt>ざ</rt></ruby>し
+  ja_romaji: Yureru Manazashi
+  ko: 흔들리는 눈빛
+  ko_rr: Heundeulli-neun Nunbit
+  zh-TW: 搖擺的視線
+  zh-CN: 摇摆的视线
+text:
+  en: |-
+    Destroy as many cards in each player's Pendulum Zones as possible, then apply these effects, in sequence, depending on the number of cards destroyed by this effect.
+    ● 1+: Inflict 500 damage to your opponent.
+    ● 2+: You can add 1 Pendulum Monster from your Main Deck to your hand.
+    ● 3+: You can banish 1 card on the field.
+    ● 4: You can add 1 "Wavering Eyes" from your Deck to your hand.
+  de: |-
+    Zerstöre so viele Karten in den Pendelzonen jedes Spielers wie möglich, dann führe nacheinander diese Effekte aus, abhängig von der Anzahl der durch diesen Effekt zerstörten Karten.
+    ● 1+: Füge deinem Gegner 500 Schaden zu.
+    ● 2+: Du kannst deiner Hand 1 Pendelmonster von deinem Main Deck hinzufügen.
+    ● 3+: Du kannst 1 Karte auf dem Spielfeld verbannen.
+    ● 4: Du kannst deiner Hand 1 „Wirre Augen“ von deinem Deck hinzufügen.
+  es: |-
+    Destruye tantas cartas como sea posible en las Zonas de Péndulo de cada jugador, y después aplica estos efectos en secuencia, dependiendo del número de cartas destruidas por este efecto.
+    ● 1+: Inflige 500 puntos de daño a tu adversario.
+    ● 2+: Puedes añadir a tu mano 1 Monstruo de Péndulo en tu Deck Principal.
+    ● 3+: Puedes desterrar 1 carta en el Campo.
+    ● 4: Puedes añadir a tu mano 1 "Ojos Indecisos" en tu Deck.
+  fr: |-
+    Détruisez autant de cartes dans les Zones Pendule de chaque joueur que possible, puis appliquez ces effets, dans l'ordre, selon le nombre de cartes détruites par cet effet.
+    ● 1+ : Infligez 500 points de dommages à votre adversaire.
+    ● 2+ : Vous pouvez ajouter 1 Monstre Pendule depuis votre Main Deck à votre main.
+    ● 3+ : Vous pouvez bannir 1 carte sur le Terrain.
+    ● 4 : Vous pouvez ajouter 1 "Yeux d'Hésitation" depuis votre Deck à votre main.
+  it: |-
+    Distruggi tante carte nelle Zone Pendulum di ogni giocatore quante possibile, poi applica questi effetti, in ordine, a seconda del numero di carte distrutte da questo effetto.
+    ● 1+: Infliggi 500 danni al tuo avversario.
+    ● 2+: Puoi aggiungere 1 Mostro Pendulum dal tuo Main Deck alla tua mano.
+    ● 3+: Puoi bandire 1 carta sul Terreno.
+    ● 4: Puoi aggiungere 1 "Occhi Esitanti" dal tuo Deck alla tua mano.
+  pt: |-
+    Destrua tantos cards quanto possível nas Zonas de Pêndulo de cada duelista e, depois, aplique esses efeitos, em sequência, dependendo do número de cards destruídos por este efeito.
+    ● 1+: Cause 500 de dano ao seu oponente.
+    ● 2+: Você pode adicionar 1 Monstro Pêndulo do seu Deck Principal à sua mão.
+    ● 3+: Você pode banir 1 card no campo.
+    ● 4: Você pode adicionar 1 "Olhos Hesitantes" do seu Deck à sua mão.
+  ja: |-
+    ①：お互いの<ruby>Ｐ<rt>ペンデュラム</rt></ruby>ゾーンのカードを全て破壊する。その後、この効果で破壊したカードの数によって以下の効果を適用する。
+    ●１枚以上：相手に５００ダメージを与える。
+    ●２枚以上：デッキから<ruby>Ｐ<rt>ペンデュラム</rt></ruby>モンスター１体を手札に加える事ができる。
+    ●３枚以上：フィールドのカード１枚を選んで除外できる。
+    ●４枚：デッキから「揺れる眼差し」１枚を手札に加える事ができる。
+  ko: |-
+    ①: 서로의 펜듈럼 존의 카드를 전부 파괴한다. 그 후, 이 효과로 파괴한 카드의 수에 따라 이하의 효과를 적용한다.
+    ●1장 이상: 상대에게 500 데미지를 준다.
+    ●2장 이상: 덱에서 펜듈럼 몬스터 1장을 패에 넣을 수 있다.
+    ●3장 이상: 필드의 카드 1장을 고르고 제외할 수 있다.
+    ●4장: 덱에서 "흔들리는 눈빛" 1장을 패에 넣을 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：将双方灵摆区域的卡全部破坏。然后，依以此效果破坏的卡的数量适用以下效果。
+    ●1张以上：给予对手500伤害。
+    ●2张以上：可从牌组将1只灵摆怪兽加入手牌。
+    ●3张以上：可挑选场上的1张卡除外。
+    ●4张：可从牌组将1张"摇摆的视线"加入手牌。
+card_type: Spell
+property: Quick-Play
+series:
+- Risebell
+images:
+- index: 1
+  image: WaveringEyes-ANGU-EN-R-1E.png
+sets:
+  en:
+  - set_number: CROS-ENAE3
+    set_name: 'Crossed Souls: Advance Edition'
+    rarities:
+    - Super Rare
+  - set_number: CORE-EN066
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: OP07-EN021
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: ANGU-EN056
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  de:
+  - set_number: CROS-DEAE3
+    set_name: 'Crossed Souls: Advance Edition'
+    rarities:
+    - Super Rare
+  - set_number: CORE-DE066
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: OP07-DE021
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: ANGU-DE056
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  es:
+  - set_number: CROS-SPAE3
+    set_name: 'Crossed Souls: Advance Edition'
+    rarities:
+    - Super Rare
+  - set_number: CORE-SP066
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: OP07-SP021
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: ANGU-SP056
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  fr:
+  - set_number: CROS-FRAE3
+    set_name: 'Crossed Souls: Advance Edition'
+    rarities:
+    - Super Rare
+  - set_number: CORE-FR066
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: OP07-FR021
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: ANGU-FR056
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  it:
+  - set_number: CROS-ITAE3
+    set_name: 'Crossed Souls: Advance Edition'
+    rarities:
+    - Super Rare
+  - set_number: CORE-IT066
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: OP07-IT021
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: ANGU-IT056
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  pt:
+  - set_number: CROS-PTAE3
+    set_name: 'Crossed Souls: Advance Edition'
+    rarities:
+    - Super Rare
+  - set_number: CORE-PT066
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: OP07-PT021
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: ANGU-PT056
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  ja:
+  - set_number: CORE-JP066
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: SD31-JP025
+    set_name: 'Structure Deck: Pendulum Evolution'
+    rarities:
+    - Common
+  - set_number: DBAG-JP044
+    set_name: 'Deck-Build Pack: Ancient Guardians'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: CORE-KR066
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: SD31-KR025
+    set_name: 'Structure Deck: Pendulum Evolution'
+    rarities:
+    - Common
+  - set_number: DBAG-KR044
+    set_name: 'Deck-Build Pack: Ancient Guardians'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DBAG-SC044
+    set_name: 'Deck-Build Pack: Ancient Guardians'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 352289
+master_duel_rarity: SR

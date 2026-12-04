@@ -1,0 +1,131 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4878
+password: 50152549
+name:
+  en: Paralyzing Potion
+  de: Lähmender Trank
+  es: Poción Paralizante
+  fr: Potion Paralysante
+  it: Pozione Paralizzante
+  pt: Poção Paralisante
+  ja: しびれ<ruby>薬<rt>ぐすり</rt></ruby>
+  ja_romaji: Shibiregusuri
+  ko: 마비약
+  ko_rr:
+  zh-TW: 麻醉藥
+  zh-CN: 麻醉药
+text:
+  en: |-
+    A non Machine-Type monster equipped with this card cannot attack.
+  de: |-
+    Ein Monster, das nicht vom Typ Maschine ist und mit dieser Karte ausgerüstet wird, kann nicht angreifen.
+  es: |-
+    Un monstruo que no sea del Tipo Máquina equipado con esta carta no puede atacar.
+  fr: |-
+    Cette carte ne peut équiper qu'un monstre d'un Type autre que Machine. Le monstre équipé de cette carte ne peut attaquer.
+  it: |-
+    Questa carta non può equipaggiare un mostro di Tipo Macchina. Il mostro equipaggiato con questa carta non può attaccare.
+  pt: |-
+    Um monstro que não seja do Tipo Máquina equipado com este card, não pode atacar.
+  ja: |-
+    機械族以外のモンスターのみ装備可能。装備モンスターは攻撃宣言をする事ができない。
+  ko: |-
+    기계족 이외의 몬스터만 장착 가능. 장착 몬스터는 공격 선언을 할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    机械族以外的怪兽才能装备。装备怪兽不能攻击宣言。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: ParalyzingPotion-MRD-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: MRD-EN137
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-EN137
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRD-137
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-E137
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  de:
+  - set_number: MRD-G137
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-DE137
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: PMT-S137
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-SP137
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MRD-F137
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-FR137
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: PMT-I137
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-IT137
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: PMT-P137
+    set_name: Metal Raiders
+    rarities:
+    - Common
+  - set_number: MRD-PT137
+    set_name: Metal Raiders (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.7
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Booster 7
+    rarities:
+    - Rare
+  - set_number: ME-76
+    set_name: Metal Raiders (Japanese)
+    rarities:
+    - Common
+  - set_number: DL4-066
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+  ko:
+  - set_number: MRD-K137
+    set_name: Metal Raiders
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 5094
+master_duel_rarity: N

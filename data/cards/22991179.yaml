@@ -1,0 +1,111 @@
+konami_id: 8496
+password: 22991179
+name:
+  en: Insect Neglect
+  de: Vergessenes Insekt
+  es: Descuido de Insectos
+  fr: Insecte à la Rescousse
+  it: Gabbia Insetto
+  pt: Descuido dos Insetos
+  ja: <ruby>無<rt>む</rt></ruby><ruby>視<rt>し</rt></ruby><ruby>加<rt>か</rt></ruby><ruby>護<rt>ご</rt></ruby>
+  ja_romaji: Mushikago
+  ko: 무시가호
+  ko_rr:
+  zh-TW: 無視加護
+  zh-CN: 无视加护
+text:
+  en: |-
+    When your opponent's monster declares an attack: You can banish 1 Insect monster from your GY; negate the attack.
+  de: |-
+    Wenn ein Monster deines Gegners einen Angriff deklariert: Du kannst 1 Insekt-Monster von deinem Friedhof verbannen; annulliere den Angriff.
+  es: |-
+    Cuando un monstruo de tu adversario declara un ataque: puedes desterrar 1 monstruo Insecto en tu Cementerio; niega el ataque.
+  fr: |-
+    Lorsqu'un monstre de votre adversaire déclare une attaque : vous pouvez bannir 1 monstre Insecte depuis votre Cimetière ; annulez l'attaque.
+  it: |-
+    Quando un mostro del tuo avversario dichiara un attacco: puoi bandire 1 mostro Insetto dal tuo Cimitero; annulla l'attacco.
+  pt: |-
+    Quando um monstro do seu oponente declarar um ataque: você pode banir 1 monstro Inseto do seu Cemitério; negue o ataque.
+  ja: |-
+    相手モンスターの攻撃宣言時、自分の墓地の昆虫族モンスター１体をゲームから除外する事で、その攻撃を無効にする。
+  ko: |-
+    상대 몬스터의 공격 선언시, 자신의 묘지에 존재하는 곤충족 몬스터 1장을 게임에서 제외하는 것으로, 그 공격을 무효로 한다.
+  zh-TW:
+  zh-CN: |-
+    对方怪兽的攻击宣言时，可以通过把自己墓地1只昆虫族怪兽从游戏中除外，那次攻击无效。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: InsectNeglect-SS03-EN-C-1E.png
+sets:
+  en:
+  - set_number: SOVR-EN061
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SS03-ENB19
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  de:
+  - set_number: SOVR-DE061
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SS03-DEB19
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  es:
+  - set_number: SOVR-SP061
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SS03-SPB19
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  fr:
+  - set_number: SOVR-FR061
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SS03-FRB19
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  it:
+  - set_number: SOVR-IT061
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SS03-ITB19
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  pt:
+  - set_number: SS03-PTB19
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  ja:
+  - set_number: SOVR-JP061
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: DE04-JP079
+    set_name: Duelist Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: SOVR-KR061
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 99966
+master_duel_rarity: R

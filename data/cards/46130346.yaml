@@ -1,0 +1,209 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4350
+password: 46130346
+name:
+  en: Hinotama
+  de: Hinotama
+  es: Hinotama
+  fr: Hinotama
+  it: Hinotama
+  pt: Hinotama
+  ja: ファイヤー・ボール
+  ja_romaji: Faiyā Bōru
+  ko: 파이어 볼
+  ko_rr:
+  zh-TW: 火球
+  zh-CN: 火球
+text:
+  en: |-
+    Inflict 500 damage to your opponent.
+  de: |-
+    Füge deinem Gegner 500 Schaden zu.
+  es: |-
+    Inflige 500 puntos de daño a tu adversario.
+  fr: |-
+    Infligez 500 points de dommages à votre adversaire.
+  it: |-
+    Infliggi 500 danni al tuo avversario.
+  pt: |-
+    Cause 500 de dano ao seu oponente.
+  ja: |-
+    ①：相手に５００ダメージを与える。
+  ko: |-
+    상대의 라이프 포인트에 500 포인트의 데미지를 준다.
+  zh-TW: |-
+    给予对手生命500点的伤害。
+  zh-CN: |-
+    ①：给与对方500伤害。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Hinotama-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DB1-EN116
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LOB-EN056
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LCJW-EN058
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LOB-EN056
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-056
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: MRL-E120
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: LOB-A056
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  de:
+  - set_number: SRL-G120
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: DB1-DE116
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LCJW-DE058
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LOB-DE056
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S056
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: DB1-SP116
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LCJW-SP058
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LOB-SP056
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F120
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: LCJW-FR058
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LOB-FR056
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C056
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I120
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: LCJW-IT058
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LOB-IT056
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P056
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LCJW-PT058
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LOB-PT056
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: 'Starter Box: Theatrical Release'
+    rarities:
+    - Common
+  - set_number: ''
+    set_name: Starter Box
+    rarities:
+    - Common
+  - set_number: LB-55
+    set_name: Legend of Blue Eyes White Dragon (Japanese)
+    rarities:
+    - Common
+  - set_number: DL2-037
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  - set_number: BE1-JP116
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: HD13-JPL15
+    set_name: 'Half-Deck: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD13-JPD15
+    set_name: 'Half-Deck: DARK'
+    rarities:
+    - Common
+  - set_number: HD18-JPL15
+    set_name: 'Half Deck 2018: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD18-JPD15
+    set_name: 'Half Deck 2018: DARK'
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K056
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: BP1-KR116
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: HD13-TCL15
+    set_name: 'Half-Deck: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD13-TCD15
+    set_name: 'Half-Deck: DARK'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 506604
+master_duel_rarity: N

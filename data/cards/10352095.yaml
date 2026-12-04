@@ -1,0 +1,140 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5211
+password: 10352095
+name:
+  en: Scroll of Bewitchment
+  de: Zauberschriftrolle
+  es: Pergamino de Hechizar
+  fr: Parchemin d'Ensorcellement
+  it: Pergamena della Malia
+  pt: Pergaminho do Feitiço
+  ja: <ruby>幻<rt>げん</rt></ruby><ruby>惑<rt>わく</rt></ruby>の<ruby>巻<rt>まき</rt></ruby><ruby>物<rt>もの</rt></ruby>
+  ja_romaji: Genwaku no Makimono
+  ko: 현혹의 두루마리
+  ko_rr:
+  zh-TW: 幻惑的卷軸
+  zh-CN: 幻惑之卷物
+text:
+  en: |-
+    Activate this card by declaring 1 Attribute; the equipped monster becomes that Attribute.
+  de: |-
+    Wähle 1 Eigenschaft. Ändere die Eigenschaft des Monsters, das mit dieser Karte ausgerüstet wird, in die gewählte Eigenschaft.
+  es: |-
+    Selecciona 1 Atributo. Cambia el Atributo del monstruo equipado al que has seleccionado.
+  fr: |-
+    Sélectionnez 1 Attribut lorsque vous Activez cette carte. Changez l'Attribut du monstre équipé par celui que vous avez sélectionné.
+  it: |-
+    Seleziona 1 Attributo quando attivi questa carta. Cambia l'Attributo del mostro equipaggiato con quello da te selezionato.
+  pt: |-
+    Ative este card ao declarar 1 Atributo; o monstro equipado se torna desse Atributo.
+  ja: |-
+    属性を１つ宣言して発動する。装備モンスターの属性は宣言した属性になる。
+  ko: |-
+    장착 몬스터 1장의 속성을 자신이 선택한 속성으로 바꾼다.
+  zh-TW:
+  zh-CN: |-
+    宣言1个属性发动。装备怪兽的属性变成宣言的属性。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: ScrollofBewitchment-SGX2-EN-C-1E.png
+sets:
+  en:
+  - set_number: DB1-EN243
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LON-EN048
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: SGX2-ENC12
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: LON-048
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: LON-E048
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  de:
+  - set_number: LON-G048
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: DB1-DE243
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SGX2-DEC12
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  es:
+  - set_number: DB1-SP243
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SGX2-SPC12
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  fr:
+  - set_number: LDC-F048
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: SGX2-FRC12
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  it:
+  - set_number: LDI-I048
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: SGX2-ITC12
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  pt:
+  - set_number: SGX2-PTC12
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  ja:
+  - set_number: SM-47
+    set_name: Spell of Mask
+    rarities:
+    - Common
+  - set_number: DL3-084
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Common
+  - set_number: BE1-JP243
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP202
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LON-KR048
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: BP1-KR243
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 8919
+master_duel_rarity: N

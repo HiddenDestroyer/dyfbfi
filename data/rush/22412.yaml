@@ -1,0 +1,64 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 22412
+name:
+  en: Feptanix Dragon
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: フェプタニクス・ドラゴン
+  ja_romaji: Feputanikusu Doragon
+  ko: 펩타닉스 드래곤
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During the turn you Normal Summoned this card, if you have another face-up High Dragon or Dragon Type monster on your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードを召喚したターンに、自分フィールドにこのカード以外の表側表示モンスター（ハイドラゴン族・ドラゴン族）のいずれかがいる場合に発動できる。
+  ko: |-
+    이 카드를 일반 소환한 턴에, 자신 필드에 이 카드 이외의 앞면 표시 몬스터(하이드래곤족・드래곤족) 중 어느 것이 있을 경우에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 1 "Steel Strike Dragon Metagias" or "Illusion Strike Dragon Miragias" from your Graveyard to your hand. Then, you can add 1 "Fusion" from your Graveyard to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地の「鋼撃竜メタギアス」または「幻撃竜ミラギアス」１体を選んで手札に加える。その後、自分の墓地の「フュージョン」１枚を選んで手札に加える事ができる。
+  ko: |-
+    자신 묘지의 "강격룡 메타기아스" 또는 "환격룡 미라기아스" 1장을 고르고 패에 넣는다. 그 후, 자신 묘지의 "퓨전" 1장을 고르고 패에 넣을 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Dragon / Effect
+attribute: EARTH
+level: 3
+atk: 700
+def: 700
+images:
+- index: 1
+  image: FeptanixDragon-RDKP23-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP23-JP007
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP23-KR007
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Common
+yugipedia_page_id: 1152721

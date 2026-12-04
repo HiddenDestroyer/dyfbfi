@@ -1,0 +1,246 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10349
+password: 59388357
+name:
+  en: Circle of the Fire Kings
+  de: Kreis der Feuerkönige
+  es: Círculo de los Reyes de Fuego
+  fr: Cercle des Rois du Feu
+  it: Cerchio dei Re del Fuoco
+  pt: Círculo dos Reis de Fogo
+  ja: <ruby>炎<rt>えん</rt></ruby><ruby>王<rt>おう</rt></ruby><ruby>炎<rt>えん</rt></ruby><ruby>環<rt>かん</rt></ruby>
+  ja_romaji: En'ō Enkan
+  ko: 염왕 염환
+  ko_rr: Yeomwang Yeomhwan
+  zh-TW: 炎王炎環
+  zh-CN: 炎王炎环
+text:
+  en: |-
+    Target 1 FIRE monster you control and 1 FIRE monster in your GY; destroy that monster you control, and if you do, Special Summon that other monster from your GY. You can only activate 1 "Circle of the Fire Kings" per turn.
+  de: |-
+    Wähle 1 FEUER Monster, das du kontrollierst, und 1 FEUER Monster in deinem Friedhof; zerstöre jenes Monster, das du kontrollierst, und falls du dies tust, beschwöre jenes andere Monster als Spezialbeschwörung von deinem Friedhof. Du kannst nur 1 „Kreis der Feuerkönige“ pro Spielzug aktivieren.
+  es: |-
+    Selecciona 1 monstruo de FUEGO que controles y 1 monstruo de FUEGO en tu Cementerio; destruye ese monstruo que controles y, si lo haces, Invoca ese otro monstruo de Modo Especial desde tu Cementerio. Sólo puedes activar 1 "Círculo de los Reyes de Fuego" por turno.
+  fr: |-
+    Ciblez 1 monstre FEU que vous contrôlez et 1 monstre FEU dans votre Cimetière ; détruisez le monstre que vous contrôlez, et si vous le faites, Invoquez Spécialement l'autre monstre depuis votre Cimetière. Vous ne pouvez activer qu'1 "Cercle des Rois du Feu" par tour.
+  it: |-
+    Scegli come bersaglio 1 mostro FUOCO che controlli e 1 mostro FUOCO nel tuo Cimitero; distruggi quel mostro che controlli e, se lo fai, Evoca Specialmente quell'altro mostro dal tuo Cimitero. Puoi attivare solo 1 "Cerchio dei Re del Fuoco" per turno.
+  pt: |-
+    Escolha 1 monstro de FOGO que você controla e 1 monstro de FOGO no seu Cemitério; destrua esse monstro que você controla e, se isso acontecer, Invoque por Invocação-Especial o outro monstro do seu Cemitério. Você só pode ativar 1 "Círculo dos Reis de Fogo" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドの炎属性モンスター１体と自分の墓地の炎属性モンスター１体を対象として発動できる。対象の自分フィールドのモンスターを破壊し、対象の墓地のモンスターを特殊召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드의 화염 속성 몬스터 1장과 자신 묘지의 화염 속성 몬스터 1장을 대상으로 하고 발동할 수 있다. 대상의 자신 필드의 몬스터를 파괴하고, 대상 묘지의 몬스터를 특수 소환한다.
+  zh-TW: |-
+    可选择我方场上以及我方墓地的各1只炎属性怪兽并发动。破坏被选择的我方场上的怪兽，并特殊召唤被选择的墓地的怪兽。「炎王炎環」1回合只可发动1张。
+  zh-CN: |-
+    这个卡名的卡1个回合只能发动1张。①：可以自己场上的1只炎属性怪兽和自己墓地的1只炎属性怪兽为对象发动。破坏作为对象的自己场上的怪兽，特殊召唤作为对象的墓地的怪兽。
+card_type: Spell
+property: Quick-Play
+series:
+- Fire King
+images:
+- index: 1
+  image: CircleoftheFireKings-RA04-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: SDOK-EN023
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-EN056
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-EN028
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAGO-EN149
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SR14-EN027
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  - set_number: RA04-EN195
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  de:
+  - set_number: SDOK-DE023
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-DE056
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-DE028
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAGO-DE149
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SR14-DE027
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  - set_number: RA04-DE195
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  es:
+  - set_number: SDOK-SP023
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-SP056
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-SP028
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAGO-SP149
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SR14-SP027
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  - set_number: RA04-SP195
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  fr:
+  - set_number: SDOK-FR023
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-FR056
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-FR028
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAGO-FR149
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SR14-FR027
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  - set_number: RA04-FR195
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  it:
+  - set_number: SDOK-IT023
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-IT056
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-IT028
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAGO-IT149
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SR14-IT027
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  - set_number: RA04-IT195
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  pt:
+  - set_number: SDOK-PT023
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Super Rare
+  - set_number: HISU-PT056
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-PT028
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAGO-PT149
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: SR14-PT027
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  - set_number: RA04-PT195
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: SD24-JP023
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Super Rare
+  - set_number: 18TP-JP302
+    set_name: Tournament Pack 2018 Vol.3
+    rarities:
+    - Super Rare
+  - set_number: SD35-JP028
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: SR14-JP027
+    set_name: 'Structure Deck R: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD24-KR023
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Super Rare
+  - set_number: SD35-KR028
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: SR14-KR027
+    set_name: 'Structure Deck R: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD24-TC023
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Super Rare
+  zh-CN:
+  - set_number: SD35-SC028
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 231309
+master_duel_rarity: SR

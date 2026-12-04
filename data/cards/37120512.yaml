@@ -1,0 +1,166 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4308
+password: 37120512
+name:
+  en: Sword of Dark Destruction
+  de: Schwert der dunklen Zerstörung
+  es: Espada de la Destrucción Oscura
+  fr: Épée de la Noire Destruction
+  it: Spada Distruttrice
+  pt: Espada Sombria da Destruição
+  ja: <ruby>闇<rt>やみ</rt></ruby>の<ruby>破<rt>は</rt></ruby><ruby>神<rt>しん</rt></ruby><ruby>剣<rt>けん</rt></ruby>
+  ja_romaji: Yami no Hashinken
+  ko: 어둠의 파신검
+  ko_rr:
+  zh-TW: 暗之破神劍
+  zh-CN: 暗的破神剑
+text:
+  en: |-
+    Equip only to a DARK monster. It gains 400 ATK and loses 200 DEF.
+  de: |-
+    Rüste nur ein FINSTERNIS Monster mit dieser Karte aus. Es erhält 400 ATK und verliert 200 DEF.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo de OSCURIDAD. Éste gana 400 ATK y pierde 200 DEF.
+  fr: |-
+    Équipable uniquement à un monstre TÉNÈBRES. Il gagne 400 ATK et perd 200 DEF.
+  it: |-
+    Equipaggia solo a un mostro OSCURITÀ. Esso guadagna 400 ATK e perde 200 DEF.
+  pt: |-
+    Só pode ser equipado a um monstro de TREVAS. Ele ganha 400 de ATK e perde 200 de DEF.
+  ja: |-
+    闇属性モンスター１体の攻撃力４００ポイントアップ！守備力２００ポイントダウン！
+  ko: |-
+    어둠 속성 몬스터만 장착 가능. 장착 몬스터 1장의 공격력은 400 포인트 올리고, 수비력은 200 포인트 내린다.
+  zh-TW:
+  zh-CN: |-
+    1只暗属性怪兽的攻击力上升400！守备力下降200！
+card_type: Spell
+property: Equip
+series:
+- Attribute Booster
+images:
+- index: 1
+  image: SwordofDarkDestruction-SDY-NA-C-1E.png
+  illustration: SwordofDarkDestruction-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: SwordofDarkDestruction-SS05-EN-C-1E.png
+  illustration: SwordofDarkDestruction-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: SBAD-EN019
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SS05-ENA21
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: SDY-020
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDY-E018
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDY-A020
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  de:
+  - set_number: SDY-G018
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SBAD-DE019
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SS05-DEA21
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  es:
+  - set_number: BIY-S020
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SBAD-SP019
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SS05-SPA21
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  fr:
+  - set_number: DDY-F018
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SBAD-FR019
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SS05-FRA21
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: DDY-C020
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  it:
+  - set_number: MIY-I018
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SBAD-IT019
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SS05-ITA21
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  pt:
+  - set_number: DIY-P020
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SBAD-PT019
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SS05-PTA21
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Booster 2
+    rarities:
+    - Common
+  - set_number: ''
+    set_name: EX Starter Box
+    rarities:
+    - Common
+  - set_number: B1-26
+    set_name: Booster R1
+    rarities:
+    - Common
+  - set_number: EX-20
+    set_name: EX-R Starter Box
+    rarities:
+    - Common
+  ko:
+  - set_number: SDY-K020
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 7839
+master_duel_rarity: N

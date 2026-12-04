@@ -1,0 +1,94 @@
+konami_id: 9611
+password: 91822647
+name:
+  en: Whirlwind of Gusto
+  de: Wirbelwind von Gusto
+  es: Remolino de Gusto
+  fr: Tourbillon de Gusto
+  it: Turbine di Gusto
+  pt: Redemoinho de Gusto
+  ja: ガスタのつむじ<ruby>風<rt>かぜ</rt></ruby>
+  ja_romaji: Gasuta no Tsumujikaze
+  ko: 가스타의 회오리바람
+  ko_rr:
+  zh-TW: 薰風的旋風
+  zh-CN: 薰风的旋风
+text:
+  en: |-
+    If you control no monsters: Target 2 "Gusto" monsters in your Graveyard; shuffle both targets into the Deck, then Special Summon 1 "Gusto" monster with 1000 or less DEF from your Deck.
+  de: |-
+    Falls du keine Monster kontrollierst: Wähle 2 „Gusto“-Monster in deinem Friedhof; mische beide gewählte Ziele in dein Deck und beschwöre dann 1 „Gusto“-Monster mit 1000 oder weniger DEF als Spezialbeschwörung von deinem Deck.
+  es: |-
+    Si no controlas monstruos: selecciona 2 monstruos "Gusto" en tu Cementerio; baraja al Deck ambos objetivos, y después Invoca de Modo Especial, desde tu Deck, 1 monstruo "Gusto" con 1000 DEF o menos.
+  fr: |-
+    Si vous ne contrôlez aucun monstre : ciblez 2 monstres "Gusto" dans votre Cimetière ; mélangez les cibles dans le Deck, puis Invoquez Spécialement 1 monstre "Gusto" avec max. 1000 DEF depuis votre Deck.
+  it: |-
+    Se non controlli nessun mostro: scegli come bersaglio 2 mostri "Gusto" nel tuo Cimitero; mischia entrambi i bersagli nel Deck, poi Evoca Specialmente 1 mostro "Gusto" con DEF di 1000 o inferiore dal tuo Deck.
+  pt:
+  ja: |-
+    自分フィールド上にモンスターが存在しない場合に発動できる。自分の墓地の「ガスタ」と名のついたモンスター２体を選択してデッキに戻す。その後、デッキから守備力１０００以下の「ガスタ」と名のついたモンスター１体を特殊召喚する。
+  ko: |-
+    자신 필드 위에 몬스터가 존재하지 않을 경우에 발동할 수 있다. 자신 묘지의 "가스타"라는 이름이 붙은 몬스터 2장을 선택하고 덱으로 되돌린다. 그 후, 덱에서 수비력 1000 이하의 "가스타"라는 이름이 붙은 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上没有怪兽存在的场合才能发动。选择自己墓地2只名字带有「薰风」的怪兽回到卡组。那之后，从卡组把1只守备力1000以下的名字带有「薰风」的怪兽特殊召唤。
+card_type: Trap
+property: Normal
+series:
+- Gusto
+images:
+- index: 1
+  image: WhirlwindofGusto-DTC1-JP-DNPR-DT.jpg
+  illustration: WhirlwindofGusto-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: WhirlwindofGusto-HA06-EN-SR-1E.png
+  illustration: WhirlwindofGusto-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: HA06-EN060
+    set_name: 'Hidden Arsenal 6: Omega Xyz'
+    rarities:
+    - Super Rare
+  - set_number: DT06-EN100
+    set_name: Duel Terminal 6b
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: HA06-DE060
+    set_name: 'Hidden Arsenal 6: Omega Xyz'
+    rarities:
+    - Super Rare
+  es:
+  - set_number: HA06-SP060
+    set_name: 'Hidden Arsenal 6: Omega Xyz'
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: HA06-FR060
+    set_name: 'Hidden Arsenal 6: Omega Xyz'
+    rarities:
+    - Super Rare
+  it:
+  - set_number: HA06-IT060
+    set_name: 'Hidden Arsenal 6: Omega Xyz'
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: DT12-JP050
+    set_name: Duel Terminal - Xyz Startup!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DTC1-JP116
+    set_name: Duel Terminal Chronicle 1 - Chapter of Awakening
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  ko:
+  - set_number: HA06-KR060
+    set_name: 'Hidden Arsenal 6: Omega Xyz'
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 165954
+master_duel_rarity: N

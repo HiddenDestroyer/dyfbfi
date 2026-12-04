@@ -1,0 +1,190 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5796
+password: 56246017
+name:
+  en: Archfiend's Roar
+  de: Gebrüll des Erzunterweltlers
+  es: Rugido de Archidemonio
+  fr: Rugissement de l'Archdémon
+  it: Ruggito dell'Arcidemone
+  pt: Rugido do Arquidemônio
+  ja: デーモンの<ruby>雄<rt>お</rt></ruby><ruby>叫<rt>たけ</rt></ruby>び
+  ja_romaji: Dēmon no Otakebi
+  ko: 데몬의 포효
+  ko_rr:
+  zh-TW: 惡魔之吼
+  zh-CN: 恶魔之吼
+text:
+  en: |-
+    Pay 500 LP, then target 1 "Archfiend" monster in your GY; Special Summon that target, but it cannot be Tributed, also it is destroyed during the End Phase of this turn.
+  de: |-
+    Zahle 500 LP und wähle dann 1 „Erzunterweltler“-Monster in deinem Friedhof; beschwöre jenes gewählte Ziel als Spezialbeschwörung, aber es kann nicht als Tribut angeboten werden, zusätzlich wird es während der End Phase dieses Spielzugs zerstört.
+  es: |-
+    Paga 500 LP, y después selecciona 1 monstruo "Archidemonio" en tu Cementerio; Invoca ese objetivo de Modo Especial, pero éste no puede ser Sacrificado, y además es destruido durante la End Phase de este turno.
+  fr: |-
+    Payez 500 LP, puis ciblez 1 monstre "Archdémon" dans votre Cimetière ; Invoquez Spécialement la cible, mais elle ne peut pas être Sacrifiée, et aussi, elle est détruite durant la End Phase de ce tour.
+  it: |-
+    Paga 500 LP, poi scegli come bersaglio 1 mostro "Arcidemone" nel tuo Cimitero; Evoca Specialmente quel bersaglio, ma esso non può essere offerto come Tributo, inoltre viene distrutto durante la End Phase di questo turno.
+  pt: |-
+    Pague 500 PV e, depois, escolha 1 monstro "Arquidemônio" no seu Cemitério; Invoque o alvo por Invocação-Especial, mas ele não pode ser oferecido como Tributo e, além disso, ele é destruído durante a Fase Final deste turno.
+  ja: |-
+    ５００ライフポイントを払い発動する。自分の墓地から「デーモン」という名のついたモンスターカード１枚を自分のフィールド上に特殊召喚する。このモンスターは、いかなる場合にも生け贄にする事はできず、このターンのエンドフェイズに破壊される。
+  ko: |-
+    500 라이프 포인트를 지불하여 발동한다. 자신의 묘지에서 "데몬"이라는 이름이 붙은 몬스터 카드 1장을 자신 필드 위에 특수 소환한다. 이 몬스터는 어떤 경우에도 제물로 할 수 없으며, 이 턴의 엔드 페이즈에 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    支付500基本分发动。从自己墓地把1张名字带有「恶魔」的怪兽卡特殊召唤。这只怪兽任何场合都不能作为祭品。这个回合的结束阶段破坏。
+card_type: Trap
+property: Normal
+series:
+- Archfiend
+images:
+- index: 1
+  image: ArchfiendsRoar-DCR-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR1-EN261
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-EN099
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: AP03-EN025
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  - set_number: SGX3-ENE18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-EN099
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: DCR-099
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE261
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-DE099
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: AP03-DE025
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  - set_number: SGX3-DEE18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-DE099
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP261
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: AP03-SP025
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  - set_number: SGX3-SPE18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-SP099
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR261
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-FR099
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: AP03-FR025
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  - set_number: SGX3-FRE18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-FR099
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT261
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-IT099
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: AP03-IT025
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  - set_number: SGX3-ITE18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-IT099
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT261
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: AP03-PT025
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  - set_number: SGX3-PTE18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-PT099
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 305-046
+    set_name: Threat of the Dark Demon World
+    rarities:
+    - Common
+  - set_number: EE1-JP261
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: DCR-KR099
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: HGP1-KR261
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 14523
+master_duel_rarity: N

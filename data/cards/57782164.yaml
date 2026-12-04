@@ -1,0 +1,128 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10538
+password: 57782164
+name:
+  en: Gagagawind
+  de: Gagaga-Wind
+  es: Gagagaviento
+  fr: Gagagavent
+  it: Gagagavento
+  pt: Gagagavento
+  ja: ガガガウィンド
+  ja_romaji: Gagaga Windo
+  ko: 가가가 윈드
+  ko_rr:
+  zh-TW: 我我我之風
+  zh-CN: 我我我之风
+text:
+  en: |-
+    Special Summon 1 "Gagaga" monster from your hand as a Level 4 monster.
+  de: |-
+    Beschwöre 1 „Gagaga“-Monster als Spezialbeschwörung von deiner Hand als Monster der Stufe 4.
+  es: |-
+    Invoca de Modo Especial, desde tu mano, 1 monstruo "Gagaga" como si fuera de Nivel 4.
+  fr: |-
+    Invoquez Spécialement 1 monstre "Gagaga" depuis votre main comme un monstre de Niveau 4.
+  it: |-
+    Evoca Specialmente 1 mostro "Gagaga" dalla tua mano come un mostro di Livello 4.
+  pt: |-
+    Invoque por Invocação-Especial 1 monstro "Gagaga" da sua mão como um monstro de Nível 4.
+  ja: |-
+    手札から「ガガガ」と名のついたモンスター１体を特殊召喚する。この効果で特殊召喚したモンスターのレベルは４になる。
+  ko: |-
+    패에서 "가가가"라는 이름이 붙은 몬스터 1장을 특수 소환한다. 이 효과로 특수 소환한 몬스터의 레벨은 4가 된다.
+  zh-TW: |-
+    从手牌特殊召唤1只冠有「我我我」之名的怪兽。以此效果特殊召唤的怪兽等级变为4。
+  zh-CN: |-
+    ①：从手牌将1只“我我我”怪兽特殊召唤。以此效果特殊召唤的怪兽等级变为4。
+card_type: Spell
+property: Normal
+series:
+- Gagaga
+images:
+- index: 1
+  image: Gagagawind-LTGY-JP-C.png
+  illustration: Gagagawind-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: Gagagawind-MP14-EN-C-1E.png
+  illustration: Gagagawind-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: LTGY-EN057
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-EN034
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: LTGY-DE057
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-DE034
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: LTGY-SP057
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-SP034
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: LTGY-FR057
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-FR034
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: LTGY-IT057
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-IT034
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: LTGY-PT057
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-PT034
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: LTGY-JP057
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  ko:
+  - set_number: LTGY-KR057
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: LTGY-TC057
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25BZ-SC109
+    set_name: Duelist Advance Patchwork Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 253920
+master_duel_rarity: N

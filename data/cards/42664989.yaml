@@ -1,0 +1,233 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5479
+password: 42664989
+name:
+  en: Card of Sanctity
+  de: Karten der Heiligkeit
+  es: Carta de Santidad
+  fr: Carte d'Inviolabilité
+  it: Carta di Santità
+  pt: Card da Santidade
+  ja: <ruby>天<rt>てん</rt></ruby>よりの<ruby>宝<rt>ほう</rt></ruby><ruby>札<rt>さつ</rt></ruby>
+  ja_romaji: Ten yori no Hōsatsu
+  ko: 하늘의 선물
+  ko_rr: Haneul-ui Seonmul
+  zh-TW: 天賜的寶牌
+  zh-CN: 天赐的宝牌
+text:
+  en: |-
+    Banish all other cards you control and in your hand (min.1 from each); draw until you have 2 cards in your hand.
+  de: |-
+    Verbanne alle anderen Karten, die du kontrollierst und die du in deiner Hand hast (jeweils min. 1); ziehe Karten, bis du 2 Karten in deiner Hand hast.
+  es: |-
+    Destierra todas las demás cartas que controles y las que tengas en tu mano (mín. 1 de cada uno); roba hasta que tengas 2 cartas en tu mano.
+  fr: |-
+    Bannissez toutes les autres cartes que vous contrôlez et dans votre main (min. 1 de chaque) ; piochez jusqu'à avoir 2 cartes dans votre main.
+  it: |-
+    Bandisci tutte le altre carte che controlli e nella tua mano (minimo 1 da ognuna); pesca fino a quando hai 2 carte nella tua mano.
+  pt: |-
+    Bana todos os outros cards que você controla e na sua mão (mín. 1 de cada); compre até ter 2 cards na sua mão.
+  ja: |-
+    ①：自分の手札・フィールドのカードを全て除外して発動できる。自分は手札が２枚になるようにデッキからドローする。
+  ko: |-
+    ①: 자신의 패 / 필드의 카드를 전부 제외하고 발동할 수 있다. 자신은 패가 2장이 되도록 덱에서 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：把自己的手卡·场上的卡全部除外才能发动。自己直到手卡变成2张从卡组抽卡。
+card_type: Spell
+property: Normal
+series:
+- Treasure Cards
+images:
+- index: 1
+  image: CardofSanctity-YGLD-EN-C-1E.png
+sets:
+  en:
+  - set_number: TLM-EN037
+    set_name: The Lost Millennium
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-EN217
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: DPYG-EN025
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: LCJW-EN126
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-ENC27
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: EP1-EN000
+    set_name: Kids' WB! Duel of Destiny promotional card
+    rarities:
+    - Common
+  de:
+  - set_number: TLM-DE037
+    set_name: The Lost Millennium
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-DE217
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: DPYG-DE025
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: LCJW-DE126
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-DEC27
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  es:
+  - set_number: TLM-SP037
+    set_name: The Lost Millennium
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-SP217
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: DPYG-SP025
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: LCJW-SP126
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-SPC27
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: TLM-FR037
+    set_name: The Lost Millennium
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-FR217
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: DPYG-FR025
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: LCJW-FR126
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-FRC27
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  it:
+  - set_number: TLM-IT037
+    set_name: The Lost Millennium
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-IT217
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: DPYG-IT025
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: LCJW-IT126
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-ITC27
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: TLM-PT037
+    set_name: The Lost Millennium
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: LCJW-PT126
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-PTC27
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: TLM-JP037
+    set_name: The Lost Millennium
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: EE3-JP217
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Super Rare
+  - set_number: SD14-JP026
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+  - set_number: 15AY-JPC27
+    set_name: 'Memories of the Duel King: Ceremonial Battle Arc'
+    rarities:
+    - Ultra Rare
+  - set_number: MB01-JP026
+    set_name: Millennium Box Gold Edition
+    rarities:
+    - Millennium Rare
+  - set_number: SDMY-JP029
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  ko:
+  - set_number: TLM-KR037
+    set_name: The Lost Millennium
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: HGP3-KR217
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Super Rare
+  - set_number: SD14-KR026
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+  - set_number: DP00-KR025
+    set_name: 'Duelist Pack: Yugi (OCG)'
+    rarities:
+    - Common
+  - set_number: MB01-KR026
+    set_name: Millennium Deck
+    rarities:
+    - Millennium Rare
+  - set_number: SDMY-KR029
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  - set_number: 15AY-KRC27
+    set_name: 'Memories of the Duel King: Ceremonial Battle Arc'
+    rarities:
+    - Ultra Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1615
+master_duel_rarity: R

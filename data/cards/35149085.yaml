@@ -1,0 +1,139 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6281
+password: 35149085
+name:
+  en: Beast Soul Swap
+  de: Verstümmelung des Viehs
+  es: Intercambio del Alma de la Bestia
+  fr: Échange d'Âme de Bête
+  it: Scambio di Anima della Bestia
+  pt: Mutilação do Gado
+  ja: キャトルミューティレーション
+  ja_romaji: Kyatoru Myūtirēshon
+  ko: 캐틀 뮤틸레이션
+  ko_rr:
+  zh-TW: 家畜虐殺
+  zh-CN: 家畜虐杀
+text:
+  en: |-
+    Target 1 Beast-Type monster you control; return it to the hand, and if you do, Special Summon 1 Beast-Type monster from your hand with the same Level as the monster that was returned to the hand.
+  de: |-
+    Wähle 1 Monster vom Typ Ungeheuer, das du kontrollierst; gib es auf die Hand zurück und falls du dies tust, beschwöre 1 Monster vom Typ Ungeheuer mit derselben Stufe wie das Monster, das auf die Hand zurückgegeben wurde, als Spezialbeschwörung von deiner Hand.
+  es: |-
+    Selecciona 1 monstruo de Tipo Bestia que controles; devuélvelo a la mano y, si lo haces, Invoca de Modo Especial, desde tu mano, 1 monstruo de Tipo Bestia con el mismo Nivel que el monstruo que fue devuelto a la mano.
+  fr: |-
+    Ciblez 1 monstre de Type Bête que vous contrôlez ; renvoyez-le à la main, et si vous le faites, Invoquez Spécialement 1 monstre de Type Bête du même Niveau que le monstre renvoyé à la main depuis votre main.
+  it: |-
+    Scegli come bersaglio 1 mostro di Tipo Bestia che controlli; fallo ritornare nella mano e, se lo fai, Evoca Specialmente dalla tua mano 1 mostro di Tipo Bestia con lo stesso Livello del mostro che è stato fatto ritornare nella mano.
+  pt: |-
+    Escolha 1 monstro do Tipo Besta que você controla; devolva-o para a mão e, se isso acontecer, Invoque por Invocação-Especial 1 monstro do Tipo Besta da sua mão com o mesmo Nível que o monstro que foi devolvido para a mão.
+  ja: |-
+    自分フィールド上に表側表示で存在する獣族モンスター１体を手札に戻し、手札から戻したモンスターと同じレベルの獣族モンスター１体を特殊召喚する。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 야수족 몬스터 1장을 패로 되돌리고, 패에서 되돌린 몬스터와 같은 레벨의 야수족 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的1只兽族怪兽回到手卡，从手卡把1只和回去的怪兽相同等级的兽族怪兽特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: BeastSoulSwap-DL16-EN-R-UE-Red.png
+sets:
+  en:
+  - set_number: FET-EN055
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-EN175
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: DL16-EN015
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  de:
+  - set_number: FET-DE055
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-DE175
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: DL16-DE015
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  es:
+  - set_number: FET-SP055
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-SP175
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: DL16-SP015
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  fr:
+  - set_number: FET-FR055
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-FR175
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: DL16-FR015
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  it:
+  - set_number: FET-IT055
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-IT175
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: DL16-IT015
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  pt:
+  - set_number: FET-PT055
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DL16-PT015
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  ja:
+  - set_number: FET-JP055
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: EE3-JP175
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: FET-KR055
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: HGP3-KR175
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 13269
+master_duel_rarity: N

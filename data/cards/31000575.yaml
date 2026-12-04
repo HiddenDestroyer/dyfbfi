@@ -1,0 +1,152 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6447
+password: 31000575
+name:
+  en: Conscription
+  de: Einberufung
+  es: Reclutamiento
+  fr: Conscription
+  it: Coscrizione
+  pt: Serviço Militar
+  ja: <ruby>徴<rt>ちょう</rt></ruby><ruby>兵<rt>へい</rt></ruby><ruby>令<rt>れい</rt></ruby>
+  ja_romaji: Chōheirei
+  ko: 징병령
+  ko_rr:
+  zh-TW: 徵兵令
+  zh-CN: 征兵令
+text:
+  en: |-
+    Excavate the top card of your opponent's Deck, and if it is a monster that can be Normal Summoned/Set, Special Summon it to your field. Otherwise, add that card to your opponent's hand.
+  de: |-
+    Grabe die oberste Karte des Decks deines Gegners aus und falls es ein Monster ist, das als Normalbeschwörung beschworen/gesetzt werden kann, beschwöre es als Spezialbeschwörung auf deine Spielfeldseite. Füge die Karte andernfalls der Hand deines Gegners hinzu.
+  es: |-
+    Excava la carta de la parte superior del Deck de tu adversario y, si es un monstruo que pueda ser Invocado de Modo Normal/Colocado, Invócalo de Modo Especial a tu Campo. De otra forma, añade esa carta a la mano de tu adversario.
+  fr: |-
+    Dévoilez la carte du dessus du Deck de votre adversaire, et si c'est un monstre qui est Invocable/Posable Normalement, Invoquez-le Spécialement sur votre Terrain. Sinon, ajoutez la carte à la main de votre adversaire.
+  it: |-
+    Dissotterra la prima carta del Deck del tuo avversario e, se è un mostro che può essere Evocato Normalmente/Posizionato, Evocalo Specialmente sul tuo Terreno. Altrimenti, aggiungi quella carta alla mano del tuo avversario.
+  pt: |-
+    Escave o card do topo do Deck do seu oponente e se for um monstro que possa ser Invocado por Invocação-Normal/Baixado, Invoque-o por Invocação-Especial no seu campo. Caso contrário, adicione esse card à mão do seu oponente.
+  ja: |-
+    相手のデッキの一番上のカードを１枚めくる。めくったカードが通常召喚可能なモンスターだった場合、自分フィールド上に特殊召喚する。それ以外のカードだった場合、そのカードを相手の手札に加える。
+  ko: |-
+    상대 덱의 맨 위 카드를 1장 넘긴다. 넘긴 카드가 일반 소환이 가능한 몬스터였을 경우, 자신 필드 위에 특수 소환한다. 그 이외의 카드였을 경우, 그 카드를 상대의 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    把对方卡组最上面的1张卡翻开。翻开的卡是可以通常召唤的怪兽的场合，在自己场上特殊召唤。是那以外的卡的场合，那张卡加入对方手卡。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: Conscription-SBLS-EN-C-1E.png
+sets:
+  en:
+  - set_number: CRV-EN058
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: SBLS-EN024
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: DR04-EN058
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  - set_number: BPW2-EN085
+    set_name: 'War of the Giants: Round 2'
+    rarities:
+    - Common
+  - set_number: WGRT-EN085
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  de:
+  - set_number: CRV-DE058
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: WGRT-DE085
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: SBLS-DE024
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  es:
+  - set_number: CRV-SP058
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: WGRT-SP085
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: SBLS-SP024
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  fr:
+  - set_number: CRV-FR058
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: WGRT-FR085
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: SBLS-FR024
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  it:
+  - set_number: CRV-IT058
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: WGRT-IT085
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: SBLS-IT024
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  pt:
+  - set_number: CRV-PT058
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: WGRT-PT085
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  - set_number: SBLS-PT024
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  ja:
+  - set_number: CRV-JP058
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: EE04-JP058
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: CRV-KR058
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: HGP4-KR058
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 510150
+master_duel_rarity: N

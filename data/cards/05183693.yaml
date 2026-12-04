@@ -1,0 +1,112 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7224
+password: 5183693
+name:
+  en: Amulet of Ambition
+  de: Amulett des Ehrgeizes
+  es: Amuleto de la Ambición
+  fr: Collier d'Ambition
+  it: Amuleto dell'Ambizione
+  pt: Amuleto da Ambição
+  ja: <ruby>下<rt>げ</rt></ruby><ruby>克<rt>こく</rt></ruby><ruby>上<rt>じょう</rt></ruby>の<ruby>首<rt>くび</rt></ruby><ruby>飾<rt>かざ</rt></ruby>り
+  ja_romaji: Gekokujō no Kubikazari
+  ko: 하극상의 목걸이
+  ko_rr:
+  zh-TW: 以下犯上的首飾
+  zh-CN: 以下犯上的首饰
+text:
+  en: |-
+    Equip only to a Normal Monster. If it battles a monster with a higher Level, the equipped monster gains 500 ATK x the difference in Levels, during that damage calculation only. When this card is sent to the GY: You can place it on top of your Deck.
+  de: |-
+    Rüste nur ein Normales Monster mit dieser Karte aus. Falls es gegen ein Monster mit einer höheren Stufe kämpft, erhält das ausgerüstete Monster nur während der Schadensberechnung 500 ATK x die Differenz ihrer Stufen. Wenn diese Karte auf den Friedhof gelegt wird: Du kannst sie auf dein Deck legen.
+  es: |-
+    Sólo puedes equipar esta carta a un Monstruo Normal. Si éste batalla con un monstruo de Nivel más alto, el monstruo equipado gana 500 ATK x la diferencia en Niveles, sólo durante ese cálculo de daño. Cuando esta carta es mandada al Cementerio: puedes ponerla en la parte superior de tu Deck.
+  fr: |-
+    Équipable uniquement à un Monstre Normal. S'il combat un monstre de Niveau supérieur, le monstre équipé gagne 500 ATK x la différence de Niveau, durant ce calcul des dommages uniquement. Lorsque cette carte est envoyée au Cimetière : vous pouvez la placer au-dessus de votre Deck.
+  it: |-
+    Equipaggia solo a un Mostro Normale. Se esso combatte con un mostro di Livello superiore, il mostro equipaggiato guadagna 500 ATK x la differenza dei Livelli, solamente durante quel calcolo dei danni. Quando questa carta viene mandata al Cimitero: puoi metterla in cima al tuo Deck.
+  pt: |-
+    Só pode ser equipado a um Monstro Normal. Se ele batalhar um monstro de maior Nível, o monstro equipado ganha 500 de ATK x a diferença entre os Níveis, apenas durante o cálculo de dano. Quando este card for enviado para o Cemitério: você pode colocá-lo no topo do seu Deck.
+  ja: |-
+    通常モンスターにのみ装備可能。装備モンスターよりレベルの高いモンスターと戦闘を行う場合、装備モンスターの攻撃力はダメージ計算時のみレベルの差×５００ポイントアップする。このカードが墓地へ送られた時、このカードをデッキの一番上に戻す事ができる。
+  ko: |-
+    일반 몬스터에만 장착 가능. 장착 몬스터보다 레벨이 높은 몬스터와 전투를 할 경우, 장착 몬스터의 공격력은 레벨의 차 × 500 포인트 올린다. 이 카드가 묘지로 보내졌을 때, 이 카드를 덱의 맨 위로 되돌릴 수 있다.
+  zh-TW:
+  zh-CN: |-
+    通常怪兽才能装备。和比装备怪兽等级高的怪兽进行战斗的场合，装备怪兽的攻击力只在伤害计算时上升等级差×500的数值。这张卡被送去墓地时，可以让这张卡回到卡组最上面。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: AmuletofAmbition-SS03-EN-C-1E.png
+sets:
+  en:
+  - set_number: TAEV-EN061
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SS03-ENB23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  de:
+  - set_number: TAEV-DE061
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SS03-DEB23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  es:
+  - set_number: TAEV-SP061
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SS03-SPB23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  fr:
+  - set_number: TAEV-FR061
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SS03-FRB23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  it:
+  - set_number: TAEV-IT061
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: SS03-ITB23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  pt:
+  - set_number: SS03-PTB23
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  ja:
+  - set_number: TAEV-JP061
+    set_name: Tactical Evolution
+    rarities:
+    - Rare
+  - set_number: DE02-JP025
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: TAEV-KR061
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 512202
+master_duel_rarity: R

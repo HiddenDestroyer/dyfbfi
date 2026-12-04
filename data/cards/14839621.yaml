@@ -1,0 +1,88 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 14707
+password: 14839621
+name:
+  en: Boompoline!!
+  de: Pengpolin!!
+  es: ¡Boompolino!
+  fr: Boumpoline !
+  it: Boompolino!!
+  pt: Boompolim!!
+  ja: ドカンポリン
+  ja_romaji: Dokanporin
+  ko: 붐펄린
+  ko_rr: Bumpeollin
+  zh-TW: 蹦床
+  zh-CN: 嘣床
+text:
+  en: |-
+    Activate this card by choosing 1 unused Monster Zone. If an Effect Monster is Special Summoned to that zone: Return both the monster in that zone and this card to the hand.
+  de: |-
+    Aktiviere diese Karte, indem du 1 nicht verwendete Monsterzone bestimmst. Falls ein Effektmonster als Spezialbeschwörung in die Zone beschworen wird: Gib sowohl das Monster von der Zone als auch diese Karte auf die Hand zurück.
+  es: |-
+    Activa esta carta eligiendo 1 Zona de Monstruos que no sea usada. Si un Monstruo de Efecto es Invocado de Modo Especial a esa zona: devuelve a la mano tanto esta carta como ese monstruo.
+  fr: |-
+    Activez cette carte en choisissant 1 Zone Monstre inutilisée. Si un Monstre à Effet est Invoqué Spécialement dans cette zone : renvoyez le monstre depuis cette zone ainsi que cette carte à la main.
+  it: |-
+    Attiva questa carta selezionando 1 Zona Mostri inutilizzata. Se un Mostro con Effetto viene Evocato Specialmente in quella zona: fai ritornare nella mano sia quel mostro da quella zona che questa carta.
+  pt: |-
+    Ative este card ao selecionar 1 Zona de Monstros não utilizada. Se um Monstro de Efeito for Invocado por Invocação-Especial nessa zona: devolva para a mão tanto esse monstro nessa zona quanto este card.
+  ja: |-
+    使用していないモンスターゾーンを１ヵ所指定してこのカードを発動できる。①：指定したゾーンに効果モンスターが特殊召喚された場合に発動する。そのゾーンに存在するモンスターとこのカードの２枚を持ち主の手札に戻す。
+  ko: |-
+    사용하고 있지 않은 몬스터 존을 1곳 지정하여 이 카드를 발동할 수 있다. ①: 지정한 존에 효과 몬스터가 특수 소환되었을 경우에 발동한다. 그 존에 존재하는 몬스터 1장과 이 카드 1장을 주인의 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    指定没有使用的怪兽区域1处才能把这张卡发动。
+    ①：指定的区域有效果怪兽特殊召唤的场合发动。那个区域存在的怪兽和这张卡共2张回到持有者手卡。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: Boompoline-CHIM-EN-C-1E.png
+sets:
+  en:
+  - set_number: CHIM-EN080
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  de:
+  - set_number: CHIM-DE080
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  es:
+  - set_number: CHIM-SP080
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  fr:
+  - set_number: CHIM-FR080
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  it:
+  - set_number: CHIM-IT080
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  pt:
+  - set_number: CHIM-PT080
+    set_name: Chaos Impact
+    rarities:
+    - Common
+  ja:
+  - set_number: CHIM-JP080
+    set_name: Chaos Impact
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: CHIM-KR080
+    set_name: Chaos Impact
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 644759
+master_duel_rarity: SR

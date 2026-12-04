@@ -1,0 +1,180 @@
+konami_id: 7920
+password: 94634433
+name:
+  en: Urgent Tuning
+  de: Dringender Empfang
+  es: Afinación Urgente
+  fr: Syntonisation Urgente
+  it: Messa a Punto Urgente
+  pt: Afinação Urgente
+  ja: <ruby>緊<rt>きん</rt></ruby><ruby>急<rt>きゅう</rt></ruby><ruby>同<rt>どう</rt></ruby><ruby>調<rt>ちょう</rt></ruby>
+  ja_romaji: Kinkyū Dōchō
+  ko: 긴급동조
+  ko_rr:
+  zh-TW: 緊急同調
+  zh-CN: 紧急同调
+text:
+  en: |-
+    During the Battle Phase: Immediately after this effect resolves, Synchro Summon 1 Synchro Monster using monsters you control.
+  de: |-
+    Während der Battle Phase: Sofort nachdem dieser Effekt aufgelöst wurde, beschwöre 1 Synchromonster mit Monstern, die du kontrollierst, als Synchrobeschwörung.
+  es: |-
+    Durante la Battle Phase: inmediatamente después de que se resuelva este efecto, Invoca por Sincronía 1 Monstruo de Sincronía usando monstruos que controles.
+  fr: |-
+    Durant la Battle Phase : immédiatement après la résolution de cet effet, Invoquez par Synchronisation 1 Monstre Synchro en utilisant des monstres que vous contrôlez.
+  it: |-
+    Durante la Battle Phase: immediatamente dopo che questo effetto si è risolto, Synchro Evoca 1 Mostro Synchro utilizzando mostri che controlli.
+  pt: |-
+    Durante a Fase de Batalha: imediatamente depois que este efeito resolver, Invoque por Invocação-Sincro 1 Monstro Sincro usando monstros que você controla.
+  ja: |-
+    ①：自分・相手のバトルフェイズに発動できる。Ｓモンスター１体をＳ召喚する。
+  ko: |-
+    ①: 자신 / 상대의 배틀 페이즈에 발동할 수 있다. 싱크로 몬스터 1장의 싱크로 소환을 실행한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己·对方的战斗阶段才能发动。把1只同调怪兽同调召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: UrgentTuning-SP17-EN-C-1E.png
+sets:
+  en:
+  - set_number: CSOC-EN065
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: DP08-EN027
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Rare
+  - set_number: LC5D-EN053
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-EN049
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  de:
+  - set_number: CSOC-DE065
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: DP08-DE027
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Rare
+  - set_number: LC5D-DE053
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-DE049
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  es:
+  - set_number: CSOC-SP065
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: DP08-SP027
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Rare
+  - set_number: LC5D-SP053
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-SP049
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  fr:
+  - set_number: CSOC-FR065
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: DP08-FR027
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Rare
+  - set_number: LC5D-FR053
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-FR049
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  it:
+  - set_number: CSOC-IT065
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: DP08-IT027
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Rare
+  - set_number: LC5D-IT053
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-IT049
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  pt:
+  - set_number: LC5D-PT053
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-PT049
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  ja:
+  - set_number: CSOC-JP065
+    set_name: Crossroads of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DP08-JP027
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Rare
+  - set_number: DE03-JP062
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  - set_number: 18SP-JP310
+    set_name: Special Pack 20th Anniversary Edition Vol.3
+    rarities:
+    - Common
+    - Super Rare
+  ko:
+  - set_number: CSOC-KR065
+    set_name: Crossroads of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DP08-KR027
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Rare
+  - set_number: SYP1-KR025
+    set_name: 'Synergy Pack 01: Syncro Acceleration'
+    rarities:
+    - Common
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 45531
+master_duel_rarity: R

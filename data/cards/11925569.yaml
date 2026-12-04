@@ -1,0 +1,136 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6817
+password: 11925569
+name:
+  en: Hunting Instinct
+  de: Jagdinstinkt
+  es: Instinto de Caza
+  fr: Instinct du Chasseur
+  it: Istinto di Caccia
+  pt: Instinto de Caça
+  ja: <ruby>狩<rt>しゅ</rt></ruby><ruby>猟<rt>りょう</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>能<rt>のう</rt></ruby>
+  ja_romaji: Shuryō Honnō
+  ko: 수렵본능
+  ko_rr:
+  zh-TW: 狩獵本能
+  zh-CN: 狩猎本能
+text:
+  en: |-
+    When a monster(s) is Special Summoned to your opponent's field (except during the Damage Step): Special Summon 1 Dinosaur monster from your hand.
+  de: |-
+    Wenn ein oder mehr Monster als Spezialbeschwörung auf die Spielfeldseite deines Gegners beschworen werden (außer während des Damage Steps): Beschwöre 1 Dinosaurier-Monster als Spezialbeschwörung von deiner Hand.
+  es: |-
+    Cuando uno o más monstruos son Invocados de Modo Especial al Campo de tu adversario (excepto durante el Damage Step): Invoca de Modo Especial, desde tu mano, 1 monstruo Dinosaurio.
+  fr: |-
+    Lorsqu'un ou plusieurs monstres sont Invoqués Spécialement sur le Terrain de votre adversaire (sauf durant la Damage Step) : Invoquez Spécialement 1 monstre Dinosaure depuis votre main.
+  it: |-
+    Quando uno o più mostri vengono Evocati Specialmente sul Terreno del tuo avversario (eccetto durante il Damage Step): Evoca Specialmente 1 mostro Dinosauro dalla tua mano.
+  pt: |-
+    Quando um ou mais monstros forem Invocados por Invocação-Especial no campo do seu oponente (exceto durante a Etapa de Dano): Invoque por Invocação-Especial 1 monstro Dinossauro da sua mão.
+  ja: |-
+    相手フィールド上にモンスターが特殊召喚された時に発動する事ができる。手札から恐竜族モンスター１体を特殊召喚する。
+  ko: |-
+    상대 필드 위에 몬스터가 특수 소환되었을 때 발동할 수 있다. 패에서 공룡족 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    对方场上有怪兽特殊召唤时才能发动。从手卡把1只恐龙族怪兽特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: HuntingInstinct-SS03-EN-C-1E.png
+sets:
+  en:
+  - set_number: SD09-EN028
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-EN166
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS03-ENA25
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: STP7-EN031
+    set_name: Speed Duel Tournament Pack 7
+    rarities:
+    - Common
+  de:
+  - set_number: SD09-DE028
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-DE166
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS03-DEA25
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  es:
+  - set_number: SD09-SP028
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-SP166
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS03-SPA25
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  fr:
+  - set_number: SD09-FR028
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-FR166
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS03-FRA25
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  it:
+  - set_number: SD09-IT028
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-IT166
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS03-ITA25
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT166
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SS03-PTA25
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  ja:
+  - set_number: SD09-JP028
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  ko:
+  - set_number: SD09-KR028
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 15798
+master_duel_rarity: N

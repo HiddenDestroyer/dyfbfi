@@ -1,0 +1,74 @@
+konami_id: 19433
+name:
+  en: Treasure of Eyes of Blue
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>青<rt>あお</rt></ruby>き<ruby>眼<rt>め</rt></ruby>の<ruby>秘<rt>ひ</rt></ruby><ruby>宝<rt>ほう</rt></ruby>
+  ja_romaji: Aoki Me no Hihō
+  ko: 파란 눈의 보물
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    When a monster(s) on your field is destroyed by an opponent's attack or their card effect.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドのモンスターが相手の攻撃または相手の効果で破壊された時に発動できる。
+  ko: |-
+    자신 필드의 몬스터가 상대 공격 또는 상대 효과로 파괴되었을 때에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Special Summon 1 Level 8 or higher LIGHT Attribute Dragon Type monster from your Graveyard face-up to your field. Then, if you have "Blue-Eyes White Dragon" face-up on your field, you can destroy 1 card on your opponent's field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地のモンスター（レベル８以上／光属性／ドラゴン族）１体を選び、自分フィールドに表側表示で特殊召喚する。その後、自分フィールドに表側表示の「青眼の白龍」がいる場合、相手フィールドのカード１枚を選んで破壊できる。
+  ko: |-
+    자신 묘지의 몬스터(레벨 8 이상 / 빛 속성 / 드래곤족) 1장을 고르고, 자신 필드에 앞면 표시로 특수 소환한다. 그 후, 자신 필드에 앞면 표시의 "푸른 눈의 백룡"이 있을 경우, 상대 필드의 카드 1장을 고르고 파괴할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+series:
+- Blue-Eyes
+images:
+- index: 1
+  image: TreasureofEyesofBlue-RDSD0A-JP-C.png
+sets:
+  ja:
+  - set_number: RD/SD0A-JP035
+    set_name: 'Structure Deck: The Ultimate Blue-Eyed Legend'
+    rarities:
+    - Common
+  - set_number: RD/SD0A-JPS07
+    set_name: 'Structure Deck: The Ultimate Blue-Eyed Legend'
+    rarities:
+    - Super Rare
+  ko:
+  - set_number: RD/SD0A-KR035
+    set_name: 'Structure Deck: The Ultimate Blue-Eyed Legend'
+    rarities:
+    - Common
+  - set_number: RD/SD0A-KRS07
+    set_name: 'Structure Deck: The Ultimate Blue-Eyed Legend'
+    rarities:
+    - Super Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1004315

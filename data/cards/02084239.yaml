@@ -1,0 +1,85 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7627
+password: 2084239
+name:
+  en: Wetlands
+  de: Feuchtgebiete
+  es: Pantanos
+  fr: Plaines Marécageuses
+  it: Acquitrini
+  pt: Pântano
+  ja: <ruby>湿<rt>しっ</rt></ruby><ruby>地<rt>ち</rt></ruby><ruby>草<rt>そう</rt></ruby><ruby>原<rt>げん</rt></ruby>
+  ja_romaji: Shitchisōgen
+  ko: 습지초원
+  ko_rr:
+  zh-TW: 溼地草原
+  zh-CN: 湿地草原
+text:
+  en: |-
+    All Aqua-Type/WATER/Level 2 or lower monsters gain 1200 ATK.
+  de: |-
+    Alle WASSER Monster vom Typ Aqua der Stufe 2 oder niedriger erhalten 1200 ATK.
+  es: |-
+    Todos los monstruos de Tipo Aqua/AGUA/Nivel 2 o menor ganan 1200 ATK.
+  fr: |-
+    Tous les monstres Type Aqua/EAU/Niveau 2 ou moins gagnent 1200 points d'ATK.
+  it: |-
+    Tutti i mostri di Tipo Acqua/ACQUA/Livello 2 o meno guadagnano 1200 ATK.
+  pt:
+  ja: |-
+    フィールド上の水族・水属性・レベル２以下のモンスターの攻撃力は１２００ポイントアップする。
+  ko: |-
+    모든 물족/물 속성/레벨 2 이하 몬스터의 공격력은 1200 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    场上的水族·水属性·2星以下的怪兽的攻击力上升1200。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: Wetlands-LODT-EN-C-UE.png
+sets:
+  en:
+  - set_number: LODT-EN054
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  de:
+  - set_number: LODT-DE054
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  es:
+  - set_number: LODT-SP054
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  fr:
+  - set_number: LODT-FR054
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  it:
+  - set_number: LODT-IT054
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ja:
+  - set_number: LODT-JP054
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: DE02-JP144
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR054
+    set_name: Light of Destruction
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 82133
+master_duel_rarity: R

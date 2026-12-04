@@ -1,0 +1,208 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4819
+password: 303660
+name:
+  en: Amplifier
+  de: Verstärker
+  es: Amplificador
+  fr: Amplificateur
+  it: Amplificatore
+  pt: Amplificador
+  ja: <ruby>電<rt>でん</rt></ruby><ruby>脳<rt>のう</rt></ruby><ruby>増<rt>ぞう</rt></ruby><ruby>幅<rt>ふく</rt></ruby><ruby>器<rt>き</rt></ruby>
+  ja_romaji: Dennō Zōfukuki
+  ko: 전뇌증폭기
+  ko_rr: Jeonnoejeungpokgi
+  zh-TW: 電腦增幅器
+  zh-CN: 电脑增幅器
+text:
+  en: |-
+    Equip only to "Jinzo". This card's activation and effect cannot be negated. The equipped monster's effect, "Trap Cards, and their effects on the field, cannot be activated. Negate all Trap effects on the field." becomes "Your opponent cannot activate Trap Cards, or their effects on the field. Negate all Trap effects your opponent controls." When this card leaves the field, destroy the equipped monster.
+  de: |-
+    Rüste nur „Jinzo“ mit dieser Karte aus. Aktivierung und Effekt dieser Karte können nicht annulliert werden. Der Effekt des ausgerüsteten Monsters „Fallenkarten und ihre Effekte auf dem Spielfeld können nicht aktiviert werden. Annulliere alle Falleneffekte auf dem Spielfeld.“ wird zu „Dein Gegner kann weder Fallenkarten noch ihre Effekte auf dem Spielfeld aktivieren. Annulliere alle Falleneffekte, die dein Gegner kontrolliert.“ Wenn diese Karte das Spielfeld verlässt, zerstöre das ausgerüstete Monster.
+  es: |-
+    Sólo puedes equipar esta carta a "Jinzo". La activación y efecto de esta carta no pueden ser negados. El efecto del monstruo equipado, "No se pueden activar Cartas de Trampa, ni sus efectos en el Campo. Niega todos los efectos de Trampas en el Campo.", se convierte en "Tu adversario no puede activar Cartas de Trampa, ni sus efectos en el Campo. Niega todos los efectos de Trampas que controle tu adversario." Cuando esta carta deja el Campo, destruye el monstruo equipado.
+  fr: |-
+    Équipable uniquement à "Jinzo". L'activation et l'effet de cette carte ne peuvent pas être annulés. L'effet du monstre équipé "Les Cartes Piège, et leurs effets sur le Terrain, ne peuvent pas être activés. Annulez tous les effets de Piège sur le Terrain." devient "Votre adversaire ne peut activer ni de Cartes Piège ni leurs effets sur le Terrain. Annulez tous les effets de Piège contrôlé par votre adversaire." Lorsque cette carte quitte le Terrain, détruisez le monstre équipé.
+  it: |-
+    Equipaggia solo a "Jinzo". L'attivazione e l'effetto di questa carta non possono essere annullati. L'effetto del mostro equipaggiato "Le Carte Trappola, e i loro effetti sul Terreno, non possono essere attivati. Annulla gli effetti di tutte le Trappole sul Terreno." diventa "Il tuo avversario non può attivare Carte Trappola, o i loro effetti sul Terreno. Annulla tutti gli effetti delle Trappole controllate dal tuo avversario." Quando questa carta lascia il Terreno, distruggi il mostro equipaggiato.
+  pt: |-
+    Só pode ser equipado a "Jinzo". A ativação e o efeito deste card não podem ser negados. O efeito do monstro equipado "Os Cards de Armadilha, bem como seus efeitos no campo, não podem ser ativados. Negue todos os efeitos de Armadilha no campo." se torna "Seu oponente não pode ativar Cards de Armadilha, bem como seus efeitos no campo. Negue todos os efeitos de Armadilha que seu oponente controla." Quando este card deixar o campo, destrua o monstro equipado.
+  ja: |-
+    「人造人間－サイコ・ショッカー」にのみ装備可能。このカードの発動と効果は無効化されない。①：装備モンスターの持つ、「お互いにフィールドの罠カードの効果を発動できず、フィールドの罠カードの効果は無効化される」効果は、「相手はフィールドの罠カードの効果を発動できず、相手フィールドの罠カードの効果は無効化される」として適用される。②：このカードがフィールドから離れた時に装備モンスターは破壊される。
+  ko: |-
+    "인조인간 －사이코 쇼커－"에만 장착 가능. 이 카드의 발동과 효과는 무효화되지 않는다. ①: 장착 몬스터가 가지는, "서로 필드의 함정 카드의 효과를 발동할 수 없으며, 필드의 함정 카드의 효과는 무효화된다" 효과는, "상대는 필드의 함정 카드의 효과를 발동할 수 없으며, 상대 필드의 함정 카드의 효과는 무효화된다"로서 적용된다. ②: 이 카드가 필드에서 벗어났을 때에 장착 몬스터는 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    「人造人-念力震慑者」才能装备。只要这张卡装备中，装备怪兽的控制者不会因装备怪兽的效果让陷阱卡的效果无效化。这张卡从场上离开时，装备怪兽破坏。这张卡的发动和效果不会被无效化。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: Amplifier-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR2-EN152
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: CP06-EN017
+    set_name: 'Champion Pack: Game Six'
+    rarities:
+    - Common
+  - set_number: LED7-EN043
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBCB-EN157
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SBC1-ENE14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: AST-040
+    set_name: Ancient Sanctuary
+    rarities:
+    - Super Rare
+  de:
+  - set_number: AST-DE040
+    set_name: Ancient Sanctuary
+    rarities:
+    - Super Rare
+  - set_number: DR2-DE152
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: CP06-DE017
+    set_name: 'Champion Pack: Game Six'
+    rarities:
+    - Common
+  - set_number: LED7-DE043
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBCB-DE157
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SBC1-DEE14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP040
+    set_name: Ancient Sanctuary
+    rarities:
+    - Super Rare
+  - set_number: DR2-SP152
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: LED7-SP043
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBCB-SP157
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SBC1-SPE14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR040
+    set_name: Ancient Sanctuary
+    rarities:
+    - Super Rare
+  - set_number: DR2-FR152
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: CP06-FR017
+    set_name: 'Champion Pack: Game Six'
+    rarities:
+    - Common
+  - set_number: LED7-FR043
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBCB-FR157
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SBC1-FRE14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT040
+    set_name: Ancient Sanctuary
+    rarities:
+    - Super Rare
+  - set_number: DR2-IT152
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: CP06-IT017
+    set_name: 'Champion Pack: Game Six'
+    rarities:
+    - Common
+  - set_number: LED7-IT043
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBCB-IT157
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: SBC1-ITE14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT040
+    set_name: Ancient Sanctuary
+    rarities:
+    - Super Rare
+  - set_number: LED7-PT043
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  - set_number: SBC1-PTE14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: 308-040
+    set_name: The Sanctuary in the Sky (set)
+    rarities:
+    - Rare
+  - set_number: EE2-JP152
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Rare
+  - set_number: DP24-JP043
+    set_name: 'Duelist Pack: Duelists of Gloom'
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR040
+    set_name: Ancient Sanctuary
+    rarities:
+    - Super Rare
+  - set_number: HGP2-KR152
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Rare
+  - set_number: DP24-KR043
+    set_name: 'Duelist Pack: Duelists of Gloom'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 126
+master_duel_rarity: N

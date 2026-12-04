@@ -1,0 +1,145 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4869
+password: 26725158
+name:
+  en: Exile of the Wicked
+  de: Exil des Bösen
+  es: Exilio del perverso
+  fr: L'Exile de l'Être Malfaisant
+  it: Esilio degli Spiriti
+  pt: Exílio do Perverso
+  ja: <ruby>悪<rt>あく</rt></ruby><ruby>魔<rt>ま</rt></ruby><ruby>払<rt>ばら</rt></ruby>い
+  ja_romaji: Akumabarai
+  ko: 악마지불
+  ko_rr:
+  zh-TW: 驅除魔鬼
+  zh-CN: 驱除魔鬼
+text:
+  en: |-
+    Destroy all Fiend monsters on the field.
+  de: |-
+    Zerstöre alle Unterweltler-Monster auf dem Spielfeld.
+  es: |-
+    Destruye todos los monstruos Demonio en el Campo.
+  fr: |-
+    Détruisez tous les monstres Démon sur le Terrain.
+  it: |-
+    Distruggi tutti i mostri Demone sul Terreno.
+  pt: |-
+    Destrua todos os monstros Demônio no campo.
+  ja: |-
+    フィールド上の悪魔族モンスターを全て破壊する。
+  ko: |-
+    필드 위의 악마족 몬스터를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    场上的恶魔族怪兽全部破坏。
+card_type: Spell
+property: Normal
+series:
+- Type Destroyer
+images:
+- index: 1
+  image: ExileoftheWicked-TP23-JP-C.png
+  illustration: ExileoftheWicked-TF05-JP-VG-artwork.png
+- index: '1.1'
+  image: ExileoftheWicked-LCKC-EN-UR-1E.png
+  illustration: ExileoftheWicked-TF04-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: GLD2-EN034
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCKC-EN100
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: TP2-004
+    set_name: 'Tournament Pack: 2nd Season'
+    rarities:
+    - Super Rare
+  - set_number: TP4-008
+    set_name: Tournament Pack 4
+    rarities:
+    - Rare
+  de:
+  - set_number: GLD2-DE034
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCKC-DE100
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: GLD2-SP034
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCKC-SP100
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: GLD2-FR034
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCKC-FR100
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: GLD2-IT034
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: LCKC-IT100
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: LCKC-PT100
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: ''
+    set_name: Booster 6
+    rarities:
+    - Common
+  - set_number: B3-47
+    set_name: Booster R3
+    rarities:
+    - Common
+  - set_number: BC-77
+    set_name: Booster Chronicle
+    rarities:
+    - Rare
+  - set_number: DL4-119
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+  - set_number: TP23-JP009
+    set_name: Tournament Pack 2012 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: TP2-KR004
+    set_name: 'Tournament Pack: 2nd Season'
+    rarities:
+    - Super Rare
+  - set_number: TP4-KR008
+    set_name: Tournament Pack 4
+    rarities:
+    - Rare
+  - set_number: TP16-KR009
+    set_name: Tournament Pack 2013 Vol.16
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10986
+master_duel_rarity: N

@@ -1,0 +1,81 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6947
+password: 46031686
+name:
+  en: Damage Polarizer
+  de: Schadenspolarisator
+  es: Polarizador de Daño
+  fr: Polarisateur de Dommages
+  it: Polarizzatore di Danno
+  pt: Polarizador de Dano
+  ja: ダメージ・ポラリライザー
+  ja_romaji: Damēji Porariraizā
+  ko: 데미지 폴러라이저
+  ko_rr:
+  zh-TW: 傷害偏光鏡
+  zh-CN: 伤害偏光镜
+text:
+  en: |-
+    Activate only when an effect that inflicts damage is activated. Negate its activation and effect, and each player draws 1 card.
+  de: |-
+    Aktiviere diese Karte nur, wenn ein Effekt aktiviert wird, der Schaden zufügt. Annulliere seine Aktivierung und seinen Effekt und jeder Spieler zieht 1 Karte.
+  es: |-
+    Activa esta carta sólo cuando un efecto que inflige daño sea activado. Niega su activación y efecto, y cada jugador roba 1 carta.
+  fr: |-
+    Activable uniquement lorsqu'un effet qui inflige des dommages est activé. Annulez son activation et l'effet, et chaque joueur pioche 1 carte.
+  it: |-
+    Attiva solo quando un effetto che infligge danno è attivato. Annulla la sua attivazione ed effetto, e ogni giocatore pesca 1 carta.
+  pt:
+  ja: |-
+    ダメージを与える効果が発動した時に発動する事ができる。その発動と効果を無効にし、お互いのプレイヤーはカードを１枚ドローする。
+  ko: |-
+    데미지를 주는 효과가 발동했을 때, 발동할 수 있다. 그 발동과 효과를 무효로 하고, 양쪽 플레이어는 카드를 1장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    给与伤害的效果发动时才能发动。那个发动和效果无效，双方玩家抽1张卡。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: DamagePolarizer-DP04-EN-UR-1E.jpg
+sets:
+  en:
+  - set_number: DP04-EN029
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: DP04-DE029
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: DP04-SP029
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: DP04-FR029
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: DP04-IT029
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: DP04-JP029
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: DP04-KR029
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Ultra Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 22185
+master_duel_rarity: R

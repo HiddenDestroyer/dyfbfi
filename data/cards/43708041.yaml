@@ -1,0 +1,95 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10433
+password: 43708041
+name:
+  en: Hazy Glory
+  de: Trüber Ruhm
+  es: Gloria Quimérica
+  fr: Gloire Chimérique
+  it: Gloria Chimerica
+  pt: Glória Nebulosa
+  ja: <ruby>陽炎光輪<rt>ヘイズグローリー</rt></ruby>
+  ja_romaji: Heizu Gurōrī
+  ko: 헤이즈글로리
+  ko_rr:
+  zh-TW: 陽炎光輪
+  zh-CN: 阳炎光轮
+text:
+  en: |-
+    You can Normal Summon "Hazy Flame" monsters for 1 less Tribute. You can send this face-up card from the field to the Graveyard to target 1 "Hazy" card in your Graveyard, except "Hazy Glory"; add that target to your hand.
+  de: |-
+    Du kannst „Trübe Flamme“-Monster für 1 Tribut weniger als Normalbeschwörung beschwören. Du kannst diese offene Karte vom Spielfeld auf den Friedhof legen, um 1 „Trübe“-Karte in deinem Friedhof zu wählen, außer „Trüber Ruhm“; füge das gewählte Ziel deiner Hand hinzu.
+  es: |-
+    Puedes Invocar monstruos "Llama Quimérica" de Modo Normal con 1 Sacrificio menos que el requerido normalmente. Puedes mandar al Cementerio esta carta boca arriba en el Campo para seleccionar 1 carta "Quimérica/o" en tu Cementerio, excepto "Gloria Quimérica"; añade ese objetivo a tu mano.
+  fr: |-
+    Vous pouvez Invoquer Normalement des monstres "Flamme Chimérique" avec 1 Sacrifice en moins. Vous pouvez envoyer cette carte face recto depuis le Terrain au Cimetière pour cibler 1 carte "Chimérique" ("Gloire Chimérique" exclu) dans votre Cimetière ; ajoutez la cible à votre main.
+  it: |-
+    Puoi Evocare Normalmente i mostri "Fiamma Chimerica" per 1 Tributo in meno. Puoi mandare questa carta scoperta dal Terreno al Cimitero per scegliere come bersaglio 1 carta "Chimerica" nel tuo Cimitero, eccetto "Gloria Chimerica"; aggiungi quel bersaglio alla tua mano.
+  pt: |-
+    Você pode Invocar por Invocação-Normal monstros "Chama Nebulosa" oferecendo 1 Tributo a menos. Você pode enviar este card com a face para cima do campo para o Cemitério para escolher 1 card "Nebulosa(o)" em seu Cemitério, exceto "Glória Nebulosa"; adicione o alvo à sua mão.
+  ja: |-
+    このカードがフィールド上に存在する限り、自分は「陽炎獣」と名のついたモンスターを召喚する場合に必要なリリースを１体少なくする事ができる。また、フィールド上に表側表示で存在するこのカードを墓地へ送る事で、自分の墓地から「陽炎光輪」以外の「ヘイズ」と名のついたカード１枚を選択して手札に加える。
+  ko: |-
+    이 카드가 필드 위에 존재하는 한, 자신은 "헤이즈비스트"라는 이름이 붙은 몬스터를 일반 소환할 경우에 필요한 릴리스를 1장 줄일 수 있다. 또한, 필드 위에 앞면 표시로 존재하는 이 카드를 묘지로 보내는 것으로, 자신의 묘지에서 "헤이즈글로리" 이외의 "헤이즈"라는 이름이 붙은 카드 1장을 선택하고 패에 넣는다.
+  zh-TW: |-
+    只要此卡存在于场上，可减少释放1只我方召唤冠有「陽炎獸」之名怪兽的场合时必要的怪兽。此外，透过将场上以表侧表示存在的此卡送入墓地，从我方墓地选择1张除「陽炎光輪」以外的冠有「陽炎」之名的卡牌加入手牌。
+  zh-CN: |-
+    只要这张卡在场上存在，自己可以把名字带有「阳炎兽」的怪兽召唤的场合需要的解放减少1只。此外，可以通过把场上表侧表示存在的这张卡送去墓地，从自己墓地选择「阳炎光轮」以外的1张名字带有「阳炎」的卡加入手卡。
+card_type: Trap
+property: Continuous
+series:
+- Hazy
+images:
+- index: 1
+  image: HazyGlory-CBLZ-EN-C-1E.png
+sets:
+  en:
+  - set_number: CBLZ-EN074
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  de:
+  - set_number: CBLZ-DE074
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  es:
+  - set_number: CBLZ-SP074
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  fr:
+  - set_number: CBLZ-FR074
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  it:
+  - set_number: CBLZ-IT074
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  pt:
+  - set_number: CBLZ-PT074
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  ja:
+  - set_number: CBLZ-JP074
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  ko:
+  - set_number: CBLZ-KR074
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: CBLZ-TC074
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 248754
+master_duel_rarity: N

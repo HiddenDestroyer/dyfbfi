@@ -1,0 +1,172 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5837
+password: 35762283
+name:
+  en: Heart of the Underdog
+  de: Herz des Unterlegenen
+  es: Corazón del Oprimido
+  fr: Cœur de l'Opprimé
+  it: Cuore del Perdente
+  pt: Coração do Desfavorecido
+  ja: <ruby>凡<rt>ぼん</rt></ruby><ruby>骨<rt>こつ</rt></ruby>の<ruby>意<rt>い</rt></ruby><ruby>地<rt>じ</rt></ruby>
+  ja_romaji: Bonkotsu no Iji
+  ko: 범골의 의지
+  ko_rr:
+  zh-TW: 凡人的意志
+  zh-CN: 凡骨的意志
+text:
+  en: |-
+    During your Draw Phase, when you draw a Normal Monster(s): You can reveal it; draw 1 more card.
+  de: |-
+    Während deiner Draw Phase, wenn du Normale Monster ziehst: Du kannst sie vorzeigen; ziehe 1 weitere Karte.
+  es: |-
+    Durante tu Draw Phase, cuando robas uno o más Monstruos Normales: puedes mostrar esa o esas cartas; roba 1 carta más.
+  fr: |-
+    Durant votre Draw Phase, lorsque vous piochez un ou plusieurs Monstres Normaux : vous pouvez les révéler ; piochez 1 carte supplémentaire.
+  it: |-
+    Durante la tua Draw Phase, quando peschi uno o più Mostri Normali: puoi rivelarli; pesca 1 altra carta.
+  pt: |-
+    Durante sua Fase de Compra, quando você comprar um ou mais Monstros Normais: você pode revelá-los; compre mais 1 card.
+  ja: |-
+    ドローフェイズにドローしたカードが通常モンスターだった場合、そのカードを相手に見せる事で、自分はカードをもう１枚ドローする事ができる。
+  ko: |-
+    드로우 페이즈에 드로우한 카드가 일반 몬스터였을 경우, 그 카드를 상대에게 보여주는 것으로, 자신은 카드를 1장 더 드로우할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己在自己的抽牌阶段抽牌时，该抽到的卡为通常怪兽的情况下，将该怪兽出示给对手可以发动。自己抽１张。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: HeartoftheUnderdog-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN032
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN032
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: LCYW-EN068
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: IOC-EN032
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-032
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  de:
+  - set_number: DR2-DE032
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE032
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: LCYW-DE068
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: IOC-DE032
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP032
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP032
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: LCYW-SP068
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: IOC-SP032
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR032
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR032
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: LCYW-FR068
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: IOC-FR032
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT032
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT032
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: LCYW-IT068
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: IOC-IT032
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: IOC-PT032
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 306-032
+    set_name: Controller of Chaos
+    rarities:
+    - Common
+  - set_number: SJ2-050
+    set_name: 'Structure Deck: Joey Volume 2'
+    rarities:
+    - Common
+  - set_number: EE2-JP032
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR032
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR032
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: ESP3-KR037
+    set_name: Expansion Pack Vol.3
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 24SP-SC421
+    set_name: Entry Pack 2024 Vol.4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 15795
+master_duel_rarity: R

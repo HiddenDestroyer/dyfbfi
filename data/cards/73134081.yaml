@@ -1,0 +1,147 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4351
+password: 73134081
+name:
+  en: Final Flame
+  de: Ewige Flamme
+  es: Llama Final
+  fr: Flamme Ultime
+  it: Fiamme Finali
+  pt: Chama Final
+  ja: <ruby>火<rt>ひ</rt></ruby>あぶりの<ruby>刑<rt>けい</rt></ruby>
+  ja_romaji: Hiaburi no Kei
+  ko: 화형
+  ko_rr:
+  zh-TW: 火刑
+  zh-CN: 火刑
+text:
+  en: |-
+    Inflict 600 points of damage to your opponent's Life Points.
+  de: |-
+    Füge den Life Points deines Gegners 600 Punkte Schaden zu.
+  es: |-
+    Inflige 600 puntos de daño a los Life Points de tu adversario.
+  fr: |-
+    Inflige 600 points de dommages aux Life Points de votre adversaire.
+  it: |-
+    Infliggi 600 punti di danno ai Life Points del tuo avversario.
+  pt: |-
+    Inflija 600 pontos de dano aos Life Points do seu adversário.
+  ja: |-
+    相手ライフに６００ポイントダメージを与える。
+  ko: |-
+    상대의 라이프 포인트에 600 포인트의 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    给与对方基本分600分伤害。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: FinalFlame-DL2-JP-C.jpg
+  illustration: FinalFlame-TF05-JP-VG-artwork.png
+- index: '1.1'
+  image: FinalFlame-LOB-EN-R-UE-25thAnniversaryEdition.png
+  illustration: FinalFlame-TF04-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: LOB-EN100
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-EN100
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: LOB-100
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: TP3-012
+    set_name: 'Tournament Pack: 3rd Season'
+    rarities:
+    - Common
+  - set_number: LOB-E080
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-A100
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  de:
+  - set_number: LOB-G080
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-DE100
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  es:
+  - set_number: LDD-S100
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-SP100
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  fr:
+  - set_number: LDD-F080
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-FR100
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: LDD-C100
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  it:
+  - set_number: LDD-I080
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-IT100
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  pt:
+  - set_number: LDB-P100
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: LOB-PT100
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Rare
+  ja:
+  - set_number: ''
+    set_name: Vol.2
+    rarities:
+    - Super Rare
+  - set_number: PG-39
+    set_name: Phantom God
+    rarities:
+    - Common
+  - set_number: DL2-069
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K100
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Rare
+  - set_number: TP3-KR012
+    set_name: 'Tournament Pack: 3rd Season'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 507341
+master_duel_rarity: R

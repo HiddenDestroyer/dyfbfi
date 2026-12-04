@@ -1,0 +1,141 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11839
+password: 70899775
+name:
+  en: Pianissimo
+  de: Pianissimo
+  es: Pianissimo
+  fr: Pianissimo
+  it: Pianissimo
+  pt: Pianíssimo
+  ja: ピアニッシモ
+  ja_romaji: Pianisshimo
+  ko: 피아니시모
+  ko_rr:
+  zh-TW: 極弱音
+  zh-CN: 极弱音
+text:
+  en: |-
+    Target 1 face-up monster you control; this turn, that face-up monster's original ATK becomes 100, also that face-up monster cannot be destroyed by battle or card effects.
+  de: |-
+    Wähle 1 offenes Monster, das du kontrollierst; in diesem Spielzug werden die Grund-ATK des offenen Monsters zu 100, zusätzlich kann das offene Monster weder durch Kampf noch durch Karteneffekte zerstört werden.
+  es: |-
+    Selecciona 1 monstruo boca arriba que controles; este turno, el ATK original de ese monstruo boca arriba se convierte en 100, y además ese monstruo boca arriba no puede ser destruido en batalla o por efectos de cartas.
+  fr: |-
+    Ciblez 1 monstre face recto que vous contrôlez ; ce tour, l'ATK d'origine du monstre face recto devient 100, et aussi, le monstre face recto ne peut être détruit ni au combat ni par des effets de carte.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto che controlli; in questo turno, l'ATK originale di quel mostro scoperto diventa 100, inoltre quel mostro scoperto non può essere distrutto in battaglia o dagli effetti delle carte.
+  pt: |-
+    Escolha 1 monstro com a face para cima que você controla; neste turno, o ATK original desse monstro com a face para cima se torna 100 e, além disso, esse monstro com a face para cima não pode ser destruído em batalha ou por efeitos de card.
+  ja: |-
+    ①：自分フィールドの表側表示モンスター１体を対象として発動できる。このターン、その表側表示モンスターの元々の攻撃力は１００になり、戦闘・効果では破壊されない。
+  ko: |-
+    ①: 자신 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 이 턴에, 그 앞면 표시 몬스터의 원래 공격력은 100 이 되고, 전투 / 효과로는 파괴되지 않는다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己场上1只表侧表示怪兽为对象才能发动。这个回合，那只表侧表示怪兽的原本攻击力变成100，不会被战斗·效果破坏。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: Pianissimo-SP17-EN-C-1E.png
+sets:
+  en:
+  - set_number: CORE-EN055
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-EN081
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-EN047
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  de:
+  - set_number: CORE-DE055
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-DE081
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-DE047
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  es:
+  - set_number: CORE-SP055
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-SP081
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-SP047
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  fr:
+  - set_number: CORE-FR055
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-FR081
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-FR047
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  it:
+  - set_number: CORE-IT055
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-IT081
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-IT047
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  pt:
+  - set_number: CORE-PT055
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  - set_number: MP16-PT081
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: SP17-PT047
+    set_name: Star Pack Battle Royal
+    rarities:
+    - Common
+    - Starfoil Rare
+  ja:
+  - set_number: CORE-JP055
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+  ko:
+  - set_number: CORE-KR055
+    set_name: Clash of Rebellions
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 352101
+master_duel_rarity: N

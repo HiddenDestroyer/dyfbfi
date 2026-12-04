@@ -1,0 +1,86 @@
+konami_id: 5279
+password: 32437102
+name:
+  en: Dragonic Attack
+  de: Drachenangriff
+  es: Ataque Dracónico
+  fr: L'Attaque du Dragon
+  it: Attacco Dragonico
+  pt: Ataque Dragônico
+  ja: <ruby>竜魂の力<rt>ドラゴニック・フォース</rt></ruby>
+  ja_romaji: Doragonikku Fōsu
+  ko: 용혼의 힘
+  ko_rr:
+  zh-TW: 龍魂之力
+  zh-CN: 龙魂之力
+text:
+  en: |-
+    This card can only be used to equip Warrior-Type monsters. The equipped monster is treated as Dragon-Type and increases the ATK and DEF of the equipped monster by 500 points.
+  de: |-
+    Nur Monster vom Typ Krieger können mit dieser Karte ausgerüstet werden. Ein Monster, das mit dieser Karte ausgerüstet wird, wird als Monster vom Typ Drache behandelt. Erhöht außerdem die ATK und DEF des ausgerüsteten Monsters um 500 Punkte.
+  es:
+  fr: |-
+    Cette carte ne peut équiper que des monstres de Type Guerrier. Le monstre équipé est traité comme de Type Dragon et augmente son ATK et sa DEF de 500 points.
+  it: |-
+    Questa carta può essere equipaggiata solamente a mostri di Tipo Guerriero. Il mostro equipaggiato è considerato di Tipo Drago e aumenta i suoi ATK e DEF di 500 punti.
+  pt:
+  ja: |-
+    戦士族のみ装備可能。装備モンスターはドラゴン族となり、攻撃力・守備力がそれぞれ５００ポイントアップする。
+  ko: |-
+    전사족만 장착 가능. 장착 몬스터는 드래곤족이 되어, 공격력/수비력은 각각 500 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    战士族才能装备。装备怪兽变成龙族，攻击力·守备力各上升500。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: DragonicAttack-LON-NA-C-UE-Reprint.png
+sets:
+  en:
+  - set_number: LON-EN101
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: LON-101
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: LON-E101
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  de:
+  - set_number: LON-G101
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  fr:
+  - set_number: LDC-F101
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  it:
+  - set_number: LDI-I101
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  ja:
+  - set_number: LN-50
+    set_name: Labyrinth of Nightmare (Japanese)
+    rarities:
+    - Common
+  - set_number: DL3-133
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Common
+  ko:
+  - set_number: LON-KR101
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 8965
+master_duel_rarity: N

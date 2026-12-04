@@ -1,0 +1,178 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5602
+password: 46181000
+name:
+  en: Frontline Base
+  de: Basis an der Front
+  es: Base de Primera Línea
+  fr: Base de la Ligne de Front
+  it: Avamposto
+  pt: Base da Frente
+  ja: <ruby>前<rt>ぜん</rt></ruby><ruby>線<rt>せん</rt></ruby><ruby>基<rt>き</rt></ruby><ruby>地<rt>ち</rt></ruby>
+  ja_romaji: Zensenkichi
+  ko: 전선기지
+  ko_rr:
+  zh-TW: 前線基地
+  zh-CN: 前线基地
+text:
+  en: |-
+    Once per turn: You can Special Summon 1 Level 4 or lower Union monster from your hand.
+  de: |-
+    Einmal pro Spielzug: Du kannst 1 Union-Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deiner Hand beschwören.
+  es: |-
+    Una vez por turno: puedes Invocar de Modo Especial, desde tu mano, 1 monstruo de Unión de Nivel 4 o menor.
+  fr: |-
+    Une fois par tour : vous pouvez Invoquer Spécialement 1 monstre Union de max. Niveau 4 depuis votre main.
+  it: |-
+    Una volta per turno: puoi Evocare Specialmente 1 mostro Unione di Livello 4 o inferiore dalla tua mano.
+  pt: |-
+    Uma vez por turno: você pode Invocar por Invocação-Especial 1 monstro União de Nível 4 ou menos da sua mão.
+  ja: |-
+    １ターンに１度、自分のメインフェイズ時に手札からレベル４以下のユニオンモンスター１体を特殊召喚する事ができる。
+  ko: |-
+    자신의 메인 페이즈에 1번만, 패에서 레벨 4 이하의 유니온 몬스터 1장을 특수 소환할 수 있다. 이 효과는 1턴에 1번밖에 사용할 수 없다.
+  zh-TW: |-
+    1回合1次，可于我方主要阶段从手牌特殊召唤等级4或以下的1只联合怪兽。
+  zh-CN: |-
+    1回合1次，自己的主要阶段时可以从手卡把1只4星以下的同盟怪兽特殊召唤。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: FrontlineBase-SBCB-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR1-EN083
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDMM-EN025
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: SDKS-EN029
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: SBCB-EN075
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: MFC-028
+    set_name: Magician's Force
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE083
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDMM-DE025
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: SDKS-DE029
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: SBCB-DE075
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP083
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDMM-SP025
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: SDKS-SP029
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: SBCB-SP075
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR083
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDMM-FR025
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: SDKS-FR029
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: SBCB-FR075
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT083
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDMM-IT025
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: SDKS-IT029
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: SBCB-IT075
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT083
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDKS-PT029
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  ja:
+  - set_number: 302-028
+    set_name: Advent of Union
+    rarities:
+    - Common
+  - set_number: EE1-JP083
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: SD18-JP024
+    set_name: 'Structure Deck: Machiners Command'
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR028
+    set_name: Magician's Force
+    rarities:
+    - Common
+  - set_number: HGP1-KR083
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: SD18-KR024
+    set_name: 'Structure Deck: Machiners Command'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD18-TC024
+    set_name: 'Structure Deck: Machiners Command'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 17827
+master_duel_rarity: R

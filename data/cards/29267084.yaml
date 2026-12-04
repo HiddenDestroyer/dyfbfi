@@ -1,0 +1,361 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4675
+password: 29267084
+name:
+  en: Shadow Spell
+  de: Schattenzauber
+  es: Hechizo de Sombra
+  fr: Sortilège de l'ombre
+  it: Magia Ombra
+  pt: Feitiço Sombra
+  ja: <ruby>闇<rt>やみ</rt></ruby>の<ruby>呪<rt>じゅ</rt></ruby><ruby>縛<rt>ばく</rt></ruby>
+  ja_romaji: Yami no Jubaku
+  ko: 어둠의 저주
+  ko_rr: Eodum-ui Jeoju
+  zh-TW: 闇之咒縛
+  zh-CN: 暗之咒缚
+text:
+  en: |-
+    Activate this card by targeting 1 face-up monster your opponent controls; it loses 700 ATK, also it cannot attack or change its battle position. When it leaves the field, destroy this card.
+  de: |-
+    Aktiviere diese Karte, indem du 1 offenes Monster wählst, das dein Gegner kontrolliert; es verliert 700 ATK, zusätzlich kann es weder angreifen noch seine Kampfposition ändern. Wenn es das Spielfeld verlässt, zerstöre diese Karte.
+  es: |-
+    Activa esta carta seleccionando 1 monstruo boca arriba que controle tu adversario; éste pierde 700 ATK, y además no puede atacar o cambiar su posición de batalla. Cuando el monstruo deja el Campo, destruye esta carta.
+  fr: |-
+    Activez cette carte en ciblant 1 monstre face recto contrôlé par votre adversaire ; il perd 700 ATK, et aussi, il ne peut ni attaquer ni changer sa position de combat. Lorsqu'il quitte le Terrain, détruisez cette carte.
+  it: |-
+    Attiva questa carta scegliendo come bersaglio 1 mostro scoperto controllato dal tuo avversario; esso perde 700 ATK, inoltre non può attaccare o cambiare la sua posizione. Quando lascia il Terreno, distruggi questa carta.
+  pt: |-
+    Ative este card ao escolher 1 monstro com a face para cima que seu oponente controla; ele perde 700 de ATK e, além disso, ele não pode atacar ou mudar sua posição de batalha. Quando ele deixar o campo, destrua este card.
+  ja: |-
+    相手フィールドの表側表示モンスター１体を対象としてこのカードを発動できる。①：対象のモンスターの攻撃力は７００ダウンし、攻撃できず、表示形式の変更もできない。そのモンスターがフィールドから離れた時にこのカードは破壊される。
+  ko: |-
+    상대 필드의 앞면 표시 몬스터 1장을 대상으로 하고 이 카드를 발동할 수 있다. ①: 대상 몬스터의 공격력은 700 내리고, 공격할 수 없으며, 표시 형식의 변경도 할 수 없다. 그 몬스터가 필드에서 벗어났을 때에 이 카드는 파괴된다.
+  zh-TW: |-
+    可选择对手场上以表侧表示存在的1只怪兽来发动。被选择怪兽的攻击力下降700点，且不可进行攻击、不可改变表示形态。当该怪兽离开场上时，将破坏该卡牌。
+  zh-CN: |-
+    ①：以对方场上1只表侧表示怪兽为对象才能把这张卡发动。那只怪兽的攻击力下降700，不能攻击，也不能作表示形式的变更。那只怪兽从场上离开时这张卡破坏。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: ShadowSpell-SBC2-NA-C-1E.png
+sets:
+  en:
+  - set_number: SKE-041
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Super Rare
+  - set_number: BP01-EN092
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: YS13-EN037
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: YSKR-EN044
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-EN035
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: BP03-EN198
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LDK2-ENK35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: YS18-EN034
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: KC01-EN059
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  - set_number: DT03-EN049
+    set_name: Duel Terminal 3
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: SBC2-ENB17
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  - set_number: 26DE-ENH06
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  de:
+  - set_number: SKE-DE041
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Super Rare
+  - set_number: BP01-DE092
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: YS13-DE037
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: YSKR-DE044
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-DE035
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: BP03-DE198
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LDK2-DEK35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: YS18-DE034
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: 26DE-DEH06
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  es:
+  - set_number: SKE-SP041
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Super Rare
+  - set_number: BP01-SP092
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: YS13-SP037
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: YSKR-SP044
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-SP035
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: BP03-SP198
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LDK2-SPK35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: YS18-SP034
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: 26DE-SPH06
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: SKE-FR041
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Super Rare
+  - set_number: BP01-FR092
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: YS13-FR037
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: YSKR-FR044
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-FR035
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: BP03-FR198
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LDK2-FRK35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: YS18-FR034
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: 26DE-FRH06
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  it:
+  - set_number: SKE-IT041
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Super Rare
+  - set_number: BP01-IT092
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: YS13-IT037
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: YSKR-IT044
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-IT035
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: BP03-IT198
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LDK2-ITK35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: YS18-IT034
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: 26DE-ITH06
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: SKE-PT041
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Super Rare
+  - set_number: YS13-PT037
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: YSKR-PT044
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YS14-PT035
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: BP03-PT198
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: LDK2-PTK35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: YS18-PT034
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  ja:
+  - set_number: L3-09
+    set_name: 'Limited Edition 3: Kaiba Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: KA-35
+    set_name: 'Structure Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SK2-039
+    set_name: 'Structure Deck: Kaiba Volume 2'
+    rarities:
+    - Common
+  - set_number: TP07-JP012
+    set_name: Tournament Pack 2008 Vol.3
+    rarities:
+    - Common
+  - set_number: DT05-JP049
+    set_name: Duel Terminal - Champion of Chaos!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: ST13-JP037
+    set_name: Starter Deck 2013
+    rarities:
+    - Common
+  - set_number: ST14-JP035
+    set_name: Starter Deck 2014
+    rarities:
+    - Common
+  - set_number: SDKS-JP034
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: SSD1-JP020
+    set_name: Speed Start Deck Link Edition
+    rarities:
+    - Common
+  - set_number: KC01-JP059
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  - set_number: YAS3-JP035
+    set_name: 'Original Artwork Duel Set: Kaiba'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: SKE-KR041
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Super Rare
+  - set_number: TP07-KR012
+    set_name: Tournament Pack 2010 Vol.7
+    rarities:
+    - Common
+  - set_number: ST13-KR037
+    set_name: Starter Deck 2013
+    rarities:
+    - Common
+  - set_number: ST14-KR035
+    set_name: Starter Deck 2014
+    rarities:
+    - Common
+  - set_number: SDKS-KR034
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: SSD1-KR020
+    set_name: Speed Start Deck Link Edition
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: ST14-TC037
+    set_name: Duel Starter Deck
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 44
+master_duel_rarity: R

@@ -1,0 +1,100 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 19037
+password: 19544412
+name:
+  en: Ring Announcer
+  de: Ringansager
+  es: Presentador del Combate
+  fr: Annonceur de Ring
+  it: Annunciatore di Boxe
+  pt: Apresentador de Boxe
+  ja: <ruby>選<rt>せん</rt></ruby><ruby>手<rt>しゅ</rt></ruby><ruby>入<rt>にゅう</rt></ruby><ruby>場<rt>じょう</rt></ruby>アナウンス
+  ja_romaji: Senshu Nyūjō Anaunsu
+  ko: 선수입장 아나운스
+  ko_rr:
+  zh-TW: 擂台司儀
+  zh-CN: 选手入场广播
+text:
+  en: |-
+    (This card is always treated as a "Battlin' Boxing" card.)
+    Special Summon 1 "Battlin' Boxer" monster from your hand, then you can destroy Spells/Traps on the field, up to the number of Xyz Monsters you control. You can only activate 1 "Ring Announcer" per turn.
+  de: |-
+    (Diese Karte wird immer als „Unermüdliche Box“-Karte behandelt.)
+    Beschwöre 1 „Unermüdlicher Boxer“-Monster als Spezialbeschwörung von deiner Hand, dann kannst du Zauber/Fallen auf dem Spielfeld bis zur Anzahl der Xyz-Monster zerstören, die du kontrollierst. Du kannst nur 1 „Ringansager“ pro Spielzug aktivieren.
+  es: |-
+    (Esta carta se trata siempre como una carta "Boxeadores").
+    Invoca de Modo Especial 1 monstruo "Boxeador Indómito" desde tu mano, y después puedes destruir Mágicas/Trampas en el Campo, hasta el número de Monstruos Xyz que controlas. Sólo puedes activar 1 "Presentador del Combate" por turno.
+  fr: |-
+    (Cette carte est toujours traitée comme une carte "Boxe Indomptable".)
+    Invoquez Spécialement 1 monstre "Boxeur Indomptable" depuis votre main, puis vous pouvez détruire un nombre de Magies/Pièges sur le Terrain, inférieur ou égal au nombre de Monstres Xyz que vous contrôlez. Vous ne pouvez activer qu'1 "Annonceur de Ring" par tour.
+  it: |-
+    (Questa carta viene sempre considerata come una carta "Pugilistico Indomito".)
+    Evoca Specialmente 1 mostro "Pugile Indomito" dalla tua mano, poi puoi distruggere Magie/Trappole sul Terreno, fino al numero di Mostri Xyz che controlli. Puoi attivare solo 1 "Annunciatore di Boxe" per turno.
+  pt: |-
+    (Este card deve ser sempre considerado como um card "Boxeadores Obstinados".)
+    Invoque por Invocação-Especial 1 monstro "Boxeador Obstinado" da sua mão e, depois, você pode destruir Magias/Armadilhas no campo, até o número de Monstros Xyz que você controla. Você só pode ativar 1 "Apresentador de Boxe" por turno.
+  ja: |-
+    このカード名はルール上「バーニングナックル」カードとしても扱う。このカード名のカードは１ターンに１枚しか発動できない。①：手札から「ＢＫ」モンスター１体を特殊召喚する。その後、自分フィールドのＸモンスターの数までフィールドの魔法・罠カードを破壊できる。
+  ko: |-
+    이 카드명은 룰상 "버닝나클" 카드로도 취급한다. 이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 패에서 "BK(버닝나쿠라)" 몬스터 1장을 특수 소환한다. 그 후, 자신 필드의 엑시즈 몬스터의 수까지 필드의 마법 / 함정 카드를 파괴할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    此卡名在规则上也视为“燃烧拳击”卡。此卡名的卡１回合仅可发动１张。①：从手牌将１只“燃烧拳斗士”怪兽特殊召唤。然后，可将场上的魔法・陷阱卡破坏，数量最多为自己场上的超量怪兽的数量。
+card_type: Spell
+property: Normal
+series:
+- Battlin' Boxing
+images:
+- index: 1
+  image: RingAnnouncer-MZMI-EN-R-1E.png
+sets:
+  en:
+  - set_number: MZMI-EN026
+    set_name: Maze of Millennia
+    rarities:
+    - Rare
+  de:
+  - set_number: MZMI-DE026
+    set_name: Maze of Millennia
+    rarities:
+    - Rare
+  es:
+  - set_number: MZMI-SP026
+    set_name: Maze of Millennia
+    rarities:
+    - Rare
+  fr:
+  - set_number: MZMI-FR026
+    set_name: Maze of Millennia
+    rarities:
+    - Rare
+  it:
+  - set_number: MZMI-IT026
+    set_name: Maze of Millennia
+    rarities:
+    - Rare
+  pt:
+  - set_number: MZMI-PT026
+    set_name: Maze of Millennia
+    rarities:
+    - Rare
+  ja:
+  - set_number: AC03-JP016
+    set_name: Animation Chronicle 2023
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: AC03-KR016
+    set_name: Animation Chronicle 2023
+    rarities:
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DP29-SC077
+    set_name: 'Duelist Pack: Duelists of Brilliance'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 975425
+master_duel_rarity: SR

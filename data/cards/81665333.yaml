@@ -1,0 +1,81 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 9795
+password: 81665333
+name:
+  en: Sound the Retreat!
+  de: Blast zum Rückzug!
+  es: ¡Marca Retirada!
+  fr: Sonnez la Retraite !
+  it: Suonare la Ritirata!
+  pt: Bater em Retirada!
+  ja: <ruby>撤<rt>てっ</rt></ruby><ruby>収<rt>しゅう</rt></ruby><ruby>命<rt>めい</rt></ruby><ruby>令<rt>れい</rt></ruby>
+  ja_romaji: Tesshūmeirei
+  ko: 철수 명령
+  ko_rr:
+  zh-TW: 撤收命令
+  zh-CN: 撤收命令
+text:
+  en: |-
+    Return all monsters you control to the hand.
+  de: |-
+    Gib alle Monster, die du kontrollierst, auf die Hand zurück.
+  es: |-
+    Devuelve a la mano todos los monstruos que controles.
+  fr: |-
+    Renvoyez tous les monstres que vous contrôlez à la main.
+  it: |-
+    Fai ritornare tutti i mostri che controlli nella mano.
+  pt:
+  ja: |-
+    自分フィールド上に存在するモンスターを全て持ち主の手札に戻す。
+  ko: |-
+    자신 필드 위에 존재하는 몬스터를 전부 주인의 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    自己场上存在的怪兽全部回到持有者手卡。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SoundtheRetreat-PHSW-EN-SP-1E.png
+sets:
+  en:
+  - set_number: PHSW-EN077
+    set_name: Photon Shockwave
+    rarities:
+    - Short Print
+  de:
+  - set_number: PHSW-DE077
+    set_name: Photon Shockwave
+    rarities:
+    - Short Print
+  es:
+  - set_number: PHSW-SP077
+    set_name: Photon Shockwave
+    rarities:
+    - Short Print
+  fr:
+  - set_number: PHSW-FR077
+    set_name: Photon Shockwave
+    rarities:
+    - Short Print
+  it:
+  - set_number: PHSW-IT077
+    set_name: Photon Shockwave
+    rarities:
+    - Short Print
+  ja:
+  - set_number: PHSW-JP077
+    set_name: Photon Shockwave
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: PHSW-KR077
+    set_name: Photon Shockwave
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 172067
+master_duel_rarity: N

@@ -1,0 +1,69 @@
+konami_id: 20663
+name:
+  en: Phantasmal Triangular Scale
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>幻<rt>まぼろし</rt></ruby>の<ruby>三<rt>さん</rt></ruby><ruby>角<rt>かく</rt></ruby>スケール
+  ja_romaji: Maboroshi no Sankaku Sukēru
+  ko: 환상의 삼각 스케일
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Send 1 Wyrm Type monster from your hand to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    手札のモンスター（幻竜族）１体を墓地へ送って発動できる。
+  ko: |-
+    패의 몬스터(환룡족) 1장을 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Draw 2 cards. You cannot activate non-Wyrm Type monster effects for the rest of this turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分は２枚ドローする。この効果の発動後、ターン終了時まで自分はモンスター（幻竜族以外）の効果を発動できない。
+  ko: |-
+    자신은 2장 드로우한다. 이 효과의 발동 후, 턴 종료시까지 자신은 몬스터(환룡족 이외)의 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: PhantasmalTriangularScale-RD26S1-JP-SPR.png
+sets:
+  ja:
+  - set_number: RD/KP18-JP054
+    set_name: Dark Matter of Phantoms
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: RD/26S1-JP014
+    set_name: Special Pack 2026 Vol.1
+    rarities:
+    - Super Parallel Rare
+  ko:
+  - set_number: RD/KP18-KR054
+    set_name: Dark Matter of Phantoms
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: RD/EV10-KR017
+    set_name: Event Pack 2026 Vol.2
+    rarities:
+    - Common
+yugipedia_page_id: 1067975

@@ -1,0 +1,185 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6747
+password: 97705809
+name:
+  en: Supercharge
+  de: Superladung
+  es: Súper Carga
+  fr: Super Charge
+  it: Super Carica
+  pt: Super Carga
+  ja: スーパーチャージ
+  ja_romaji: Sūpāchāji
+  ko: 슈퍼 차지
+  ko_rr:
+  zh-TW: 超級充電
+  zh-CN: 超级充电
+text:
+  en: |-
+    If an opponent's monster declares an attack while all monsters you control are Machine "roid" monsters (min. 1): Draw 2 cards.
+  de: |-
+    Wenn dein Gegner einen Angriff deklariert, solange die einzigen Monster, die du kontrollierst, ein oder mehr „roid“-Monster vom Typ Maschine sind: Ziehe 2 Karten.
+  es: |-
+    Si un monstruo del adversario declara un ataque mientras todos los monstruos que controlas son monstruos "roid" Máquina (mín. 1): roba 2 cartas.
+  fr: |-
+    Lorsque votre adversaire déclare une attaque tant que les seuls monstres que vous contrôlez sont des monstres "roid" de Type Machine : piochez 2 cartes.
+  it: |-
+    Quando il tuo avversario dichiara un attacco mentre i soli mostri che controlli sono mostri "roid" di Tipo Macchina: pesca 2 carte.
+  pt: |-
+    Quando seu oponente declarar um ataque enquanto os únicos monstros que você controla forem monstros "roide" (incluindo "Barbaróide, a Máquina de Guerra Definitiva") do Tipo Máquina: compre 2 cards.
+  ja: |-
+    ①：自分フィールドのモンスターが機械族の「ロイド」モンスターのみの場合、相手モンスターの攻撃宣言時に発動できる。自分はデッキから２枚ドローする。
+  ko: |-
+    자신 필드 위에 "로이드"라는 이름이 붙은 기계족 몬스터만 존재할 경우, 상대 몬스터의 공격 선언시에 발동할 수 있다. 자신의 덱에서 카드를 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上的怪兽只有机械族的「机人」怪兽的场合，对方怪兽的攻击宣言时才能发动。自己从卡组抽2张。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: Supercharge-SGX2-EN-C-1E.png
+sets:
+  en:
+  - set_number: POTD-EN056
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: YSDS-EN040
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: DL16-EN017
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: HSRD-EN059
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  - set_number: SGX2-ENB18
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  de:
+  - set_number: POTD-DE056
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: YSDS-DE040
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: DL16-DE017
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: HSRD-DE059
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  - set_number: SGX2-DEB18
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  es:
+  - set_number: POTD-SP056
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: YSDS-SP040
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: DL16-SP017
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: HSRD-SP059
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  - set_number: SGX2-SPB18
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  fr:
+  - set_number: POTD-FR056
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: YSDS-FR040
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: DL16-FR017
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: HSRD-FR059
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  - set_number: SGX2-FRB18
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  it:
+  - set_number: POTD-IT056
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: YSDS-IT040
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: DL16-IT017
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: HSRD-IT059
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  - set_number: SGX2-ITB18
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  pt:
+  - set_number: DL16-PT017
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: HSRD-PT059
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  - set_number: SGX2-PTB18
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  ja:
+  - set_number: POTD-JP056
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+  - set_number: AT11-JP008
+    set_name: Advanced Tournament Pack 2015 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: POTD-KR056
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 14649
+master_duel_rarity: R

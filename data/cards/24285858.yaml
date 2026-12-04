@@ -1,0 +1,115 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7312
+password: 24285858
+name:
+  en: Gladiator's Return
+  de: Rückkehr des Gladiators
+  es: Regreso del Gladiador
+  fr: Le Retour des Gladiateurs
+  it: Ritorno del Gladiatore
+  pt: Retorno do Gladiador
+  ja: グラディアル・リターン
+  ja_romaji: Guradiaru Ritān
+  ko: 글래디얼 리턴
+  ko_rr:
+  zh-TW: 劍鬥回歸
+  zh-CN: 剑斗回归
+text:
+  en: |-
+    Target 3 "Gladiator Beast" cards in your Graveyard; shuffle all 3 targets into the Deck, then draw 1 card.
+  de: |-
+    Wähle 3 „Gladiatorungeheuer“-Karten in deinem Friedhof; mische alle 3 gewählten Ziele ins Deck und ziehe dann 1 Karte.
+  es: |-
+    Selecciona 3 cartas "Bestia Gladiador" en tu Cementerio; baraja los 3 objetivos al Deck, y después roba 1 carta.
+  fr: |-
+    Ciblez 3 cartes "Bête Gladiateur" dans votre Cimetière ; mélangez les 3 cibles dans le Deck, puis piochez 1 carte.
+  it: |-
+    Scegli come bersaglio 3 carte "Gladiatore Bestia" nel tuo Cimitero; mischia tutti e 3 i bersagli nel Deck, poi pesca 1 carta.
+  pt:
+  ja: |-
+    墓地に存在する「剣闘獣」と名のついたカード３枚をデッキに戻す。その後、自分のデッキからカードを１枚ドローする。
+  ko: |-
+    묘지에 존재하는 "검투수"라는 이름이 붙은 카드 3장을 덱으로 되돌린다. 그 후, 자신의 덱에서 카드를 1장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    墓地存在的3张名字带有「剑斗兽」的卡回到卡组。那之后，从自己卡组抽1张卡。
+card_type: Spell
+property: Normal
+series:
+- Gladiator
+images:
+- index: 1
+  image: GladiatorsReturn-RYMP-EN-C-1E.png
+sets:
+  en:
+  - set_number: GLAS-EN059
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: LCGX-EN255
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-EN108
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: GLAS-DE059
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: LCGX-DE255
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-DE108
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: GLAS-SP059
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: RYMP-SP108
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: GLAS-FR059
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: RYMP-FR108
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: GLAS-IT059
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: LCGX-IT255
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-IT108
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: GLAS-JP059
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ko:
+  - set_number: GLAS-KR059
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 539988
+master_duel_rarity: N

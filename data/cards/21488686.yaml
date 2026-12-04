@@ -1,0 +1,81 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7767
+password: 21488686
+name:
+  en: Psychic Rejuvenation
+  de: Psi-Verjüngung
+  es: Rejuvenecimiento Psíquico
+  fr: Guérison Psychique
+  it: Ringiovanimento Psichico
+  pt: Rejuvenescimento Psíquico
+  ja: サイコ・ヒーリング
+  ja_romaji: Saiko Hīringu
+  ko: 사이코 힐링
+  ko_rr:
+  zh-TW: 念力治癒
+  zh-CN: 超能治愈
+text:
+  en: |-
+    Gain 1000 Life Points for each face-up Psychic-Type monster you control.
+  de: |-
+    Du erhältst 1000 Life Points für jedes offene Monster vom Typ Psi, das du kontrollierst.
+  es: |-
+    Gana 1000 Life Points por cada monstruo de Tipo Psíquico que controles.
+  fr: |-
+    Gagnez 1000 Life Points pour chaque monstre de Type Psychique face recto que vous contrôlez.
+  it: |-
+    Guadagna 1000 Life Points per ogni mostro di Tipo Psichico scoperto che controlli.
+  pt:
+  ja: |-
+    自分フィールド上に表側表示で存在するサイキック族モンスター１体につき、自分は１０００ライフポイント回復する。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 사이킥족 몬스터 1장당, 자신은 1000 라이프 포인트를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的念动力族怪兽每有1只，自己回复1000基本分。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: PsychicRejuvenation-TDGS-EN-C-UE.png
+sets:
+  en:
+  - set_number: TDGS-EN071
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  de:
+  - set_number: TDGS-DE071
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  es:
+  - set_number: TDGS-SP071
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  fr:
+  - set_number: TDGS-FR071
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  it:
+  - set_number: TDGS-IT071
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  ja:
+  - set_number: TDGS-JP071
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  ko:
+  - set_number: TDGS-KR071
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 31510
+master_duel_rarity: N

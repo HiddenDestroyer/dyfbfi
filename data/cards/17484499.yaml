@@ -1,0 +1,212 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5360
+password: 17484499
+name:
+  en: Exchange of the Spirit
+  de: Austausch des Geistes
+  es: Inversión de Sepulturas
+  fr: Permutation des Mondes
+  it: Scambio dello Spirito
+  pt: Troca de Espírito
+  ja: <ruby>現<rt>げん</rt></ruby><ruby>世<rt>せ</rt></ruby>と<ruby>冥<rt>めい</rt></ruby><ruby>界<rt>かい</rt></ruby>の<ruby>逆<rt>ぎゃく</rt></ruby><ruby>転<rt>てん</rt></ruby>
+  ja_romaji: Gense to Meikai no Gyakuten
+  ko: 현세와 명계의 역전
+  ko_rr: Hyeonsewa Myeonggye-ui Yeokjeon
+  zh-TW: 現世與冥界的逆轉
+  zh-CN: 现世与冥界的逆转
+text:
+  en: |-
+    If both players have 15 or more cards in their GYs: Pay 1000 LP; each player swaps the cards in their GY with the cards in their Deck, then shuffles their Deck. You can only activate 1 "Exchange of the Spirit" per Duel.
+  de: |-
+    Falls beide Spieler 15 oder mehr Karten in ihren Friedhöfen haben: Zahle 1000 LP; jeder Spieler vertauscht die Karten in seinem Friedhof mit den Karten in seinem Deck, dann mischt er sein Deck. Du kannst nur 1 „Austausch des Geistes“ pro Duell aktivieren.
+  es: |-
+    Si ambos jugadores tienen 15 cartas o más en sus Cementerios: paga 1000 LP; cada jugador cambia las cartas en su Cementerio por las cartas de su Deck, y después baraja su Deck. Sólo puedes activar 1 "Inversión de Sepulturas" por Duelo.
+  fr: |-
+    Si chaque joueur a min. 15 cartes dans son Cimetière : payez 1000 LP ; chaque joueur échange les cartes dans son Cimetière avec les cartes dans son Deck, puis mélange son Deck. Vous ne pouvez activer qu'1 "Permutation des Mondes" par Duel.
+  it: |-
+    Se entrambi i giocatori hanno 15 o più carte nel loro Cimitero: paga 1000 LP; ogni giocatore scambia le carte nel suo Cimitero con le carte nel suo Deck, poi mischia il suo Deck. Puoi attivare solo 1 "Scambio dello Spirito" per Duello.
+  pt: |-
+    Se os dois duelistas tiverem 15 ou mais cards nos seus Cemitérios: pague 1000 PV; cada duelista troca os cards no seu Cemitério com os cards no seu Deck e, depois, embaralha seu Deck. Você só pode ativar 1 "Troca de Espírito" por Duelo.
+  ja: |-
+    このカード名のカードはデュエル中に１枚しか発動できない。①：お互いの墓地のカードがそれぞれ１５枚以上の場合に１０００ＬＰを払って発動できる。お互いのプレイヤーは、それぞれ自身のデッキと墓地のカードを全て入れ替え、その後デッキをシャッフルする。
+  ko: |-
+    이 카드명의 카드는 듀얼 중에 1장밖에 발동할 수 없다. ①: 서로 묘지의 카드가 각각 15장 이상일 경우에 1000 LP를 지불하고 발동할 수 있다. 양쪽 플레이어는, 각각 자신의 덱과 묘지의 카드를 전부 맞바꾸고, 그 후 덱을 셔플한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡在决斗中仅可发动1张。①：双方墓地的卡各有15张以上的情况下，支付1000LP可以发动。双方各自将自身牌组和墓地的卡全部交换（无法被加入牌组的卡则加入额外牌组）。然后，双方将牌组洗牌。
+card_type: Trap
+property: Normal
+series:
+- Exchange of the Spirit
+images:
+- index: 1
+  image: ExchangeoftheSpirit-SBC2-NA-C-1E.png
+  illustration: ExchangeoftheSpirit-MADU-EN-VG-artwork.png
+- index: 2
+  image: ExchangeoftheSpirit-YAC1-JP-UR-MangaStyle-Monochrome.png
+  illustration: ExchangeoftheSpirit-JP-Manga-DM-CA.png
+- index: 3
+  image: ExchangeoftheSpirit-YAC1-JP-UR-MangaStyle-Color.png
+sets:
+  en:
+  - set_number: SP1-EN004
+    set_name: Elemental Energy Sneak Peek Participation Card
+    rarities:
+    - Ultra Rare
+  - set_number: PGL2-EN066
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: DPRP-EN035
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: MAMA-EN032
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: SP1-EN004
+    set_name: Shonen Jump Vol. 4, Issue 2 promotional card
+    rarities:
+    - Ultra Rare
+  - set_number: DLG1-EN100
+    set_name: Dark Legends
+    rarities:
+    - Ultra Rare
+  - set_number: SBC2-ENF17
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  - set_number: RP01-EN099
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  de:
+  - set_number: RP01-DE099
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  - set_number: PGL2-DE066
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: DPRP-DE035
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: MAMA-DE032
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: PGL2-SP066
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: DPRP-SP035
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: MAMA-SP032
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: RP01-FR099
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  - set_number: PGL2-FR066
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: DPRP-FR035
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: MAMA-FR032
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: RP01-IT099
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  - set_number: PGL2-IT066
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: DPRP-IT035
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: MAMA-IT032
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: PGL2-PT066
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: DPRP-PT035
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: MAMA-PT032
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: WJ-04
+    set_name: Weekly Shōnen Jump 2002, Issue 4–5 promotional card
+    rarities:
+    - Ultra Rare
+  - set_number: 15AX-JPM51
+    set_name: 'Duelist Road -Piece of Memory- Side: Yugi Muto'
+    rarities:
+    - Secret Rare
+    - Millennium Rare
+  - set_number: DP17-JP037
+    set_name: "Duelist Pack: Pharaoh's Memories"
+    rarities:
+    - Common
+  - set_number: PGB1-JP049
+    set_name: Prismatic God Box
+    rarities:
+    - Millennium Rare
+  - set_number: DP27-JP029
+    set_name: 'Duelist Pack: Duelists of Pyroxene'
+    rarities:
+    - Common
+  - set_number: ''
+    set_name: Original Artwork Collection
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  ko:
+  - set_number: DP17-KR037
+    set_name: "Duelist Pack: Pharaoh's Memories"
+    rarities:
+    - Common
+  - set_number: 15AX-KRM51
+    set_name: 'Duelist Road -Piece of Memory- Side: Yugi Muto'
+    rarities:
+    - Secret Rare
+    - Millennium Rare
+  - set_number: DP27-KR029
+    set_name: 'Duelist Pack: Duelists of Pyroxene'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26SP-SC121
+    set_name: Tournament Pack 2026 Vol.1 (Simplified Chinese)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 166
+master_duel_rarity: SR

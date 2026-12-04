@@ -1,0 +1,231 @@
+konami_id: 7519
+password: 9622164
+name:
+  en: D.D.R. - Different Dimension Reincarnation
+  de: D.D.R. - Reinkarnation aus einer anderen Dimension
+  es: R.D.D. - Reencarnación de la Dimensión Diferente
+  fr: R.D.D. - Réincarnation d'une Dimension Différente
+  it: D.D.R. - Reincarnazione da una Differente Dimensione
+  pt: D.O.D. - Reencarnação de Outra Dimensão
+  ja: <ruby>Ｄ・Ｄ・Ｒ<rt>ディファレント・ディメンション・リバイバル</rt></ruby>
+  ja_romaji: Difarento Dimenshon Ribaibaru
+  ko: D·D·R
+  ko_rr:
+  zh-TW: D・D・R
+  zh-CN: 异次元复活
+text:
+  en: |-
+    Discard 1 card, then target 1 of your banished monsters; Special Summon it in Attack Position, and equip it with this card. When this card leaves the field, destroy that monster.
+  de: |-
+    Wirf 1 Karte ab und wähle dann 1 deiner verbannten Monster; beschwöre es als Spezialbeschwörung in die Angriffsposition und rüste es mit dieser Karte aus. Wenn diese Karte das Spielfeld verlässt, zerstöre das Monster.
+  es: |-
+    Descarta 1 carta, y después selecciona 1 de tus monstruos desterrados; Invócalo de Modo Especial en Posición de Ataque y equípale esta carta. Cuando esta carta deja el Campo, destruye ese monstruo.
+  fr: |-
+    Défaussez 1 carte, puis ciblez 1 de vos monstres bannis ; Invoquez-le Spécialement en Position d'Attaque, et équipez-le avec cette carte. Lorsque cette carte quitte le Terrain, détruisez le monstre.
+  it: |-
+    Scarta 1 carta, poi scegli come bersaglio 1 dei tuoi mostri banditi; Evocalo Specialmente in Posizione di Attacco, ed equipaggialo con questa carta. Quando questa carta lascia il Terreno, distruggi quel mostro.
+  pt: |-
+    Descarte 1 card e, depois, escolha 1 dos seus monstros banidos; Invoque-o por Invocação-Especial em Posição de Ataque e equipe-o com este card. Quando este card deixar o campo, destrua esse monstro.
+  ja: |-
+    ①：手札を１枚捨て、除外されている自分のモンスター１体を対象としてこのカードを発動できる。そのモンスターを攻撃表示で特殊召喚し、このカードを装備する。このカードがフィールドから離れた時にそのモンスターは破壊される。
+  ko: |-
+    ①: 패를 1장 버리고, 제외되어 있는 자신 몬스터 1장을 대상으로 하여 이 카드를 발동할 수 있다. 그 몬스터를 공격 표시로 특수 소환하고, 이 카드를 장착한다. 이 카드가 필드에서 벗어났을 때에 그 몬스터는 파괴된다.
+  zh-TW: |-
+    可舍弃1张手牌，并选择1只从游戏中除外的我方怪兽发动。被选择的怪兽以表侧攻击表示特殊召唤，并装备此卡。此卡离开场上时，破坏该怪兽。
+  zh-CN: |-
+    ①：舍弃1张手牌，以自己除外状态的1只怪兽为对象可以发动此卡。将该怪兽以攻击表示特殊召唤，装备此卡。此卡从场上离开时该怪兽将被破坏。
+card_type: Spell
+property: Equip
+series:
+- D.D.
+images:
+- index: 1
+  image: DDRDifferentDimensionReincarnation-OP15-EN-C-UE.png
+sets:
+  en:
+  - set_number: SDDE-EN018
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: TU01-EN020
+    set_name: 'Turbo Pack: Booster One'
+    rarities:
+    - Common
+  - set_number: SDDC-EN034
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDCR-EN025
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: SDCL-EN026
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP15-EN017
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  de:
+  - set_number: SDDE-DE018
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: TU01-DE020
+    set_name: 'Turbo Pack: Booster One'
+    rarities:
+    - Common
+  - set_number: SDDC-DE034
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDCR-DE025
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: SDCL-DE026
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP15-DE017
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  es:
+  - set_number: SDDE-SP018
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SDDC-SP034
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDCR-SP025
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: SDCL-SP026
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP15-SP017
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  fr:
+  - set_number: SDDE-FR018
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: TU01-FR020
+    set_name: 'Turbo Pack: Booster One'
+    rarities:
+    - Common
+  - set_number: SDDC-FR034
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDCR-FR025
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: SDCL-FR026
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP15-FR017
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  it:
+  - set_number: SDDE-IT018
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: TU01-IT020
+    set_name: 'Turbo Pack: Booster One'
+    rarities:
+    - Common
+  - set_number: SDDC-IT034
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDCR-IT025
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: SDCL-IT026
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP15-IT017
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  pt:
+  - set_number: SDCR-PT025
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: SDCL-PT026
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP15-PT017
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  ja:
+  - set_number: SD14-JP017
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+  - set_number: SD22-JP032
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  - set_number: SD26-JP025
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: SD32-JP026
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD14-KR017
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+  - set_number: SD22-KR032
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  - set_number: SD26-KR025
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: SD32-KR026
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD22-TC030
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD26-SC025
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: SGD1-SCF17
+    set_name: Classic Times Deck
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 71210
+master_duel_rarity: R

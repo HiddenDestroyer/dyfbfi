@@ -1,0 +1,81 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8209
+password: 99002135
+name:
+  en: Urgent Synthesis
+  de: Dringende Synthese
+  es: Síntesis Urgente
+  fr: Synthèse d'Urgence
+  it: Sintesi Urgente
+  pt: Síntese Urgente
+  ja: <ruby>緊<rt>きん</rt></ruby><ruby>急<rt>きゅう</rt></ruby><ruby>合<rt>ごう</rt></ruby><ruby>成<rt>せい</rt></ruby>
+  ja_romaji: Kinkyū Gōsei
+  ko: 긴급합성
+  ko_rr:
+  zh-TW: 緊急合成
+  zh-CN: 紧急合成
+text:
+  en: |-
+    Return 1 "Iron Core of Koa'ki Meiru" from your Graveyard to the Deck. Special Summon 1 Level 4 or lower "Koa'ki Meiru" monster from your hand or your Graveyard.
+  de: |-
+    Lege 1 „Eisenkern von Koa'ki Meiru“ von deinem Friedhof ins Deck zurück. Beschwöre 1 „Koa'ki Meiru“-Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deiner Hand oder deinem Friedhof.
+  es: |-
+    Devuelve 1 "Núcleo de Hierro de Koa'ki Meiru" desde tu Cementerio a tu deck. Invoca de Modo Especial, desde tu mano o Cementerio, 1 monstruo "Koa'ki Meiru" de Nivel 4 o menor.
+  fr: |-
+    Renvoyez 1 "Noyau d'Énergie Koa'ki Meiru" depuis votre Cimetière au Deck. Invoquez Spécialement 1 monstre "Koa'ki Meiru" de Niveau 4 ou moins depuis votre main ou Cimetière.
+  it: |-
+    Fai ritornare 1 "Nucleo di Ferro di Koa'ki Meiru" dal tuo Cimitero al Deck. Evoca Specialmente 1 mostro "Koa'ki Meiru" di Livello 4 o inferiore dalla tua mano o dal tuo Cimitero.
+  pt:
+  ja: |-
+    自分の墓地に存在する「コアキメイルの鋼核」１枚をデッキに戻して発動する。自分の手札・墓地からレベル４以下の「コアキメイル」と名のついたモンスター１体を特殊召喚する。
+  ko: |-
+    자신의 묘지에 존재하는 "코아키메일의 강철핵" 1장을 덱으로 되돌리고 발동한다. 자신의 패/묘지에서 레벨 4 이하의 "코아키메일"이라는 이름이 붙은 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    让自己墓地存在的1张「核成兽的钢核」回到卡组发动。从自己的手卡·墓地把1只4星以下的名字带有「核成」的怪兽特殊召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: UrgentSynthesis-RGBT-EN-C-1E.png
+sets:
+  en:
+  - set_number: RGBT-EN057
+    set_name: Raging Battle
+    rarities:
+    - Common
+  de:
+  - set_number: RGBT-DE057
+    set_name: Raging Battle
+    rarities:
+    - Common
+  es:
+  - set_number: RGBT-SP057
+    set_name: Raging Battle
+    rarities:
+    - Common
+  fr:
+  - set_number: RGBT-FR057
+    set_name: Raging Battle
+    rarities:
+    - Common
+  it:
+  - set_number: RGBT-IT057
+    set_name: Raging Battle
+    rarities:
+    - Common
+  ja:
+  - set_number: RGBT-JP057
+    set_name: Raging Battle
+    rarities:
+    - Common
+  ko:
+  - set_number: RGBT-KR057
+    set_name: Raging Battle
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 51014
+master_duel_rarity: N

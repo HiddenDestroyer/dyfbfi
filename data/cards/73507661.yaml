@@ -1,0 +1,161 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8356
+password: 73507661
+name:
+  en: Fairy Wind
+  de: Feenwind
+  es: Viento de Hada
+  fr: Fée du Vent
+  it: Vento Fatato
+  pt: Vento Féerico
+  ja: <ruby>妖<rt>よう</rt></ruby><ruby>精<rt>せい</rt></ruby>の<ruby>風<rt>かぜ</rt></ruby>
+  ja_romaji: Yōsei no Kaze
+  ko: 요정의 바람
+  ko_rr:
+  zh-TW: 妖精之風
+  zh-CN: 妖精之风
+text:
+  en: |-
+    Destroy as many face-up Spells/Traps on the field as possible, except this card, and if you do, each player takes damage equal to the total number of cards destroyed by this effect x 300.
+  de: |-
+    Zerstöre so viele offene Zauber/Fallen auf dem Spielfeld wie möglich, außer dieser Karte, und falls du dies tust, erhält jeder Spieler Schaden in Höhe der Gesamtanzahl der durch diesen Effekt zerstörten Karten x 300.
+  es: |-
+    Destruye tantas Mágicas/Trampas boca arriba en el Campo como sea posible, excepto esta carta y, si lo haces, cada jugador recibe daño igual a la cantidad total de cartas destruidas por este efecto x 300.
+  fr: |-
+    Détruisez autant de Magies/Pièges face recto sur le Terrain que possible (cette carte exclue), et si vous le faites, chaque joueur reçoit des dommages égaux au nombre total de cartes détruites par cet effet x 300.
+  it: |-
+    Distruggi tante Magie/Trappole scoperte sul Terreno quante possibile, eccetto questa carta, e, se lo fai, ogni giocatore subisce danni pari al numero totale di carte distrutte da questo effetto x 300.
+  pt: |-
+    Destrua tantos Cards de Magia/Armadilha com a face para cima no campo quanto possível (que não sejam este card) e, se isso acontecer, cada duelista sofre dano igual ao número total de monstros destruídos por este efeito x 300.
+  ja: |-
+    フィールド上に表側表示で存在する魔法・罠カードを全て破壊し、お互いに破壊したカードの枚数×３００ポイントダメージを受ける。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 마법/함정 카드를 전부 파괴하고, 서로 파괴한 카드의 매수 × 300 포인트 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    ①：将场上其他的表侧表示的魔法・陷阱卡全部破坏，双方受到相当于所破坏卡的数量×300的伤害。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: FairyWind-ANPR-JP-R.jpg
+  illustration: FairyWind-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: FairyWind-SBCB-EN-C-1E.png
+  illustration: FairyWind-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: ANPR-EN066
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: AP07-EN027
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: PGL3-EN094
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SBCB-EN018
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  de:
+  - set_number: ANPR-DE066
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: AP07-DE027
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: PGL3-DE094
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SBCB-DE018
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  es:
+  - set_number: ANPR-SP066
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: AP07-SP027
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: PGL3-SP094
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SBCB-SP018
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: ANPR-FR066
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: AP07-FR027
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: PGL3-FR094
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SBCB-FR018
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  it:
+  - set_number: ANPR-IT066
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: AP07-IT027
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: PGL3-IT094
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SBCB-IT018
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: AP07-PT027
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: PGL3-PT094
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  ja:
+  - set_number: ANPR-JP066
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  ko:
+  - set_number: ANPR-KR066
+    set_name: Ancient Prophecy
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: 24SP-SC522
+    set_name: Entry Pack 2024 Vol.5
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 38098
+master_duel_rarity: R

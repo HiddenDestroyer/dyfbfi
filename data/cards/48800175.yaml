@@ -1,0 +1,363 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7508
+password: 48800175
+name:
+  en: The Melody of Awakening Dragon
+  de: Die Melodie des erwachenden Drachen
+  es: La Melodía del Dragón que se Despierta
+  fr: La Mélodie du Réveil des Dragons
+  it: La Melodia del Drago che si Risveglia
+  pt: A Melodia do Despertar do Dragão
+  ja: ドラゴン・<ruby>目<rt>め</rt></ruby><ruby>覚<rt>ざ</rt></ruby>めの<ruby>旋<rt>せん</rt></ruby><ruby>律<rt>りつ</rt></ruby>
+  ja_romaji: Doragon Mezame no Senritsu
+  ko: 드래곤 자각의 선율
+  ko_rr: Deuraegon Jagak-ui Seon-yul
+  zh-TW: 龍・覺醒的旋律
+  zh-CN: 龙之觉醒旋律
+text:
+  en: |-
+    Discard 1 card; add up to 2 Dragon monsters with 3000 or more ATK and 2500 or less DEF from your Deck to your hand.
+  de: |-
+    Wirf 1 Karte ab; füge deiner Hand bis zu 2 Drache-Monster mit 3000 oder mehr ATK und 2500 oder weniger DEF von deinem Deck hinzu.
+  es: |-
+    Descarta 1 carta; añade a tu mano hasta 2 monstruos Dragón en tu Deck con 3000 ATK o más y 2500 DEF o menos.
+  fr: |-
+    Défaussez 1 carte ; ajoutez max. 2 monstres Dragon avec min. 3000 ATK et max. 2500 DEF depuis votre Deck à votre main.
+  it: |-
+    Scarta 1 carta; aggiungi fino a 2 mostri Drago con ATK 3000 o superiore e DEF 2500 o inferiore dal tuo Deck alla tua mano.
+  pt: |-
+    Descarte 1 card; adicione até 2 monstros Dragão com 3000 ou mais de ATK e 2500 ou menos de DEF do seu Deck à sua mão.
+  ja: |-
+    ①：手札を１枚捨てて発動できる。攻撃力３０００以上で守備力２５００以下のドラゴン族モンスターを２体までデッキから手札に加える。
+  ko: |-
+    ①: 패를 1장 버리고 발동할 수 있다. 공격력 3000 이상이고 수비력 2500 이하인 드래곤족 몬스터를 2장까지 덱에서 패에 넣는다.
+  zh-TW: |-
+    可丟棄1張手牌來進行發動。從牌組中抽取最多2張攻擊力3000點以上、守備力2500點以下的龍族怪獸卡加入手牌。
+  zh-CN: |-
+    ①：扔掉1张手牌可以发动。将最多2只攻击力3000以上、守备力2500以下的龙族怪兽从牌组加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: TheMelodyofAwakeningDragon-SDWD-EN-C-1E.png
+  illustration: TheMelodyofAwakeningDragon-MADU-EN-VG-artwork.png
+- index: 2
+  image: TheMelodyofAwakeningDragon-PASO-JP-OP.png
+  illustration: TheMelodyofAwakeningDragon-CA.png
+sets:
+  en:
+  - set_number: CROS-EN091
+    set_name: Crossed Souls
+    rarities:
+    - Super Rare
+  - set_number: OP02-EN024
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: MP16-EN041
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LDK2-ENK26
+    set_name: Legendary Decks II
+    rarities:
+    - Ultra Rare
+  - set_number: LCKC-EN028
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-EN009
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDCB-EN029
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: SDWD-EN022
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  - set_number: SBC2-ENI24
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  de:
+  - set_number: CROS-DE091
+    set_name: Crossed Souls
+    rarities:
+    - Super Rare
+  - set_number: OP02-DE024
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: MP16-DE041
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LDK2-DEK26
+    set_name: Legendary Decks II
+    rarities:
+    - Ultra Rare
+  - set_number: LCKC-DE028
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-DE009
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDCB-DE029
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: SDWD-DE022
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  es:
+  - set_number: CROS-SP091
+    set_name: Crossed Souls
+    rarities:
+    - Super Rare
+  - set_number: OP02-SP024
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: MP16-SP041
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LDK2-SPK26
+    set_name: Legendary Decks II
+    rarities:
+    - Ultra Rare
+  - set_number: LCKC-SP028
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-SP009
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDCB-SP029
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: SDWD-SP022
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  fr:
+  - set_number: CROS-FR091
+    set_name: Crossed Souls
+    rarities:
+    - Super Rare
+  - set_number: OP02-FR024
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: MP16-FR041
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LDK2-FRK26
+    set_name: Legendary Decks II
+    rarities:
+    - Ultra Rare
+  - set_number: LCKC-FR028
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-FR009
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDCB-FR029
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: SDWD-FR022
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  it:
+  - set_number: CROS-IT091
+    set_name: Crossed Souls
+    rarities:
+    - Super Rare
+  - set_number: OP02-IT024
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: MP16-IT041
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LDK2-ITK26
+    set_name: Legendary Decks II
+    rarities:
+    - Ultra Rare
+  - set_number: LCKC-IT028
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-IT009
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDCB-IT029
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: SDWD-IT022
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  pt:
+  - set_number: CROS-PT091
+    set_name: Crossed Souls
+    rarities:
+    - Super Rare
+  - set_number: MP16-PT041
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LDK2-PTK26
+    set_name: Legendary Decks II
+    rarities:
+    - Ultra Rare
+  - set_number: OP02-PT024
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: LCKC-PT028
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-PT009
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: SDCB-PT029
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  - set_number: SDWD-PT022
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  ja:
+  - set_number: GS06-JP013
+    set_name: Gold Series 2014
+    rarities:
+    - Common
+    - Gold Rare
+    - Gold Secret Rare
+  - set_number: SDKS-JP024
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: DP20-JP009
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+  - set_number: RC03-JP036
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Collector's Rare
+  - set_number: SD44-JP029
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+  - set_number: QCCP-JP011
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: SD47-JP022
+    set_name: 'Structure Deck: Advent of the Eyes of Blue'
+    rarities:
+    - Common
+  - set_number: PASO-JPS11
+    set_name: Pride and Soul +1 Expansion Pack
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  ko:
+  - set_number: GS06-KR013
+    set_name: Gold Series 2014
+    rarities:
+    - Common
+    - Gold Rare
+    - Gold Secret Rare
+  - set_number: SDKS-KR024
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: DP20-KR009
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+  - set_number: RC03-KR036
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Extra Secret Rare
+  - set_number: SD44-KR029
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+  - set_number: QCCP-KR011
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: SD47-KR022
+    set_name: 'Structure Deck: Advent of the Eyes of Blue'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: GS06-TC013
+    set_name: Gold Series 2014
+    rarities:
+    - Common
+    - Gold Rare
+    - Gold Secret Rare
+  zh-CN:
+  - set_number: ST20-SCP16
+    set_name: Starter Deck 2020 Deck Enhancement Pack
+    rarities:
+    - Super Rare
+  - set_number: RC03-SC036
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Extra Secret Rare
+  - set_number: DP20-SC009
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+  - set_number: SD47-SC022
+    set_name: 'Structure Deck: Advent of the Eyes of Blue'
+    rarities:
+    - Common
+  - set_number: PASO-SCS11
+    set_name: Pride and Soul +1 Expansion Pack
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 20306
+master_duel_rarity: UR

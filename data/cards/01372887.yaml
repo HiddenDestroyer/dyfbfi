@@ -1,0 +1,244 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10956
+password: 1372887
+name:
+  en: Shared Ride
+  de: Mitfahrgelegenheit
+  es: Viaje Compartido
+  fr: Balade Partagée
+  it: Viaggio Condiviso
+  pt: Carona
+  ja: <ruby>相<rt>あい</rt></ruby><ruby>乗<rt>の</rt></ruby>り
+  ja_romaji: Ainori
+  ko: 합승
+  ko_rr: Hapseung
+  zh-TW: 合乘
+  zh-CN: 同乘
+text:
+  en: |-
+    For the rest of this turn, each time a card(s) is added from the Main Deck or GY to your opponent's hand, except by drawing them, you immediately draw 1 card. You can only activate 1 "Shared Ride" per turn.
+  de: |-
+    Für den Rest dieses Spielzugs, jedes Mal, wenn der Hand deines Gegners eine oder mehr Karten vom Main Deck oder Friedhof hinzugefügt werden, außer durch Ziehen, ziehst du sofort 1 Karte. Du kannst nur 1 „Mitfahrgelegenheit“ pro Spielzug aktivieren.
+  es: |-
+    Por el resto de este turno, cada vez que una o más cartas sean añadidas a la mano de tu adversario desde el Deck Principal o Cementerio, excepto robándolas, inmediatamente tú robas 1 carta. Sólo puedes activar 1 "Viaje Compartido" por turno.
+  fr: |-
+    Le reste de ce tour, chaque fois qu'une ou plusieurs cartes sont ajoutées depuis le Main Deck ou Cimetière à la main de votre adversaire, sauf en les piochant, vous piochez immédiatement 1 carte. Vous ne pouvez activer qu'1 "Balade Partagée" par tour.
+  it: |-
+    Per il resto di questo turno, ogni volta una o più carte vengono aggiunte dal Main Deck o Cimitero alla mano del tuo avversario, eccetto pescandole, tu peschi immediatamente 1 carta. Puoi attivare solo 1 "Viaggio Condiviso" per turno.
+  pt: |-
+    Pelo resto deste turno, sempre que um ou mais cards forem adicionados do Deck Principal ou Cemitério para a mão do seu oponente, exceto ao comprá-los, você imediatamente compra 1 card. Você só pode ativar 1 "Carona" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：このターン、相手がドロー以外の方法でデッキ・墓地からカードを手札に加える度に、自分は１枚ドローする。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 이 턴에, 상대가 드로우 이외의 방법으로 덱 / 묘지에서 카드를 패에 넣을 때마다, 자신은 1장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：此回合，每当对手用抽牌以外的方法从牌组・墓地将卡加入手牌，自己抽1张。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: SharedRide-UT01-JP-SR.png
+  illustration: SharedRide-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: SharedRide-BLGG-EN-UR-1E.png
+  illustration: SharedRide-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: LVAL-EN070
+    set_name: Legacy of the Valiant
+    rarities:
+    - Secret Rare
+  - set_number: MP14-EN231
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-EN084
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SR07-EN033
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: MAGO-EN079
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: BLGG-EN108
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: LVAL-DE070
+    set_name: Legacy of the Valiant
+    rarities:
+    - Secret Rare
+  - set_number: MP14-DE231
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-DE084
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SR07-DE033
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: MAGO-DE079
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: BLGG-DE108
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: LVAL-SP070
+    set_name: Legacy of the Valiant
+    rarities:
+    - Secret Rare
+  - set_number: MP14-SP231
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-SP084
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SR07-SP033
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: MAGO-SP079
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: BLGG-SP108
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: LVAL-FR070
+    set_name: Legacy of the Valiant
+    rarities:
+    - Secret Rare
+  - set_number: MP14-FR231
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-FR084
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SR07-FR033
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: MAGO-FR079
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: BLGG-FR108
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: LVAL-IT070
+    set_name: Legacy of the Valiant
+    rarities:
+    - Secret Rare
+  - set_number: MP14-IT231
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-IT084
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SR07-IT033
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: MAGO-IT079
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: BLGG-IT108
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: LVAL-PT070
+    set_name: Legacy of the Valiant
+    rarities:
+    - Secret Rare
+  - set_number: MP14-PT231
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: PGL3-PT084
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SR07-PT033
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: MAGO-PT079
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: BLGG-PT108
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: LVAL-JP070
+    set_name: Legacy of the Valiant
+    rarities:
+    - Normal Rare
+  - set_number: SR07-JP033
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+  - set_number: UT01-JP050
+    set_name: Utility Selection
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: LVAL-KR070
+    set_name: Legacy of the Valiant
+    rarities:
+    - Normal Rare
+  - set_number: SR07-KR033
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+  - set_number: UT01-KR050
+    set_name: Utility Selection
+    rarities:
+    - Super Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: SD29-SC036
+    set_name: 'Structure Deck: Master of Pendulum'
+    rarities:
+    - Common
+  - set_number: WT02-SCS18
+    set_name: 'Deluxe Duel Set: Maliss'
+    rarities:
+    - Normal Parallel Rare
+  - set_number: UT01-SC050
+    set_name: Utility Selection
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 306500
+master_duel_rarity: SR

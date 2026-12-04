@@ -1,0 +1,142 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 14871
+password: 46271408
+name:
+  en: Sky Striker Maneuver - Scissors Cross
+  de: Himmelsjäger-Manöver - Scherenschneider
+  es: Caza del Cielo Maniobra - Cruce de Tijeras
+  fr: Assaut de l'Air - Manœuvre - Ciseaux Croisés
+  it: Assaltatrice del Cielo Manovra - Taglio a Forbice
+  pt: Força Celeste - Manobra - Cruz Tesoura
+  ja: <ruby>閃<rt>せん</rt></ruby><ruby>刀<rt>とう</rt></ruby><ruby>術<rt>じゅつ</rt></ruby><ruby>式<rt>しき</rt></ruby>－シザーズクロス
+  ja_romaji: Sentōjutsushiki - Shizāzu Kurosu
+  ko: 섬도술식－시저즈크로스
+  ko_rr: Seomdosulsik - Sijeojeukeuroseu
+  zh-TW: 閃刀術式－剪除交刃
+  zh-CN: 闪刀术式－剪除交刃
+text:
+  en: |-
+    If you control no monsters in your Main Monster Zone: Target 1 Level 4 "Sky Striker Ace" monster in your GY; add it to your hand, or if you have 3 or more Spells in your GY, you can Special Summon it instead.
+  de: |-
+    Falls du keine Monster in deiner Main-Monsterzone kontrollierst: Wähle 1 „Himmelsjäger-Ass“-Monster der Stufe 4 in deinem Friedhof; füge es deiner Hand hinzu oder falls du 3 oder mehr Zauber in deinem Friedhof hast, kannst du es stattdessen als Spezialbeschwörung beschwören.
+  es: |-
+    Si no controlas monstruos en tu Zona de Monstruos Principal: selecciona 1 monstruo "Caza del Cielo As" de Nivel 4 en tu Cementerio; añádelo a tu mano o, si tienes 3 o más Mágicas en tu Cementerio, puedes Invocarlo de Modo Especial en su lugar.
+  fr: |-
+    Si vous ne contrôlez aucun monstre dans votre Zone Monstre Main : ciblez 1 monstre "Assaut de l'Air - As" de Niveau 4 dans votre Cimetière ; ajoutez-le à votre main, ou si vous avez min. 3 Magies dans votre Cimetière, vous pouvez l'Invoquer Spécialement à la place.
+  it: |-
+    Se non controlli nessun mostro nella tua Zona Mostri Main: scegli come bersaglio 1 mostro "Assaltatrice del Cielo Asso" di Livello 4 nel tuo Cimitero; aggiungilo alla tua mano o, se hai 3 o più Magie nel tuo Cimitero, puoi invece Evocarlo Specialmente.
+  pt: |-
+    Se você não controlar nenhum monstro na sua Zona de Monstros Principal: escolha 1 monstro "Força Celeste - Ás" de Nível 4 no seu Cemitério; adicione-o à sua mão, ou se você tiver 3 ou mais Magias no seu Cemitério, em vez disso, você pode Invocá-lo por Invocação-Especial.
+  ja: |-
+    ①：自分のメインモンスターゾーンにモンスターが存在しない場合、自分の墓地のレベル４の「閃刀姫」モンスター１体を対象として発動できる。そのモンスターを手札に加える。自分の墓地に魔法カードが３枚以上存在する場合、手札に加えず特殊召喚する事もできる。
+  ko: |-
+    ①: 자신 메인 몬스터 존에 몬스터가 존재하지 않을 경우, 자신 묘지의 레벨 4 의 "섬도희" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 패에 넣는다. 자신 묘지에 마법 카드가 3장 이상 존재할 경우, 패에 넣지 않고 특수 소환할 수도 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己的主要怪兽区域没有怪兽存在的情况下，以自己墓地的1只等级4“闪刀姬”怪兽为对象可以发动。将该怪兽加入手牌。自己墓地存在3张以上的魔法卡的情况下，也可不加入手牌而是改为将其特殊召唤。
+card_type: Spell
+property: Normal
+series:
+- Sky Striker
+images:
+- index: 1
+  image: SkyStrikerManeuverScissorsCross-IGAS-EN-R-1E.png
+sets:
+  en:
+  - set_number: IGAS-ENSP1
+    set_name: Ignition Assault Sneak Peek Participation Card
+    rarities:
+    - Ultra Rare
+  - set_number: IGAS-EN062
+    set_name: Ignition Assault
+    rarities:
+    - Rare
+  de:
+  - set_number: IGAS-DESP1
+    set_name: Ignition Assault Sneak Peek Participation Card
+    rarities:
+    - Ultra Rare
+  - set_number: IGAS-DE062
+    set_name: Ignition Assault
+    rarities:
+    - Rare
+  es:
+  - set_number: IGAS-SPSP1
+    set_name: Ignition Assault Sneak Peek Participation Card
+    rarities:
+    - Ultra Rare
+  - set_number: IGAS-SP062
+    set_name: Ignition Assault
+    rarities:
+    - Rare
+  fr:
+  - set_number: IGAS-FRSP1
+    set_name: Ignition Assault Sneak Peek Participation Card
+    rarities:
+    - Ultra Rare
+  - set_number: IGAS-FR062
+    set_name: Ignition Assault
+    rarities:
+    - Rare
+  it:
+  - set_number: IGAS-ITSP1
+    set_name: Ignition Assault Sneak Peek Participation Card
+    rarities:
+    - Ultra Rare
+  - set_number: IGAS-IT062
+    set_name: Ignition Assault
+    rarities:
+    - Rare
+  pt:
+  - set_number: IGAS-PTSP1
+    set_name: Ignition Assault Sneak Peek Participation Card
+    rarities:
+    - Ultra Rare
+  - set_number: IGAS-PT062
+    set_name: Ignition Assault
+    rarities:
+    - Rare
+  ja:
+  - set_number: IGAS-JP062
+    set_name: Ignition Assault
+    rarities:
+    - Common
+  - set_number: 20YJ-JPN01
+    set_name: Sky Striker Ace Duel Set 2
+    rarities:
+    - Secret Rare
+  - set_number: SLF1-JP054
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  - set_number: DDS2-JP029
+    set_name: 'Deluxe Duel Set: Sky Striker Ace'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: IGAS-KR062
+    set_name: Ignition Assault
+    rarities:
+    - Common
+  - set_number: SLF1-KR054
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  - set_number: DDS1-KR029
+    set_name: 'Deluxe Duel Set: Sky Striker Ace'
+    rarities:
+    - Ultra Rare
+  zh-CN:
+  - set_number: MGP4-SC089
+    set_name: Mega Pack 04
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 669662
+master_duel_rarity: N

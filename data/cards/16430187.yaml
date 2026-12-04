@@ -1,0 +1,203 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4906
+password: 16430187
+name:
+  en: The Reliable Guardian
+  de: Zuverlässiger Beschützer
+  es: El Guardián Fiable
+  fr: Le Gardien Fiable
+  it: Guardiano Affidabile
+  pt: O Guardião de Confiança
+  ja: <ruby>頼<rt>たの</rt></ruby>もしき<ruby>守<rt>しゅ</rt></ruby><ruby>護<rt>ご</rt></ruby><ruby>者<rt>しゃ</rt></ruby>
+  ja_romaji: Tanomoshiki Shugosha
+  ko: 듬직한 수호자
+  ko_rr:
+  zh-TW: 可靠的保衛者
+  zh-CN: 可靠的保卫者
+text:
+  en: |-
+    Increase 1 face-up monster's DEF by 700 points until the end of this turn.
+  de: |-
+    Erhöhe die DEF von 1 offenen Monster bis zum Ende des Spielzugs um 700 Punkte.
+  es: |-
+    Aumenta la DEF de 1 monstruo boca arriba en 700 puntos hasta el final de este turno.
+  fr: |-
+    Augmente la DEF d'1 monstre de 700 points durant le tour où cette carte est Activée.
+  it: |-
+    Aumenta il DEF del mostro selezionato di 700 punti durante il turno in cui questa carta viene attivata.
+  pt: |-
+    Aumente o DEF de 1 monstro à sua escolha em 700 pontos durante o turno em que este card é Activado.
+  ja: |-
+    フィールド上に表側表示で存在するモンスター１体の守備力はエンドフェイズ時まで７００ポイントアップする。
+  ko: |-
+    앞면 표시 몬스터 1장의 수비력을 턴 종료시까지 700 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的1只怪兽的守备力直到结束阶段时上升700。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: TheReliableGuardian-SRL-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: SYE-034
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-EN028
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-EN044
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-EN044
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRL-044
+    set_name: Magic Ruler
+    rarities:
+    - Common
+  - set_number: SRL-044
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SDJ-033
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: MRL-E044
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  de:
+  - set_number: SRL-G044
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SDJ-G033
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SYE-DE034
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-DE028
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-DE044
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: BIJ-S033
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDH-S044
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SYE-SP034
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-SP028
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-SP044
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F044
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: DDJ-F033
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SYE-FR034
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SRL-FR044
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I044
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: MIJ-I033
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SYE-IT034
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SRL-IT044
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: DIJ-P033
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SYE-PT034
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SRL-PT044
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: MR-44
+    set_name: Magic Ruler (Japanese)
+    rarities:
+    - Common
+  - set_number: DL1-033
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: BE1-JP028
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP024
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: SRL-K044
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SDJ-KR033
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SYE-KR034
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: BP1-KR028
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 3489
+master_duel_rarity: N

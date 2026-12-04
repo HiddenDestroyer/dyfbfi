@@ -1,0 +1,115 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6049
+password: 31476755
+name:
+  en: Dust Barrier
+  de: Staubbarriere
+  es: Barrera de Polvo
+  fr: Barrière de Poussière
+  it: Barriera di Polvere
+  pt: Barreira de Poeira
+  ja: <ruby>砂<rt>さ</rt></ruby><ruby>塵<rt>じん</rt></ruby>の<ruby>結<rt>けっ</rt></ruby><ruby>界<rt>かい</rt></ruby>
+  ja_romaji: Sajin no Kekkai
+  ko: 모래 먼지의 결계
+  ko_rr:
+  zh-TW: 沙塵之結界
+  zh-CN: 沙尘之结界
+text:
+  en: |-
+    Face-up Normal Monsters on the field are unaffected by your opponent's Spell Cards. This card is destroyed during your second Standby Phase after activation.
+  de: |-
+    Offene normale Monster auf dem Spielfeld bleiben von Zauberkarten deines Gegners unberührt. Nach der Aktivierung wird diese Karte in deiner 2. darauf folgenden Standby Phase zerstört.
+  es: |-
+    Los Monstruos Normales boca arriba en el Campo no se ven afectados por las Cartas Mágicas de tu adversario. Después de la activación, esta carta es destruida durante tu segunda Standby Phase.
+  fr: |-
+    Les Monstres Normaux face recto sur le Terrain ne sont affectés par aucune Carte Magie de votre adversaire. Cette carte est détruite durant votre deuxième Standby Phase après son activation.
+  it: |-
+    I Mostri Normali scoperti sul Terreno sono immuni dagli effetti delle Carte Magia del tuo avversario. Dopo l'attivazione, questa carta viene distrutta durante la tua seconda Standby Phase.
+  pt: |-
+    Monstros Normais no Campo com a face para cima não são afetados pelos Cards de Magia do seu adversário. Este card é destruído durante a sua segunda Standby Phase depois da activação.
+  ja: |-
+    フィールド上に表側表示で存在する通常モンスターは相手の魔法カードの効果を受けない。このカードは発動後、２回目の自分のスタンバイフェイズ時に破壊される。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 일반 몬스터는 상대의 마법 카드의 효과를 받지 않는다. 이 카드는 발동 후, 2번째 자신의 스텐바이 페이즈시에 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的通常怪兽不受对方的魔法卡的效果影响。这张卡发动后，在第2次的自己的准备阶段时破坏。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: DustBarrier-DR2-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR2-EN200
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: AST-087
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  de:
+  - set_number: AST-DE087
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-DE200
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP087
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-SP200
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR087
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-FR200
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT087
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-IT200
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT087
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  ja:
+  - set_number: 309-032
+    set_name: Pharaoh's Inheritance
+    rarities:
+    - Common
+  - set_number: EE2-JP200
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR087
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: HGP2-KR200
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16454
+master_duel_rarity: N

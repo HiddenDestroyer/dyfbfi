@@ -1,0 +1,130 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 15764
+password: 55766177
+name:
+  en: Fabled Treason
+  de: Sagenhafter Verrat
+  es: Traición Fabulosa
+  fr: Trahison Mythologique
+  it: Il Favoloso Tradimento
+  pt: Traição Mitológica
+  ja: <ruby>弑<rt>し</rt></ruby><ruby>逆<rt>ぎゃく</rt></ruby>の<ruby>魔<rt>ま</rt></ruby><ruby>轟<rt>ごう</rt></ruby><ruby>神<rt>しん</rt></ruby>
+  ja_romaji: Shigyaku no Magōshin
+  ko: 시역의 마굉신
+  ko_rr: Siyeok-ui Magoengsin
+  zh-TW: 弒逆之魔轟神
+  zh-CN: 弑逆之魔轰神
+text:
+  en: |-
+    Target 1 "Fabled" monster in your GY and 1 face-up card on the field; discard 1 card, and if you do, Special Summon that monster from your GY, and if you do that, destroy that card on the field. You can only activate 1 "Fabled Treason" per turn.
+  de: |-
+    Wähle 1 „Sagenhaft“-Monster in deinem Friedhof und 1 offene Karte auf dem Spielfeld; wirf 1 Karte ab und falls du dies tust, beschwöre jenes Monster als Spezialbeschwörung von deinem Friedhof und falls du dies tust, zerstöre jene Karte auf dem Spielfeld. Du kannst nur 1 „Sagenhafter Verrat“ pro Spielzug aktivieren.
+  es: |-
+    Selecciona 1 monstruo "Fabuloso/a" en tu Cementerio y 1 carta boca arriba en el Campo; descarta 1 carta y, si lo haces, Invoca ese monstruo de Modo Especial desde tu Cementerio y, si haces eso, destruye esa carta en el Campo. Sólo puedes activar 1 "Traición Fabulosa" por turno.
+  fr: |-
+    Ciblez 1 monstre "Mythologique" dans votre Cimetière et 1 carte face recto sur le Terrain ; défaussez 1 carte, et si vous le faites, Invoquez Spécialement le monstre depuis votre Cimetière, et si vous faites ça, détruisez la carte sur le Terrain. Vous ne pouvez activer qu'1 "Trahison Mythologique" par tour.
+  it: |-
+    Scegli come bersaglio 1 mostro "Il Favoloso" nel tuo Cimitero e 1 carta scoperta sul Terreno; scarta 1 carta e, se lo fai, Evoca Specialmente quel mostro dal tuo Cimitero e, se fai quello, distruggi quella carta sul Terreno. Puoi attivare solo 1 "Il Favoloso Tradimento" per turno.
+  pt: |-
+    Escolha 1 monstro "Mitológico(a)" no seu Cemitério e 1 card com a face para cima no campo; descarte 1 card e, se isso acontecer, Invoque esse monstro por Invocação-Especial do seu Cemitério e, se isso acontecer, destrua esse card no campo. Você só pode ativar 1 "Traição Mitológica" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分の墓地の「魔轟神」モンスター１体とフィールドの表側表示カード１枚を対象として発動できる。自分の手札を１枚選んで捨て、対象の墓地のモンスターを特殊召喚し、対象のフィールドのカードを破壊する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 묘지의 "마굉신" 몬스터 1장과 필드의 앞면 표시 카드 1장을 대상으로 하고 발동할 수 있다. 자신의 패를 1장 골라 버리고, 대상 묘지의 몬스터를 특수 소환하고, 대상 필드의 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：以自己墓地的1只“魔轰神”怪兽和场上的1张表侧表示卡为对象可以发动。挑选自己的1张手牌舍弃，将对象的墓地的怪兽特殊召唤，将对象的场上的卡破坏。
+card_type: Trap
+property: Normal
+series:
+- Fabled
+images:
+- index: 1
+  image: FabledTreason-MP22-EN-C-1E.png
+sets:
+  en:
+  - set_number: BLVO-EN073
+    set_name: Blazing Vortex
+    rarities:
+    - Common
+  - set_number: MP22-EN041
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  de:
+  - set_number: BLVO-DE073
+    set_name: Blazing Vortex
+    rarities:
+    - Common
+  - set_number: MP22-DE041
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  es:
+  - set_number: BLVO-SP073
+    set_name: Blazing Vortex
+    rarities:
+    - Common
+  - set_number: MP22-SP041
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  fr:
+  - set_number: BLVO-FR073
+    set_name: Blazing Vortex
+    rarities:
+    - Common
+  - set_number: MP22-FR041
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  it:
+  - set_number: BLVO-IT073
+    set_name: Blazing Vortex
+    rarities:
+    - Common
+  - set_number: MP22-IT041
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  pt:
+  - set_number: BLVO-PT073
+    set_name: Blazing Vortex
+    rarities:
+    - Common
+  - set_number: MP22-PT041
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  ja:
+  - set_number: BLVO-JP073
+    set_name: Blazing Vortex
+    rarities:
+    - Common
+  - set_number: TW02-JP026
+    set_name: Terminal World 2
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: BLVO-KR073
+    set_name: Blazing Vortex
+    rarities:
+    - Common
+  - set_number: TW02-KR026
+    set_name: Terminal World 2
+    rarities:
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: MGP5-SC164
+    set_name: Mega Pack 05
+    rarities:
+    - Common
+  - set_number: TW02-SC026
+    set_name: Terminal World 2
+    rarities:
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 714907
+master_duel_rarity: R

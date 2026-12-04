@@ -1,0 +1,251 @@
+konami_id: 5234
+password: 28649820
+name:
+  en: Embodiment of Apophis
+  de: Verkörperung von Apophis
+  es: Encarnación de Apophis
+  fr: L'Incarnation d'Apophis
+  it: Incarnazione di Apophis
+  pt: Encarnação de Apophis
+  ja: アポピスの<ruby>化<rt>け</rt></ruby><ruby>神<rt>しん</rt></ruby>
+  ja_romaji: Apopisu no Keshin
+  ko: 아포피스의 화신
+  ko_rr: Apopiseu-ui Hwasin
+  zh-TW: 阿波菲斯的化身
+  zh-CN: 阿波菲斯的化神
+text:
+  en: |-
+    During the Main Phase: Special Summon this card as a Normal Monster (Reptile/EARTH/Level 4/ATK 1600/DEF 1800) (this card is also still a Trap).
+  de: |-
+    Während der Main Phase: Beschwöre diese Karte als Spezialbeschwörung als Normales Monster (Reptil/ERDE/Stufe 4/ATK 1600/DEF 1800) (diese Karte ist zusätzlich weiterhin eine Falle).
+  es: |-
+    Durante la Main Phase: Invoca esta carta de Modo Especial como un Monstruo Normal (Reptil/TIERRA/Nivel 4/ATK 1600/DEF 1800). (Esta carta también sigue siendo una Trampa).
+  fr: |-
+    Durant la Main Phase : Invoquez Spécialement cette carte comme Monstre Normal (Reptile/TERRE/Niveau 4/ATK 1600/DEF 1800) (cette carte est toujours aussi un Piège).
+  it: |-
+    Durante la Main Phase: Evoca Specialmente questa carta come Mostro Normale (Rettile/TERRA/Livello 4/ATK 1600/DEF 1800) (questa carta è ancora anche una Trappola).
+  pt: |-
+    Durante a Fase Principal: Invoque este card por Invocação-Especial como um Monstro Normal (Réptil/TERRA/Nível 4/ATK 1600/DEF 1800) (este card ainda é considerado uma Armadilha).
+  ja: |-
+    ①：自分・相手のメインフェイズにこのカードを発動できる。このカードは通常モンスター（爬虫類族・地・星４・攻１６００／守１８００）となり、モンスターゾーンに特殊召喚する（罠カードとしても扱う）。
+  ko: |-
+    ①: 자신 / 상대의 메인 페이즈에 이 카드를 발동할 수 있다. 이 카드는 일반 몬스터(파충류족 / 땅 / 레벨 4 / 공 1600 / 수 1800)가 되고, 몬스터 존에 특수 소환한다(함정 카드로도 취급한다).
+  zh-TW:
+  zh-CN: |-
+    ①：在自己・对手的主要阶段可以发动此卡。此卡变为通常怪兽（爬虫类族・地・星4・攻1600/守1800）特殊召唤至怪兽区域（也视为陷阱卡）。
+card_type: Trap
+property: Continuous
+series:
+- Apophis
+- Trap Monster
+images:
+- index: 1
+  image: EmbodimentofApophis-MZTM-EN-R-1E.png
+sets:
+  en:
+  - set_number: SP1-EN003
+    set_name: Cybernetic Revolution Sneak Peek Participation Card
+    rarities:
+    - Ultra Rare
+  - set_number: GLD5-EN050
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: BP02-EN180
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DPBC-EN030
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Rare
+  - set_number: SBCB-EN195
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: MZTM-EN104
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: SP1-EN003
+    set_name: Shonen Jump Vol. 3, Issue 11 promotional card
+    rarities:
+    - Ultra Rare
+  - set_number: DLG1-EN099
+    set_name: Dark Legends
+    rarities:
+    - Super Rare
+  - set_number: DT06-EN097
+    set_name: Duel Terminal 6b
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: SBC2-ENG14
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  - set_number: RP01-EN098
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  de:
+  - set_number: RP01-DE098
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  - set_number: GLD5-DE050
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: BP02-DE180
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DPBC-DE030
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Rare
+  - set_number: SBCB-DE195
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: MZTM-DE104
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+    - Collector's Rare
+  es:
+  - set_number: GLD5-SP050
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: BP02-SP180
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DPBC-SP030
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Rare
+  - set_number: SBCB-SP195
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: MZTM-SP104
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+    - Collector's Rare
+  fr:
+  - set_number: RP01-FR098
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  - set_number: GLD5-FR050
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: BP02-FR180
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DPBC-FR030
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Rare
+  - set_number: SBCB-FR195
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: MZTM-FR104
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+    - Collector's Rare
+  it:
+  - set_number: RP01-IT098
+    set_name: Retro Pack
+    rarities:
+    - Secret Rare
+  - set_number: GLD5-IT050
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: BP02-IT180
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DPBC-IT030
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Rare
+  - set_number: SBCB-IT195
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: MZTM-IT104
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+    - Collector's Rare
+  pt:
+  - set_number: BP02-PT180
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DPBC-PT030
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Rare
+  - set_number: MZTM-PT104
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+    - Collector's Rare
+  ja:
+  - set_number: WJ-03
+    set_name: Weekly Shōnen Jump 2001, Issue 36–37 promotional card
+    rarities:
+    - Ultra Rare
+  - set_number: DT12-JP047
+    set_name: Duel Terminal - Xyz Startup!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DP16-JP029
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Rare
+  - set_number: WPP6-JP013
+    set_name: World Premiere Pack 2025
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KRPR1
+    set_name: Pharaonic Guardian promotional cards
+    rarities:
+    - Secret Rare
+  - set_number: DP16-KR029
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Rare
+  - set_number: WPP6-KR013
+    set_name: World Premiere Pack 2025
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: WPS2-SC041
+    set_name: World Premiere Pack 2025
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 1851
+master_duel_rarity: R

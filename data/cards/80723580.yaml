@@ -1,0 +1,137 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7935
+password: 80723580
+name:
+  en: Giant Trap Hole
+  de: Riesige Fallgrube
+  es: Agujero Trampa Gigante
+  fr: Trappe Géante
+  it: Buco Trappola Gigante
+  pt: Buraco Armadilha Gigante
+  ja: <ruby>大<rt>おお</rt></ruby><ruby>落<rt>お</rt></ruby>とし<ruby>穴<rt>あな</rt></ruby>
+  ja_romaji: Ō Otoshiana
+  ko: 큰 함정 속으로
+  ko_rr: Keun Hamjeong Sok-euro
+  zh-TW: 大落穴
+  zh-CN: 大落穴
+text:
+  en: |-
+    When 2 or more monsters are Special Summoned at the same time: Destroy all monsters on the field.
+  de: |-
+    Wenn 2 oder mehr Monster gleichzeitig als Spezialbeschwörung beschworen werden: Zerstöre alle Monster auf dem Spielfeld.
+  es: |-
+    Cuando 2 o más monstruos son Invocados de Modo Especial al mismo tiempo: destruye todos los monstruos en el Campo.
+  fr: |-
+    Lorsque min. 2 monstres sont Invoqués Spécialement en même temps : détruisez tous les monstres sur le Terrain.
+  it: |-
+    Quando 2 o più mostri vengono Evocati Specialmente nello stesso momento: distruggi tutti i mostri sul Terreno.
+  pt: |-
+    Quando 2 ou mais monstros forem Invocados por Invocação-Especial ao mesmo tempo: destrua todos os monstros no campo.
+  ja: |-
+    同時に２体以上のモンスターが特殊召喚に成功した時に発動できる。フィールド上のモンスターを全て破壊する。
+  ko: |-
+    동시에 2장 이상의 몬스터가 특수 소환에 성공했을 때 발동할 수 있다. 필드 위에 존재하는 몬스터를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    同时有2只以上的怪兽特殊召唤成功时才能发动。场上的怪兽全部破坏。
+card_type: Trap
+property: Normal
+series:
+- Trap Hole
+images:
+- index: 1
+  image: GiantTrapHole-LCJW-EN-C-1E.png
+sets:
+  en:
+  - set_number: CSOC-EN080
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DL16-EN018
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: LCJW-EN276
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  de:
+  - set_number: CSOC-DE080
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DL16-DE018
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: LCJW-DE276
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: CSOC-SP080
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DL16-SP018
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: LCJW-SP276
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: CSOC-FR080
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DL16-FR018
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: LCJW-FR276
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: CSOC-IT080
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DL16-IT018
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: LCJW-IT276
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  pt:
+  - set_number: DL16-PT018
+    set_name: Duelist League 16 participation cards
+    rarities:
+    - Rare
+  - set_number: LCJW-PT276
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  ja:
+  - set_number: CSOC-JP080
+    set_name: Crossroads of Chaos
+    rarities:
+    - Normal Rare
+  - set_number: DE03-JP066
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: CSOC-KR080
+    set_name: Crossroads of Chaos
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 38723
+master_duel_rarity: N

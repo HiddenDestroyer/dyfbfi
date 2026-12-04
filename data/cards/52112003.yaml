@@ -1,0 +1,171 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11425
+password: 52112003
+name:
+  en: Card Advance
+  de: Kartenverbesserung
+  es: Avance de Cartas
+  fr: Carte en Avance
+  it: Avanzata delle Carte
+  pt: Avançar Card
+  ja: カード・アドバンス
+  ja_romaji: Kādo Adobansu
+  ko: 카드 어드밴스
+  ko_rr:
+  zh-TW: 卡片升級
+  zh-CN: 上级卡片
+text:
+  en: |-
+    Look at up to 5 cards from the top of your Deck, then place them on the top of the Deck in any order. You can Tribute Summon 1 monster in addition to your Normal Summon/Set this turn. (You can only gain this effect once per turn.)
+  de: |-
+    Sieh dir die bis zu 5 obersten Karten deines Decks an, dann lege sie in beliebiger Reihenfolge auf das Deck. Du kannst in diesem Spielzug zusätzlich zu deiner Normalbeschwörung / deinem Setzen 1 Monster als Tributbeschwörung beschwören. (Du kannst diesen Effekt nur einmal pro Spielzug erhalten.)
+  es: |-
+    Mira hasta 5 cartas de la parte superior de tu Deck, y después ponlas en la parte superior del Deck en cualquier orden. Puedes Invocar por Sacrificio 1 monstruo además de tu Invocación Normal/Colocación de este turno. (Sólo puedes ganar este efecto una vez por turno).
+  fr: |-
+    Regardez max. 5 cartes du dessus de votre Deck, puis placez-les au-dessus du Deck dans l'ordre de votre choix. Ce tour, vous pouvez Invoquer par Sacrifice 1 monstre en plus de votre Invocation/Pose Normale. (Vous ne pouvez gagner cet effet qu'une fois par tour.)
+  it: |-
+    Guarda fino a 5 carte dalla cima del tuo Deck, poi mettile in cima al Deck in qualsiasi ordine. Puoi Evocare tramite Tributo 1 mostro in aggiunta alla tua Evocazione Normale/Posizionamento in questo turno. (Puoi guadagnare questo effetto una sola volta per turno.)
+  pt: |-
+    Olhe até 5 cards do topo do seu Deck e, depois, coloque-os no topo do Deck em qualquer ordem. Neste turno, você pode Invocar 1 monstro por Invocação-Tributo em adição à sua Invocação-Normal/Baixar (padrão). (Você só pode se aproveitar deste efeito uma vez por turno.)
+  ja: |-
+    ①：自分のデッキの上からカードを５枚まで確認し、好きな順番でデッキの上に戻す。このターン自分は通常召喚に加えて１度だけモンスター１体をアドバンス召喚できる。
+  ko: |-
+    ①: 자신의 덱 위에서 카드를 5장까지 확인하고, 좋아하는 순서대로 덱 위로 되돌린다. 이 턴에 자신은 통상 소환 외에도 1번만 몬스터 1장을 어드밴스 소환할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：从自己的牌组上面确认最多5张卡，以喜欢的顺序放回牌组上面。此回合，自己在通常召唤以外仅可追加1次，在自己的主要阶段将1只怪兽上级召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: CardAdvance-SGX1-EN-C-1E.png
+sets:
+  en:
+  - set_number: BP03-EN185
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS03-ENA24
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: EGS1-EN029
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: SGX1-END16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  de:
+  - set_number: BP03-DE185
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS03-DEA24
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: EGS1-DE029
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: SGX1-DED16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  es:
+  - set_number: BP03-SP185
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS03-SPA24
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: EGS1-SP029
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: SGX1-SPD16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: BP03-FR185
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS03-FRA24
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: EGS1-FR029
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: SGX1-FRD16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  it:
+  - set_number: BP03-IT185
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS03-ITA24
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: EGS1-IT029
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: SGX1-ITD16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: BP03-PT185
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS03-PTA24
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  - set_number: EGS1-PT029
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: SGX1-PTD16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: EP15-JP070
+    set_name: Extra Pack 2015
+    rarities:
+    - Common
+  ko:
+  - set_number: EP15-KR084
+    set_name: Extra Pack 2015
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: EGS1-SC029
+    set_name: "Structure Deck: Egyptian Gods' Advent: Slifer the Sky Dragon & Obelisk the Tormentor"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 316084
+master_duel_rarity: N

@@ -1,0 +1,98 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 17211
+name:
+  en: Magical Stone Excavation
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>法<rt>ほう</rt></ruby><ruby>石<rt>せき</rt></ruby>の<ruby>採<rt>さい</rt></ruby><ruby>掘<rt>くつ</rt></ruby>
+  ja_romaji:
+  ko: 마법돌의 채굴
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Send 2 cards from your hand to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地に魔法カードがある場合、手札２枚を墓地へ送って発動できる。
+  ko: |-
+    자신 묘지에 마법 카드가 있을 경우, 패 2장을 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 1 Spell Card from your Graveyard to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地の魔法カード１枚を選んで手札に加える。
+  ko: |-
+    자신 묘지의 마법 카드 1장을 고르고 패에 넣는다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: MagicalStoneExcavation-RD5TH1-JP-ScR.png
+  illustration: MagicalStoneExcavation-G002-JP-VG-artwork.png
+- index: 2
+  image: MagicalStoneExcavation-RDS23P-JP-UPR.png
+- index: 3
+  image: MagicalStoneExcavation-RDKP27-JP-FORR.png
+sets:
+  ja:
+  - set_number: RD/GRP1-JP029
+    set_name: Gold Rush Pack
+    rarities:
+    - Super Rare
+  - set_number: RD/S23P-JP006
+    set_name: Tournament Battle September 2023 prize card
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: RD/SD0B-JP037
+    set_name: 'Structure Deck: Birth of Hero'
+    rarities:
+    - Common
+  - set_number: RD/5TH1-JP145
+    set_name: 5th Anniversary Pack
+    rarities:
+    - Secret Rare
+  - set_number: RD/KP27-JP002
+    set_name: Jointech of Passion
+    rarities:
+    - Full Over Rush Rare
+  ko:
+  - set_number: RD/GRP1-KR029
+    set_name: Grand Rush Pack
+    rarities:
+    - Super Rare
+  - set_number: RD/EPP1-KR030
+    set_name: Express Pack
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: RD/SC24-KR002
+    set_name: Stella Cup 2024 Finals participation card
+    rarities:
+    - Ultra Rare
+  - set_number: RD/SD0B-KR037
+    set_name: 'Structure Deck: Birth of Hero'
+    rarities:
+    - Common
+  - set_number: RD/5TH1-KR145
+    set_name: 5th Anniversary Pack
+    rarities:
+    - Secret Rare
+yugipedia_page_id: 715707

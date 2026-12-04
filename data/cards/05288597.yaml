@@ -1,0 +1,191 @@
+konami_id: 10670
+password: 5288597
+name:
+  en: Transmodify
+  de: Transmodifizieren
+  es: Transmodificar
+  fr: Transmodification
+  it: Transmodificazione
+  pt: Transmodificar
+  ja: トランスターン
+  ja_romaji: Toransutān
+  ko: 트랜스턴
+  ko_rr: Teuraenseuteon
+  zh-TW: 升級轉變
+  zh-CN: 升级转变
+text:
+  en: |-
+    Send 1 face-up monster you control to the GY; Special Summon from your Deck, 1 monster with the same Type and Attribute as that monster in the GY, but 1 Level higher. You can only activate 1 "Transmodify" per turn.
+  de: |-
+    Lege 1 offenes Monster, das du kontrollierst, auf den Friedhof; beschwöre 1 Monster mit demselben Typ und derselben Eigenschaft wie das Monster im Friedhof, aber 1 Stufe höher, als Spezialbeschwörung von deinem Deck. Du kannst nur 1 „Transmodifizieren“ pro Spielzug aktivieren.
+  es: |-
+    Manda al Cementerio 1 monstruo boca arriba que controles; Invoca de Modo Especial, desde tu Deck, 1 monstruo con el mismo Tipo y Atributo que ese monstruo en el Cementerio, pero con 1 Nivel más. Sólo puedes activar 1 "Transmodificar" por turno.
+  fr: |-
+    Envoyez 1 monstre face recto que vous contrôlez au Cimetière ; Invoquez Spécialement 1 monstre du même Type et Attribut que le monstre dans le Cimetière mais avec 1 Niveau de plus depuis votre Deck. Vous ne pouvez activer qu'1 "Transmodification" par tour.
+  it: |-
+    Manda 1 mostro scoperto che controlli al Cimitero; Evoca Specialmente dal tuo Deck 1 mostro con lo stesso Tipo e Attributo di quel mostro nel Cimitero, ma di 1 Livello superiore. Puoi attivare solo 1 "Transmodificazione" per turno.
+  pt: |-
+    Envie 1 monstro com a face para cima que você controla para o Cemitério; Invoque por Invocação-Especial do seu Deck, 1 monstro com o mesmo Tipo e Atributo que esse monstro no Cemitério, mas de 1 Nível maior. Você só pode ativar 1 "Transmodificar" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドの表側表示モンスター１体を墓地へ送って発動できる。種族・属性が墓地のそのモンスターと同じでレベルが１つ高いモンスター１体をデッキから特殊召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드의 앞면 표시 몬스터 1장을 묘지로 보내고 발동할 수 있다. 묘지의 그 몬스터와 종족 / 속성이 같고, 레벨이 1개 높은 몬스터 1장을 덱에서 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：将自己场上1只表侧表示的怪兽送至墓地可以发动。从牌组中将1只与墓地的该怪兽种族・属性相同且等级高1级的怪兽特殊召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Transmodify-SDSB-EN-C-1E.png
+sets:
+  en:
+  - set_number: JOTL-EN067
+    set_name: Judgment of the Light
+    rarities:
+    - Secret Rare
+  - set_number: MP14-EN106
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: BLLR-EN077
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SDSB-EN029
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  de:
+  - set_number: JOTL-DE067
+    set_name: Judgment of the Light
+    rarities:
+    - Secret Rare
+  - set_number: MP14-DE106
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: BLLR-DE077
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SDSB-DE029
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  es:
+  - set_number: JOTL-SP067
+    set_name: Judgment of the Light
+    rarities:
+    - Secret Rare
+  - set_number: MP14-SP106
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: BLLR-SP077
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SDSB-SP029
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  fr:
+  - set_number: JOTL-FR067
+    set_name: Judgment of the Light
+    rarities:
+    - Secret Rare
+  - set_number: MP14-FR106
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: BLLR-FR077
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SDSB-FR029
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  it:
+  - set_number: JOTL-IT067
+    set_name: Judgment of the Light
+    rarities:
+    - Secret Rare
+  - set_number: MP14-IT106
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: BLLR-IT077
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SDSB-IT029
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  pt:
+  - set_number: JOTL-PT067
+    set_name: Judgment of the Light
+    rarities:
+    - Secret Rare
+  - set_number: MP14-PT106
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: BLLR-PT077
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SDSB-PT029
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  ja:
+  - set_number: JOTL-JP067
+    set_name: Judgment of the Light
+    rarities:
+    - Rare
+  - set_number: SD26-JP026
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: SD35-JP029
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: 21TP-JP312
+    set_name: Tournament Pack 2021 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: JOTL-KR067
+    set_name: Judgment of the Light
+    rarities:
+    - Rare
+  - set_number: SD26-KR026
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: SD35-KR029
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD35-SC029
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: SD26-SC026
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: SCTP-SC033
+    set_name: Entry Pack Volume 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 273699
+master_duel_rarity: SR

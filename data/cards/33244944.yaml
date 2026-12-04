@@ -1,0 +1,177 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5723
+password: 33244944
+name:
+  en: Contract with Exodia
+  de: Vertrag mit Exodia
+  es: Contrato con Exodia
+  fr: Contrat avec Éxodia
+  it: Contratto con Exodia
+  pt: Contrato com Exodia
+  ja: エクゾディアとの<ruby>契<rt>けい</rt></ruby><ruby>約<rt>やく</rt></ruby>
+  ja_romaji: Ekuzodia to no Keiyaku
+  ko: 엑조디아와의 계약
+  ko_rr:
+  zh-TW: 與艾克佐迪亞的契約
+  zh-CN: 与艾克佐迪亚的契约
+text:
+  en: |-
+    If you have all 5 of "Exodia the Forbidden One", "Right Arm of the Forbidden One", "Left Arm of the Forbidden One", "Right Leg of the Forbidden One", and "Left Leg of the Forbidden One" in your Graveyard: Special Summon 1 "Exodia Necross" from your hand.
+  de: |-
+    Falls sich alle der folgenden 5 Karten in deinem Friedhof befinden: „Exodia, die Verbotene“, „Rechter Arm der Verbotenen“, „Linker Arm der Verbotenen“, „Rechtes Bein der Verbotenen“ und „Linkes Bein der Verbotenen“: Beschwöre 1 „Exodia Necross“ als Spezialbeschwörung von deiner Hand.
+  es: |-
+    Si tienes todas las 5 "Exodia, el Prohibido", "Brazo Derecho del Prohibido", "Brazo Izquierdo del Prohibido", "Pierna Derecha del Prohibido" y "Pierna Izquierda del Prohibido" en tu Cementerio: Invoca de Modo Especial, desde tu mano, 1 "Exodia Necross".
+  fr: |-
+    Si vous avez tous les 5 "Éxodia l'Interdit", "Bras Droit de l'Interdit", "Bras Gauche de l'Interdit", "Jambe Droite de l'Interdit" et "Jambe Gauche de l'Interdit" dans votre Cimetière : Invoquez Spécialement 1 "Éxodia Necross" depuis votre main.
+  it: |-
+    Se hai tutti e 5 "Exodia il Proibito", "Braccio Dx del Proibito", "Braccio Sx del Proibito", "Gamba Dx del Proibito" e "Gamba Sx del Proibito" nel tuo Cimitero: Evoca Specialmente 1 "Exodia Necross" dalla tua mano.
+  pt: |-
+    Se você tiver todos os 5 "Exodia, "O Proibido"", "Braço Direito de "O Proibido"", "Braço Esquerdo de "O Proibido"", "Perna Direita de "O Proibido"", e "Perna Esquerda de "O Proibido"" no seu Cemitério: Invoque 1 "Exodia Necross" por Invocação-Especial da sua mão.
+  ja: |-
+    ①：自分の墓地に「封印されしエクゾディア」「封印されし者の右腕」「封印されし者の左腕」「封印されし者の右足」「封印されし者の左足」が存在する場合に発動できる。手札から「エクゾディア・ネクロス」１体を特殊召喚する。
+  ko: |-
+    ①: 자신의 묘지에 "봉인된 엑조디아" "봉인된 자의 오른쪽 팔" "봉인된 자의 왼쪽 팔" "봉인된 자의 오른쪽 다리" "봉인된 자의 왼쪽 다리"가 존재할 경우에 발동할 수 있다. 패에서 "엑조디아 네크로스" 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己墓地有「被封印的艾克佐迪亚」「被封印者的右腕」「被封印者的左腕」「被封印者的右足」「被封印者的左足」存在的场合才能发动。从手卡把1只「艾克佐迪亚的亡灵」特殊召唤。
+card_type: Spell
+property: Normal
+series:
+- Exodia
+images:
+- index: 1
+  image: ContractwithExodia-DCR-NA-C-1E.jpg
+  illustration: ContractwithExodia-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: ContractwithExodia-DCR-EN-C-UE-25thAnniversaryEdition.png
+  illustration: ContractwithExodia-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DR1-EN193
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-EN031
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LDK2-ENY29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: DCR-EN031
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: DCR-031
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE193
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-DE031
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LDK2-DEY29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: DCR-DE031
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP193
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: LDK2-SPY29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: DCR-SP031
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR193
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-FR031
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LDK2-FRY29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: DCR-FR031
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT193
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-IT031
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LDK2-ITY29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: DCR-IT031
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT193
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: LDK2-PTY29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: DCR-PT031
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 304-031
+    set_name: Power of the Guardian
+    rarities:
+    - Common
+  - set_number: EE1-JP193
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: MB01-JP034
+    set_name: Millennium Box Gold Edition
+    rarities:
+    - Millennium Rare
+  ko:
+  - set_number: DCR-KR031
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: HGP1-KR193
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: MB01-KR034
+    set_name: Millennium Deck
+    rarities:
+    - Millennium Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16820
+master_duel_rarity: N

@@ -1,0 +1,373 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 9775
+password: 33904024
+name:
+  en: Shard of Greed
+  de: Scherbe der Gier
+  es: Fragmento de Codicia
+  fr: Fragment de Cupidité
+  it: Scheggia dell'Avidità
+  pt: Fragmento de Ganância
+  ja: <ruby>強<rt>ごう</rt></ruby><ruby>欲<rt>よく</rt></ruby>なカケラ
+  ja_romaji: Gōyoku na Kakera
+  ko: 욕망의 조각
+  ko_rr:
+  zh-TW: 強欲的碎片
+  zh-CN: 强欲之碎片
+text:
+  en: |-
+    Each time you draw a card(s) for your normal draw in your Draw Phase, place 1 Greed Counter on this card. You can send this card with 2 or more Greed Counters to the GY; draw 2 cards.
+  de: |-
+    Jedes Mal, wenn du eine oder mehr Karten als dein normales Ziehen in deiner Draw Phase ziehst, lege 1 Gier-Zählmarke auf diese Karte. Du kannst diese Karte mit 2 oder mehr Gier-Zählmarken auf den Friedhof legen; ziehe 2 Karten.
+  es: |-
+    Cada vez que robes una o más cartas en tu robo normal durante tu Draw Phase, pon 1 Contador de Codicia en esta carta. Puedes mandar al Cementerio esta carta con 2 o más Contadores de Codicia; roba 2 cartas.
+  fr: |-
+    Chaque fois que vous piochez une ou plusieurs cartes pour votre pioche normale durant votre Draw Phase, placez 1 Compteur Cupidité sur cette carte. Vous pouvez envoyer cette carte avec min. 2 Compteurs Cupidité au Cimetière ; piochez 2 cartes.
+  it: |-
+    Ogni volta che tu peschi una o più carte per la tua normale pescata nella tua Draw Phase, metti 1 Segnalino Avidità su questa carta. Puoi mandare questa carta con 2 o più Segnalini Avidità al Cimitero; pesca 2 carte.
+  pt: |-
+    Sempre que você comprar um ou mais cards em sua compra normal na sua Fase de Compra, coloque 1 Marcador de Ganância neste card. Você pode enviar este card com 2 ou mais Marcadores de Ganância para o Cemitério; compre 2 cards.
+  ja: |-
+    ①：このカードが魔法＆罠ゾーンに存在する限り、自分ドローフェイズに通常のドローをする度に、このカードに強欲カウンターを１つ置く。②：強欲カウンターが２つ以上置かれているこのカードを墓地へ送って発動できる。自分は２枚ドローする。
+  ko: |-
+    자신의 드로우 페이즈시에 일반 드로우할 때마다, 이 카드에 욕망 카운터를 1개 놓는다. 욕망 카운터가 2개 이상 얹혀 있는 이 카드를 묘지로 보내는 것으로, 자신의 덱에서 카드를 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要此卡存在于魔法与陷阱区域，每次在自己的抽牌阶段进行通常抽牌，就在此卡上放１个强欲计数物。②：将放有２个以上强欲计数物的此卡送至墓地可以发动。自己从牌组抽２张。
+card_type: Spell
+property: Continuous
+series:
+- Greed
+images:
+- index: 1
+  image: ShardofGreed-TBC1-EN-UPR-LE.png
+sets:
+  en:
+  - set_number: PHSW-EN057
+    set_name: Photon Shockwave
+    rarities:
+    - Secret Rare
+  - set_number: BP02-EN165
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Rare
+    - Mosaic Rare
+  - set_number: YSKR-EN041
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YSYR-EN037
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SS01-ENV01
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Ultra Rare
+  - set_number: EVSD-EN003
+    set_name: Event Pack Speed Duel
+    rarities:
+    - Common
+  - set_number: STP3-EN027
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: TBC1-EN014
+    set_name: The Pot Collection
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: 26DE-ENC03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-ENE04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-ENF05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-ENH04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-ENJ04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-ENK05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  de:
+  - set_number: PHSW-DE057
+    set_name: Photon Shockwave
+    rarities:
+    - Secret Rare
+  - set_number: BP02-DE165
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Rare
+    - Mosaic Rare
+  - set_number: YSKR-DE041
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YSYR-DE037
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SS01-DEV01
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Ultra Rare
+  - set_number: EVSD-DE003
+    set_name: Event Pack Speed Duel
+    rarities:
+    - Common
+  - set_number: STP3-DE027
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: 26DE-DEC03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-DEE04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-DEF05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-DEH04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-DEJ04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-DEK05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  es:
+  - set_number: PHSW-SP057
+    set_name: Photon Shockwave
+    rarities:
+    - Secret Rare
+  - set_number: BP02-SP165
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Rare
+    - Mosaic Rare
+  - set_number: YSKR-SP041
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YSYR-SP037
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SS01-SPV01
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Ultra Rare
+  - set_number: EVSD-SP003
+    set_name: Event Pack Speed Duel
+    rarities:
+    - Common
+  - set_number: STP3-SP027
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: 26DE-SPC03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-SPE04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-SPF05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-SPH04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-SPJ04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-SPK05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: PHSW-FR057
+    set_name: Photon Shockwave
+    rarities:
+    - Secret Rare
+  - set_number: BP02-FR165
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Rare
+    - Mosaic Rare
+  - set_number: YSKR-FR041
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YSYR-FR037
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SS01-FRV01
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Ultra Rare
+  - set_number: EVSD-FR003
+    set_name: Event Pack Speed Duel
+    rarities:
+    - Common
+  - set_number: STP3-FR027
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: 26DE-FRC03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-FRE04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-FRF05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-FRH04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-FRJ04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-FRK05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  it:
+  - set_number: PHSW-IT057
+    set_name: Photon Shockwave
+    rarities:
+    - Secret Rare
+  - set_number: BP02-IT165
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Rare
+    - Mosaic Rare
+  - set_number: YSKR-IT041
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YSYR-IT037
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SS01-ITV01
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Ultra Rare
+  - set_number: EVSD-IT003
+    set_name: Event Pack Speed Duel
+    rarities:
+    - Common
+  - set_number: STP3-IT027
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: 26DE-ITC03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-ITE04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-ITF05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-ITH04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-ITJ04
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: 26DE-ITK05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: BP02-PT165
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Rare
+    - Mosaic Rare
+  - set_number: YSKR-PT041
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: YSYR-PT037
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SS01-PTV01
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Ultra Rare
+  - set_number: EVSD-PT003
+    set_name: Event Pack Speed Duel
+    rarities:
+    - Common
+  - set_number: STP3-PT027
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  ja:
+  - set_number: PHSW-JP057
+    set_name: Photon Shockwave
+    rarities:
+    - Rare
+  - set_number: LG02-JP015
+    set_name: 'Yu-Gi-Oh! Duel Links Legend Deck Guide: Yami Yugi VS Seto Kaiba promotional cards'
+    rarities:
+    - Common
+  - set_number: TBC1-JP014
+    set_name: The Pot Collection
+    rarities:
+    - Ultra Parallel Rare
+  ko:
+  - set_number: PHSW-KR057
+    set_name: Photon Shockwave
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: TBC1-SCS14
+    set_name: The Pot Collection
+    rarities:
+    - Ultra Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 165941
+master_duel_rarity: R

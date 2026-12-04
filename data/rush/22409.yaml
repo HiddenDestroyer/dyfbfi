@@ -1,0 +1,66 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 22409
+name:
+  en: Draco the Wounded
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>手<rt>て</rt></ruby><ruby>負<rt>お</rt></ruby>いドラコ
+  ja_romaji: Teoi Dorako
+  ko: 테오이 드라코
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During your Main Phase that you Normal or Special Summoned this card.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードを召喚・特殊召喚した自分メインフェイズに発動できる。
+  ko: |-
+    이 카드를 일반 소환 / 특수 소환한 자신 메인 페이즈에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 1 "Draco the Rider" or 1 "Vengeful Dragon's Counterattack" from your Graveyard to your hand. If you activate "Vengeful Dragon's Counterattack" on your opponent's next turn, you do not have to send a card from your hand to the Graveyard to meet the requirement.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地の「背乗りドラコ」１体または「反攻の竜撃」１枚を選んで手札に加える。次の相手ターン、自分が「反攻の竜撃」を発動する場合、効果の条件で墓地へ送る手札は必要なくなる。
+  ko: |-
+    자신 묘지의 "세노리 드라코" 1장 또는 "반공의 용격" 1장을 고르고 패에 넣는다. 다음 상대 턴에, 자신이 "반공의 용격"을 발동할 경우, 효과의 조건으로 묘지로 보낼 패는 필요없게 된다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Dragon / Effect
+attribute: DARK
+level: 1
+atk: 0
+def: 1400
+series:
+- Draco
+images:
+- index: 1
+  image: DracotheWounded-RDKP23-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP23-JP004
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP23-KR004
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Common
+yugipedia_page_id: 1152712

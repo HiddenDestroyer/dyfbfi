@@ -1,0 +1,110 @@
+konami_id: 11146
+password: 81231742
+name:
+  en: Sorcerous Spell Wall
+  de: Magischer Zauberwall
+  es: Pared Mágica de Hechicería
+  fr: Mur de Magie Enchanteur
+  it: Muro Magia della Stregoneria
+  pt: Barreira Mágica da Feitiçaria
+  ja: <ruby>破<rt>は</rt></ruby><ruby>邪<rt>じゃ</rt></ruby>の<ruby>魔<rt>ま</rt></ruby><ruby>法<rt>ほう</rt></ruby><ruby>壁<rt>へき</rt></ruby>
+  ja_romaji: Haja no Mahōheki
+  ko: 파사의 마법벽
+  ko_rr:
+  zh-TW: 破邪魔法壁
+  zh-CN: 破邪的魔法壁
+text:
+  en: |-
+    All monsters you control gain 300 ATK during your turn only. All monsters you control gain 300 DEF during your opponent's turn only.
+  de: |-
+    Alle Monster, die du kontrollierst, erhalten nur während deines Spielzugs 300 ATK. Alle Monster, die du kontrollierst, erhalten nur während des Spielzugs deines Gegners 300 DEF.
+  es: |-
+    Todos los monstruos que controles ganan 300 ATK sólo durante tu turno. Todos los monstruos que controles ganan 300 DEF sólo durante el turno de tu adversario.
+  fr: |-
+    Durant votre tour uniquement, tous les monstres que vous contrôlez gagnent 300 ATK. Durant le tour de votre adversaire uniquement, tous les monstres que vous contrôlez gagnent 300 DEF.
+  it: |-
+    Tutti i mostri che controlli guadagnano 300 ATK solamente durante il tuo turno. Tutti i mostri che controlli guadagnano 300 DEF solamente durante il turno del tuo avversario.
+  pt: |-
+    Todos os monstros que você controla ganham 300 de ATK, apenas durante o seu turno. Todos os monstros que você controla ganham 300 de DEF, apenas durante o turno do seu oponente.
+  ja: |-
+    ①：自分フィールドのモンスターは、自分ターンの間は攻撃力が３００アップし、相手ターンの間は守備力が３００アップする。
+  ko: |-
+    ①: 자신 필드의 몬스터는, 자신 턴 동안은 공격력을 300 올리고, 상대 턴 동안은 수비력을 300 올린다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上的怪兽在自己回合内攻击力上升300，对方回合内守备力上升300。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: SorcerousSpellWall-ST14-JP-C.png
+  illustration: SorcerousSpellWall-TFSP-JP-VG-artwork.png
+- index: '1.1'
+  image: SorcerousSpellWall-YS14-EN-C-1E.png
+  illustration: SorcerousSpellWall-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: YS14-EN021
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: 26DE-ENC05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  de:
+  - set_number: YS14-DE021
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: 26DE-DEC05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  es:
+  - set_number: YS14-SP021
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: 26DE-SPC05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: YS14-FR021
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: 26DE-FRC05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  it:
+  - set_number: YS14-IT021
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  - set_number: 26DE-ITC05
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: YS14-PT021
+    set_name: 'Super Starter: Space-Time Showdown'
+    rarities:
+    - Common
+  ja:
+  - set_number: ST14-JP021
+    set_name: Starter Deck 2014
+    rarities:
+    - Common
+  ko:
+  - set_number: ST14-KR021
+    set_name: Starter Deck 2014
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 340184
+master_duel_rarity: N

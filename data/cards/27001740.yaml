@@ -1,0 +1,51 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 14237
+password: 27001740
+name:
+  en: Farm Delivery
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>農<rt>のう</rt></ruby><ruby>園<rt>えん</rt></ruby>からの<ruby>配<rt>はい</rt></ruby><ruby>送<rt>そう</rt></ruby>
+  ja_romaji: Nōen kara no Haisō
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN: 来自农园的配送
+text:
+  en: |-
+    If you control a Normal Monster: Target up to 3 of your banished Normal Monsters; shuffle them into the Deck.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    ①：自分フィールドに通常モンスターが存在する場合、除外されている自分の通常モンスターを３体まで対象として発動できる。そのモンスターをデッキに戻す。
+  ko:
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上有通常怪兽存在的场合，以除外的最多3只自己的通常怪兽为对象才能发动。那些怪兽回到卡组。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: FarmDelivery-YCPC-JP-C.png
+sets:
+  ja:
+  - set_number: YCPC-JP003
+    set_name: Yu-Gi-Oh! Chips
+    rarities:
+    - Common
+    - Millennium Rare
+limit_regulation:
+  tcg: Not yet released
+  ocg: Unlimited
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 580846

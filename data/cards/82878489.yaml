@@ -1,0 +1,96 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4674
+password: 82878489
+name:
+  en: Shine Palace
+  de: Glanzpalast
+  es: Palacio Brillante
+  fr: Château Lumineux
+  it: Palazzo Scintillante
+  pt: Palácio Brilhante
+  ja: シャイン・キャッスル
+  ja_romaji: Shain Kyassuru
+  ko: 샤인 캐슬
+  ko_rr: Syain Kaeseul
+  zh-TW: 閃光城堡
+  zh-CN: 闪光城堡
+text:
+  en: |-
+    Equip only to a LIGHT monster. It gains 700 ATK.
+  de: |-
+    Rüste nur ein LICHT Monster mit dieser Karte aus. Es erhält 700 ATK.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo de LUZ, que gana 700 ATK.
+  fr: |-
+    Équipable uniquement à un monstre LUMIÈRE. Il gagne 700 points d'ATK.
+  it: |-
+    Equipaggia solo ad un mostro LUCE. Esso guadagna 700 ATK.
+  pt:
+  ja: |-
+    光属性モンスターにのみ装備可能。①：装備モンスターの攻撃力は７００アップする。
+  ko: |-
+    빛 속성 몬스터에만 장착 가능. ①: 장착 몬스터의 공격력은 700 올린다.
+  zh-TW:
+  zh-CN: |-
+    仅可装备于光属性怪兽。①：装备怪兽的攻击力上升700。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: ShinePalace-SOVR-EN-R-1E.jpg
+sets:
+  en:
+  - set_number: SOVR-EN091
+    set_name: Stardust Overdrive
+    rarities:
+    - Rare
+  de:
+  - set_number: SOVR-DE091
+    set_name: Stardust Overdrive
+    rarities:
+    - Rare
+  es:
+  - set_number: SOVR-SP091
+    set_name: Stardust Overdrive
+    rarities:
+    - Rare
+  fr:
+  - set_number: SOVR-FR091
+    set_name: Stardust Overdrive
+    rarities:
+    - Rare
+  it:
+  - set_number: SOVR-IT091
+    set_name: Stardust Overdrive
+    rarities:
+    - Rare
+  ja:
+  - set_number: ''
+    set_name: 'Yu-Gi-Oh! Duel Monsters II: Dark Duel Stories promotional cards'
+    rarities:
+    - Ultra Rare
+  - set_number: PE-49
+    set_name: 'Structure Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: 15AX-JPY44
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+  ko:
+  - set_number: 15AX-KRY44
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+  zh-CN:
+  - set_number: 26BZ-SC239
+    set_name: Beyond the Brave Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 5629
+master_duel_rarity: R

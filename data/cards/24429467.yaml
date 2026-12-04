@@ -1,0 +1,124 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 13444
+password: 24429467
+name:
+  en: Mythical Bestiamorph
+  de: Mythisches Ungemorphen
+  es: Bestiamorfa Mítica
+  fr: Bestiamorphe Mythique
+  it: Mitica Bestrasformazione
+  pt: Bestamorfose Mítica
+  ja: <ruby>魔導変換<rt>マジック・バースト</rt></ruby>
+  ja_romaji: Majikku Bāsuto
+  ko: 매직 버스트
+  ko_rr: Maejik Beoseuteu
+  zh-TW: 魔導變換
+  zh-CN: 魔导变换
+text:
+  en: |-
+    Each time an opponent's monster effect is activated, place 1 Spell Counter on this card when that effect resolves. You can send this card with 6 or more Spell Counters to the GY; add 1 Spell from your Deck to your hand. You can only use this effect of "Mythical Bestiamorph" once per turn.
+  de: |-
+    Jedes Mal, wenn ein Monstereffekt eines Gegners aktiviert wird, lege 1 Zauberzählmarke auf diese Karte, wenn der Effekt aufgelöst wird. Du kannst diese Karte mit 6 oder mehr Zauberzählmarken auf den Friedhof legen; füge deiner Hand 1 Zauber von deinem Deck hinzu. Du kannst diesen Effekt von „Mythisches Ungemorphen“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Cada vez que es activado un efecto de un monstruo del adversario, pon 1 Contador Mágico en esta carta cuando ese efecto se resuelva. Puedes mandar al Cementerio esta carta con 6 o más Contadores Mágicos; añade a tu mano, desde tu Deck, 1 Mágica. Sólo puedes usar este efecto de "Bestiamorfa Mítica" una vez por turno.
+  fr: |-
+    Chaque fois qu'un effet de monstre de l'adversaire est activé, placez 1 Compteur Magie sur cette carte lorsque l'effet est résolu. Vous pouvez envoyer cette carte avec min. 6 Compteurs Magie au Cimetière ; ajoutez 1 Magie depuis votre Deck à votre main. Vous ne pouvez utiliser cet effet de "Bestiamorphe Mythique" qu'une fois par tour.
+  it: |-
+    Ogni volta che viene attivato l'effetto di un mostro dell'avversario, metti 1 Segnalino Magia su questa carta quando quell'effetto si risolve. Puoi mandare questa carta con 6 o più Segnalini Magia al Cimitero; aggiungi 1 Magia dal tuo Deck alla tua mano. Puoi utilizzare questo effetto di "Mitica Bestrasformazione" una sola volta per turno.
+  pt: |-
+    Sempre que um efeito de monstro do oponente for ativado, coloque 1 Marcador de Magia neste card quando esse efeito resolver. Você pode enviar este card com 6 ou mais Marcadores de Magia para o Cemitério; adicione 1 Magia do seu Deck à sua mão. Você só pode usar este efeito de "Bestamorfose Mítica" uma vez por turno.
+  ja: |-
+    このカード名の②の効果は１ターンに１度しか使用できない。①：このカードが魔法＆罠ゾーンに存在する限り、相手モンスターの効果が発動する度に、このカードに魔力カウンターを１つ置く。②：魔力カウンターが６つ以上置かれているこのカードを墓地へ送って発動できる。デッキから魔法カード１枚を手札に加える。
+  ko: |-
+    이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 이 카드가 마법 & 함정 존에 존재하는 한, 상대 몬스터의 효과가 발동할 때마다, 이 카드에 마력 카운터를 1개 놓는다. ②: 마력 카운터가 6개 이상 놓여 있는 이 카드를 묘지로 보내고 발동할 수 있다. 덱에서 마법 카드 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的②效果1回合仅可使用1次。①：只要此卡存在于魔法与陷阱区域，每当对手怪兽的效果发动，就在此卡上放1个魔力计数物。②：将放有6个以上魔力计数物的此卡送至墓地可以发动。从牌组将1张魔法卡加入手牌。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: MythicalBestiamorph-SR08-EN-C-1E.png
+sets:
+  en:
+  - set_number: EXFO-EN073
+    set_name: Extreme Force
+    rarities:
+    - Rare
+  - set_number: SR08-EN035
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  de:
+  - set_number: EXFO-DE073
+    set_name: Extreme Force
+    rarities:
+    - Rare
+  - set_number: SR08-DE035
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  es:
+  - set_number: EXFO-SP073
+    set_name: Extreme Force
+    rarities:
+    - Rare
+  - set_number: SR08-SP035
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  fr:
+  - set_number: EXFO-FR073
+    set_name: Extreme Force
+    rarities:
+    - Rare
+  - set_number: SR08-FR035
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  it:
+  - set_number: EXFO-IT073
+    set_name: Extreme Force
+    rarities:
+    - Rare
+  - set_number: SR08-IT035
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  pt:
+  - set_number: EXFO-PT073
+    set_name: Extreme Force
+    rarities:
+    - Rare
+  - set_number: SR08-PT035
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  ja:
+  - set_number: EXFO-JP073
+    set_name: Extreme Force
+    rarities:
+    - Rare
+  - set_number: SR08-JP035
+    set_name: 'Structure Deck R: Lord of Magician'
+    rarities:
+    - Common
+  ko:
+  - set_number: EXFO-KR073
+    set_name: Extreme Force
+    rarities:
+    - Rare
+  - set_number: SR08-KR035
+    set_name: 'Structure Deck R: Lord of Magician'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: NE03-SC105
+    set_name: 'Nature Pack: Righteous Warriors'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 520405
+master_duel_rarity: R

@@ -1,0 +1,113 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11406
+password: 30845999
+name:
+  en: Qlipper Launch
+  de: Qlipper-Start
+  es: Lanzamiento del Qlipper
+  fr: Lancement Qlipper
+  it: Lancio Qlipper
+  pt: Lançamento Qlipper
+  ja: <ruby>起動する機殻<rt>クリフォートラン</rt></ruby>
+  ja_romaji: Kurifōtoran
+  ko: 클리포트란
+  ko_rr:
+  zh-TW: 啟動機殼
+  zh-CN: 起动机壳
+text:
+  en: |-
+    Until the end of this turn, all Normal Summoned/Set "Qli" monsters currently on the field gain 300 ATK, but are unaffected by other Spell/Trap effects, also their effects are negated.
+  de: |-
+    Bis zum Ende dieses Spielzugs erhalten alle als Normalbeschwörung beschworenen/gesetzten „Qli“-Monster, die sich derzeit auf dem Spielfeld befinden, 300 ATK, bleiben aber von anderen Zauber-/Falleneffekten unberührt, zusätzlich werden ihre Effekte annulliert.
+  es: |-
+    Hasta el final de este turno, todos los monstruos "Qli" Invocados de Modo Normal/Colocados en el Campo en este momento ganan 300 ATK, pero no son afectados por los demás efectos de Magia/Trampa, y además sus efectos son negados.
+  fr: |-
+    Jusqu'à la fin de ce tour, tous les monstres "Qli" Invoqués Normalement/Posés actuellement sur le Terrain gagnent 300 ATK, mais ils ne sont pas affectés par d'autres effets de Magie/Piège, et aussi, leurs effets sont annulés.
+  it: |-
+    Fino alla fine di questo turno, tutti i mostri "Qli" Evocati Normalmente/Posizionati attualmente sul Terreno guadagnano 300 ATK, ma sono immuni agli effetti delle altre Magie/Trappole, inoltre i loro effetti sono annullati.
+  pt: |-
+    Até o final deste turno, todos os monstros "Qli" atualmente no campo que foram Invocados por Invocação-Normal/Baixados ganham 300 de ATK, mas não são afetados por outros efeitos de Magia/Armadilha e, além disso, seus efeitos são negados.
+  ja: |-
+    ①：フィールドの通常召喚された「クリフォート」モンスターはターン終了時まで、攻撃力が３００アップし、効果は無効化され、このカード以外の魔法・罠カードの効果を受けない。
+  ko: |-
+    ①: 필드의 통상 소환된 "클리포트" 몬스터는 턴 종료시까지 공격력을 300 올리고, 효과는 무효화되어, 이 카드 이외의 마법 / 함정 카드의 효과를 받지 않는다.
+  zh-TW:
+  zh-CN: |-
+    ①：场上的通常召唤的「机壳」怪兽直到回合结束时攻击力上升300，效果无效化，不受这张卡以外的魔法·陷阱卡的效果影响。
+card_type: Trap
+property: Normal
+series:
+- Qli
+images:
+- index: 1
+  image: QlipperLaunch-MP15-EN-C-1E.png
+sets:
+  en:
+  - set_number: NECH-EN074
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: MP15-EN183
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: NECH-DE074
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: MP15-DE183
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: NECH-SP074
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: MP15-SP183
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: NECH-FR074
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: MP15-FR183
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: NECH-IT074
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: MP15-IT183
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: NECH-PT074
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: MP15-PT183
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: NECH-JP074
+    set_name: The New Challengers
+    rarities:
+    - Common
+  ko:
+  - set_number: NECH-KR074
+    set_name: The New Challengers
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 310297
+master_duel_rarity: N

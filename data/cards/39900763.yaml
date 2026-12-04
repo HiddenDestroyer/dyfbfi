@@ -1,0 +1,114 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11412
+password: 39900763
+name:
+  en: Different Dimension Encounter
+  de: Begegnung mit einer anderen Dimension
+  es: Encuentro en la Dimensión Diferente
+  fr: Rencontre d'une Autre Dimension
+  it: Incontro dall'Altra Dimensione
+  pt: Encontro em Outra Dimensão
+  ja: <ruby>異<rt>い</rt></ruby><ruby>次<rt>じ</rt></ruby><ruby>元<rt>げん</rt></ruby>の<ruby>邂<rt>かい</rt></ruby><ruby>逅<rt>こう</rt></ruby>
+  ja_romaji: Ijigen no Kaikō
+  ko: 이차원의 해후
+  ko_rr:
+  zh-TW: 異次元的邂逅
+  zh-CN: 异次元的邂逅
+text:
+  en: |-
+    If both players have at least 1 banished monster that can be Special Summoned: Each player Special Summons 1 of their banished monsters in face-down Defense Position.
+  de: |-
+    Falls beide Spieler mindestens 1 verbanntes Monster haben, das als Spezialbeschwörung beschworen werden kann: Jeder Spieler beschwört 1 seiner verbannten Monster als Spezialbeschwörung in die verdeckte Verteidigungsposition.
+  es: |-
+    Si ambos jugadores tienen al menos 1 monstruo desterrado que puede ser Invocado de Modo Especial: cada jugador Invoca de Modo Especial 1 de sus monstruos desterrados en Posición de Defensa boca abajo.
+  fr: |-
+    Si chaque joueur a min. 1 monstre banni qui peut être Invoqué Spécialement : chaque joueur Invoque Spécialement 1 de ses monstres bannis en Position de Défense face verso.
+  it: |-
+    Se entrambi i giocatori hanno almeno 1 mostro bandito che può essere Evocato Specialmente: ogni giocatore Evoca Specialmente 1 dei suoi mostri banditi coperto in Posizione di Difesa.
+  pt: |-
+    Se os dois duelistas tiverem pelo menos 1 monstro banido que pode ser Invocado por Invocação-Especial: cada duelista Invoca por Invocação-Especial 1 dos seus monstros banidos, com a face para baixo em Posição de Defesa.
+  ja: |-
+    ①：お互いに、除外されている自分のモンスターが１体以上存在する場合に発動できる。お互いのプレイヤーは、それぞれ除外されている自分のモンスター１体を選んで裏側守備表示で特殊召喚する。
+  ko: |-
+    ①: 서로 제외되어 있는 자신의 몬스터가 1장 이상 존재할 경우에 발동할 수 있다. 양쪽의 플레이어는 각각 제외되어 있는 자신의 몬스터 1장을 고르고 뒷면 수비 표시로 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：双方有除外的自己怪兽1只以上存在的场合才能发动。双方玩家各自选除外的1只自己怪兽里侧守备表示特殊召唤。
+card_type: Trap
+property: Normal
+series:
+- D.D.
+images:
+- index: 1
+  image: DifferentDimensionEncounter-SGX3-EN-C-1E.png
+sets:
+  en:
+  - set_number: NECH-EN080
+    set_name: The New Challengers
+    rarities:
+    - Short Print
+  - set_number: SGX3-ENF18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  de:
+  - set_number: NECH-DE080
+    set_name: The New Challengers
+    rarities:
+    - Short Print
+  - set_number: SGX3-DEF18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  es:
+  - set_number: NECH-SP080
+    set_name: The New Challengers
+    rarities:
+    - Short Print
+  - set_number: SGX3-SPF18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  fr:
+  - set_number: NECH-FR080
+    set_name: The New Challengers
+    rarities:
+    - Short Print
+  - set_number: SGX3-FRF18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  it:
+  - set_number: NECH-IT080
+    set_name: The New Challengers
+    rarities:
+    - Short Print
+  - set_number: SGX3-ITF18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  pt:
+  - set_number: NECH-PT080
+    set_name: The New Challengers
+    rarities:
+    - Short Print
+  - set_number: SGX3-PTF18
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  ja:
+  - set_number: NECH-JP080
+    set_name: The New Challengers
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: NECH-KR080
+    set_name: The New Challengers
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 311754
+master_duel_rarity: R

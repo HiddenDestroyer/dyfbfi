@@ -1,0 +1,89 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 20014
+name:
+  en: Sunset Rebirth
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: サンセットリバース
+  ja_romaji: Sansetto Ribāsu
+  ko: 선셋리버스
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    When your opponent draws a card during their turn, or when a monster(s) on your field is destroyed by an opponent's card effect.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手ターンに相手がドローした時、または自分フィールドのモンスターが相手の効果で破壊された時に発動できる。
+  ko: |-
+    상대 턴에 상대가 드로우했을 때, 또는 자신 필드의 몬스터가 상대의 효과로 파괴되었을 때에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Special Summon 1 monster from your hand or Graveyard to your field in face-down Defense Position. Then, choose up to 3 cards on your field other than this card. This turn, those cards cannot be destroyed by your opponent's card effects.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の手札・墓地のモンスター１体を選び、自分フィールドに裏側守備表示で特殊召喚する。その後、このカード以外の自分フィールドのカードを３枚まで選ぶ。このターン、そのカードは相手の効果では破壊されない。
+  ko: |-
+    자신의 패 / 묘지의 몬스터 1장을 고르고, 자신 필드에 뒷면 수비 표시로 특수 소환한다. 그 후, 이 카드 이외의 자신 필드의 카드를 3장까지 고른다. 이 턴에, 그 카드는 상대의 효과로는 파괴되지 않는다.
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SunsetRebirth-RDORP4-JP-SR.png
+- index: 2
+  image: SunsetRebirth-RD5TH1-JP-UPR.png
+sets:
+  ja:
+  - set_number: RD/KP16-JP066
+    set_name: Transam of Transcendence
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Over Rush Rare
+  - set_number: RD/5TH1-JP011
+    set_name: 5th Anniversary Pack
+    rarities:
+    - Ultra Parallel Rare
+    - Over Rush Rare
+  - set_number: RD/ORP4-JP053
+    set_name: Over Rush Pack 4
+    rarities:
+    - Super Rare
+  ko:
+  - set_number: RD/KP16-KR066
+    set_name: Transam of Transcendence
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Over Rush Rare
+  - set_number: RD/5TH1-KR011
+    set_name: 5th Anniversary Pack
+    rarities:
+    - Ultra Parallel Rare
+    - Over Rush Rare
+  - set_number: RD/ORP4-KR053
+    set_name: Over Rush Pack 4
+    rarities:
+    - Super Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1035869

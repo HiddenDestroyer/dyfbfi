@@ -1,0 +1,171 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5126
+password: 24294108
+name:
+  en: Burning Land
+  de: Brennendes Land
+  es: Tierra Ardiente
+  fr: Terre Embrasée
+  it: Terra Infuocata
+  pt: Terra em Chamas
+  ja: <ruby>燃<rt>も</rt></ruby>えさかる<ruby>大<rt>だい</rt></ruby><ruby>地<rt>ち</rt></ruby>
+  ja_romaji: Moesakaru Daichi
+  ko: 불타오르는 대지
+  ko_rr:
+  zh-TW: 燃燒的大地
+  zh-CN: 燃烧的大地
+text:
+  en: |-
+    When this card is activated: If there are any Field Spell Cards on the field, destroy them. During each player's Standby Phase: The turn player takes 500 damage.
+  de: |-
+    Wenn diese Karte aktiviert wird: Falls Spielfeldzauberkarten auf dem Spielfeld liegen, zerstöre sie. Während der Standby Phase jedes Spielers: Der Zugspieler erhält 500 Schaden.
+  es: |-
+    Cuando esta carta es activada: si existen Cartas Mágicas de Campo en el Campo, destrúyelas. Durante la Standby Phase: el jugador en turno recibe 500 de daño.
+  fr: |-
+    Lorsque cette carte est activée : s'il y a des Cartes Magie de Terrain sur le Terrain, détruisez-les. Durant la Standby Phase de chaque joueur : le joueur du tour reçoit 500 points de dommages.
+  it: |-
+    Quando questa carta viene attivata: se ci sono Carte Magia Terreno sul Terreno, distruggile. Durante la Standby Phase di ogni giocatore: il giocatore di turno subisce 500 danni.
+  pt: |-
+    Quando este card for ativado: se houver Cards de Magia de Campo no campo, destrua-os. Durante a Fase de Apoio de cada duelista: o duelista do turno sofre 500 de dano.
+  ja: |-
+    このカードの発動時に、フィールド上のフィールド魔法カードを全て破壊する。また、お互いのスタンバイフェイズ時、ターンプレイヤーは５００ポイントダメージを受ける。
+  ko: |-
+    ①: 이 카드의 발동시의 효과 처리로서, 필드의 필드 마법 카드를 전부 파괴한다. ②: 서로의 스탠바이 페이즈에 발동한다. 턴 플레이어는 500 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    这张卡的发动时，场上的场地魔法卡全部破坏。此外，双方的准备阶段时，回合玩家受到500分伤害。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: BurningLand-PSV-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DB1-EN177
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-EN061
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: YGLD-ENA31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PSV-EN061
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: PSV-061
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: PSV-E061
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  de:
+  - set_number: PSV-G061
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: DB1-DE177
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: YGLD-DEA31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PSV-DE061
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DB1-SP177
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: YGLD-SPA31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PSV-SP061
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: SDP-F061
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: YGLD-FRA31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PSV-FR061
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDF-I061
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: YGLD-ITA31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PSV-IT061
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: YGLD-PTA31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PSV-PT061
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: TB-11
+    set_name: Thousand Eyes Bible
+    rarities:
+    - Common
+  - set_number: DL3-008
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Common
+  - set_number: BE1-JP177
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP150
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  - set_number: 15AY-JPA31
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+  ko:
+  - set_number: PSV-K061
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: BP1-KR177
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: 15AY-KRA31
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 6937
+master_duel_rarity: N

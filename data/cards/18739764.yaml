@@ -1,0 +1,85 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8680
+password: 18739764
+name:
+  en: Destruct Potion
+  de: Trank der Zerstörung
+  es: Poción de la Destrucción
+  fr: Potion de Destruction
+  it: Pozione Distruttiva
+  pt: Poção de Destruição
+  ja: デストラクト・ポーション
+  ja_romaji: Desutorakuto Pōshon
+  ko: 디스트럭트 포션
+  ko_rr:
+  zh-TW: 破壞性藥劑
+  zh-CN: 破坏性药剂
+text:
+  en: |-
+    Select 1 monster you control. Destroy it, and gain Life Points equal to its ATK.
+  de: |-
+    Wähle 1 Monster, das du kontrollierst. Zerstöre es und du erhältst Life Points in Höhe seiner ATK.
+  es: |-
+    Selecciona 1 monstruo que controles. Destrúyelo, y gana Life Points iguales a su ATK.
+  fr: |-
+    Sélectionnez 1 monstre que vous contrôlez. Détruisez-le, et gagnez des Life Points équivalents à son ATK.
+  it: |-
+    Scegli 1 mostro ch controlli. Distruggilo e guadagna Life Points pari al suo ATK.
+  pt:
+  ja: |-
+    自分フィールド上に存在するモンスター１体を選択して発動する。選択したモンスターを破壊し、破壊したモンスターの攻撃力分だけ自分のライフポイントを回復する。
+  ko: |-
+    자신 필드 위에 존재하는 몬스터 1장을 선택하고 발동한다. 선택한 몬스터를 파괴하고, 파괴한 몬스터의 공격력만큼 자신의 라이프 포인트를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    选择自己场上存在的1只怪兽发动。选择的怪兽破坏，自己基本分回复破坏的怪兽的攻击力的数值。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DestructPotion-ABPF-JP-C.jpg
+  illustration: DestructPotion-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: DestructPotion-ABPF-EN-C-1E.jpg
+  illustration: DestructPotion-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: ABPF-EN069
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  de:
+  - set_number: ABPF-DE069
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  es:
+  - set_number: ABPF-SP069
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  fr:
+  - set_number: ABPF-FR069
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  it:
+  - set_number: ABPF-IT069
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  ja:
+  - set_number: ABPF-JP069
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+  ko:
+  - set_number: ABPF-KR069
+    set_name: Absolute Powerforce
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 103602
+master_duel_rarity: N

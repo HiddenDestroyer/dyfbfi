@@ -1,0 +1,188 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 13115
+password: 23924608
+name:
+  en: Heavy Storm Duster
+  de: Schwerer Staubsturm
+  es: Tormenta Fuerte de Polvo
+  fr: Violent Orage de Poussière
+  it: Tempesta Potente di Polvere
+  pt: Tempestade Pesada de Pó
+  ja: <ruby>砂<rt>さ</rt></ruby><ruby>塵<rt>じん</rt></ruby>の<ruby>大<rt>おお</rt></ruby><ruby>嵐<rt>あらし</rt></ruby>
+  ja_romaji: Sajin no Ōarashi
+  ko: 모래 먼지의 태풍
+  ko_rr: Morae Meonji-ui Taepung
+  zh-TW: 沙塵大風暴
+  zh-CN: 沙尘大岚
+text:
+  en: |-
+    Target up to 2 Spells/Traps on the field; destroy them. You cannot conduct your Battle Phase the turn you activate this card.
+  de: |-
+    Wähle bis zu 2 Zauber/Fallen auf dem Spielfeld; zerstöre sie. Du kannst in dem Spielzug, in dem du diese Karte aktivierst, deine Battle Phase nicht durchführen.
+  es: |-
+    Selecciona hasta 2 Mágicas/Trampas en el Campo; destrúyelas. En el turno en que activas esta carta no puedes realizar tu Battle Phase.
+  fr: |-
+    Ciblez max. 2 Magies/Pièges sur le Terrain ; détruisez-les. Vous ne pouvez pas mener votre Battle Phase le tour où vous activez cette carte.
+  it: |-
+    Scegli come bersaglio fino a 2 Magie/Trappole sul Terreno; distruggile. Non puoi effettuare la tua Battle Phase nel turno in cui attivi questa carta.
+  pt: |-
+    Escolha até 2 Magias/Armadilhas no campo; destrua-as. Você não pode conduzir sua Fase de Batalha no turno em que ativar este card.
+  ja: |-
+    このカードを発動するターン、自分はバトルフェイズを行えない。①：フィールドの魔法・罠カードを２枚まで対象として発動できる。そのカードを破壊する。
+  ko: |-
+    이 카드를 발동하는 턴에 자신은 배틀 페이즈를 실행할 수 없다. ①: 필드의 마법 / 함정 카드를 2장까지 대상으로 하고 발동할 수 있다. 그 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    发动此卡的回合中，自己无法进行战斗阶段。①：以场上最多2张魔法・陷阱卡为对象可以发动。将该卡破坏。
+card_type: Trap
+property: Normal
+series:
+- Cyclone
+images:
+- index: 1
+  image: HeavyStormDuster-SDFC-EN-C-1E.png
+sets:
+  en:
+  - set_number: COTD-EN076
+    set_name: Code of the Duelist
+    rarities:
+    - Super Rare
+  - set_number: MP18-EN086
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUDE-EN050
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDFC-EN039
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  de:
+  - set_number: COTD-DE076
+    set_name: Code of the Duelist
+    rarities:
+    - Super Rare
+  - set_number: MP18-DE086
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUDE-DE050
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDFC-DE039
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  es:
+  - set_number: COTD-SP076
+    set_name: Code of the Duelist
+    rarities:
+    - Super Rare
+  - set_number: MP18-SP086
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUDE-SP050
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDFC-SP039
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  fr:
+  - set_number: COTD-FR076
+    set_name: Code of the Duelist
+    rarities:
+    - Super Rare
+  - set_number: MP18-FR086
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUDE-FR050
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDFC-FR039
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  it:
+  - set_number: COTD-IT076
+    set_name: Code of the Duelist
+    rarities:
+    - Super Rare
+  - set_number: MP18-IT086
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUDE-IT050
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDFC-IT039
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  pt:
+  - set_number: COTD-PT076
+    set_name: Code of the Duelist
+    rarities:
+    - Super Rare
+  - set_number: MP18-PT086
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUDE-PT050
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDFC-PT039
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  ja:
+  - set_number: COTD-JP076
+    set_name: Code of the Duelist
+    rarities:
+    - Rare
+  - set_number: 20TH-JPC96
+    set_name: 20th Anniversary Legend Collection
+    rarities:
+    - Super Parallel Rare
+    - Secret Rare
+  - set_number: SD40-JP039
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  ko:
+  - set_number: COTD-KR076
+    set_name: Code of the Duelist
+    rarities:
+    - Rare
+  - set_number: LEC1-KR096
+    set_name: 20th Anniversary Legend Collection
+    rarities:
+    - Super Parallel Rare
+    - Secret Rare
+  - set_number: SD40-KR039
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP1-SC042
+    set_name: Mega Pack 01
+    rarities:
+    - Rare
+  - set_number: SGP1-SC074
+    set_name: Time Leap Pack
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 481858
+master_duel_rarity: SR

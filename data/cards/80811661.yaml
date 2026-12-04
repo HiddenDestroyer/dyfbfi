@@ -1,0 +1,164 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4683
+password: 80811661
+name:
+  en: Hamburger Recipe
+  de: Hamburger-Rezept
+  es: Receta de Hamburguesa
+  fr: Recette de Hamburger
+  it: Ricetta dell'Hamburger
+  pt: Receita do Hambúrguer
+  ja: ハンバーガーのレシピ
+  ja_romaji: Hanbāgā no Reshipi
+  ko: 햄버거 요리법
+  ko_rr: Haembeogeo Yoribeop
+  zh-TW: 漢堡的食譜
+  zh-CN: 汉堡的食谱
+text:
+  en: |-
+    This card is used to Ritual Summon "Hungry Burger". You must also Tribute monsters from your hand or field whose total Levels equal 6 or more.
+  de: |-
+    Diese Karte wird verwendet, um „Hungriger Burger“ als Ritualbeschwörung zu beschwören. Du musst zusätzlich Monster von deiner Hand oder Spielfeldseite als Tribut anbieten, deren gemeinsame Stufe 6 oder mehr entspricht.
+  es: |-
+    Esta carta es usada para Invocar por Ritual "Hamburguesa Hambrienta". También debes Sacrificar monstruos en tu mano o Campo cuyos Niveles totales sean iguales a 6 o más.
+  fr: |-
+    Cette carte est utilisée pour Invoquer Rituellement "Burger Affamé". Vous devez aussi Sacrifier des monstres depuis votre main ou Terrain dont le Niveau total est égal à min. 6.
+  it: |-
+    Questa carta viene utilizzata per Evocare tramite Rituale "Hamburger Affamato". Devi anche offrire come Tributo mostri dalla tua mano o Terreno con Livello totale pari o superiore a 6.
+  pt: |-
+    Este card é usado para a Invocação-Ritual de "Hambúrguer Esfomeado". Você também deve oferecer como Tributo monstros da sua mão ou do campo cuja soma dos Níveis seja igual a 6 ou mais.
+  ja: |-
+    「ハングリーバーガー」の降臨に必要。①：自分の手札・フィールドから、レベルの合計が６以上になるようにモンスターをリリースし、手札から「ハングリーバーガー」を儀式召喚する。
+  ko: |-
+    "헝그리 버거"의 의식 소환에 필요. ①: 자신의 패 / 필드에서, 레벨의 합계가 6 이상이 되도록 몬스터를 릴리스하고, 패에서 "헝그리 버거"를 의식 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：为使合计等级为６以上，从自己的手牌・场上解放怪兽，从手牌将“饥饿汉堡”仪式召唤。
+card_type: Spell
+property: Ritual
+series:
+- Recipe
+images:
+- index: 1
+  image: HamburgerRecipe-WISU-EN-R-1E.png
+sets:
+  en:
+  - set_number: SRL-EN063
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-EN063
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: WISU-EN042
+    set_name: Wild Survivors
+    rarities:
+    - Rare
+  - set_number: MRL-063
+    set_name: Magic Ruler
+    rarities:
+    - Common
+  - set_number: SRL-063
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: MRL-E063
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  de:
+  - set_number: SRL-G063
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-DE063
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: WISU-DE042
+    set_name: Wild Survivors
+    rarities:
+    - Rare
+  es:
+  - set_number: SDH-S063
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-SP063
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: WISU-SP042
+    set_name: Wild Survivors
+    rarities:
+    - Rare
+  fr:
+  - set_number: MDM-F063
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-FR063
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: WISU-FR042
+    set_name: Wild Survivors
+    rarities:
+    - Rare
+  it:
+  - set_number: SDM-I063
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-IT063
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: WISU-IT042
+    set_name: Wild Survivors
+    rarities:
+    - Rare
+  pt:
+  - set_number: SRL-PT063
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: WISU-PT042
+    set_name: Wild Survivors
+    rarities:
+    - Rare
+  ja:
+  - set_number: PS-12
+    set_name: Pharaoh's Servant (Japanese)
+    rarities:
+    - Common
+  - set_number: DL1-047
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: DBWS-JP042
+    set_name: 'Deck-Build Pack: Wild Survivors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: SRL-K063
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: DBWS-KR042
+    set_name: 'Deck-Build Pack: Wild Survivors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: 23SP-SC320
+    set_name: Entry Pack 2023 Vol.3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 3808
+master_duel_rarity: N

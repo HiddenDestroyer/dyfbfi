@@ -1,0 +1,51 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 24074
+password: 54453775
+name:
+  en: Dunamis Magistus
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>神霊の来臨<rt>デュナミス・マギストス</rt></ruby>
+  ja_romaji: Dyunamisu Magisutosu
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    Target 1 Fusion, Synchro, Xyz, or Link Monster Card you control; return it to the Extra Deck, then you can Special Summon 1 "Magistus" monster of the same type (Fusion, Synchro, Xyz, Link) from your Extra Deck. During your Main Phase: You can banish this card from your GY, then target 1 Xyz Monster you control; attach 1 "Magistus" monster from your Deck to it. You can only use each effect of "Dunamis Magistus" once per turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドの融合・Ｓ・Ｘ・Ｌモンスターカード１枚を対象として発動できる。そのカードをＥＸデッキに戻す。その後、戻したカードと同じ種類（融合・Ｓ・Ｘ・Ｌ）の「マギストス」モンスター１体をＥＸデッキから特殊召喚できる。②：自分メインフェイズに墓地のこのカードを除外し、自分フィールドのＸモンスター１体を対象として発動できる。デッキから「マギストス」モンスター１体を対象のモンスターのＸ素材にする。
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Quick-Play
+series:
+- Magistus
+images:
+- index: 1
+  image: DunamisMagistus-CH03-JP-NPR.png
+sets:
+  ja:
+  - set_number: CH03-JP028
+    set_name: 'THE CHRONICLES DECK DX: Magistus'
+    rarities:
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Not yet released
+  ocg: Unlimited
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1239863

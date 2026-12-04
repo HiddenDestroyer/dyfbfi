@@ -1,0 +1,141 @@
+konami_id: 13770
+password: 33041277
+name:
+  en: Cyber Revsystem
+  de: Cyber-Drehsystem
+  es: Ciber Sistemarev
+  fr: Cyber Revsystème
+  it: Cyber Riavviasistema
+  pt: Revsistema Cibernético
+  ja: サイバー・レヴシステム
+  ja_romaji: Saibā Revushisutemu
+  ko: 사이버 레브시스템
+  ko_rr: Saibeo Rebeusiseutem
+  zh-TW: 電子革新系統
+  zh-CN: 电子革新系统
+text:
+  en: |-
+    Special Summon 1 "Cyber Dragon" from your hand or GY. It cannot be destroyed by card effects.
+  de: |-
+    Beschwöre 1 „Cyber Drache“ als Spezialbeschwörung von deiner Hand oder deinem Friedhof. Er kann nicht durch Karteneffekte zerstört werden.
+  es: |-
+    Invoca de Modo Especial, desde tu mano o Cementerio, 1 "Ciber Dragón". Éste no puede ser destruido por efectos de cartas.
+  fr: |-
+    Invoquez Spécialement 1 "Cyber Dragon" depuis votre main ou Cimetière. Il ne peut pas être détruit par des effets de carte.
+  it: |-
+    Evoca Specialmente 1 "Cyber Drago" dalla tua mano o Cimitero. Esso non può essere distrutto dagli effetti delle carte.
+  pt: |-
+    Invoque por Invocação-Especial 1 "Dragão Cibernético" da sua mão ou do Cemitério. Ele não pode ser destruído por efeitos de card.
+  ja: |-
+    ①：自分の手札・墓地から「サイバー・ドラゴン」１体を選んで特殊召喚する。この効果で特殊召喚したモンスターは効果では破壊されない。
+  ko: |-
+    ①: 자신의 패 / 묘지에서 "사이버 드래곤" 1장을 고르고 특수 소환한다. 이 효과로 특수 소환한 몬스터는 효과로는 파괴되지 않는다.
+  zh-TW:
+  zh-CN: |-
+    ①：从自己的手牌・墓地挑选1只“电子龙”特殊召唤。以此效果特殊召唤的怪兽不会因效果被破坏。
+card_type: Spell
+property: Normal
+series:
+- Cyber
+images:
+- index: 1
+  image: CyberRevsystem-MAMA-EN-UR-1E.png
+sets:
+  en:
+  - set_number: CYHO-EN059
+    set_name: Cybernetic Horizon
+    rarities:
+    - Secret Rare
+  - set_number: MP19-EN118
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAMA-EN087
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: CYHO-DE059
+    set_name: Cybernetic Horizon
+    rarities:
+    - Secret Rare
+  - set_number: MP19-DE118
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAMA-DE087
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: CYHO-SP059
+    set_name: Cybernetic Horizon
+    rarities:
+    - Secret Rare
+  - set_number: MP19-SP118
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAMA-SP087
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: CYHO-FR059
+    set_name: Cybernetic Horizon
+    rarities:
+    - Secret Rare
+  - set_number: MP19-FR118
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAMA-FR087
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: CYHO-IT059
+    set_name: Cybernetic Horizon
+    rarities:
+    - Secret Rare
+  - set_number: MP19-IT118
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAMA-IT087
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: CYHO-PT059
+    set_name: Cybernetic Horizon
+    rarities:
+    - Secret Rare
+  - set_number: MP19-PT118
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: MAMA-PT087
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: CYHO-JP059
+    set_name: Cybernetic Horizon
+    rarities:
+    - Rare
+  ko:
+  - set_number: CYHO-KR059
+    set_name: Cybernetic Horizon
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: MGP2-SC096
+    set_name: Mega Pack 02
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 556813
+master_duel_rarity: R

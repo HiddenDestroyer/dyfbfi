@@ -1,0 +1,69 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 22876
+name:
+  en: Monumenthes Festival -The Isyria Seance-
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>冥<rt>めい</rt></ruby><ruby>跡<rt>せき</rt></ruby><ruby>祭<rt>さい</rt></ruby>－イシリアの<ruby>降<rt>こう</rt></ruby><ruby>霊<rt>れい</rt></ruby>－
+  ja_romaji: Meisekisai -Ishiria no Kōrei-
+  ko: 명적제－이실리아의 강령－
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Send 1 "Offering to Isyria", 1 "Sarcophagus of Isyria", and 1 "Spirit of Isyria" from your hand and/or face-down on your field to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    手札と自分フィールドの裏側表示のカードの内、「イシリアの供物」「イシリアの棺」「イシリアの霊魂」を１枚ずつ墓地へ送って発動できる。
+  ko: |-
+    패와 자신 필드의 뒷면 표시인 카드 중, "이실리아의 공물" "이실리아의 관" "이실리아의 영혼"을 1장씩 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Ritual Summon "Isyria, Deity of the Monumenthes" by sending face-up "Yorishiro of Isyria" whose total Levels equal 4 or more from your field to the Graveyard as material (cannot use additional monsters as material).
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    レベルの合計が４以上になるように、自分フィールドの表側表示の「イシリアの依代」を素材として墓地へ送り、「冥跡神イシリア」をリチュアル召喚する（余分にモンスターを素材にできない）。
+  ko: |-
+    레벨의 합계가 4 이상이 되도록, 자신 필드의 앞면 표시인 "이실리아의 의대"를 소재로서 묘지로 보내고, "명적신 이실리아"를 리추얼 소환한다(여분의 몬스터를 소재로 할 수 없다).
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Ritual
+series:
+- Monumenthes
+images:
+- index: 1
+  image: MonumenthesFestivalTheIsyriaSeance-RDKP24-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/KP24-JP046
+    set_name: Overforce of the Abyss
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/KP24-KR046
+    set_name: Overforce of the Abyss
+    rarities:
+    - Super Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1163444

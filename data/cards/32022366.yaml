@@ -1,0 +1,258 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5726
+password: 32022366
+name:
+  en: Gravity Axe - Grarl
+  de: Grarl, Schwerkraftaxt
+  es: Hacha de Gravedad - Grarl
+  fr: Grarl - Hache Gravitationnelle
+  it: Ascia Gravitazionale - Grarl
+  pt: Machado Gravitacional - Grarl
+  ja: <ruby>重<rt>じゅう</rt></ruby><ruby>力<rt>りょく</rt></ruby>の<ruby>斧<rt>おの</rt></ruby>－グラール
+  ja_romaji: Jūryoku no Ono - Gurāru
+  ko: 중력의 도끼－그랄
+  ko_rr:
+  zh-TW: 重力之斧－格拉爾
+  zh-CN: 重力之斧－格拉尔
+text:
+  en: |-
+    The equipped monster gains 500 ATK. Monsters your opponent controls cannot change their battle positions.
+  de: |-
+    Das ausgerüstete Monster erhält 500 ATK. Monster, die dein Gegner kontrolliert, können ihre Kampfpositionen nicht ändern.
+  es: |-
+    El monstruo equipado gana 500 ATK. Los monstruos que controle tu adversario no pueden cambiar sus posiciones de batalla.
+  fr: |-
+    Le monstre équipé gagne 500 ATK. Les monstres contrôlés par votre adversaire ne peuvent pas changer de position de combat.
+  it: |-
+    Il mostro equipaggiato guadagna 500 ATK. I mostri controllati dal tuo avversario non possono cambiare la loro posizione.
+  pt: |-
+    O monstro equipado ganha 500 de ATK. Monstros que seu oponente controla não podem mudar suas posições de batalha.
+  ja: |-
+    装備モンスターの攻撃力は５００ポイントアップする。このカードがフィールド上に存在する限り、相手フィールド上モンスターは表示形式を変更する事ができない。
+  ko: |-
+    장착 몬스터의 공격력은 500 포인트 올린다. 이 카드가 필드 위에 존재하는 한, 상대 필드 위 몬스터는 표시 형식을 변경할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    装备怪兽的攻击力上升500。只要这张卡在场上存在，对方场上怪兽不能把表示形式变更。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: GravityAxeGrarl-STAX-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR1-EN196
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-EN034
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: YS12-EN026
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: LCYW-EN138
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: BP02-EN143
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBSC-EN039
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: DCR-EN034
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: STAX-EN027
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  - set_number: DCR-034
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE196
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-DE034
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: YS12-DE026
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: LCYW-DE138
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: BP02-DE143
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBSC-DE039
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: DCR-DE034
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: STAX-DE027
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP196
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: YS12-SP026
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: LCYW-SP138
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: BP02-SP143
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBSC-SP039
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: DCR-SP034
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: STAX-SP027
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR196
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-FR034
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: YS12-FR026
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: LCYW-FR138
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: BP02-FR143
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBSC-FR039
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: DCR-FR034
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: STAX-FR027
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT196
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-IT034
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: YS12-IT026
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: LCYW-IT138
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: BP02-IT143
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBSC-IT039
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: DCR-IT034
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: STAX-IT027
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT196
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: BP02-PT143
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBSC-PT039
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: DCR-PT034
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: STAX-PT027
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  ja:
+  - set_number: 304-034
+    set_name: Power of the Guardian
+    rarities:
+    - Common
+  - set_number: EE1-JP196
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: DCR-KR034
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: HGP1-KR196
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 15268
+master_duel_rarity: N

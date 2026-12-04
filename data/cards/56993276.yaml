@@ -1,0 +1,122 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9791
+password: 56993276
+name:
+  en: Wattcancel
+  de: Wattabbruch
+  es: Wattcancelar
+  fr: Électro-Annulation
+  it: Wattannullamento
+  pt: Wattcancelar
+  ja: エレキャンセル
+  ja_romaji: Erekyanseru
+  ko: 일렉캔슬
+  ko_rr:
+  zh-TW: 電力抵消
+  zh-CN: 电力抵消
+text:
+  en: |-
+    When your opponent would Normal or Special Summon a monster(s): Discard 1 "Watt" monster; negate the Summon, and if you do, destroy that monster(s).
+  de: |-
+    Wenn dein Gegner ein oder mehr Monster als Normal- oder Spezialbeschwörung beschwören würde: Wirf 1 „Watt“-Monster ab; annulliere die Beschwörung und falls du dies tust, zerstöre jene Monster.
+  es: |-
+    Cuando tu adversario fuera a Invocar uno o más monstruos de Modo Normal o Especial: descarta 1 monstruo "Watt"; niega la Invocación y, si lo haces, destruye ese o esos monstruos.
+  fr: |-
+    Lorsque votre adversaire va Invoquer Normalement ou Spécialement un ou plusieurs monstres : défaussez 1 monstre "Électro-" ; annulez l'Invocation, et si vous le faites, détruisez ces monstres.
+  it: |-
+    Quando il tuo avversario sta per Evocare Normalmente o Specialmente uno o più mostri: scarta 1 mostro "Watt"; annulla l'Evocazione e, se lo fai, distruggi quei mostri.
+  pt: |-
+    Quando seu oponente Invocaria um ou mais monstros por Invocação-Normal ou Especial: descarte 1 monstro "Watt"; negue a Invocação e, se isso acontecer, destrua esse(s) monstro(s).
+  ja: |-
+    手札から「エレキ」と名のついたモンスター１体を捨てて発動する。相手モンスターの召喚・特殊召喚を無効にし破壊する。
+  ko: |-
+    패에서 "일렉"이라는 이름이 붙은 몬스터 1장을 버리고 발동한다. 상대 몬스터의 일반 소환 / 특수 소환을 무효로 하고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：对手召唤・特殊召唤怪兽之际，从手牌将１只“电力”怪兽舍弃可以发动。将其无效，将该怪兽破坏。
+card_type: Trap
+property: Counter
+series:
+- Watt
+images:
+- index: 1
+  image: Wattcancel-LART-EN-UR-LE.png
+  illustration: Wattcancel-TF06-JP-VG-artwork.png
+- index: '1.1'
+  image: Wattcancel-PHSW-EN-C-1E.png
+  illustration: Wattcancel-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: PHSW-EN073
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: LART-EN068
+    set_name: The Lost Art Promotion 2024 C
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: PHSW-DE073
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: LART-DE068
+    set_name: The Lost Art Promotion 2024 C
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: PHSW-SP073
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: LART-SP068
+    set_name: The Lost Art Promotion 2024 C
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: PHSW-FR073
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: LART-FR068
+    set_name: The Lost Art Promotion 2024 C
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: PHSW-IT073
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: LART-IT068
+    set_name: The Lost Art Promotion 2024 C
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: OP23-PT037
+    set_name: OTS Tournament Pack 23
+    rarities:
+    - Common
+  - set_number: LART-PT068
+    set_name: The Lost Art Promotion 2024 C
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: PHSW-JP073
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  ko:
+  - set_number: PHSW-KR073
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: AGOV-SC117
+    set_name: Age of Overlord
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 171904
+master_duel_rarity: N

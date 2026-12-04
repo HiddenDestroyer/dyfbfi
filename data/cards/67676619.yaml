@@ -1,0 +1,50 @@
+konami_id: 6634
+password: 67676619
+name:
+  en: Assault Lion
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: アサルト・リオン
+  ja_romaji: Asaruto Rion
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    You can Tribute Summon this card face-up by Tributing 1 Beast-Warrior monster. If this card battles a monster, any battle damage it inflicts to your opponent is doubled. If a Beast-Warrior monster(s) is Normal or Special Summoned to your field while this card is in your GY (except during the Damage Step): You can add this card to your hand, then immediately after this effect resolves, you can Tribute Summon this card face-up, and if you do, it gains 500 ATK, also banish it when it leaves the field. You can only use this effect of "Assault Lion" once per turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードは獣戦士族モンスター１体をリリースして表側表示でＡ召喚できる。このカード名の②の効果は１ターンに１度しか使用できない。①：このカードがモンスターとの戦闘で相手に与える戦闘ダメージは倍になる。②：このカードが墓地に存在する状態で、自分フィールドに獣戦士族モンスターが召喚・特殊召喚された場合に発動できる。このカードを手札に加える。その後、このカードのＡ召喚を表側表示で行う事ができる。この効果でＡ召喚したこのカードは、攻撃力が５００アップし、フィールドから離れた場合に除外される。
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Beast-Warrior / Effect
+attribute: EARTH
+level: 7
+atk: 2600
+def: 2500
+images:
+- index: 1
+  image: AssaultLion-VJMP-JP-UR.png
+sets:
+  ja:
+  - set_number: VJMP-JP293
+    set_name: V Jump Fall 2026 subscription bonus
+    rarities:
+    - Ultra Rare
+limit_regulation:
+  tcg: Not yet released
+  ocg: Unlimited
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1187488

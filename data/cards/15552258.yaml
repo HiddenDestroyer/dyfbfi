@@ -1,0 +1,155 @@
+konami_id: 8062
+password: 15552258
+name:
+  en: Half or Nothing
+  de: Halb oder gar nicht
+  es: La Mitad o Nada
+  fr: La Moitié ou Rien
+  it: Metà o Niente
+  pt: Metade ou Nada
+  ja: ハーフ<ruby>ｏｒ<rt>オア</rt></ruby>ストップ
+  ja_romaji: Hāfu Oa Sutoppu
+  ko: 하프 또는 스톱
+  ko_rr:
+  zh-TW: 一半或停止
+  zh-CN: 一半或停止
+text:
+  en: |-
+    During your opponent's Battle Phase (except during the Damage Step): Your opponent chooses 1 of these effects.
+    ● Halve the ATK of all monsters they currently control, until the end of the Battle Phase.
+    ● End the Battle Phase.
+  de: |-
+    Während der Battle Phase deines Gegners (außer während des Damage Steps): Dein Gegner bestimmt 1 dieser Effekte.
+    ● Halbiere bis zum Ende der Battle Phase die ATK aller Monster, die er derzeit kontrolliert.
+    ● Beende die Battle Phase.
+  es: |-
+    Durante la Battle Phase de tu adversario (excepto durante el Damage Step): tu adversario elige 1 de estos efectos.
+    ● Reduce a la mitad el ATK de todos los monstruos que controla en este momento, hasta el final de la Battle Phase.
+    ● Termina la Battle Phase.
+  fr: |-
+    Durant la Battle Phase de votre adversaire (sauf durant la Damage Step) : votre adversaire choisit 1 de ces effets.
+     ● Jusqu'à la fin de la Battle Phase, divisez par deux l'ATK de tous les monstres qu'il contrôle actuellement.
+     ● Terminez la Battle Phase.
+  it: |-
+    Durante la Battle Phase del tuo avversario (eccetto durante il Damage Step): il tuo avversario sceglie 1 di questi effetti.
+    ● Dimezza l'ATK di tutti i mostri che lui controlla attualmente fino alla fine della Battle Phase.
+    ● Termina la Battle Phase.
+  pt: |-
+    Durante a Fase de Batalha do seu oponente (exceto durante a Etapa de Dano): seu oponente seleciona 1 desses efeitos.
+    ● Até o final da Fase de Batalha, diminua pela metade o ATK de todos os monstros que ele controla atualmente.
+    ● Encerre a Fase de Batalha.
+  ja: |-
+    相手ターンのバトルフェイズ時のみ発動する事ができる。相手は以下の効果から１つを選択して適用する。
+    ●バトルフェイズ終了時まで、自分フィールド上に存在する全てのモンスターの攻撃力は半分になる。
+    ●バトルフェイズを終了する。
+  ko: |-
+    상대 턴의 배틀 페이즈시에만 발동할 수 있다. 상대는 이하의 효과에서 1개를 선택하고 적용한다.
+    ●배틀 페이즈 종료시까지, 자신 필드 위에 존재하는 모든 몬스터의 공격력은 절반이 된다.
+    ●배틀 페이즈를 종료한다.
+  zh-TW:
+  zh-CN: |-
+    对方回合的战斗阶段时才能发动。对方从以下效果选择1个适用。
+    ●直到战斗阶段结束时，自己场上存在的全部怪兽的攻击力变成一半。
+    ●战斗阶段结束。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: HalforNothing-BP02-EN-C-1E.png
+sets:
+  en:
+  - set_number: CRMS-EN067
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: BP01-EN101
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Starfoil Rare
+    - Common
+  - set_number: BP02-EN201
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Mosaic Rare
+    - Common
+  de:
+  - set_number: CRMS-DE067
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: BP01-DE101
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Starfoil Rare
+    - Common
+  - set_number: BP02-DE201
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Mosaic Rare
+    - Common
+  es:
+  - set_number: CRMS-SP067
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: BP01-SP101
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Starfoil Rare
+    - Common
+  - set_number: BP02-SP201
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Mosaic Rare
+    - Common
+  fr:
+  - set_number: CRMS-FR067
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: BP01-FR101
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Starfoil Rare
+    - Common
+  - set_number: BP02-FR201
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Mosaic Rare
+    - Common
+  it:
+  - set_number: CRMS-IT067
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: BP01-IT101
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Starfoil Rare
+    - Common
+  - set_number: BP02-IT201
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Mosaic Rare
+    - Common
+  pt:
+  - set_number: BP02-PT201
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Mosaic Rare
+    - Common
+  ja:
+  - set_number: CRMS-JP067
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  ko:
+  - set_number: CRMS-KR067
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 56941
+master_duel_rarity: N

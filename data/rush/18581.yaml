@@ -1,0 +1,70 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 18581
+name:
+  en: Widespread Ruin
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>万<rt>ばん</rt></ruby><ruby>能<rt>のう</rt></ruby><ruby>地<rt>じ</rt></ruby><ruby>雷<rt>らい</rt></ruby>グレイモヤ
+  ja_romaji:
+  ko: 만능지뢰 회색안개
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    When an opponent's monster declares an attack.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手モンスターの攻撃宣言時に発動できる。
+  ko: |-
+    상대 몬스터의 공격 선언시에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Destroy 1 Attack Position monster with the highest ATK on your opponent's field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手フィールドの攻撃表示モンスターの内、攻撃力が一番高いモンスター１体を選んで破壊する。
+  ko: |-
+    상대 필드의 공격 표시 몬스터 중, 공격력이 가장 높은 몬스터 1장을 고르고 파괴한다.
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+legend: true
+images:
+- index: 1
+  image: WidespreadRuin-RD23PR-JP-NPR.png
+- index: 2
+  image: WidespreadRuin-RDB224-JP-C.png
+sets:
+  ja:
+  - set_number: RD/23PR-JP005
+    set_name: Rush Duel Promotion Pack 2023
+    rarities:
+    - Normal Parallel Rare
+  - set_number: RD/B224-JP001
+    set_name: Battle Pack 2022 Vol.4
+    rarities:
+    - Common
+    - Super Rare
+    - Ultra Rare (Special Red Version)
+  ko:
+  - set_number: RD/EV04-KR005
+    set_name: Event Pack 2023 Vol.2
+    rarities:
+    - Common
+    - Secret Rare
+yugipedia_page_id: 717490

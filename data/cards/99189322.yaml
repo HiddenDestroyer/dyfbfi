@@ -1,0 +1,92 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7642
+password: 99189322
+name:
+  en: Arcana Call
+  de: Arkaner Ruf
+  es: Llamada Arcana
+  fr: Appel de l'Arcane
+  it: Chiamata Arcana
+  pt: Chamado Arcana
+  ja: アルカナコール
+  ja_romaji: Arukanakōru
+  ko: 아르카나 콜
+  ko_rr:
+  zh-TW: 秘儀呼喚
+  zh-CN: 秘仪呼唤
+text:
+  en: |-
+    Target 1 "Arcana Force" monster you control and 1 "Arcana Force" monster in either GY; banish the second target from the GY, and if you do, until the End Phase, the first target's effect gained as a result of a coin toss becomes the banished monster's effect for the same coin toss result.
+  de: |-
+    Wähle 1 „Arkane Macht“-Monster, das du kontrollierst. Entferne 1 „Arkane Macht“-Monster im Friedhof eines beliebigen Spielers aus dem Spiel. Bis zur End Phase wird der Effekt des gewählten Monsters zum Effekt des entfernten Monsters beim selben Münzwurfergebnis.
+  es: |-
+    Selecciona 1 monstruo "Fuerza Arcana" que controles. Retira del juego 1 monstruo "Fuerza Arcana" del Cementerio de cualquier jugador. Hasta la End Phase, el efecto del monstruo seleccionado se transforma en el efecto del monstruo retirado para el mismo resultado del lanzamiento de la moneda.
+  fr: |-
+    Sélectionnez 1 monstre "Force Arcane" que vous contrôlez. Retirez du jeu 1 monstre "Force Arcane" depuis un des Cimetières. Jusqu'à la End Phase, l'effet du monstre sélectionné devient l'effet du monstre retiré pour le même résultat d'un lancer de pièce.
+  it: |-
+    Seleziona 1 mostro "Energia Arcana" che controlli. Rimuovi dal gioco 1 mostro "Energia Arcana" dal Cimitero di un Giocatore. Fino alla End Phase, l'effetto del mostro selezionato diventa l'effetto del mostro rimosso con lo stesso risultato del lancio della moneta.
+  pt: |-
+    Escolha 1 monstro "Força Arcana" que você controla e 1 monstro "Força Arcana" em qualquer Cemitério; bana o segundo alvo do Cemitério e, se isso acontecer, até a Fase Final, o efeito do primeiro alvo ganho como resultado de um lançamento de moeda se torna o efeito do monstro banido pelo mesmo resultado de lançamento de moeda.
+  ja: |-
+    自分フィールド上に表側表示で存在する「アルカナフォース」と名のついたモンスター１体を選択して発動する。墓地に存在する「アルカナフォース」と名のついたモンスター１体をゲームから除外する。エンドフェイズ時まで、選択したモンスターがコイントスによって得た効果は、ゲームから除外したモンスターがコイントスによって得る効果と同じ効果になる。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "아르카나 포스"라는 이름이 붙은 몬스터 1장을 선택하고 발동한다. 묘지에 존재하는 "아르카나 포스"라는 이름이 붙은 몬스터 1장을 게임에서 제외한다. 엔드 페이즈시까지, 선택한 몬스터가 코인 토스에 의해서 얻은 효과는, 게임에서 제외한 몬스터가 코인 토스에 의해서 얻는 효과와 같은 효과가 된다.
+  zh-TW:
+  zh-CN: |-
+    选择自己场上表侧表示存在的1只名字带有「秘仪之力」的怪兽发动。把墓地存在的1只名字带有「秘仪之力」的怪兽从游戏中除外。直到结束阶段时，选择的怪兽投掷硬币得到的效果变成和从游戏中除外的怪兽投掷硬币得到的效果相同效果。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ArcanaCall-SGX4-NA-C-1E.png
+sets:
+  en:
+  - set_number: LODT-EN069
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: SGX4-ENB16
+    set_name: 'Speed Duel GX: Midterm Destruction'
+    rarities:
+    - Common
+  de:
+  - set_number: LODT-DE069
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  es:
+  - set_number: LODT-SP069
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  fr:
+  - set_number: LODT-FR069
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  it:
+  - set_number: LODT-IT069
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  pt:
+  - set_number: OP27-PT037
+    set_name: OTS Tournament Pack 27
+    rarities:
+    - Common
+  ja:
+  - set_number: LODT-JP069
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR069
+    set_name: Light of Destruction
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 77608
+master_duel_rarity: N

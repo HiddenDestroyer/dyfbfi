@@ -1,0 +1,337 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6130
+password: 26412047
+name:
+  en: Hammer Shot
+  de: Hammerschuss
+  es: Disparo de Martillo
+  fr: Coup du Marteau
+  it: Lancio del Martello
+  pt: Tiro a Martelo
+  ja: ハンマーシュート
+  ja_romaji: Hanmā Shūto
+  ko: 해머 슛
+  ko_rr: Haemeo Syut
+  zh-TW: 槌擊
+  zh-CN: 槌击
+text:
+  en: |-
+    Destroy the 1 Attack Position monster on the field with the highest ATK (your choice, if tied).
+  de: |-
+    Zerstöre das 1 Monster in Angriffsposition auf dem Spielfeld mit den höchsten ATK (bei Gleichstand bestimmst du).
+  es: |-
+    Destruye el monstruo en Posición de Ataque en el Campo con el ATK más alto (si hay empate, eliges tú).
+  fr: |-
+    Détruisez le monstre en Position d'Attaque sur le Terrain avec la plus haute ATK (en cas d'égalité, vous choisissez).
+  it: |-
+    Distruggi 1 mostro in Posizione di Attacco sul Terreno con l'ATK più alto (in caso di parità, scegli tu).
+  pt: |-
+    Destrua o 1 monstro em Posição de Ataque no campo com o maior ATK (em caso de empate, você seleciona).
+  ja: |-
+    ①：フィールドの攻撃表示モンスターの内、攻撃力が一番高いモンスター１体を破壊する。
+  ko: |-
+    ①: 필드의 공격 표시 몬스터 중, 공격력이 가장 높은 몬스터 1장을 파괴한다.
+  zh-TW: |-
+    破坏以表侧攻击表示存在于场上且攻击力最高的1只怪兽。
+  zh-CN: |-
+    ①：场上的攻击表示怪兽之内，攻击力最高的1只怪兽破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: HammerShot-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: SOD-EN038
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD4-EN024
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: SD7-EN022
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: DR3-EN038
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: CP05-EN017
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: 5DS3-EN026
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: SBCB-EN162
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP5-EN013
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: SBC1-ENI30
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: DT02-EN093
+    set_name: Duel Terminal 2
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: 26DE-ENB14
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: SOD-DE038
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD4-DE024
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: SD7-DE022
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: DR3-DE038
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: CP05-DE017
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: 5DS3-DE026
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: SBCB-DE162
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP5-DE013
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: SBC1-DEI30
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: 26DE-DEB14
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: SOD-SP038
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD4-SP024
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: DR3-SP038
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: 5DS3-SP026
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: SBCB-SP162
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP5-SP013
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: SBC1-SPI30
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: 26DE-SPB14
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: SOD-FR038
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD4-FR024
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: SD7-FR022
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: DR3-FR038
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: CP05-FR017
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: 5DS3-FR026
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: SBCB-FR162
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP5-FR013
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: SBC1-FRI30
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: 26DE-FRB14
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: SOD-IT038
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD4-IT024
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: SD7-IT022
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: DR3-IT038
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: CP05-IT017
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: 5DS3-IT026
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: SBCB-IT162
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP5-IT013
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: SBC1-ITI30
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: 26DE-ITB14
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: SOD-PT038
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD4-PT024
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: STP5-PT013
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: SBC1-PTI30
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: SOD-JP038
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+  - set_number: SD4-JP024
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: SD7-JP022
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: EE3-JP038
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+  - set_number: DT04-JP043
+    set_name: Duel Terminal - Demon Roar God Revival!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: YSD5-JP026
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  - set_number: SSD1-JP011
+    set_name: Speed Start Deck Link Edition
+    rarities:
+    - Common
+  ko:
+  - set_number: SOD-KR038
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SD4-KR024
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: SD7-KR022
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: HGP3-KR038
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+  - set_number: YSD5-KR026
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  - set_number: ESP4-KR010
+    set_name: Expansion Pack Vol.4
+    rarities:
+    - Rare
+  - set_number: SSD1-KR011
+    set_name: Speed Start Deck Link Edition
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SP03-TC040
+    set_name: Starter Pack Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 582
+master_duel_rarity: R

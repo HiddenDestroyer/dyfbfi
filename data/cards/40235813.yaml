@@ -1,0 +1,145 @@
+konami_id: 23374
+password: 40235813
+name:
+  en: Dark Time Wizard
+  de: Dunkler Zeitzauberer
+  es: Mago del Tiempo Oscuro
+  fr: Magicien du Temps des Ténèbres
+  it: Stregone del Tempo Oscuro
+  pt: Mago do Tempo Negro
+  ja: <ruby>時<rt>とき</rt></ruby>の<ruby>黒<rt>くろ</rt></ruby><ruby>魔<rt>ま</rt></ruby><ruby>術<rt>じゅつ</rt></ruby><ruby>師<rt>し</rt></ruby>
+  ja_romaji: Toki no Kuromajutsushi
+  ko: 시간의 흑마술사
+  ko_rr: Sigan-ui Heukmasulsa
+  zh-TW:
+  zh-CN: 时间黑魔术师
+text:
+  en: |-
+    Activate 1 of these effects (but you can only use each effect of "Dark Time Wizard" once per turn);
+    ● Add 1 card that mentions "Dark Time Wizard" from your Deck to your hand, except "Dark Time Wizard", also during the End Phase of this turn, add 1 "Dark Time Wizard" from your GY to your hand.
+    ● Toss a coin and call it. If you call it right, destroy as many monsters your opponent controls as possible, and if you do, inflict damage to your opponent equal to half the combined original ATK of those destroyed monsters. If you call it wrong, destroy all monsters you control.
+  de: |-
+    Aktiviere 1 dieser Effekte (aber du kannst jeden Effekt von „Dunkler Zeitzauberer“ nur einmal pro Spielzug verwenden);
+    ● Füge deiner Hand 1 Karte, die „Dunkler Zeitzauberer“ erwähnt, von deinem Deck hinzu, außer „Dunkler Zeitzauberer“, zusätzlich füge deiner Hand während der End Phase dieses Spielzugs 1 „Dunkler Zeitzauberer“ von deinem Friedhof hinzu.
+    ● Wirf eine Münze und sage das Ergebnis voraus. Falls du richtig vorausgesagt hast, zerstöre so viele Monster, die dein Gegner kontrolliert, wie möglich und falls du dies tust, füge deinem Gegner Schaden in Höhe der Hälfte der kombinierten Grund-ATK jener zerstörten Monster zu. Falls du falsch vorausgesagt hast, zerstöre alle Monster, die du kontrollierst.
+  es: |-
+    Activa 1 de estos efectos (pero sólo puedes usar cada efecto de "Mago del Tiempo Oscuro" una vez por turno);
+    ● Añade a tu mano 1 carta en tu Deck que mencione "Mago del Tiempo Oscuro", excepto "Mago del Tiempo Oscuro" y además, durante la End Phase de este turno, añade a tu mano 1 "Mago del Tiempo Oscuro" en tu Cementerio.
+    ● Lanza una moneda y elige Cara o Cruz. Si aciertas, destruye tantos monstruos que controle tu adversario como sea posible y, si lo haces, inflige daño a tu adversario igual a la mitad del ATK original combinado de esos monstruos destruidos. Si fallas, destruye todos los monstruos que controlas.
+  fr: |-
+    Activez 1 de ces effets (mais vous ne pouvez utiliser chaque effet de "Magicien du Temps des Ténèbres" qu'une fois par tour) ;
+    ● Ajoutez 1 carte qui mentionne "Magicien du Temps des Ténèbres" ("Magicien du Temps des Ténèbres" exclu) depuis votre Deck à votre main, et aussi, durant la End Phase de ce tour, ajoutez 1 "Magicien du Temps des Ténèbres" depuis votre Cimetière à votre main.
+    ● Jouez à pile ou face. Si vous gagnez, détruisez autant de monstres contrôlés par votre adversaire que possible, et si vous le faites, infligez des dommages à votre adversaire égaux à la moitié de la somme des ATK d'origine de ces monstres détruits. Si vous perdez, détruisez tous les monstres que vous contrôlez.
+  it: |-
+    Attiva 1 di questi effetti (ma puoi utilizzare ogni effetto di "Stregone del Tempo Oscuro" una sola volta per turno);
+    ● Aggiungi 1 carta che menziona "Stregone del Tempo Oscuro" dal tuo Deck alla tua mano, eccetto "Stregone del Tempo Oscuro", inoltre durante la End Phase di questo turno, aggiungi 1 "Stregone del Tempo Oscuro" dal tuo Cimitero alla tua mano.
+    ● Lancia una moneta e scegli testa o croce. Se indovini, distruggi tanti mostri controllati dal tuo avversario quanti possibile e, se lo fai, infliggi al tuo avversario danno pari alla metà della somma degli ATK originali di quei mostri distrutti. Se sbagli, distruggi tutti i mostri che controlli.
+  pt: |-
+    Ative 1 desses efeitos (mas você só pode usar cada efeito de "Mago do Tempo Negro" uma vez por turno);
+    ● Adicione 1 card que mencione "Mago do Tempo Negro" do seu Deck à sua mão, exceto "Mago do Tempo Negro" e, além disso, durante a Fase Final deste turno, adicione 1 "Mago do Tempo Negro" do seu Cemitério à sua mão.
+    ● Lance uma moeda e escolha cara ou coroa. Se você ganhar, destrua tantos monstros que seu oponente controla quanto possível e, se isso acontecer, cause dano ao seu oponente igual à metade do ATK original combinado desses monstros destruídos. Se você perder, destrua todos os monstros que você controla.
+  ja: |-
+    ①：以下の効果から１つを選択して発動できる（このカード名の以下の効果はそれぞれ１ターンに１度しか選択できない）。●「時の黒魔術師」を除く、「時の黒魔術師」のカード名が記されたカード１枚をデッキから手札に加える。このターンのエンドフェイズに、自分の墓地から「時の黒魔術師」１枚を手札に加える。●コイントスを１回行い、裏表を当てる。当たった場合、相手フィールドのモンスターを全て破壊し、その元々の攻撃力を合計した数値の半分のダメージを相手に与える。ハズレの場合、自分フィールドのモンスターを全て破壊する。
+  ko: |-
+    ①: 이하의 효과에서 1개를 선택하고 발동할 수 있다(이 카드명의 이하의 효과는 각각 1턴에 1번밖에 선택할 수 없다). ●"시간의 흑마술사"가 아닌, "시간의 흑마술사"의 카드명이 쓰여진 카드 1장을 덱에서 패에 넣는다. 이 턴의 엔드 페이즈에, 자신 묘지에서 "시간의 흑마술사" 1장을 패에 넣는다. ●코인 토스를 1회 실행하고, 앞뒷면을 맞힌다. 맞힌 경우, 상대 필드의 몬스터를 전부 파괴하고, 그 원래 공격력을 합계한 수치의 절반의 데미지를 상대에게 준다. 맞히지 못한 경우, 자신 필드의 몬스터를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：可从以下效果中选择1个发动（此卡名的以下效果1回合仅可各选择1次）。
+    ●从牌组将除“时间黑魔术师”以外的、1张记载有“时间黑魔术师”卡名的卡加入手牌。在此回合的结束阶段，从自己墓地将1张“时间黑魔术师”加入手牌。
+    ●掷1次硬币，猜正反。猜对的情况下，将对手场上的怪兽全部破坏，给予对手相当于其原本攻击力的合计数值的一半的伤害。猜错的情况下，将自己场上的怪兽全部破坏。
+card_type: Spell
+property: Quick-Play
+series:
+- Magician
+- Dark Time Wizard
+images:
+- index: 1
+  image: DarkTimeWizard-BETB-JP-UR.png
+- index: '1.1'
+  image: DarkTimeWizard-BETB-EN-UR-1E.png
+sets:
+  en:
+  - set_number: BETB-ENSP1
+    set_name: Beyond the Brave Premiere! promotional card
+    rarities:
+    - Secret Rare
+  - set_number: BETB-EN052
+    set_name: Beyond the Brave
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  de:
+  - set_number: BETB-DESP1
+    set_name: Beyond the Brave Premiere! promotional card
+    rarities:
+    - Secret Rare
+  - set_number: BETB-DE052
+    set_name: Beyond the Brave
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  es:
+  - set_number: BETB-SPSP1
+    set_name: Beyond the Brave Premiere! promotional card
+    rarities:
+    - Secret Rare
+  - set_number: BETB-SP052
+    set_name: Beyond the Brave
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  fr:
+  - set_number: BETB-FRSP1
+    set_name: Beyond the Brave Premiere! promotional card
+    rarities:
+    - Secret Rare
+  - set_number: BETB-FR052
+    set_name: Beyond the Brave
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  it:
+  - set_number: BETB-ITSP1
+    set_name: Beyond the Brave Premiere! promotional card
+    rarities:
+    - Secret Rare
+  - set_number: BETB-IT052
+    set_name: Beyond the Brave
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  pt:
+  - set_number: BETB-PTSP1
+    set_name: Beyond the Brave Premiere! promotional card
+    rarities:
+    - Secret Rare
+  - set_number: BETB-PT052
+    set_name: Beyond the Brave
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  ja:
+  - set_number: BETB-JP052
+    set_name: Beyond the Brave
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  ko:
+  - set_number: BETB-KR052
+    set_name: Beyond the Brave
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: BETB-SC052
+    set_name: Beyond the Brave
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1191062

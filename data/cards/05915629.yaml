@@ -1,0 +1,87 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7235
+password: 5915629
+name:
+  en: The Gift of Greed
+  de: Das Geschenk der Gier
+  es: El Don de la Codicia
+  fr: Cadeau de Cupidité
+  it: Il Dono della Cupidigia
+  pt: Dom da Ganância
+  ja: <ruby>強<rt>ごう</rt></ruby><ruby>欲<rt>よく</rt></ruby>な<ruby>贈<rt>おく</rt></ruby>り<ruby>物<rt>もの</rt></ruby>
+  ja_romaji: Gōyoku na Okurimono
+  ko: 욕망의 선물
+  ko_rr:
+  zh-TW: 強欲的贈禮
+  zh-CN: 强欲的赠礼
+text:
+  en: |-
+    Your opponent draws 2 cards.
+  de: |-
+    Dein Gegner zieht 2 Karten.
+  es: |-
+    Tu adversario roba 2 cartas.
+  fr: |-
+    Votre adversaire pioche 2 cartes.
+  it: |-
+    Il tuo avversario pesca 2 carte.
+  pt:
+  ja: |-
+    相手はデッキからカードを２枚ドローする。
+  ko: |-
+    상대는 덱에서 카드를 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    对方从卡组抽2张卡。
+card_type: Trap
+property: Normal
+series:
+- Greed
+images:
+- index: 1
+  image: TheGiftofGreed-TAEV-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: TAEV-EN079
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  de:
+  - set_number: TAEV-DE079
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  es:
+  - set_number: TAEV-SP079
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  fr:
+  - set_number: TAEV-FR079
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  it:
+  - set_number: TAEV-IT079
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  ja:
+  - set_number: TAEV-JP079
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: DE02-JP031
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: TAEV-KR079
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 512825
+master_duel_rarity: N

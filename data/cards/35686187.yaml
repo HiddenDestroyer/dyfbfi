@@ -1,0 +1,188 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4823
+password: 35686187
+name:
+  en: Tragedy
+  de: Tragödie
+  es: Tragedia
+  fr: Tragique
+  it: Tragedia
+  pt: Tragédia
+  ja: <ruby>断<rt>だん</rt></ruby><ruby>頭<rt>とう</rt></ruby><ruby>台<rt>だい</rt></ruby>の<ruby>惨<rt>さん</rt></ruby><ruby>劇<rt>げき</rt></ruby>
+  ja_romaji: Dantōdai no Sangeki
+  ko: 단두대의 참극
+  ko_rr: Dandudae-ui Chamgeuk
+  zh-TW: 斷頭臺的慘劇
+  zh-CN: 断头台的惨剧
+text:
+  en: |-
+    When a face-up Attack Position monster(s) your opponent controls is changed to face-up Defense Position: Destroy all Defense Position monsters your opponent controls.
+  de: |-
+    Wenn ein oder mehr Monster in offener Angriffsposition, die dein Gegner kontrolliert, in die offene Verteidigungsposition geändert werden: Zerstöre alle Monster in Verteidigungsposition, die dein Gegner kontrolliert.
+  es: |-
+    Cuando uno o más monstruos en Posición de Ataque boca arriba que controle tu adversario es cambiado a Posición de Defensa boca arriba: destruye todos los monstruos en Posición de Defensa que controle tu adversario.
+  fr: |-
+    Lorsqu'un ou plusieurs monstres face recto en Position d'Attaque que votre adversaire contrôle sont changés en Position de Défense face recto : détruisez tous les monstres en Position de Défense que votre adversaire contrôle.
+  it: |-
+    Quando uno o più mostri scoperti in Posizione di Attacco controllati dal tuo avversario vengono messi scoperti in Posizione di Difesa: distruggi tutti i mostri in Posizione di Difesa controllati dal tuo avversario.
+  pt: |-
+    Quando um ou mais monstros com a face para cima em Posição de Ataque que seu oponente controla forem colocados com a face para cima em Posição de Defesa: destrua todos os monstros em Posição de Defesa que seu oponente controla.
+  ja: |-
+    相手フィールド上に表側攻撃表示で存在するモンスターの表示形式が表側守備表示に変更された時に発動できる。相手フィールド上に守備表示で存在するモンスターを全て破壊する。
+  ko: |-
+    ①: 상대 필드의 앞면 공격 표시 몬스터가 앞면 수비 표시가 되었을 때에 발동할 수 있다. 상대 필드의 수비 표시 몬스터를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    对方场上表侧攻击表示存在的怪兽的表示形式变更为表侧守备表示时才能发动。对方场上守备表示存在的怪兽全部破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: Tragedy-LART-EN-UR-LE.png
+  illustration: Tragedy-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: Tragedy-YGLD-EN-C-1E.png
+  illustration: Tragedy-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: RDS-EN049
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-EN109
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: YGLD-ENB40
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LART-EN030
+    set_name: The Lost Art Promotion 2020 R
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: RDS-DE049
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-DE109
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: YGLD-DEB40
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LART-DE030
+    set_name: The Lost Art Promotion 2020 R
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: RDS-SP049
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-SP109
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: YGLD-SPB40
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LART-SP030
+    set_name: The Lost Art Promotion 2020 R
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: RDS-FR049
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-FR109
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: YGLD-FRB40
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LART-FR030
+    set_name: The Lost Art Promotion 2020 R
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: RDS-IT049
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-IT109
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: YGLD-ITB40
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LART-IT030
+    set_name: The Lost Art Promotion 2020 R
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: RDS-PT049
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: YGLD-PTB40
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LART-PT030
+    set_name: The Lost Art Promotion 2020 R
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: RDS-JP049
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: EE3-JP109
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Super Rare
+  - set_number: 15AY-JPB40
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Common
+  ko:
+  - set_number: RDS-KR049
+    set_name: Rise of Destiny
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: HGP3-KR109
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Super Rare
+  - set_number: 15AY-KRB40
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Common
+  - set_number: LART-KR030
+    set_name: The Lost Art Promotion Vol.3
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 2232
+master_duel_rarity: R

@@ -1,0 +1,327 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12475
+password: 69599136
+name:
+  en: Floodgate Trap Hole
+  de: Wasserloch-Fallgrube
+  es: Agujero Trampa Esclusa
+  fr: Trappe Vanne
+  it: Buco Trappola Chiusa
+  pt: Comporta Buraco Armadilha
+  ja: <ruby>底<rt>そこ</rt></ruby>なし<ruby>落<rt>お</rt></ruby>とし<ruby>穴<rt>あな</rt></ruby>
+  ja_romaji: Sokonashi Otoshiana
+  ko: 절망의 함정 속으로
+  ko_rr: Jeolmang-ui Hamjeong Sok-euro
+  zh-TW: 無底落穴
+  zh-CN: 无底落穴
+text:
+  en: |-
+    When your opponent Summons a monster(s): Change that monster(s) to face-down Defense Position. Monsters changed to face-down Defense Position by this effect cannot change their battle positions.
+  de: |-
+    Wenn dein Gegner ein oder mehr Monster beschwört: Ändere jene Monster in die verdeckte Verteidigungsposition. Monster, die durch diesen Effekt in die verdeckte Verteidigungsposition geändert wurden, können ihre Kampfpositionen nicht ändern.
+  es: |-
+    Cuando tu adversario Invoca uno o más monstruos: cambia ese o esos monstruos a Posición de Defensa boca abajo. Los monstruos cambiados a Posición de Defensa boca abajo por este efecto no pueden cambiar sus posiciones de batalla.
+  fr: |-
+    Lorsque votre adversaire Invoque un ou plusieurs monstres : changez ces monstres en Position de Défense face verso. Les monstres changés en Position de Défense face verso par cet effet ne peuvent pas changer de position de combat.
+  it: |-
+    Quando il tuo avversario Evoca uno o più mostri: metti quei mostri coperti in Posizione di Difesa. I mostri messi coperti in Posizione di Difesa da questo effetto non possono cambiare la loro posizione.
+  pt: |-
+    Quando seu oponente Invocar um ou mais monstros: coloque esse(s) monstro(s) com a face para baixo em Posição de Defesa. Monstros colocados com a face para baixo em Posição de Defesa por este efeito não podem mudar suas posições de batalha.
+  ja: |-
+    ①：相手がモンスターを召喚・反転召喚・特殊召喚した時に発動できる。そのモンスターを裏側守備表示にする。この効果で裏側守備表示になったモンスターは表示形式を変更できない。
+  ko: |-
+    ①: 상대가 몬스터의 일반 소환 / 반전 소환 / 특수 소환에 성공했을 때에 발동할 수 있다. 그 몬스터를 뒷면 수비 표시로 한다. 이 효과로 뒷면 수비 표시가 된 몬스터는 표시 형식을 변경할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：对手召唤・反转召唤・特殊召唤怪兽时可以发动。将该怪兽改成里侧守备表示。以此效果变为里侧守备表示的怪兽不可变更表示形式。
+card_type: Trap
+property: Normal
+series:
+- Trap Hole
+images:
+- index: 1
+  image: FloodgateTrapHole-SBC2-NA-C-1E.png
+sets:
+  en:
+  - set_number: TDIL-EN076
+    set_name: The Dark Illusion
+    rarities:
+    - Ultra Rare
+  - set_number: MP17-EN114
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBTK-EN046
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Ultra Rare
+  - set_number: OP13-EN025
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Common
+  - set_number: SGX1-ENI23
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: SDBT-EN032
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: STP5-EN035
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: SBC1-ENF20
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: OPTP-EN001
+    set_name: Speed Duel Remote Duel Extravaganza Main Event prize cards
+    rarities:
+    - Super Rare
+  - set_number: SBC2-ENC19
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  - set_number: OPTP-EN001
+    set_name: Trials of the Pharaoh - Trials of the Kingdom promotional card
+    rarities:
+    - Super Rare
+  de:
+  - set_number: TDIL-DE076
+    set_name: The Dark Illusion
+    rarities:
+    - Ultra Rare
+  - set_number: MP17-DE114
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBTK-DE046
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Ultra Rare
+  - set_number: OPTP-DE001
+    set_name: Trials of the Pharaoh - Trials of the Kingdom promotional card
+    rarities:
+    - Super Rare
+  - set_number: OP13-DE025
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Common
+  - set_number: SGX1-DEI23
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: SDBT-DE032
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: STP5-DE035
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: SBC1-DEF20
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: TDIL-SP076
+    set_name: The Dark Illusion
+    rarities:
+    - Ultra Rare
+  - set_number: MP17-SP114
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBTK-SP046
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Ultra Rare
+  - set_number: OPTP-SP001
+    set_name: Trials of the Pharaoh - Trials of the Kingdom promotional card
+    rarities:
+    - Super Rare
+  - set_number: OP13-SP025
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Common
+  - set_number: SGX1-SPI23
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: SDBT-SP032
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: STP5-SP035
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: SBC1-SPF20
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: TDIL-FR076
+    set_name: The Dark Illusion
+    rarities:
+    - Ultra Rare
+  - set_number: MP17-FR114
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBTK-FR046
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Ultra Rare
+  - set_number: OPTP-FR001
+    set_name: Trials of the Pharaoh - Trials of the Kingdom promotional card
+    rarities:
+    - Super Rare
+  - set_number: OP13-FR025
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Common
+  - set_number: SGX1-FRI23
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: SDBT-FR032
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: STP5-FR035
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: SBC1-FRF20
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: TDIL-IT076
+    set_name: The Dark Illusion
+    rarities:
+    - Ultra Rare
+  - set_number: MP17-IT114
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBTK-IT046
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Ultra Rare
+  - set_number: OPTP-IT001
+    set_name: Trials of the Pharaoh - Trials of the Kingdom promotional card
+    rarities:
+    - Super Rare
+  - set_number: OP13-IT025
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Common
+  - set_number: SGX1-ITI23
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: SDBT-IT032
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: STP5-IT035
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: SBC1-ITF20
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: TDIL-PT076
+    set_name: The Dark Illusion
+    rarities:
+    - Ultra Rare
+  - set_number: MP17-PT114
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBTK-PT046
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Ultra Rare
+  - set_number: OPTP-PT001
+    set_name: Trials of the Pharaoh - Trials of the Kingdom promotional card
+    rarities:
+    - Super Rare
+  - set_number: OP13-PT025
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Common
+  - set_number: SGX1-PTI23
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: SDBT-PT032
+    set_name: 'Structure Deck: Beware of Traptrix'
+    rarities:
+    - Common
+  - set_number: STP5-PT035
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: SBC1-PTF20
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: TDIL-JP076
+    set_name: The Dark Illusion
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: LVP2-JP065
+    set_name: LINK VRAINS Pack 2
+    rarities:
+    - Rare
+  - set_number: SD45-JP032
+    set_name: 'Structure Deck: Forest of the Traptrix'
+    rarities:
+    - Common
+  - set_number: TDS2-JP032
+    set_name: 'Structure Deck: Forest of the Traptrix - The Legend of Duelist Quarter Century Edition'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: TDIL-KR076
+    set_name: The Dark Illusion
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: LVP2-KR065
+    set_name: LINK VRAINS Pack 2
+    rarities:
+    - Rare
+  - set_number: SD45-KR032
+    set_name: 'Structure Deck: Forest of the Traptrix'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: ST21-SC037
+    set_name: Starter Deck 2021
+    rarities:
+    - Common
+  - set_number: HB01-SC021
+    set_name: 'Hundred Battles Deck: Glamour of Traptrix'
+    rarities:
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Limited 1
+yugipedia_page_id: 387318
+master_duel_rarity: R

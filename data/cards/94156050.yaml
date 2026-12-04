@@ -1,0 +1,115 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10673
+password: 94156050
+name:
+  en: Reverse Glasses
+  de: Umkehrbrille
+  es: Anteojos de la Inversión
+  fr: Lunettes Inversées
+  it: Occhiali Invertiti
+  pt: Lentes Reversas
+  ja: <ruby>逆<rt>さか</rt></ruby>さ<ruby>眼<rt>め</rt></ruby><ruby>鏡<rt>がね</rt></ruby>
+  ja_romaji: Sakasa Megane
+  ko: 거꾸로 안경
+  ko_rr:
+  zh-TW: 顛倒眼鏡
+  zh-CN: 颠倒眼镜
+text:
+  en: |-
+    Halve the ATK of all face-up monsters currently on the field, until the End Phase.
+  de: |-
+    Halbiere bis zur End Phase die ATK aller offenen Monster, die sich derzeit auf dem Spielfeld befinden.
+  es: |-
+    Hasta la End Phase, divide a la mitad el ATK de todos los monstruos boca arriba en el Campo en este momento.
+  fr: |-
+    Jusqu'à la End Phase, divisez par deux l'ATK de tous les monstres actuellement face recto sur le Terrain.
+  it: |-
+    Dimezza l'ATK di tutti i mostri scoperti attualmente sul Terreno, fino alla End Phase.
+  pt: |-
+    Até a Fase Final, diminua pela metade o ATK de todos os monstros com a face para cima atualmente no campo.
+  ja: |-
+    フィールド上に表側表示で存在する全てのモンスターの攻撃力をエンドフェイズ時まで半分にする。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 모든 몬스터의 공격력을 엔드 페이즈시까지 절반으로 한다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的全部怪兽的攻击力直到结束阶段时变成一半。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ReverseGlasses-BPW2-NA-C-1E.png
+sets:
+  en:
+  - set_number: JOTL-EN070
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  - set_number: BPW2-EN098
+    set_name: 'War of the Giants: Round 2'
+    rarities:
+    - Common
+  - set_number: WGRT-EN098
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  de:
+  - set_number: JOTL-DE070
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  - set_number: WGRT-DE098
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  es:
+  - set_number: JOTL-SP070
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  - set_number: WGRT-SP098
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  fr:
+  - set_number: JOTL-FR070
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  - set_number: WGRT-FR098
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  it:
+  - set_number: JOTL-IT070
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  - set_number: WGRT-IT098
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  pt:
+  - set_number: JOTL-PT070
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  - set_number: WGRT-PT098
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  ja:
+  - set_number: JOTL-JP070
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  ko:
+  - set_number: JOTL-KR070
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 260546
+master_duel_rarity: R

@@ -1,0 +1,146 @@
+konami_id: 5609
+password: 70231910
+name:
+  en: Dark Core
+  de: Dunkler Kern
+  es: Centro Oscuro
+  fr: Cœur Ténébreux
+  it: Nucleo Oscuro
+  pt: Núcleo Escuro
+  ja: ブラック・コア
+  ja_romaji: Burakku Koa
+  ko: 블랙 코어
+  ko_rr:
+  zh-TW: 黑核
+  zh-CN: 黑核
+text:
+  en: |-
+    Discard 1 card, then target 1 face-up monster on the field; banish that target.
+  de: |-
+    Wirf 1 Karte ab und wähle dann 1 offenes Monster auf dem Spielfeld; verbanne das gewählte Ziel.
+  es: |-
+    Descarta 1 carta, y después selecciona 1 monstruo boca arriba en el Campo; destierra ese objetivo.
+  fr: |-
+    Défaussez 1 carte, puis ciblez 1 monstre face recto sur le Terrain ; bannissez la cible.
+  it: |-
+    Scarta 1 carta, poi scegli come bersaglio 1 mostro scoperto sul Terreno; bandisci quel bersaglio.
+  pt: |-
+    Descarte 1 card e, depois, escolha 1 monstro com a face para cima no campo; bana o alvo.
+  ja: |-
+    自分の手札を１枚捨てる。フィールド上の表側表示のモンスター１体をゲームから除外する。
+  ko: |-
+    자신의 패를 1장 버린다. 필드 위의 앞면 표시의 몬스터 1장을 게임에서 제외한다.
+  zh-TW:
+  zh-CN: |-
+    丢弃自己1张手卡。场上1只表侧表示的怪兽从游戏中除外。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: DarkCore-BPW2-NA-SR-1E.png
+sets:
+  en:
+  - set_number: DR1-EN090
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDDE-EN023
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: MFC-035
+    set_name: Magician's Force
+    rarities:
+    - Rare
+  - set_number: BPW2-EN070
+    set_name: 'War of the Giants: Round 2'
+    rarities:
+    - Super Rare
+  - set_number: WGRT-EN070
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  de:
+  - set_number: DR1-DE090
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDDE-DE023
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: WGRT-DE070
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  es:
+  - set_number: DR1-SP090
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDDE-SP023
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: WGRT-SP070
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: DR1-FR090
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDDE-FR023
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: WGRT-FR070
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  it:
+  - set_number: DR1-IT090
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SDDE-IT023
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: WGRT-IT070
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: DR1-PT090
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: WGRT-PT070
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: 302-035
+    set_name: Advent of Union
+    rarities:
+    - Rare
+  - set_number: EE1-JP090
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR035
+    set_name: Magician's Force
+    rarities:
+    - Rare
+  - set_number: HGP1-KR090
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1811
+master_duel_rarity: R

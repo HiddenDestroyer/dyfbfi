@@ -1,0 +1,234 @@
+konami_id: 4953
+password: 36280194
+name:
+  en: Backup Soldier
+  de: Ersatzsoldat
+  es: Soldado de Apoyo
+  fr: Soldat de Réserve
+  it: Soldato di Riserva
+  pt: Soldado de Reforço
+  ja: <ruby>補<rt>ほ</rt></ruby><ruby>充<rt>じゅう</rt></ruby><ruby>要<rt>よう</rt></ruby><ruby>員<rt>いん</rt></ruby>
+  ja_romaji: Hojūyōin
+  ko: 보충 요원
+  ko_rr:
+  zh-TW: 補充要員
+  zh-CN: 补充要员
+text:
+  en: |-
+    While there are 5 or more monsters in your Graveyard: Target up to 3 non-Effect Monsters with 1500 or less ATK in your Graveyard; add them to your hand.
+  de: |-
+    Solange sich 5 oder mehr Monster in deinem Friedhof befinden: Wähle bis zu 3 Nichteffekt-Monster mit 1500 oder weniger ATK in deinem Friedhof; füge sie deiner Hand hinzu.
+  es: |-
+    Mientras haya 5 o más monstruos en tu Cementerio: selecciona hasta 3 monstruos que no sean de Efecto que tengan 1500 ATK o menos en tu Cementerio; añádelos a tu mano.
+  fr: |-
+    Tant qu'il y a min. 5 monstres dans votre Cimetière : ciblez max. 3 monstres (Monstres à Effet exclus) avec max. 1500 ATK dans votre Cimetière ; ajoutez-les à votre main.
+  it: |-
+    Mentre ci sono 5 o più mostri nel tuo Cimitero: scegli come bersaglio fino a 3 Mostri non-con Effetto con ATK di 1500 o inferiore nel tuo Cimitero; aggiungili alla tua mano.
+  pt: |-
+    Enquanto houver 5 ou mais monstros no seu Cemitério: escolha até 3 Monstros que não sejam de Efeito com 1500 ou menos de ATK no seu Cemitério; adicione-os à sua mão.
+  ja: |-
+    自分の墓地にモンスターが５体以上存在する場合に発動する事ができる。自分の墓地に存在する効果モンスター以外の攻撃力１５００以下のモンスターを３体まで選択して手札に加える。
+  ko: |-
+    자신의 묘지에 몬스터 카드가 5장 이상 존재할 때 발동할 수 있다. 자신의 묘지에서 효과 몬스터 이외의 공격력 1500 이하의 몬스터 카드를 3장까지 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    自己墓地有怪兽5只以上存在的场合才能发动。选择自己墓地存在的最多3只效果怪兽以外的攻击力1500以下的怪兽加入手卡。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: BackupSoldier-BE01-JP-C.png
+  illustration: BackupSoldier-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: BackupSoldier-PSV-EN-SR-UE-25thAnniversaryEdition.png
+  illustration: BackupSoldier-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: SYE-047
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-EN082
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-EN028
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: 5DS1-EN035
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: LDK2-ENY39
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: PSV-EN028
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: PSV-028
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: PSV-E028
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  de:
+  - set_number: PSV-G028
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: SYE-DE047
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-DE082
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: 5DS1-DE035
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: LDK2-DEY39
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: PSV-DE028
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  es:
+  - set_number: SYE-SP047
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-SP082
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: 5DS1-SP035
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: LDK2-SPY39
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: PSV-SP028
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: SDP-F028
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: SYE-FR047
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: 5DS1-FR035
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: LDK2-FRY39
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: PSV-FR028
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  it:
+  - set_number: SDF-I028
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: SYE-IT047
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: 5DS1-IT035
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: LDK2-ITY39
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: PSV-IT028
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: SYE-PT047
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: LDK2-PTY39
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: PSV-PT028
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: CA-28
+    set_name: Curse of Anubis (set)
+    rarities:
+    - Common
+  - set_number: YU-36
+    set_name: 'Structure Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DL1-116
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: SJ2-031
+    set_name: 'Structure Deck: Joey Volume 2'
+    rarities:
+    - Common
+  - set_number: BE1-JP082
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: YSD3-JP035
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  - set_number: BE01-JP074
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  - set_number: YAS1-JP035
+    set_name: 'Original Artwork Duel Set: Yugi'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: PSV-K028
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: SYE-KR047
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: BP1-KR082
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: YSD3-KR035
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 2839
+master_duel_rarity: R

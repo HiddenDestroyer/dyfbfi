@@ -1,0 +1,111 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 13280
+password: 92481084
+name:
+  en: Temple of the Mind's Eye
+  de: Tempel des Inneren Auges
+  es: Templo del Ojo de la Mente
+  fr: Temple de l'Oeil de l'Esprit
+  it: Tempio dell'Occhio della Mente
+  pt: Templo do Olho da Mente
+  ja: <ruby>心<rt>しん</rt></ruby><ruby>眼<rt>がん</rt></ruby>の<ruby>祭<rt>さい</rt></ruby><ruby>殿<rt>でん</rt></ruby>
+  ja_romaji: Shingan no Saiden
+  ko: 심안의 제전
+  ko_rr:
+  zh-TW: 心眼的祭殿
+  zh-CN: 心眼的祭坛
+text:
+  en: |-
+    Any battle damage a player takes becomes 1000.
+  de: |-
+    Jeglicher Kampfschaden, den ein Spieler erhält, wird zu 1000.
+  es: |-
+    Cualquier daño de batalla que reciba un jugador se convierte en 1000.
+  fr: |-
+    Les dommages de combat reçus par un joueur deviennent 1000.
+  it: |-
+    Qualsiasi danno da combattimento subito dai giocatori diventa 1000.
+  pt: |-
+    Qualquer dano de batalha que um duelista sofrer se torna 1000.
+  ja: |-
+    ①：このカードがフィールドゾーンに存在する限り、自分または相手が戦闘ダメージを受ける場合、その数値は１０００になる。
+  ko: |-
+    ①: 이 카드가 필드 존에 존재하는 한, 자신 또는 상대가 전투 데미지를 받을 경우, 그 수치는 1000 이 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要这张卡在场地区域存在，自己或者对方受到战斗伤害的场合，那个数值变成1000。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: TempleoftheMindsEye-MP18-EN-C-1E.png
+sets:
+  en:
+  - set_number: CIBR-EN064
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-EN144
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: CIBR-DE064
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-DE144
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: CIBR-SP064
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-SP144
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: CIBR-FR064
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-FR144
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: CIBR-IT064
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-IT144
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: CIBR-PT064
+    set_name: Circuit Break
+    rarities:
+    - Common
+  - set_number: MP18-PT144
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: CIBR-JP064
+    set_name: Circuit Break
+    rarities:
+    - Common
+  ko:
+  - set_number: CIBR-KR064
+    set_name: Circuit Break
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 519675
+master_duel_rarity: N

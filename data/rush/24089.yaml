@@ -1,0 +1,76 @@
+konami_id: 24089
+name:
+  en: Jointech Ace Rex
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ジョインテック・エースレックス
+  ja_romaji: Jointekku Ēsu Rekkusu
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Place 1 monster from your Graveyard on the bottom of the Deck.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地のモンスター１体をデッキの下に戻して発動できる。
+  ko:
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Destroy 1 Spell/Trap Card on the field. Then, this card can attack twice this turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分または相手フィールドの魔法・罠カード１枚を選んで破壊する。さらにこのターン、このカードは２回攻撃できる。
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Machine / Fusion / Effect
+attribute: EARTH
+level: 9
+atk: 2900
+def: 2500
+materials:
+  en: |-
+    "Jointech Rex" + "Jointech Ace"
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    「ジョインテック・レックス」＋「ジョインテック・エース」
+  ko:
+  zh-TW:
+  zh-CN:
+series:
+- Jointech
+images:
+- index: 1
+  image: JointechAceRex-RDSJMP-JP-NPR.png
+sets:
+  ja:
+  - set_number: RD/SJMP-JP069
+    set_name: Saikyō Jump December 2026 promotional card
+    rarities:
+    - Normal Parallel Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1231520

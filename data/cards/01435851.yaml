@@ -1,0 +1,169 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4321
+password: 1435851
+name:
+  en: Dragon Treasure
+  de: Drachenschatz
+  es: Tesoros de Dragón
+  fr: Trésor de Dragon
+  it: Tesoro del Drago
+  pt: Tesouro do Dragão
+  ja: ドラゴンの<ruby>秘<rt>ひ</rt></ruby><ruby>宝<rt>ほう</rt></ruby>
+  ja_romaji: Doragon no Hihō
+  ko: 드래곤의 보물
+  ko_rr:
+  zh-TW: 龍的秘寶
+  zh-CN: 龙的秘宝
+text:
+  en: |-
+    A Dragon-Type monster equipped with this card increases its ATK and DEF by 300 points.
+  de: |-
+    Ein Monster vom Typ Drache, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.
+  es: |-
+    Un monstruo de Tipo Dragón equipado con esta carta aumenta su ATK y su DEF en 300 puntos.
+  fr: |-
+    Un monstre de Type Dragon équipé de cette carte augmente son ATK et sa DEF de 300 points.
+  it: |-
+    Un mostro di Tipo Drago equipaggiato con questa carta aumenta ATK e DEF di 300 punti.
+  pt: |-
+    Um monstro do Tipo Dragão equipado com este card aumenta o seu ATK e DEF em 300 pontos.
+  ja: |-
+    ドラゴン族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。
+  ko: |-
+    드래곤족만 장착 가능. 장착 몬스터 1장의 공격력과 수비력은 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    龙族才能装备。1只装备怪兽的攻击力和守备力上升300。
+card_type: Spell
+property: Equip
+series:
+- Type Booster
+images:
+- index: 1
+  image: DragonTreasure-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: LOB-EN092
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-EN092
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-092
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SDJ-038
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: LOB-E072
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-A092
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  de:
+  - set_number: LOB-G072
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SDJ-G038
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: LOB-DE092
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S092
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: BIJ-S038
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: LOB-SP092
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F072
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: DDJ-F038
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: LOB-FR092
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C092
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  it:
+  - set_number: LDD-I072
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: MIJ-I038
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: LOB-IT092
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P092
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: DIJ-P038
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: LOB-PT092
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.3
+    rarities:
+    - Common
+  - set_number: PG-31
+    set_name: Phantom God
+    rarities:
+    - Rare
+  - set_number: B2-18
+    set_name: Booster R2
+    rarities:
+    - Rare
+  - set_number: DL2-061
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K092
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Normal Rare
+  - set_number: SDJ-KR038
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 506395
+master_duel_rarity: N

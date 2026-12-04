@@ -1,0 +1,80 @@
+konami_id: 7320
+password: 26834022
+name:
+  en: Disarm
+  de: Entwaffnen
+  es: Desarmar
+  fr: Désarmer
+  it: Disarma
+  pt: Desarme
+  ja: ディザーム
+  ja_romaji: Dizāmu
+  ko: 디 잼
+  ko_rr:
+  zh-TW: 繳械
+  zh-CN: 缴械
+text:
+  en: |-
+    Return 1 "Gladiator Beast" card from your hand to the Deck, and negate the activation and effect of a Spell Card, and destroy it.
+  de: |-
+    Lege 1 „Gladiatorungeheuer“-Karte von deiner Hand ins Deck zurück, annulliere die Aktivierung und den Effekt einer Zauberkarte und zerstöre sie.
+  es: |-
+    Devuelve 1 carta "Bestia Gladiador" de tu mano al Deck, niega la activación y efecto de una Carta Mágica y destrúyela.
+  fr: |-
+    Renvoyez 1 carte "Bête Gladiateur" depuis votre main dans votre Deck, annulez l'activation et l'effet d'une Carte Magie puis détruisez-la.
+  it: |-
+    Fai tornare 1 carta "Gladiatore Bestia" dalla tua mano al Deck ed annulla l'attivazione e l'effetto di una Carta Magia e distruggila.
+  pt:
+  ja: |-
+    手札から「剣闘獣」と名のついたカード１枚をデッキに戻す。魔法カードの発動を無効にし、それを破壊する。
+  ko: |-
+    패에서 "검투수"라는 이름이 붙은 카드 1장을 덱으로 되돌린다. 마법 카드의 발동을 무효로 하고, 그것을 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    从手卡让1张名字带有「剑斗兽」的卡回到卡组。魔法卡的发动无效，并把那破坏。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: Disarm-GLAS-EN-C-UE.png
+sets:
+  en:
+  - set_number: GLAS-EN071
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  de:
+  - set_number: GLAS-DE071
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  es:
+  - set_number: GLAS-SP071
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  fr:
+  - set_number: GLAS-FR071
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  it:
+  - set_number: GLAS-IT071
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ja:
+  - set_number: GLAS-JP071
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ko:
+  - set_number: GLAS-KR071
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 19632
+master_duel_rarity: N

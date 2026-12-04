@@ -1,0 +1,118 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 14326
+password: 73192600
+name:
+  en: World Legacy Cliffhanger
+  de: Cliffhanger des Weltvermächtnisses
+  es: Suspenso del Legado Mundial
+  fr: Cliffhanger de l'Héritage du Monde
+  it: Finale in Sospeso Eredità del Mondo
+  pt: Cliffhanger do Legado Mundial
+  ja: <ruby>星<rt>せい</rt></ruby><ruby>遺<rt>い</rt></ruby><ruby>物<rt>ぶつ</rt></ruby>の<ruby>対<rt>つい</rt></ruby><ruby>焉<rt>えん</rt></ruby>
+  ja_romaji: Seiibutsu no Tsuien
+  ko: 성유물의 대언
+  ko_rr: Seong-yumul-ui Dae-eon
+  zh-TW: 星遺物的對焉
+  zh-CN: 星遗物之对焉
+text:
+  en: |-
+    When an attack is declared involving 2 Link Monsters: Shuffle all monsters on the field and in the GYs into the Decks. For the rest of this turn after this card resolves, neither player can Link Summon.
+  de: |-
+    Wenn ein Angriff deklariert wird, an dem 2 Linkmonster beteiligt sind: Mische alle Monster auf dem Spielfeld und in den Friedhöfen in die Decks. Für den Rest dieses Spielzugs, nachdem diese Karte aufgelöst wurde, kann kein Spieler Linkbeschwörungen durchführen.
+  es: |-
+    Cuando es declarado un ataque que involucre 2 Monstruos de Enlace: baraja a los Decks todos los monstruos en el Campo y los Cementerios. Por el resto de este turno después de que esta carta se resuelva, ningún jugador puede Invocar por Enlace.
+  fr: |-
+    Lorsqu'une attaque impliquant 2 Monstres Lien est déclarée : mélangez tous les monstres sur le Terrain et dans les Cimetières dans les Decks. Le reste de ce tour après la résolution de cette carte, aucun joueur ne peut Invoquer par Lien.
+  it: |-
+    Quando viene dichiarato un attacco che coinvolge 2 Mostri Link: mischia nei Deck tutti i mostri sul Terreno e nei Cimiteri. Per il resto di questo turno dopo che questa carta si è risolta, nessun giocatore può Evocare Link.
+  pt: |-
+    Quando um ataque for declarado envolvendo 2 Monstros Link: embaralhe nos Decks todos os monstros no campo e nos Cemitérios. Pelo resto deste turno depois que este card resolver, nenhum duelista pode Invocar por Invocação-Link.
+  ja: |-
+    ①：リンクモンスター同士が戦闘を行う攻撃宣言時に発動できる。お互いのフィールド・墓地のモンスターを全て持ち主のデッキに戻す。このカードを発動したターン、お互いにリンク召喚できない。
+  ko: |-
+    ①: 링크 몬스터끼리가 전투를 실행하는 공격 선언시에 발동할 수 있다. 서로의 필드 / 묘지의 몬스터를 전부 주인의 덱으로 되돌린다. 이 카드를 발동한 턴에, 서로 링크 소환할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：连接怪兽之间进行战斗的攻击宣言时可以发动。将双方场上・墓地的怪兽全部放回持有者的牌组。此卡发动过的余下回合，双方不可连接召唤。
+card_type: Trap
+property: Normal
+series:
+- World Legacy
+images:
+- index: 1
+  image: WorldLegacyCliffhanger-MP20-EN-C-1E.png
+sets:
+  en:
+  - set_number: DANE-EN076
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-EN082
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  de:
+  - set_number: DANE-DE076
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-DE082
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  es:
+  - set_number: DANE-SP076
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-SP082
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  fr:
+  - set_number: DANE-FR076
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-FR082
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  it:
+  - set_number: DANE-IT076
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-IT082
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  pt:
+  - set_number: DANE-PT076
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-PT082
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  ja:
+  - set_number: DANE-JP076
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  ko:
+  - set_number: DANE-KR076
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP3-SC094
+    set_name: Mega Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 588686
+master_duel_rarity: SR

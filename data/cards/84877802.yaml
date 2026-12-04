@@ -1,0 +1,161 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10539
+password: 84877802
+name:
+  en: Magnum Shield
+  de: Magnum-Schild
+  es: Escudo Magnum
+  fr: Bouclier Magnum
+  it: Scudo Magno
+  pt: Escudo de Magnum
+  ja: <ruby>最<rt>さい</rt></ruby><ruby>強<rt>きょう</rt></ruby>の<ruby>盾<rt>たて</rt></ruby>
+  ja_romaji: Saikyō no Tate
+  ko: 최강의 방패
+  ko_rr: Choegang-ui Bangpae
+  zh-TW: 最强之盾
+  zh-CN: 最强之盾
+text:
+  en: |-
+    Equip only to a Warrior-Type monster. Apply this effect, depending on its battle position.
+    ● Attack Position: It gains ATK equal to its original DEF.
+    ● Defense Position: It gains DEF equal to its original ATK.
+  de: |-
+    Rüste nur ein Monster vom Typ Krieger mit dieser Karte aus. Führe diesen Effekt aus, abhängig von seiner Kampfposition.
+    ● Angriffsposition: Es erhält ATK in Höhe seiner Grund-DEF.
+    ● Verteidigungsposition: Es erhält DEF in Höhe seiner Grund-ATK.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo de Tipo Guerrero. Aplica este efecto, dependiendo de su Posición de Batalla.
+    ●Posición de Ataque: El monstruo gana ATK igual a su DEF original.
+    ●Posición de Defensa: El monstruo gana DEF igual a su ATK original.
+  fr: |-
+    Équipable uniquement à un monstre de Type Guerrier. Appliquez cet effet, selon sa position de combat.
+    ●Position d'Attaque : Il gagne une ATK égale à sa DEF d'origine.
+    ●Position de Défense : Il gagne une DEF égale à son ATK d'origine.
+  it: |-
+    Equipaggia solo a un mostro di Tipo Guerriero. Applica questo effetto, a seconda della sua Posizione
+    ●Posizione di Attacco: Esso guadagna ATK pari al suo DEF originale.
+    ●Posizione di Difesa: Esso guadagna DEF pari al suo ATK originale.
+  pt: |-
+    Só pode ser equipado a um monstro do Tipo Guerreiro. Aplique o efeito a seguir, dependendo da posição de batalha dele.
+    ● Posição de Ataque: Ele ganha ATK igual à sua DEF original.
+    ● Posição de Defesa: Ele ganha DEF igual ao seu ATK original.
+  ja: |-
+    戦士族モンスターにのみ装備可能。①：装備モンスターの表示形式によって以下の効果を適用する。
+    ●攻撃表示：装備モンスターの攻撃力は、その元々の守備力分アップする。
+    ●守備表示：装備モンスターの守備力は、その元々の攻撃力分アップする。
+  ko: |-
+    전사족 몬스터에만 장착 가능. ①: 장착 몬스터의 표시 형식에 따라 이하의 효과를 적용한다.
+    ●공격 표시: 장착 몬스터의 공격력은, 그 원래 수비력만큼 올린다.
+    ●수비 표시: 장착 몬스터의 수비력은, 그 원래 공격력만큼 올린다.
+  zh-TW: |-
+    仅限装备战士族怪兽。根据装备怪兽的表示形式，适用以下效果。●攻击表示：装备怪兽的攻击力上升相当于该原本守备力。●守备表示：装备怪兽的守备力上升相当于该原本攻击力。
+  zh-CN: |-
+    仅可装备于战士族怪兽。①：根据装备怪兽的表示形式，适用以下效果。
+    ●攻击表示：装备怪兽的攻击力上升其原本守备力的数值。
+    ●守备表示：装备怪兽的守备力上升其原本攻击力的数值。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: MagnumShield-MP14-EN-C-1E.png
+sets:
+  en:
+  - set_number: LTGY-EN058
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-EN035
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: LTGY-DE058
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-DE035
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: LTGY-SP058
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-SP035
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: LTGY-FR058
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-FR035
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: LTGY-IT058
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-IT035
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: LTGY-PT058
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: MP14-PT035
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: LTGY-JP058
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: DP14-JP024
+    set_name: 'Duelist Pack: Yuma 2: Gogogo & Dododo'
+    rarities:
+    - Common
+  - set_number: DC01-JP018
+    set_name: Deck Custom Pack 01
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SR09-JP026
+    set_name: "Structure Deck R: Warriors' Strike"
+    rarities:
+    - Common
+  ko:
+  - set_number: LTGY-KR058
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: DP14-KR024
+    set_name: 'Duelist Pack: Yuma 2: Gogogo & Dododo'
+    rarities:
+    - Common
+  - set_number: SR09-KR026
+    set_name: "Structure Deck R: Warriors' Strike"
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: LTGY-TC058
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25SP-SC221
+    set_name: Entry Pack 2025 Vol.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 262008
+master_duel_rarity: R

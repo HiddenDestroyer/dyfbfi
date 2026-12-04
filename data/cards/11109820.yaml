@@ -1,0 +1,153 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11107
+password: 11109820
+name:
+  en: Xyz Universe
+  de: Xyz-Universum
+  es: Universo Xyz
+  fr: Univers Xyz
+  it: Universo Xyz
+  pt: Universo Xyz
+  ja: エクシーズ・ユニバース
+  ja_romaji: Ekushīzu Yunibāsu
+  ko: 엑시즈 유니버스
+  ko_rr:
+  zh-TW: 超量宇宙
+  zh-CN: 超量宇宙
+text:
+  en: |-
+    Target 2 face-up Xyz Monsters on the field; send both monsters to the GY, then Special Summon 1 Xyz Monster from your Extra Deck, except a "Number" monster, whose Rank is equal to, or 1 less than, the combined original Ranks of those 2 Xyz Monsters, and if you do, attach this card to it as material, also, for the rest of this turn after this card resolves, your opponent takes no damage.
+  de: |-
+    Wähle 2 offene Xyz-Monster auf dem Spielfeld; lege beide Monster auf den Friedhof, dann beschwöre 1 Xyz-Monster als Spezialbeschwörung von deinem Extra Deck, außer einem „Nummer“-Monster, dessen Rang gleich oder 1 niedriger als der kombinierte Grund-Rang der 2 Xyz-Monster ist, und falls du dies tust, hänge diese Karte als Material daran an, zusätzlich erhält dein Gegner für den Rest dieses Spielzugs, nachdem diese Karte aufgelöst wurde, keinen Schaden.
+  es: |-
+    Selecciona 2 Monstruos Xyz boca arriba en el Campo; manda ambos monstruos al Cementerio, y después Invoca de Modo Especial 1 Monstruo Xyz desde tu Deck Extra, excepto un monstruo "Número", cuyo Rango sea igual, o 1 menor, que los Rangos originales combinados de esos 2 Monstruos Xyz y, si lo haces, acóplale esta carta como material y además, por el resto de este turno después de que esta carta se resuelva, tu adversario no recibe daño.
+  fr: |-
+    Ciblez 2 Monstres Xyz face recto sur le Terrain ; envoyez les deux monstres au Cimetière, puis Invoquez Spécialement 1 Monstre Xyz (monstres "Numéro" exclus) depuis votre Extra Deck, dont le Rang est inférieur de 1 ou égal à la somme des Rangs d'origine des 2 Monstres Xyz, et si vous le faites, attachez-lui cette carte comme Matériel, et aussi, le reste de ce tour après la résolution de cette carte, votre adversaire ne reçoit aucun dommage.
+  it: |-
+    Scegli come bersaglio 2 Mostri Xyz scoperti sul Terreno; manda entrambi i mostri al Cimitero, poi Evoca Specialmente 1 Mostro Xyz dal tuo Extra Deck, eccetto un mostro "Numero", il cui Rango è pari o inferiore di 1 alla somma dei Ranghi originali di quei 2 Mostri Xyz e, se lo fai, attacca questa carta a esso come materiale, inoltre, per il resto di questo turno dopo che questa carta si è risolta, il tuo avversario non subisce danni.
+  pt: |-
+    Escolha 2 Monstros Xyz com a face para cima no campo; envie os dois monstros para o Cemitério e, depois, Invoque por Invocação-Especial 1 Monstro Xyz do seu Deck Adicional, exceto um monstro "Número", cuja Classe seja igual a, ou 1 menor que, a Classe original combinada desses 2 Monstros Xyz e, se isso acontecer, associe este card a ele como matéria e, além disso, pelo resto deste turno depois que este card resolver, seu oponente não sofre dano.
+  ja: |-
+    ①：フィールドのＸモンスター２体を対象として発動できる。そのモンスター２体を墓地へ送る。その後、そのＸモンスター２体のランクの合計と同じか１つ低いランクを持つ、「Ｎｏ．」モンスター以外のＸモンスター１体をＥＸデッキから特殊召喚し、このカードを下に重ねてＸ素材とする。このカードの発動後、ターン終了時まで相手が受ける全てのダメージは０になる。
+  ko: |-
+    필드 위의 엑시즈 몬스터 2장을 선택하고 발동할 수 있다. 선택한 몬스터 2장을 묘지로 보낸다. 그 후, 그 엑시즈 몬스터 2장의 랭크의 합계와 같거나 1개 낮은 랭크를 가지는, "No."라는 이름이 붙은 몬스터 이외의 엑시즈 몬스터 1장을 엑스트라 덱에서 특수 소환하고, 이 카드를 아래에 겹쳐 엑시즈 소재로 한다. 이 카드를 발동한 턴에, 상대가 받는 모든 데미지는 0 이 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：以场上的2只超量怪兽为对象可以发动。将该2只怪兽送至墓地。然后，从额外牌组将阶级与该2只超量怪兽的阶级合计相同或低1的、“编号”怪兽以外的1只超量怪兽特殊召唤，将此卡作为该怪兽的超量素材。此卡发动后，直至回合结束时为止，对手受到的所有伤害变为0。
+card_type: Trap
+property: Normal
+series:
+- Xyz
+images:
+- index: 1
+  image: XyzUniverse-RA04-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: PRIO-EN078
+    set_name: Primal Origin
+    rarities:
+    - Rare
+  - set_number: GRCR-EN058
+    set_name: The Grand Creators
+    rarities:
+    - Super Rare
+  - set_number: RA04-EN218
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  de:
+  - set_number: PRIO-DE078
+    set_name: Primal Origin
+    rarities:
+    - Rare
+  - set_number: GRCR-DE058
+    set_name: The Grand Creators
+    rarities:
+    - Super Rare
+  - set_number: RA04-DE218
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  es:
+  - set_number: PRIO-SP078
+    set_name: Primal Origin
+    rarities:
+    - Rare
+  - set_number: GRCR-SP058
+    set_name: The Grand Creators
+    rarities:
+    - Super Rare
+  - set_number: RA04-SP218
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  fr:
+  - set_number: PRIO-FR078
+    set_name: Primal Origin
+    rarities:
+    - Rare
+  - set_number: GRCR-FR058
+    set_name: The Grand Creators
+    rarities:
+    - Super Rare
+  - set_number: RA04-FR218
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  it:
+  - set_number: PRIO-IT078
+    set_name: Primal Origin
+    rarities:
+    - Rare
+  - set_number: GRCR-IT058
+    set_name: The Grand Creators
+    rarities:
+    - Super Rare
+  - set_number: RA04-IT218
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  pt:
+  - set_number: PRIO-PT078
+    set_name: Primal Origin
+    rarities:
+    - Rare
+  - set_number: GRCR-PT058
+    set_name: The Grand Creators
+    rarities:
+    - Super Rare
+  - set_number: RA04-PT218
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: PRIO-JP078
+    set_name: Primal Origin
+    rarities:
+    - Rare
+  - set_number: 18SP-JP410
+    set_name: Special Pack 20th Anniversary Edition Vol.4
+    rarities:
+    - Common
+    - Super Rare
+  ko:
+  - set_number: PRIO-KR078
+    set_name: Primal Origin
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: NE02-SC150
+    set_name: 'Nature Pack: Courageous Zoodiacs'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 299474
+master_duel_rarity: SR

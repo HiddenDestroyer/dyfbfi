@@ -1,0 +1,139 @@
+konami_id: 5984
+password: 19312169
+name:
+  en: Talisman of Trap Sealing
+  de: Talisman der Fallenversiegelung
+  es: Talismán de Sellar Trampas
+  fr: Talisman de Neutralisation de Piège
+  it: Talismano del Sigilla-Trappole
+  pt: Talismã de Selar Armadilhas
+  ja: <ruby>罠<rt>わな</rt></ruby><ruby>封<rt>ふう</rt></ruby><ruby>印<rt>いん</rt></ruby>の<ruby>呪<rt>じゅ</rt></ruby><ruby>符<rt>ふ</rt></ruby>
+  ja_romaji: Wana Fūin no Jufu
+  ko: 함정 봉인의 부적
+  ko_rr:
+  zh-TW: 陷阱封印的咒符
+  zh-CN: 陷阱封印的咒符
+text:
+  en: |-
+    Activate this card only if you control "Sealmaster Meisei". Trap Cards, and their effects on the field, cannot be activated. Negate all Trap effects on the field. If you do not control "Sealmaster Meisei", destroy this card.
+  de: |-
+    Aktiviere diese Karte nur, falls du „Siegelmeister Meisei“ kontrollierst. Fallenkarten und ihre Effekte auf dem Spielfeld können nicht aktiviert werden. Annulliere alle Falleneffekte auf dem Spielfeld. Falls du „Siegelmeister Meisei“ nicht kontrollierst, zerstöre diese Karte.
+  es: |-
+    Activa esta carta sólo si controlas "Amo de los Sellos Meisei". No se pueden activar Cartas de Trampa, ni sus efectos en el Campo. Niega todos los efectos de Trampas en el Campo. Si no controlas "Amo de los Sellos Meisei", destruye esta carta.
+  fr: |-
+    Activez cette carte uniquement si vous contrôlez "Meisei, Le Maître des Sceaux". Les Cartes Piège, et leurs effets sur le Terrain, ne peuvent pas être activés. Annulez tous les effets de Piège sur le Terrain. Si vous ne contrôlez pas "Meisei, Le Maître des Sceaux", détruisez cette carte.
+  it: |-
+    Attiva questa carta solo se controlli "Maisei Maestro dei Sigilli". Le Carte Trappola, e i loro effetti sul Terreno, non possono essere attivati. Annulla gli effetti di tutte le Trappole sul Terreno. Se non controlli "Maisei Maestro dei Sigilli", distruggi questa carta.
+  pt: |-
+    Ative este card apenas se você controlar "Meisei, Mestre dos Selos". Os Cards de Armadilha, bem como seus efeitos no campo, não podem ser ativados. Negue todos os efeitos de Armadilha no campo. Se você não controlar "Meisei, Mestre dos Selos", destrua este card.
+  ja: |-
+    「封印師 メイセイ」が自分フィールド上に存在している時のみ発動する事ができる。このカードがフィールド上に存在する限り罠カードは発動できず、全てのフィールド上罠カードの効果は無効になる。「封印師 メイセイ」が自分フィールド上に存在しなくなった時、このカードを破壊する。
+  ko: |-
+    "봉인사 메이세이"가 자신 필드 위에 존재하고 있을 때만 발동할 수 있다. 이 카드가 필드 위에 존재하는 한, 함정 카드는 발동할 수 없으며, 모든 필드 위 함정 카드의 효과는 무효가 된다. "봉인사 메이세이"가 자신 필드 위에 존재하지 않게 되었을 때, 이 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    只在「封印师 明晴」在自己场上存在时才能发动。只要这张卡在场上存在陷阱卡不能发动，全部场上陷阱卡的效果无效。「封印师 明晴」不在自己场上存在时，这张卡破坏。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: TalismanofTrapSealing-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR2-EN156
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SBC1-ENG12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: AST-044
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  de:
+  - set_number: AST-DE044
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  - set_number: DR2-DE156
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SBC1-DEG12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP044
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  - set_number: DR2-SP156
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SBC1-SPG12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR044
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  - set_number: DR2-FR156
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SBC1-FRG12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT044
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  - set_number: DR2-IT156
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SBC1-ITG12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT044
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  - set_number: SBC1-PTG12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: 308-044
+    set_name: The Sanctuary in the Sky (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP156
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR044
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  - set_number: HGP2-KR156
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 17273
+master_duel_rarity: N

@@ -1,0 +1,65 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id:
+password:
+name:
+  en: Blue-Eyes Chaos MAXIMUM Dragon
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ブルーアイズ・カオス・<ruby>ＭＡＸＩＭＵＭ<rt>マキシマム</rt></ruby>・ドラゴン
+  ja_romaji: Burūaizu Kaosu Makishimamu Doragon
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN: 青眼混沌极致龙
+text:
+  en: |-
+    You can Ritual Summon this card with "Chaos Form". Must be Ritual Summoned. You can banish this card from your hand; add 1 "Neo Chaos Form" from your Deck, GY, or banishment to your hand. You can only use this effect of "Blue-Eyes Chaos MAXIMUM Dragon" once per turn. If your monster that mentions "Endless Darkness" attacks a Defense Position monster, inflict piercing battle damage to your opponent. Any battle damage your opponent takes from battles involving this card is doubled.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN: |-
+    以“混沌形态”降临
+    此卡仅可通过仪式召唤方式特殊召唤。此卡名的①效果1回合仅可使用1次。①：从手牌将此卡除外可以发动。将自己牌组・墓地・除外状态的1张“真混沌形态”加入手牌。②：记载有“无尽之暗”卡名的自己的怪兽攻击守备表示怪兽的情况下，依攻击力超出该怪兽守备力的数值来给予对手战斗伤害。③：因此卡的战斗对对手造成的战斗伤害变为两倍。
+card_type: Monster
+monster_type_line: Dragon / Ritual / Effect
+attribute: DARK
+level: 8
+atk: 4000
+def: 0
+ritual_spell: Chaos Form
+series:
+- Blue-Eyes
+- Chaos
+- Endless Darkness
+images:
+- index: 1
+  image: BlueEyesChaosMAXIMUMDragon-PASO-JP-OP.png
+- index: 2
+  image: BlueEyesChaosMAXIMUMDragon-PASO-JP-OP-EA.png
+sets:
+  ja:
+  - set_number: PASO-JP027
+    set_name: Pride and Soul
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: PASO-SC027
+    set_name: Pride and Soul
+    rarities:
+limit_regulation:
+  tcg: Not yet released
+  ocg: Not yet released
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1240225

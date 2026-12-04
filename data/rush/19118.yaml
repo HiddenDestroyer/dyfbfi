@@ -1,0 +1,65 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 19118
+name:
+  en: Music Princess's Requiem
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>楽<rt>がっ</rt></ruby><ruby>姫<rt>き</rt></ruby>の<ruby>葬<rt>そう</rt></ruby><ruby>奏<rt>そう</rt></ruby><ruby>曲<rt>きょく</rt></ruby>
+  ja_romaji: Gakki no Sōsōkyoku
+  ko: 악희의 장주곡
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    When an opponent's monster declares an attack targeting your Attack Position Level 7 or higher WIND Attribute Warrior or Beast Type monster.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の攻撃表示モンスター（レベル７以上／風属性／戦士族・獣族）が攻撃を受ける相手モンスターの攻撃宣言時に発動できる。
+  ko: |-
+    자신의 공격 표시 몬스터(레벨 7 이상 / 바람 속성 / 전사족, 야수족)가 공격을 받는 상대 몬스터의 공격 선언시에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    The attacking monster loses ATK equal to [the Level of the attacking monster] x 600 until the end of this turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    攻撃してきたモンスターの攻撃力はターン終了時まで、［攻撃してきたモンスターのレベル］×６００ダウンする。
+  ko: |-
+    공격해 온 몬스터의 공격력은 턴 종료시까지, [공격해 온 몬스터의 레벨] × 600 내린다.
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+series:
+- Music Princess
+images:
+- index: 1
+  image: MusicPrincesssRequiem-RDTB01-JP-C.png
+sets:
+  ja:
+  - set_number: RD/TB01-JP034
+    set_name: 'Triple Build Pack: Godbreath Wing'
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/TB01-KR034
+    set_name: 'Triple Build Pack: Godbreath Wing'
+    rarities:
+    - Common
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 937019

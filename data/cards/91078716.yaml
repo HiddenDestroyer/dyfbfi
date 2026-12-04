@@ -1,0 +1,196 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7929
+password: 91078716
+name:
+  en: Pollinosis
+  de: Heuschnupfen
+  es: Alergia al Polen
+  fr: Allergie au Pollen
+  it: Pollinosi
+  pt: Polenose
+  ja: ポリノシス
+  ja_romaji: Porinoshisu
+  ko: 폴리노시스
+  ko_rr:
+  zh-TW: 花粉症
+  zh-CN: 花粉症
+text:
+  en: |-
+    When a monster(s) would be Normal or Special Summoned, OR a Spell/Trap Card is activated: Tribute 1 Plant monster; negate the Summon or activation, and if you do, destroy that card.
+  de: |-
+    Wenn ein oder mehr Monster als Normal- oder Spezialbeschwörung beschworen würden ODER eine Zauber-/Fallenkarte aktiviert wird: Biete 1 Pflanze-Monster als Tribut an; annulliere die Beschwörung oder Aktivierung und falls du dies tust, zerstöre die Karte.
+  es: |-
+    Cuando uno o más monstruos fueran a ser Invocados de Modo Normal o Especial, O es activada una Carta Mágica/de Trampa: Sacrifica 1 monstruo Planta; niega la Invocación o activación y, si lo haces, destruye esa carta.
+  fr: |-
+    Lorsqu'un ou plusieurs monstres vont être Invoqués Normalement ou Spécialement, OU qu'une Carte Magie/Piège est activée : Sacrifiez 1 monstre Plante ; annulez l'Invocation ou l'activation, et si vous le faites, détruisez la carte.
+  it: |-
+    Quando uno o più mostri stanno per essere Evocati Normalmente o Specialmente OPPURE viene attivata una Carta Magia/Trappola: offri come Tributo 1 mostro Pianta; annulla l'Evocazione o l'attivazione e, se lo fai, distruggi quella carta.
+  pt: |-
+    Quando um ou mais monstros seriam Invocados por Invocação-Normal ou Especial OU um Card de Magia/Armadilha for ativado: ofereça como Tributo 1 monstro Planta; negue a Invocação ou ativação e, se isso acontecer, destrua esse(s) card(s).
+  ja: |-
+    自分フィールド上の植物族モンスター１体をリリースして発動できる。魔法・罠カードの発動、モンスターの召喚・特殊召喚のどれか１つを無効にし破壊する。
+  ko: |-
+    자신 필드 위에 존재하는 식물족 몬스터 1장을 릴리스하고 발동한다. 마법/함정 카드의 발동, 몬스터의 일반 소환/특수 소환 중 하나를 무효로 하고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：解放自己场上的1只植物族怪兽，可以发动以下效果。
+    ●魔法・陷阱卡发动时可以发动。将该发动无效并破坏。
+    ●自己或对手召唤・特殊召唤怪兽之际可以发动。将其无效，将该怪兽破坏。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: Pollinosis-SESL-EN-SR-1E.png
+sets:
+  en:
+  - set_number: CSOC-EN074
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: TU03-EN020
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Common
+  - set_number: AP03-EN012
+    set_name: Astral Pack Three
+    rarities:
+    - Super Rare
+  - set_number: BP03-EN211
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SESL-EN059
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  de:
+  - set_number: CSOC-DE074
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: TU03-DE020
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Common
+  - set_number: AP03-DE012
+    set_name: Astral Pack Three
+    rarities:
+    - Super Rare
+  - set_number: BP03-DE211
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SESL-DE059
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  es:
+  - set_number: CSOC-SP074
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: TU03-SP020
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Common
+  - set_number: AP03-SP012
+    set_name: Astral Pack Three
+    rarities:
+    - Super Rare
+  - set_number: BP03-SP211
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SESL-SP059
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: CSOC-FR074
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: TU03-FR020
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Common
+  - set_number: AP03-FR012
+    set_name: Astral Pack Three
+    rarities:
+    - Super Rare
+  - set_number: BP03-FR211
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SESL-FR059
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  it:
+  - set_number: CSOC-IT074
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: TU03-IT020
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Common
+  - set_number: AP03-IT012
+    set_name: Astral Pack Three
+    rarities:
+    - Super Rare
+  - set_number: BP03-IT211
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SESL-IT059
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: AP03-PT012
+    set_name: Astral Pack Three
+    rarities:
+    - Super Rare
+  - set_number: BP03-PT211
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SESL-PT059
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: CSOC-JP074
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DE03-JP063
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: CSOC-KR074
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25BZ-SC216
+    set_name: Doom of Dimensions Patchwork Pack
+    rarities:
+    - Common
+  - set_number: SGD1-SCF22
+    set_name: Classic Times Deck
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 35521
+master_duel_rarity: R

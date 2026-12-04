@@ -1,0 +1,134 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9522
+password: 59371387
+name:
+  en: The Resolute Meklord Army
+  de: Die entschlossene Meklord-Armee
+  es: El Decidido Ejército Meklord
+  fr: Armée Meklord Déterminée
+  it: Il Risoluto Esercito Meklord
+  pt: O Resoluto Exército Senhormek
+  ja: <ruby>鉄<rt>てっ</rt></ruby><ruby>壁<rt>ぺき</rt></ruby>の<ruby>機<rt>き</rt></ruby><ruby>皇<rt>こう</rt></ruby><ruby>兵<rt>へい</rt></ruby>
+  ja_romaji: Teppeki no Kikōhei
+  ko: 철벽의 기황병
+  ko_rr:
+  zh-TW: 鐵壁機皇兵
+  zh-CN: 铁壁机皇兵
+text:
+  en: |-
+    All Attack Position "Meklord Army" monsters you control cannot be destroyed by battle, also their effects are negated.
+  de: |-
+    Alle „Meklord-Armee“-Monster in Angriffsposition, die du kontrollierst, können nicht durch Kampf zerstört werden, zusätzlich werden ihre Effekte annulliert.
+  es: |-
+    Los monstruos "Ejército Meklord" en Posición de Ataque que controles no pueden ser destruidos en batalla, y además sus efectos son negados.
+  fr: |-
+    Tous les monstres "Armée Meklord" que vous contrôlez en Position d'Attaque ne peuvent pas être détruits au combat, et aussi, leurs effets sont annulés.
+  it: |-
+    Tutti i mostri "Esercito Meklord" in Posizione di Attacco che controlli non possono essere distrutti in battaglia, inoltre i loro effetti sono annullati.
+  pt: |-
+    Todos os monstros "Exército Senhormek" em Posição de Ataque que você controla não podem ser destruídos em batalha e, além disso, seus efeitos são negados.
+  ja: |-
+    このカードがフィールド上に存在する限り、自分フィールド上に表側攻撃表示で存在する「機皇兵」と名のついたモンスターの効果は無効化され、戦闘では破壊されない。
+  ko: |-
+    이 카드가 필드 위에 존재하는 한, 자신 필드 위에 앞면 공격 표시로 존재하는 "기황병"이라는 이름이 붙은 몬스터의 효과는 무효화되고, 전투로는 파괴되지 않는다.
+  zh-TW:
+  zh-CN: |-
+    只要这张卡在场上存在，自己场上表侧攻击表示存在的名字带有「机皇兵」的怪兽的效果无效化，不会被战斗破坏。
+card_type: Spell
+property: Continuous
+series:
+- Meklord
+- Meklord Army
+images:
+- index: 1
+  image: TheResoluteMeklordArmy-LED7-EN-C-1E.png
+sets:
+  en:
+  - set_number: EXVC-EN051
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-EN171
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-EN050
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  de:
+  - set_number: EXVC-DE051
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-DE171
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-DE050
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  es:
+  - set_number: EXVC-SP051
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-SP171
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-SP050
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  fr:
+  - set_number: EXVC-FR051
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-FR171
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-FR050
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  it:
+  - set_number: EXVC-IT051
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-IT171
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-IT050
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT171
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-PT050
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  ja:
+  - set_number: EXVC-JP051
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  ko:
+  - set_number: EXVC-KR051
+    set_name: Extreme Victory
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 148231
+master_duel_rarity: N

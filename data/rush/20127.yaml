@@ -1,0 +1,64 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 20127
+name:
+  en: Lovely Shoot
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ラヴ・シュート
+  ja_romaji: Ravu Shūto
+  ko: 라브 슛
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Send the top card of your Deck to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    デッキの一番上のカードを墓地へ送って発動できる。
+  ko: |-
+    덱 맨 위의 카드를 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Choose 1 face-up Fairy Type monster with 0 original ATK on your field. This turn, that monster gains 100 ATK and it can attack directly. This turn, you can only attack directly with 1 monster.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドの元々の攻撃力が０の表側表示モンスター（天使族）１体を選ぶ。このターン、そのモンスターの攻撃力は１００アップし、直接攻撃できる。このターン、自分はモンスター１体でしか直接攻撃できない。
+  ko: |-
+    자신 필드의 원래 공격력이 0 인 앞면 표시 몬스터(천사족) 1장을 고른다. 이 턴에, 그 몬스터의 공격력은 100 올리고, 직접 공격할 수 있다. 이 턴에, 자신은 몬스터 1장으로밖에 직접 공격할 수 없다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Lovely
+images:
+- index: 1
+  image: LovelyShoot-RDORP2-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/ORP2-JP048
+    set_name: Over Rush Pack 2
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/ORP2-KR048
+    set_name: Over Rush Pack 2
+    rarities:
+    - Super Rare
+    - Secret Rare
+yugipedia_page_id: 1043812

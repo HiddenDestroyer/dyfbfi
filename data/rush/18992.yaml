@@ -1,0 +1,75 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 18992
+name:
+  en: Nativity of the Monarchs
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>帝<rt>てい</rt></ruby><ruby>王<rt>おう</rt></ruby>の<ruby>煌<rt>こう</rt></ruby><ruby>誕<rt>たん</rt></ruby>
+  ja_romaji: Teiō no Kōtan
+  ko: 제왕의 황탄
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    When your opponent Normal or Special Summons a Level 8 or lower monster face-up, send 1 monster from your field to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手がモンスター（レベル８以下）を表側表示で召喚・特殊召喚した時、自分フィールドのモンスター１体を墓地へ送って発動できる。
+  ko: |-
+    상대가 몬스터(레벨 8 이하)를 앞면 표시로 일반 소환 / 특수 소환했을 때, 자신 필드의 몬스터 1장을 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Special Summon 1 Level 5 or higher monster with 1000 DEF from your hand to your field in face-up Attack Position. Then, you can destroy 1 of those opponent's Normal or Special Summoned monsters.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    手札のモンスター（レベル５以上／守備力１０００）１体を自分フィールドに表側攻撃表示で特殊召喚する。その後、相手が召喚・特殊召喚したそのモンスター１体を選んで破壊できる。
+  ko: |-
+    패의 몬스터(레벨 5 이상 / 수비력 1000) 1장을 자신 필드에 앞면 공격 표시로 특수 소환한다. 그 후, 상대가 일반 소환 / 특수 소환한 그 몬스터 1장을 고르고 파괴할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+series:
+- Monarch
+images:
+- index: 1
+  image: NativityoftheMonarchs-RDSD0F-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP13-JP063
+    set_name: Oblivion of the Flash
+    rarities:
+    - Common
+  - set_number: RD/SD0F-JP032
+    set_name: 'Structure Deck: Triumphant Return of the Monarchs'
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP13-KR063
+    set_name: Oblivion of the Flash
+    rarities:
+    - Common
+  - set_number: RD/SD0F-KR032
+    set_name: 'Structure Deck: Triumphant Return of the Monarchs'
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 932694

@@ -1,0 +1,124 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6911
+password: 25173686
+name:
+  en: Straight Flush
+  de: Straight Flush
+  es: Escalera Real
+  fr: Suite Royale
+  it: Spazzare Via
+  pt: Sequência de Naipe
+  ja: ストレートフラッシュ
+  ja_romaji: Sutorēto Furasshu
+  ko: 스트레이트 플러시
+  ko_rr:
+  zh-TW: 同花順
+  zh-CN: 同花顺
+text:
+  en: |-
+    If your opponent controls a card in each of their Spell & Trap Zones: Destroy all cards in their Spell & Trap Zones.
+  de: |-
+    Falls dein Gegner eine Karte in jeder seiner Zauber- & Fallenzonen kontrolliert: Zerstöre alle Karten in seinen Zauber- & Fallenzonen.
+  es: |-
+    Si tu adversario controla una carta en cada una de sus Zonas de Magia y Trampas: destruye todas las cartas en sus Zonas de Magia y Trampas.
+  fr: |-
+    Si votre adversaire contrôle une carte dans chacune de ses Zones Magie & Piège : détruisez toutes les cartes dans ses Zones Magie & Piège.
+  it: |-
+    Se il tuo avversario controlla una carta in ognuna delle sue Zone Magie & Trappole: distruggi tutte le carte nelle sue Zone Magie & Trappole.
+  pt: |-
+    Se seu oponente controlar um card em cada uma das Zonas de Magias & Armadilhas dele: destrua todos os cards nas Zonas de Magias & Armadilhas dele.
+  ja: |-
+    相手の魔法＆罠カードゾーン全てにカードが存在する場合に発動できる。相手の魔法＆罠カードゾーンのカードを全て破壊する。
+  ko: |-
+    상대의 마법 & 함정 카드 존 전부에 카드가 존재할 경우에 발동할 수 있다. 상대의 마법 & 함정 카드 존의 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    对方的魔法与陷阱卡区域全部有卡存在的场合才能发动。对方的魔法与陷阱卡区域的卡全部破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: StraightFlush-SGX1-EN-C-1E.png
+sets:
+  en:
+  - set_number: CDIP-EN050
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: SGX1-ENG18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: DT02-EN044
+    set_name: Duel Terminal 2
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: CDIP-DE050
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: SGX1-DEG18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  es:
+  - set_number: CDIP-SP050
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: SGX1-SPG18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: CDIP-FR050
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: SGX1-FRG18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  it:
+  - set_number: CDIP-IT050
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: SGX1-ITG18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: SGX1-PTG18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: CDIP-JP050
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: DT03-JP044
+    set_name: Duel Terminal - Justice Strikes Back!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DE01-JP068
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: CDIP-KR050
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: PC01-KR070
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 16958
+master_duel_rarity: N

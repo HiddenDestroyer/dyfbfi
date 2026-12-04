@@ -1,0 +1,95 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7164
+password: 54306223
+name:
+  en: Venom Swamp
+  de: Giftsumpf
+  es: Pantano Venenoso
+  fr: Marais Venin
+  it: Palude Veleno
+  pt: Pântano Peçonha
+  ja: ヴェノム・スワンプ
+  ja_romaji: Venomu Suwanpu
+  ko: 베놈 스왐프
+  ko_rr:
+  zh-TW: 猛毒沼澤
+  zh-CN: 猛毒沼泽
+text:
+  en: |-
+    During each player's End Phase: Place 1 Venom Counter on each face-up monster, except "Venom" monsters. Monsters lose 500 ATK for each Venom Counter on them. Destroy a monster if its ATK becomes 0 by this effect.
+  de: |-
+    Während der End Phase jedes Spielers: Lege 1 Gift-Zählmarke auf jedes offene Monster, außer „Gift“-Monstern. Monster verlieren 500 ATK für jede Gift-Zählmarke auf ihnen. Zerstöre ein Monster, falls seine ATK durch diesen Effekt zu 0 werden.
+  es: |-
+    Los Monstruos pierden 500 ATK por cada Contador de Veneno que tengan. Destruye al monstruo si su ATK se convierte en 0 por este efecto. Durante la End Phase de cada jugador, pon 1 Contador de Veneno en cada monstruo boca arriba, excepto monstruos "Venenoso/a".
+  fr: |-
+    Les monstres perdent 500 points d'ATK pour chaque Compteur Venin placé sur eux. Détruisez un monstre si son ATK devient 0 par cet effet. Durant la End Phase de chaque joueur, placez 1 Compteur Venin sur chaque monstre face recto, excepté les monstres "Venin".
+  it: |-
+    Durante ogni End Phase: metti 1 Segnalino Veleno su ogni mostro scoperto, eccetto i mostri "Veleno". I mostri perdono 500 ATK per ogni Segnalino Veleno su di essi. Distruggi i mostri se il loro ATK diventa 0 per questo effetto.
+  pt:
+  ja: |-
+    お互いのターンのエンドフェイズ毎に、フィールド上に表側表示で存在する「ヴェノム」と名のついたモンスター以外の表側表示で存在する全てのモンスターにヴェノムカウンターを１つ置く。ヴェノムカウンター１つにつき、攻撃力は５００ポイントダウンする。この効果で攻撃力が０になったモンスターは破壊される。
+  ko: |-
+    서로 턴의 엔드 페이즈마다, 필드 위에 앞면 표시로 존재하는 "베놈"이라는 이름이 붙은 몬스터 이외의 앞면 표시로 존재하는 모든 몬스터에 베놈 카운터를 1개 놓는다. 베놈 카운터 1개당, 공격력은 500 포인트 내린다. 이 효과로 공격력이 0 이 된 몬스터는 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    每次双方回合的结束阶段，给场上表侧表示存在的名字带有「蛇毒」的怪兽以外的表侧表示存在的全部怪兽放置1个毒指示物。毒指示物每有1个，攻击力下降500。这个效果把攻击力变成0的怪兽破坏。
+card_type: Spell
+property: Field
+series:
+- Venom
+images:
+- index: 1
+  image: VenomSwamp-LCGX-EN-C-1E.png
+sets:
+  en:
+  - set_number: TAEV-EN051
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: LCGX-EN216
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  de:
+  - set_number: TAEV-DE051
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: LCGX-DE216
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  es:
+  - set_number: TAEV-SP051
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  fr:
+  - set_number: TAEV-FR051
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  it:
+  - set_number: TAEV-IT051
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: LCGX-IT216
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  ja:
+  - set_number: TAEV-JP051
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  ko:
+  - set_number: TAEV-KR051
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 21238
+master_duel_rarity: SR

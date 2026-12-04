@@ -1,0 +1,69 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 17580
+name:
+  en: Interstellime
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: インターステライム
+  ja_romaji: Intāsuteraimu
+  ko: 인터스텔라임
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    Slime formed from interstellar gaseous matter. Smells faintly of lime. Iyashgewei!
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    星間物質のガスでできたスライム。ほのかにライムの香りがするぞ。イァシギュエイ！
+  ko: |-
+    성간 물질의 가스로 구성된 슬라임. 은은하게 라임의 향기가 난다구. 이아시규에이!
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Galaxy / Normal
+attribute: LIGHT
+level: 1
+atk: 1000
+def: 0
+images:
+- index: 1
+  image: Interstellime-RDSD01-JP-C.png
+  illustration: Interstellime-G002-JP-VG-artwork.png
+- index: 2
+  image: Interstellime-RDS262-JP-OP.png
+sets:
+  ja:
+  - set_number: RD/GRD1-JP018
+    set_name: Go Rush Deck - Galactica Arrive
+    rarities:
+    - Common
+  - set_number: RD/SD01-JP021
+    set_name: Strongest Battle Deck Yudias - Shining Velgariva
+    rarities:
+    - Common
+  - set_number: RD/TH03-JP013
+    set_name: 'Half Deck: Galaxy Type'
+    rarities:
+    - Common
+  - set_number: RD/S262-JP001
+    set_name: Special Victory Pack 2026 Vol.2
+    rarities:
+    - Ultra Parallel Rare
+  ko:
+  - set_number: RD/GRD1-KR018
+    set_name: Go Rush Deck - Galactica Arrive
+    rarities:
+    - Common
+  - set_number: RD/SD01-KR021
+    set_name: Strongest Battle Deck Yudias - Shining Velgariva
+    rarities:
+    - Common
+yugipedia_page_id: 715434

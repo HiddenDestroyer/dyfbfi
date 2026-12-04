@@ -1,0 +1,71 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 21007
+name:
+  en: Curse of the Rising Light
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>昂<rt>こう</rt></ruby><ruby>光<rt>こう</rt></ruby>の<ruby>呪<rt>じゅ</rt></ruby><ruby>縛<rt>ばく</rt></ruby>
+  ja_romaji: Kōkō no Jubaku
+  ko: 앙광의 저주
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    If your opponent has 1 or less card in the hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手の手札が１枚以下の場合に発動できる。
+  ko: |-
+    상대의 패가 1장 이하일 경우에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Change the battle position of 1 monster on your opponent's field to face-up Attack Position or face-down Defense Position. This turn, if your opponent activated a Trap Card, or it is the first turn of the player going second, both players also draw 2 cards.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手フィールドのモンスター１体を選んで表側攻撃表示または裏側守備表示にする。このターンに相手が罠カードを発動している場合、またはこのターンが後攻プレイヤーの最初のターンの場合、さらにお互いは２枚ドローする。
+  ko: |-
+    상대 필드의 몬스터 1장을 고르고 앞면 공격 표시 또는 뒷면 수비 표시로 한다. 이 턴에 상대가 함정 카드를 발동하고 있을 경우, 또는 이 턴이 후공 플레이어의 최초의 턴일 경우, 추가로 양쪽 플레이어는 2장 드로우한다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: CurseoftheRisingLight-RDKP19-JP-UR.png
+  illustration: CurseoftheRisingLight-OW.png
+- index: 2
+  image: CurseoftheRisingLight-RDKP19-JP-ORR-AA.png
+sets:
+  ja:
+  - set_number: RD/KP19-JP056
+    set_name: Salamandeus of Scorching
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Over Rush Rare
+  - set_number: RD/26PR-JP003
+    set_name: Rush Duel Promotion Pack 2026
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: RD/KP19-KR056
+    set_name: Salamandeus of Scorching
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Over Rush Rare
+yugipedia_page_id: 1077176

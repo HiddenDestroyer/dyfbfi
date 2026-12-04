@@ -1,0 +1,83 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 17723
+name:
+  en: Recurring Nightmare
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>悪<rt>あく</rt></ruby><ruby>夢<rt>む</rt></ruby><ruby>再<rt>ふたた</rt></ruby>び
+  ja_romaji:
+  ko: 악몽 재발
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 2 DARK Attribute monsters with 0 DEF from your Graveyard to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地のモンスター（闇属性／守備力０）２体を選んで手札に加える。
+  ko: |-
+    자신 묘지의 몬스터(어둠 속성 / 수비력 0) 2장을 고르고 패에 넣는다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+legend: true
+images:
+- index: 1
+  image: RecurringNightmare-RDTB02-JP-NPR.png
+  illustration: RecurringNightmare-G002-JP-VG-artwork.png
+- index: 2
+  image: RecurringNightmare-RDS23P-JP-UPR.png
+sets:
+  ja:
+  - set_number: RD/MRP1-JP099
+    set_name: Megaroad Pack
+    rarities:
+    - Secret Rare
+  - set_number: RD/S23P-JP002
+    set_name: Tournament Battle May 2023 prize card
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: RD/TB02-JP080
+    set_name: 'Triple Build Pack: Evolution Impact'
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: RD/MRP1-KR099
+    set_name: Megaroad Pack
+    rarities:
+    - Secret Rare
+  - set_number: RD/KRCS-KR002
+    set_name: Rush Duel Korea Championship 2023 Card Shop Qualifiers promotional cards
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: RD/TB02-KR080
+    set_name: 'Triple Build Pack: Evolution Impact'
+    rarities:
+    - Normal Parallel Rare
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 716397

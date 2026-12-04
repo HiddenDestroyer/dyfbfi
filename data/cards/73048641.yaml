@@ -1,0 +1,166 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8863
+password: 73048641
+name:
+  en: Half Shut
+  de: Halb geschlossen
+  es: Medio Cerrado
+  fr: À Moitié Fermé
+  it: Mezza Chiusura
+  pt: Meio Fechado
+  ja: ハーフ・シャット
+  ja_romaji: Hāfu Shatto
+  ko: 하프 셧
+  ko_rr:
+  zh-TW: 半封
+  zh-CN: 半封
+text:
+  en: |-
+    Target 1 face-up monster on the field; it cannot be destroyed by battle this turn, also its ATK is halved until the end of this turn.
+  de: |-
+    Wähle 1 offenes Monster auf dem Spielfeld; es kann in diesem Spielzug nicht durch Kampf zerstört werden, zusätzlich werden seine ATK bis zum Ende dieses Spielzugs halbiert.
+  es: |-
+    Selecciona 1 monstruo boca arriba en el Campo; este turno, éste no puede ser destruido en batalla, y además, hasta el final de este turno, su ATK se reduce a la mitad.
+  fr: |-
+    Ciblez 1 monstre face recto sur le Terrain ; il ne peut pas être détruit au combat ce tour, et aussi, son ATK est divisée par deux jusqu'à la fin de ce tour.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto sul Terreno; esso non può essere distrutto in battaglia in questo turno, inoltre il suo ATK viene dimezzato fino alla fine di questo turno.
+  pt: |-
+    Escolha 1 monstro com a face para cima no campo; ele não pode ser destruído em batalha neste turno e, além disso, seu ATK é diminuído pela metade até o final deste turno.
+  ja: |-
+    ①：フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターはターン終了時まで、攻撃力が半分になり、戦闘では破壊されない。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 몬스터 1장을 선택하고 발동한다. 선택한 몬스터는 이 턴에 전투로는 파괴되지 않으며, 공격력은 이 턴의 엔드 페이즈시까지 절반이 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：以场上1只表侧表示怪兽为对象才能发动。那只怪兽直到回合结束时攻击力变成一半，不会被战斗破坏。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: HalfShut-STP2-EN-SR-UE.png
+sets:
+  en:
+  - set_number: 5DS3-EN019
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: BP02-EN158
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-EN043
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: STP2-EN016
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  de:
+  - set_number: 5DS3-DE019
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: BP02-DE158
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-DE043
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: STP2-DE016
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  es:
+  - set_number: 5DS3-SP019
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: BP02-SP158
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-SP043
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: STP2-SP016
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: 5DS3-FR019
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: BP02-FR158
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-FR043
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: STP2-FR016
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  it:
+  - set_number: 5DS3-IT019
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: BP02-IT158
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-IT043
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: STP2-IT016
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: BP02-PT158
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SBLS-PT043
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: STP2-PT016
+    set_name: Speed Duel Tournament Pack 2
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: YSD5-JP021
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  - set_number: 17TP-JP309
+    set_name: Tournament Pack 2017 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: YSD5-KR021
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 63329
+master_duel_rarity: R

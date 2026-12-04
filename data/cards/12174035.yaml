@@ -1,0 +1,81 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8345
+password: 12174035
+name:
+  en: Hydro Pressure Cannon
+  de: Wasserdruckkanone
+  es: Cañón Hidrante
+  fr: Canon à Pression Hydraulique
+  it: Cannone Idro-Pressione
+  pt: Canhão de Hidropressão
+  ja: ハイドロプレッシャーカノン
+  ja_romaji: Haidoropuresshā Kanon
+  ko: 하이드로 프레셔 캐논
+  ko_rr:
+  zh-TW: 水壓加農砲
+  zh-CN: 水压加农炮
+text:
+  en: |-
+    Equip only to a Level 3 or lower WATER monster. If it destroys an opponent's monster by battle, send 1 random card in your opponent's hand to the Graveyard.
+  de: |-
+    Rüste nur ein WASSER Monster der Stufe 3 oder niedriger mit dieser Karte aus. Falls es ein Monster deines Gegners durch Kampf zerstört, lege 1 zufällige Karte in der Hand deines Gegners auf den Friedhof.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo de AGUA de Nivel 3 o menor. Si destruye un monstruo de tu adversario en batalla, manda al Cementerio 1 carta al azar de la mano de tu adversario.
+  fr: |-
+    Équipable uniquement à un monstre EAU de Niveau 3 ou moins. Si celui-ci détruit un monstre de l'adversaire au combat, envoyez 1 carte au hasard dans la main de votre adversaire au Cimetière.
+  it: |-
+    Equipaggia solo ad un mostro ACQUA di Livello 3 o inferiore. Se esso distrugge un mostro dell'avversario in battaglia, manda 1 carta a caso dalla mano del tuo avversario al suo Cimitero.
+  pt:
+  ja: |-
+    レベル３以下の水属性モンスターにのみ装備可能。装備モンスターが戦闘によって相手モンスターを破壊した場合、相手の手札をランダムに１枚墓地へ送る。
+  ko: |-
+    레벨 3 이하의 물 속성 몬스터에만 장착 가능. 장착 몬스터가 전투에 의해서 상대 몬스터를 파괴했을 경우, 상대의 패를 무작위로 1장 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    3星以下的水属性怪兽才能装备。装备怪兽战斗破坏对方怪兽的场合，对方手卡随机1张送去墓地。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: HydroPressureCannon-ANPR-EN-C-1E.png
+sets:
+  en:
+  - set_number: ANPR-EN055
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  de:
+  - set_number: ANPR-DE055
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  es:
+  - set_number: ANPR-SP055
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  fr:
+  - set_number: ANPR-FR055
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  it:
+  - set_number: ANPR-IT055
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  ja:
+  - set_number: ANPR-JP055
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  ko:
+  - set_number: ANPR-KR055
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 103717
+master_duel_rarity: N

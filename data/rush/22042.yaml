@@ -1,0 +1,56 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 22042
+name:
+  en: Hungry Burger
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ハングリーバーガー
+  ja_romaji:
+  ko: 헝그리 버거
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en:
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Warrior / Ritual
+attribute: DARK
+level: 6
+atk: 2000
+def: 1900
+ritual_spell: "* Hamburger Fast Recipe\n* Hamburger Recipe (Rush Duel)"
+series:
+- Hungry
+images:
+- index: 1
+  image: HungryBurger-RDLP01-JP-UR.png
+sets:
+  ja:
+  - set_number: RD/KP22-JP066
+    set_name: OuTerverSe of Terror
+    rarities:
+    - Rare
+    - Secret Rare
+  - set_number: RD/LP01-JP050
+    set_name: Limited Pack Remastered Edition
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: RD/KP22-KR066
+    set_name: OuTerverSe of Terror
+    rarities:
+    - Rare
+    - Secret Rare
+yugipedia_page_id: 1135771

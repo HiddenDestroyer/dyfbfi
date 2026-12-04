@@ -1,0 +1,68 @@
+konami_id: 20275
+name:
+  en: Mage Power
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>導<rt>どう</rt></ruby><ruby>師<rt>し</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>
+  ja_romaji:
+  ko: 마도사의 힘
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Equip to 1 face-up monster on your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドの表側表示モンスター１体に装備できる。
+  ko: |-
+    자신 필드의 앞면 표시 몬스터 1장에 장착할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    The equipped monster gains ATK/DEF equal to [the number of Spell/Trap Cards on your field] x 500.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    装備モンスターの攻撃力・守備力は、［自分フィールドの魔法・罠カードの数］×５００アップする。
+  ko: |-
+    장착 몬스터의 공격력 / 수비력은, [자신 필드의 마법 / 함정 카드의 수] × 500 올린다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Equip
+legend: true
+images:
+- index: 1
+  image: MagePower-RDSJMP-JP-NPR.png
+sets:
+  ja:
+  - set_number: RD/SJMP-JP039
+    set_name: Saikyō Jump June 2024 promotional card
+    rarities:
+    - Normal Parallel Rare
+  - set_number: RD/B254-JP011
+    set_name: Battle Pack 2025 Vol.4
+    rarities:
+    - Common
+    - Super Rare
+  ko:
+  - set_number: RD/EV07-KR017
+    set_name: Event Pack 2025 Vol.1
+    rarities:
+    - Common
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1052854

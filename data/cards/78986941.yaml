@@ -1,0 +1,171 @@
+konami_id: 6047
+password: 78986941
+name:
+  en: Order to Charge
+  de: Befehl zum Sturmangriff
+  es: Orden de Carga
+  fr: Chargez !
+  it: Ordine di Carica
+  pt: Ordem de Carga
+  ja: <ruby>突<rt>とつ</rt></ruby><ruby>撃<rt>げき</rt></ruby><ruby>指<rt>し</rt></ruby><ruby>令<rt>れい</rt></ruby>
+  ja_romaji: Totsugeki Shirei
+  ko: 돌격지령
+  ko_rr:
+  zh-TW: 突擊指令
+  zh-CN: 突击指令
+text:
+  en: |-
+    Target 1 non-Token Normal Monster you control; Tribute that Normal Monster, and if you do, destroy 1 monster your opponent controls.
+  de: |-
+    Wähle 1 Normales Nichtspielmarke-Monster, das du kontrollierst; biete das Normale Monster als Tribut an und falls du dies tust, zerstöre 1 Monster, das dein Gegner kontrolliert.
+  es: |-
+    Selecciona 1 Monstruo Normal que controles y que no sea una Ficha; Sacrifica ese Monstruo Normal y, si lo haces, destruye 1 monstruo que controle tu adversario.
+  fr: |-
+    Ciblez 1 Monstre Normal non-Jeton que vous contrôlez ; Sacrifiez le Monstre Normal, et si vous le faites, détruisez 1 monstre contrôlé par votre adversaire.
+  it: |-
+    Scegli come bersaglio 1 Mostro Normale non-Segna-Mostro che controlli; offri come Tributo quel Mostro Normale e, se lo fai, distruggi 1 mostro controllato dal tuo avversario.
+  pt: |-
+    Escolha 1 Monstro Normal que não seja uma Ficha que você controla; ofereça esse Monstro Normal como Tributo e, se isso acontecer, destrua 1 monstro que seu oponente controla.
+  ja: |-
+    ①：トークン以外の自分フィールドの通常モンスター１体を対象として発動できる。その通常モンスターをリリースし、相手フィールドのモンスター１体を選んで破壊する。
+  ko: |-
+    ①: 토큰 이외의 자신 필드의 일반 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 일반 몬스터를 릴리스하고, 상대 필드의 몬스터 1장을 골라 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：以衍生物以外的自己场上1只通常怪兽为对象才能发动。那只通常怪兽解放，选对方场上1只怪兽破坏。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: OrdertoCharge-STP3-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR2-EN198
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SS03-ENV01
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-EN025
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: AST-085
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  de:
+  - set_number: AST-DE085
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: DR2-DE198
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SS03-DEV01
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-DE025
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP085
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: DR2-SP198
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SS03-SPV01
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-SP025
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR085
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: DR2-FR198
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SS03-FRV01
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-FR025
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT085
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: DR2-IT198
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SS03-ITV01
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-IT025
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT085
+    set_name: Ancient Sanctuary
+    rarities:
+    - Short Print
+  - set_number: SS03-PTV01
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-PT025
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  ja:
+  - set_number: 309-030
+    set_name: Pharaoh's Inheritance
+    rarities:
+    - Common
+  - set_number: EE2-JP198
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: 17TP-JP211
+    set_name: Tournament Pack 2017 Vol.2
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR085
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: HGP2-KR198
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: AE11-KR021
+    set_name: Advanced Event Pack 2017 Vol.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 18341
+master_duel_rarity: N

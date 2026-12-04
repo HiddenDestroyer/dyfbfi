@@ -1,0 +1,139 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9547
+password: 65703851
+name:
+  en: Debunk
+  de: Entlarven
+  es: Desacreditar
+  fr: Dévoilement
+  it: Ridimensionare
+  pt: Desmerecer
+  ja: <ruby>透<rt>すっ</rt></ruby><ruby>破<rt>ぱ</rt></ruby><ruby>抜<rt>ぬ</rt></ruby>き
+  ja_romaji: Suppanuki
+  ko: 폭로
+  ko_rr:
+  zh-TW: 真相暴露
+  zh-CN: 真相暴露
+text:
+  en: |-
+    When a monster effect is activated in the hand or GY: Negate the activation, and if you do, banish it.
+  de: |-
+    Wenn ein Monstereffekt in der Hand oder im Friedhof aktiviert wird: Annulliere die Aktivierung und falls du dies tust, verbanne das Monster.
+  es: |-
+    Cuando se activa, en la mano o el Cementerio, el efecto de un monstruo: niega la activación y, si lo haces, destierra la carta.
+  fr: |-
+    Lorsqu'un effet de monstre est activé dans la main ou Cimetière : annulez l'activation, et si vous le faites, bannissez-le.
+  it: |-
+    Quando viene attivato l'effetto di un mostro nella mano o Cimitero: annulla l'attivazione e, se lo fai, bandiscilo.
+  pt: |-
+    Quando um efeito de monstro for ativado na mão ou no Cemitério: negue a ativação e, se isso acontecer, bana-o.
+  ja: |-
+    ①：手札・墓地でモンスターの効果が発動した時に発動できる。その発動を無効にし除外する。
+  ko: |-
+    ①: 패 / 묘지에서 몬스터의 효과가 발동했을 때에 발동할 수 있다. 그 발동을 무효로 하고 제외한다.
+  zh-TW:
+  zh-CN: |-
+    ①：手卡·墓地有怪兽的效果发动时才能发动。那个发动无效并除外。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: Debunk-SDPL-EN-C-1E.png
+sets:
+  en:
+  - set_number: EXVC-EN076
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: LC5D-EN255
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDPL-EN039
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  de:
+  - set_number: EXVC-DE076
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: LC5D-DE255
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDPL-DE039
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  es:
+  - set_number: EXVC-SP076
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: LC5D-SP255
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDPL-SP039
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  fr:
+  - set_number: EXVC-FR076
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: LC5D-FR255
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDPL-FR039
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  it:
+  - set_number: EXVC-IT076
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: LC5D-IT255
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDPL-IT039
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT255
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDPL-PT039
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  ja:
+  - set_number: EXVC-JP076
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: SD33-JP039
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  ko:
+  - set_number: EXVC-KR076
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: SD33-KR039
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 160205
+master_duel_rarity: SR

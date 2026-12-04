@@ -1,0 +1,89 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10664
+password: 1127737
+name:
+  en: Sargasso the D.D. Battlefield
+  de: Sargasso das D.D. Schlachtfeld
+  es: Mar de los Sargazos el Campo de Batalla D.D.
+  fr: Champ de Bataille D.D. de Sargasso
+  it: D.D. Campo di Battaglia Sargasso
+  pt: Sargaço, o Campo de Batalha D.D.
+  ja: <ruby>異<rt>い</rt></ruby><ruby>次<rt>じ</rt></ruby><ruby>元<rt>げん</rt></ruby>の<ruby>古<rt>こ</rt></ruby><ruby>戦<rt>せん</rt></ruby><ruby>場<rt>じょう</rt></ruby>－サルガッソ
+  ja_romaji: Ijigen no Kosenjō - Sarugasso
+  ko: 이차원의 고전장－사르갓소
+  ko_rr:
+  zh-TW: 異次元的古戰場－魔藻海
+  zh-CN: 异次元的古战场－魔藻海
+text:
+  en: |-
+    Each time a monster is Xyz Summoned: The Summoning player takes 500 damage. During each player's End Phase, the turn player takes 500 damage if they control a face-up Xyz Monster.
+  de: |-
+    Jedes Mal, wenn ein Monster als Xyz-Beschwörung beschworen wird: Der beschwörende Spieler erhält 500 Schaden. Während der End Phase jedes Spielers erhält der Zugspieler 500 Schaden, falls er ein offenes Xyz-Monster kontrolliert.
+  es: |-
+    Cada vez que un monstruo es Invocado Xyz: el jugador que lo Invocó recibe 500 puntos de daño. Durante la End Phase de cada jugador, el jugador activo recibe 500 puntos de daño si controla un Monstruo Xyz boca arriba.
+  fr: |-
+    Chaque fois qu'un monstre est Invoqué par Xyz : le joueur Invoquant reçoit 500 points de dommages. Durant la End Phase de chaque joueur, le joueur du tour reçoit 500 points de dommages s'il contrôle un Monstre Xyz face recto.
+  it: |-
+    Ogni volta che viene Evocato Xyz un mostro: il giocatore che sta Evocando subisce 500 danni. Durante la End Phase di ogni giocatore, il giocatore di turno subisce 500 danni se controlla un Mostro Xyz scoperto.
+  pt: |-
+    Sempre que um monstro for Invocado por Invocação-Xyz: o duelista que realizar a Invocação sofre 500 de dano. Durante a Fase Final de cada duelista, o duelista do turno sofre 500 de dano se ele controlar um Monstro Xyz com a face para cima.
+  ja: |-
+    エクシーズ<ruby>召<rt>しょう</rt></ruby><ruby>喚<rt>かん</rt></ruby>に<ruby>成<rt>せい</rt></ruby><ruby>功<rt>こう</rt></ruby>する<ruby>度<rt>たび</rt></ruby>に、そのプレイヤーは５００ポイントダメージを<ruby>受<rt>う</rt></ruby>ける。また、エクシーズモンスターをコントロールしているプレイヤーは、それぞれ<ruby>自<rt>じ</rt></ruby><ruby>分<rt>ぶん</rt></ruby>のエンドフェイズ<ruby>毎<rt>ごと</rt></ruby>に５００ポイントダメージを<ruby>受<rt>う</rt></ruby>ける。
+  ko: |-
+    엑시즈 소환에 성공할 때마다, 그 플레이어는 500 포인트 데미지를 받는다. 또한, 엑시즈 몬스터를 컨트롤하고 있는 플레이어는, 각각 자신의 엔드 페이즈마다 500 포인트 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    每次XYZ召唤成功，那个玩家受到500分伤害。此外，控制XYZ怪兽的玩家各自在每次自己的结束阶段受到500分伤害。
+card_type: Spell
+property: Field
+series:
+- D.D.
+images:
+- index: 1
+  image: SargassotheDDBattlefield-JOTL-EN-C-1E.png
+sets:
+  en:
+  - set_number: JOTL-EN061
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  de:
+  - set_number: JOTL-DE061
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  es:
+  - set_number: JOTL-SP061
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  fr:
+  - set_number: JOTL-FR061
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  it:
+  - set_number: JOTL-IT061
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  pt:
+  - set_number: JOTL-PT061
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  ja:
+  - set_number: JOTL-JP061
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+  ko:
+  - set_number: JOTL-KR061
+    set_name: Judgment of the Light
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 270225
+master_duel_rarity: N

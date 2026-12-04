@@ -1,0 +1,705 @@
+konami_id: 4818
+password: 73915051
+name:
+  en: Scapegoat
+  de: Sündenbock
+  es: Scapegoat
+  fr: Bouc Émissaire
+  it: Capro Espiatorio
+  pt: Bode Expiatório
+  ja: スケープ・ゴート
+  ja_romaji: Sukēpu Gōto
+  ko: 희생양
+  ko_rr: Huisaeng-yang
+  zh-TW: 替罪山羊
+  zh-CN: 替罪山羊
+text:
+  en: |-
+    Special Summon 4 "Sheep Tokens" (Beast/EARTH/Level 1/ATK 0/DEF 0) in Defense Position. They cannot be Tributed for a Tribute Summon. You cannot Summon other monsters the turn you activate this card (but you can Normal Set).
+  de: |-
+    Beschwöre 4 „Schaf-Spielmarken“ (Ungeheuer/ERDE/Stufe 1/ATK 0/DEF 0) als Spezialbeschwörung in die Verteidigungsposition. Sie können nicht als Tribut für eine Tributbeschwörung angeboten werden. Du kannst in dem Spielzug, in dem du diese Karte aktivierst, keine anderen Monster beschwören (aber du kannst Normal setzen).
+  es: |-
+    Invoca de Modo Especial 4 "Ficha de Oveja" (Bestia/TIERRA/Nivel 1/ATK 0/DEF 0) en Posición de Defensa. Éstas no pueden ser Sacrificadas para una Invocación por Sacrificio. No puedes Invocar otros monstruos en el turno en el que activas esta carta (pero puedes Colocar de Modo Normal).
+  fr: |-
+    Invoquez Spécialement 4 "Jeton Mouton" (Bête/TERRE/Niveau 1/ATK 0/DEF 0) en Position de Défense. Ils ne peuvent pas être Sacrifiés pour une Invocation Sacrifice. Vous ne pouvez pas Invoquer d'autres monstres le tour où vous activez cette carte (mais vous pouvez Poser Normalement).
+  it: |-
+    Evoca Specialmente 4 "Segna-Montone" (Bestia/TERRA/Livello 1/ATK 0/DEF 0) in Posizione di Difesa. Non possono essere offerti come Tributo per un'Evocazione tramite Tributo. Non puoi Evocare altri mostri nel turno in cui attivi questa carta (ma puoi Posizionare Normalmente).
+  pt: |-
+    Invoque por Invocação-Especial 4 "Ficha de Ovelha" (Besta/TERRA/Nível 1/ATK 0/DEF 0) em Posição de Defesa. Elas não podem ser oferecidas como Tributo para uma Invocação-Tributo. Você não pode Invocar outros monstros no turno em que ativar este card (mas pode Baixá-los Normalmente).
+  ja: |-
+    このカードを発動するターン、自分はこのカードの効果以外ではモンスターを召喚・反転召喚・特殊召喚できない。①：自分フィールドに「羊トークン」（獣族・地・星１・攻／守０）４体を守備表示で特殊召喚する。このトークンはＡ召喚のためにはリリースできない。
+  ko: |-
+    이 카드를 발동하는 턴에, 자신은 이 카드의 효과 이외로는 몬스터를 일반 소환 / 반전 소환 / 특수 소환할 수 없다. ①: 자신 필드에 "양 토큰"(야수족 / 땅 / 레벨 1 / 공 0 / 수 0) 4장을 수비 표시로 특수 소환한다. 이 토큰은 어드밴스 소환을 위해서는 릴리스할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    发动此卡的回合中，自己不可用此卡的效果以外的方法召唤・反转召唤・特殊召唤怪兽。①：将４只“羊衍生物”（兽族・地・星１・攻／守０）以守备表示特殊召唤至自己场上。此衍生物不可为上级召唤而解放。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: Scapegoat-MP24-EN-QCScR-1E.png
+  illustration: Scapegoat-MADU-EN-VG-artwork.png
+- index: 2
+  image: Scapegoat-RA05-EN-UR-1E.png
+- index: 3
+  image: Scapegoat-YAC1-JP-UR-MangaStyle-Monochrome.png
+  illustration: Scapegoat-JP-Manga-DM-CA.png
+- index: 4
+  image: Scapegoat-YAC1-JP-UR-MangaStyle-Color.png
+sets:
+  en:
+  - set_number: TP7-EN009
+    set_name: Tournament Pack 7
+    rarities:
+    - Rare
+  - set_number: HL05-EN006
+    set_name: Hobby League 5 participation card F
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: DL09-EN015
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: BP01-EN042
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Rare
+    - Starfoil Rare
+  - set_number: BP02-EN136
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-EN066
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: BP03-EN139
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDMP-EN032
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-EN019
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-ENJ28
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: OP05-EN024
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: DASA-EN052
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: YS18-EN023
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: SDPL-EN025
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: OP08-EN003
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Ultimate Rare
+  - set_number: TAMA-EN043
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-EN077
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: STAS-EN013
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  - set_number: MP24-EN008
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Quarter Century Secret Rare
+  - set_number: RA05-EN111
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  - set_number: SDJ-041
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Super Rare
+  - set_number: DLG1-EN091
+    set_name: Dark Legends
+    rarities:
+    - Super Rare
+  - set_number: RP01-EN090
+    set_name: Retro Pack
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: SDJ-G041
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Super Rare
+  - set_number: TP7-DE009
+    set_name: Tournament Pack 7
+    rarities:
+    - Rare
+  - set_number: RP01-DE090
+    set_name: Retro Pack
+    rarities:
+    - Ultra Rare
+  - set_number: DL09-DE015
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: BP01-DE042
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Rare
+    - Starfoil Rare
+  - set_number: BP02-DE136
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-DE066
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: BP03-DE139
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDMP-DE032
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-DE019
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-DEJ28
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: OP05-DE024
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: DASA-DE052
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: YS18-DE023
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: SDPL-DE025
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: OP08-DE003
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Ultimate Rare
+  - set_number: TAMA-DE043
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-DE077
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: STAS-DE013
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  - set_number: MP24-DE008
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Quarter Century Secret Rare
+  - set_number: RA05-DE111
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  es:
+  - set_number: BIJ-S041
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Super Rare
+  - set_number: TP7-SP009
+    set_name: Tournament Pack 7
+    rarities:
+    - Rare
+  - set_number: DL09-SP015
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: BP01-SP042
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Rare
+    - Starfoil Rare
+  - set_number: BP02-SP136
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-SP066
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: BP03-SP139
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDMP-SP032
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-SP019
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-SPJ28
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: OP05-SP024
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: DASA-SP052
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: YS18-SP023
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: SDPL-SP025
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: OP08-SP003
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Ultimate Rare
+  - set_number: TAMA-SP043
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-SP077
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: STAS-SP013
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  - set_number: MP24-SP008
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Quarter Century Secret Rare
+  - set_number: RA05-SP111
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  fr:
+  - set_number: DDJ-F041
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Super Rare
+  - set_number: TP7-FR009
+    set_name: Tournament Pack 7
+    rarities:
+    - Rare
+  - set_number: RP01-FR090
+    set_name: Retro Pack
+    rarities:
+    - Ultra Rare
+  - set_number: DL09-FR015
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: BP01-FR042
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Rare
+    - Starfoil Rare
+  - set_number: BP02-FR136
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-FR066
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: BP03-FR139
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDMP-FR032
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-FR019
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-FRJ28
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: OP05-FR024
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: DASA-FR052
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: YS18-FR023
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: SDPL-FR025
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: OP08-FR003
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Ultimate Rare
+  - set_number: TAMA-FR043
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-FR077
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: STAS-FR013
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  - set_number: MP24-FR008
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Quarter Century Secret Rare
+  - set_number: RA05-FR111
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  it:
+  - set_number: MIJ-I041
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Super Rare
+  - set_number: TP7-IT009
+    set_name: Tournament Pack 7
+    rarities:
+    - Rare
+  - set_number: RP01-IT090
+    set_name: Retro Pack
+    rarities:
+    - Ultra Rare
+  - set_number: DL09-IT015
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: BP01-IT042
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Rare
+    - Starfoil Rare
+  - set_number: BP02-IT136
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-IT066
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: BP03-IT139
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDMP-IT032
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-IT019
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-ITJ28
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: OP05-IT024
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: DASA-IT052
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: YS18-IT023
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: SDPL-IT025
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: OP08-IT003
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Ultimate Rare
+  - set_number: TAMA-IT043
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-IT077
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: STAS-IT013
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  - set_number: MP24-IT008
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Quarter Century Secret Rare
+  - set_number: RA05-IT111
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  pt:
+  - set_number: DIJ-P041
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Super Rare
+  - set_number: BP02-PT136
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-PT066
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: BP03-PT139
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDMP-PT032
+    set_name: Master of Pendulum Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-PT019
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-PTJ28
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: OP05-PT024
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: DASA-PT052
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: YS18-PT023
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: SDPL-PT025
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: OP08-PT003
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Ultimate Rare
+  - set_number: TAMA-PT043
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-PT077
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: STAS-PT013
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  - set_number: MP24-PT008
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Quarter Century Secret Rare
+  - set_number: RA05-PT111
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  ja:
+  - set_number: L3-06
+    set_name: 'Limited Edition 3: Joey Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: JY-22
+    set_name: 'Structure Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SJ2-028
+    set_name: 'Structure Deck: Joey Volume 2'
+    rarities:
+    - Common
+  - set_number: YSD2-JP021
+    set_name: Starter Deck 2007
+    rarities:
+    - Common
+  - set_number: GS01-JP015
+    set_name: Gold Series (OCG)
+    rarities:
+    - Common
+    - Gold Rare
+  - set_number: BE01-JP209
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Secret Rare
+  - set_number: GDB1-JP015
+    set_name: The Gold Box
+    rarities:
+    - Gold Rare
+  - set_number: SD29-JP032
+    set_name: 'Structure Deck: Master of Pendulum'
+    rarities:
+    - Common
+  - set_number: MP01-JP022
+    set_name: Millennium Pack (OCG)
+    rarities:
+    - Millennium Super Rare
+  - set_number: SD33-JP026
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: DBTM-JP043
+    set_name: 'Deck-Build Pack: Tactical Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: DR02-JPC22
+    set_name: Duel Royale Deck Set EX Round 2
+    rarities:
+    - Super Rare
+  - set_number: DR02-JPD24
+    set_name: Duel Royale Deck Set EX Round 2
+    rarities:
+    - Common
+  - set_number: QCLP-JP011
+    set_name: Quarter Century Limited Pack
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  - set_number: LPST-JP029
+    set_name: 'Limited Pack: Stamp Edition'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  - set_number: ''
+    set_name: Original Artwork Collection
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  - set_number: YAS2-JP022
+    set_name: 'Original Artwork Duel Set: Joey'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: SDJ-KR041
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Super Rare
+  - set_number: GS01-KR015
+    set_name: Gold Series (OCG)
+    rarities:
+    - Common
+    - Gold Rare
+  - set_number: SD29-KR032
+    set_name: 'Structure Deck: Master of Pendulum'
+    rarities:
+    - Common
+  - set_number: MP01-KR022
+    set_name: Millennium Pack (OCG)
+    rarities:
+    - Millennium Super Rare
+  - set_number: SD33-KR026
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: DBTM-KR043
+    set_name: 'Deck-Build Pack: Tactical Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: LPST-KR029
+    set_name: 'Limited Pack: Stamp Edition'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: SCTP-SC013
+    set_name: Entry Pack Volume 1
+    rarities:
+    - Common
+  - set_number: 22RC-SC041
+    set_name: Rarity Collection 20th Anniversary Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Collector's Rare
+  - set_number: DBTM-SC043
+    set_name: 'Deck-Build Pack: Tactical Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 158
+master_duel_rarity: UR

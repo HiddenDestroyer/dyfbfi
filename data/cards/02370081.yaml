@@ -1,0 +1,107 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4315
+password: 2370081
+name:
+  en: Steel Shell
+  de: Stahlhülle
+  es: Caparazón de Acero
+  fr: Carapace d'Acier
+  it: Corazza d'Acciaio
+  pt: Concha de Aço
+  ja: はがねの<ruby>甲<rt>こう</rt></ruby><ruby>羅<rt>ら</rt></ruby>
+  ja_romaji: Hagane no Kōra
+  ko: 강철의 등껍질
+  ko_rr:
+  zh-TW: 鋼之甲殼
+  zh-CN: 钢之甲壳
+text:
+  en: |-
+    A WATER monster equipped with this card increases its ATK by 400 points and decreases its DEF by 200 points.
+  de: |-
+    Ein WASSER Monster, das mit dieser Karte ausgerüstet wird, erhöht seine ATK um 400 Punkte und verringert seine DEF um 200 Punkte.
+  es: |-
+    Un monstruo de AGUA equipado con esta carta aumenta su ATK en 400 puntos y disminuye su DEF en 200 puntos.
+  fr: |-
+    Un monstre EAU équipé de cette carte augmente son ATK de 400 points et diminue sa DEF de 200 points.
+  it: |-
+    Un mostro ACQUA equipaggiato con questa carta aumenta il suo ATK di 400 punti e diminuisce il proprio DEF di 200 punti.
+  pt:
+  ja: |-
+    水属性モンスターにのみ装備可能。装備モンスターの攻撃力は４００ポイントアップし、守備力は２００ポイントダウンする。
+  ko: |-
+    물 속성 몬스터에만 장착 가능. 장착 몬스터의 공격력은 400 포인트 올리고, 수비력은 200 포인트 내린다.
+  zh-TW:
+  zh-CN: |-
+    水属性怪兽才能装备。装备怪兽的攻击力上升400，守备力下降200。
+card_type: Spell
+property: Equip
+series:
+- Attribute Booster
+images:
+- index: 1
+  image: SteelShell-TP1-EU-R-UE.jpg
+sets:
+  en:
+  - set_number: TP1-007
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  - set_number: TP1-E007
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  de:
+  - set_number: TP1-G007
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  es:
+  - set_number: TP1-S007
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  fr:
+  - set_number: TP1-F007
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  it:
+  - set_number: TP1-I007
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  ja:
+  - set_number: ''
+    set_name: Booster 2
+    rarities:
+    - Common
+  - set_number: B1-28
+    set_name: Booster R1
+    rarities:
+    - Common
+  - set_number: BC-04
+    set_name: Booster Chronicle
+    rarities:
+    - Common
+  - set_number: DL4-075
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+  - set_number: TP22-JP009
+    set_name: Tournament Pack 2012 Vol.2
+    rarities:
+    - Common
+  ko:
+  - set_number: TP1-K007
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  - set_number: TP15-KR009
+    set_name: Tournament Pack 2013 Vol.15
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 7929
+master_duel_rarity: N

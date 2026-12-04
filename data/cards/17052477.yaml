@@ -1,0 +1,114 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11158
+password: 17052477
+name:
+  en: Guarded Treasure
+  de: Behüteter Schatz
+  es: Tesoro Custodiado
+  fr: Trésor Protégé
+  it: Tesoro Custodito
+  pt: Tesouro Protegido
+  ja: <ruby>守<rt>しゅ</rt></ruby><ruby>護<rt>ご</rt></ruby><ruby>神<rt>しん</rt></ruby>の<ruby>宝<rt>ほう</rt></ruby><ruby>札<rt>さつ</rt></ruby>
+  ja_romaji: Shugoshin no Hōsatsu
+  ko: 수호신의 패
+  ko_rr:
+  zh-TW: 守護神的寶牌
+  zh-CN: 守护神的宝牌
+text:
+  en: |-
+    Activate this card by discarding 5 cards; draw 2 cards. While this card is on the field, draw 2 cards instead of 1 for your normal draw during your Draw Phase.
+  de: |-
+    Aktiviere diese Karte, indem du 5 Karten abwirfst; ziehe 2 Karten. Solange diese Karte auf dem Spielfeld liegt, ziehe während deiner Draw Phase für dein normales Ziehen 2 Karten anstatt 1.
+  es: |-
+    Activa esta carta descartando 5 cartas; roba 2 cartas. Mientras esta carta esté en el Campo, roba 2 cartas en vez de 1 para tu robo normal durante tu Draw Phase.
+  fr: |-
+    Activez cette carte en défaussant 5 cartes ; piochez 2 cartes. Tant que cette carte est sur le Terrain, piochez 2 cartes au lieu d'1 comme pioche normale durant votre Draw Phase.
+  it: |-
+    Attiva questa carta scartando 5 carte; pesca 2 carte. Mentre questa carta è sul Terreno, pesca 2 carte invece che 1 per la tua normale pescata durante la tua Draw Phase.
+  pt: |-
+    Ative este card ao descartar 5 cards; compre 2 cards. Enquanto este card estiver no campo, compre 2 cards em vez de 1 em sua compra normal durante sua Fase de Compra.
+  ja: |-
+    ①：手札を５枚捨ててこのカードを発動できる。自分はデッキから２枚ドローする。②：このカードが魔法＆罠ゾーンに存在する限り、自分ドローフェイズの通常のドローは２枚になる。
+  ko: |-
+    ①: 패를 5장 버리고 이 카드를 발동할 수 있다. 자신은 덱에서 2장 드로우한다. ②: 이 카드가 마법 & 함정 존에 존재하는 한, 자신 드로우 페이즈의 일반 드로우는 2장이 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：丢弃5张手卡才能把这张卡发动。自己从卡组抽2张。
+    ②：只要这张卡在魔法与陷阱区域存在，自己抽卡阶段的通常抽卡变成2张。
+card_type: Spell
+property: Continuous
+series:
+- Treasure Cards
+images:
+- index: 1
+  image: GuardedTreasure-DLCS-EN-C-1E.png
+sets:
+  en:
+  - set_number: DRLG-EN013
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-EN015
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  de:
+  - set_number: DRLG-DE013
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-DE015
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  es:
+  - set_number: DRLG-SP013
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-SP015
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  fr:
+  - set_number: DRLG-FR013
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-FR015
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  it:
+  - set_number: DRLG-IT013
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-IT015
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  pt:
+  - set_number: DRLG-PT013
+    set_name: Dragons of Legend
+    rarities:
+    - Secret Rare
+  - set_number: DLCS-PT015
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  ja:
+  - set_number: CPL1-JP013
+    set_name: "Collector's Pack: Duelist of Legend Version"
+    rarities:
+    - Common
+  ko:
+  - set_number: CPL1-KR013
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 306611
+master_duel_rarity: N

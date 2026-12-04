@@ -1,0 +1,64 @@
+konami_id: 5385
+password: 37406863
+name:
+  en: Fengsheng Mirror
+  de: Fengsheng-Spiegel
+  es: Espejo de Fengsheng
+  fr: Miroir de Fengsheng
+  it: Specchio Fengsheng
+  pt: Espelho Fengsheng
+  ja: <ruby>封<rt>ほう</rt></ruby><ruby>神<rt>しん</rt></ruby><ruby>鏡<rt>きょう</rt></ruby>
+  ja_romaji: Hōshinkyō
+  ko: 봉신경
+  ko_rr:
+  zh-TW: 封神鏡
+  zh-CN: 封神镜
+text:
+  en: |-
+    Look at your opponent's hand. Select and discard 1 Spirit monster to the Graveyard if Spirit monsters exist in his/her hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手の手札を見る。スピリットモンスターが手札に存在する場合、スピリットモンスター１体を選択して墓地に捨てる。
+  ko: |-
+    상대의 패를 본다. 스피릿 몬스터가 패에 존재할 경우, 스피릿 몬스터 1장을 선택하여 묘지에 버린다.
+  zh-TW:
+  zh-CN: |-
+    观看对方手卡。有灵魂怪兽在手卡存在的场合，选择1只灵魂怪兽丢弃去墓地。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: FengshengMirror-LOD-NA-C-1E.jpg
+sets:
+  en:
+  - set_number: LOD-EN075
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: LOD-075
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  ja:
+  - set_number: MA-27
+    set_name: Mythological Age
+    rarities:
+    - Common
+  - set_number: DL5-066
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR075
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10122
+master_duel_rarity: N

@@ -1,0 +1,126 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 14150
+password: 47393199
+name:
+  en: Guardragon Cataclysm
+  de: Wachdrachen-Katastrophe
+  es: Guardragón Cataclismo
+  fr: Cataclysme Dragarde
+  it: Cataclisma Guardrago
+  pt: Cataclismo Dragão-Guarda
+  ja: <ruby>崩<rt>ほう</rt></ruby><ruby>界<rt>かい</rt></ruby>の<ruby>守<rt>しゅ</rt></ruby><ruby>護<rt>ご</rt></ruby><ruby>竜<rt>りゅう</rt></ruby>
+  ja_romaji: Hōkai no Shugoryū
+  ko: 붕계의 수호룡
+  ko_rr: Bunggye-ui Suhoryong
+  zh-TW: 崩界守護龍
+  zh-CN: 崩界守护龙
+text:
+  en: |-
+    Tribute 1 Dragon monster, then target 2 cards on the field; destroy them. You can only activate 1 "Guardragon Cataclysm" per turn.
+  de: |-
+    Biete 1 Drache-Monster als Tribut an und wähle dann 2 Karten auf dem Spielfeld; zerstöre sie. Du kannst nur 1 „Wachdrachen-Katastrophe“ pro Spielzug aktivieren.
+  es: |-
+    Sacrifica 1 monstruo Dragón, y después selecciona 2 cartas en el Campo; destrúyelas. Sólo puedes activar 1 "Guardragón Cataclismo" por turno.
+  fr: |-
+    Sacrifiez 1 monstre Dragon, puis ciblez 2 cartes sur le Terrain ; détruisez-les. Vous ne pouvez activer qu'1 "Cataclysme Dragarde" par tour.
+  it: |-
+    Offri come Tributo 1 mostro Drago, poi scegli come bersaglio 2 carte sul Terreno; distruggile. Puoi attivare solo 1 "Cataclisma Guardrago" per turno.
+  pt: |-
+    Ofereça como Tributo 1 monstro Dragão e, depois, escolha 2 cards no campo; destrua-os. Você só pode ativar 1 "Cataclismo Dragão-Guarda" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドのドラゴン族モンスター１体をリリースし、フィールドのカード２枚を対象として発動できる。そのカードを破壊する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드의 드래곤족 몬스터 1장을 릴리스하고, 필드의 카드 2장을 대상으로 하여 발동할 수 있다. 그 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：将自己场上的1只龙族怪兽解放，以2张场上的卡为对象可以发动。将该卡破坏。
+card_type: Trap
+property: Normal
+series:
+- Guardragon
+images:
+- index: 1
+  image: GuardragonCataclysm-MP20-EN-C-1E.png
+sets:
+  en:
+  - set_number: SAST-EN073
+    set_name: Savage Strike
+    rarities:
+    - Rare
+  - set_number: MP20-EN032
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  de:
+  - set_number: SAST-DE073
+    set_name: Savage Strike
+    rarities:
+    - Rare
+  - set_number: MP20-DE032
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  es:
+  - set_number: SAST-SP073
+    set_name: Savage Strike
+    rarities:
+    - Rare
+  - set_number: MP20-SP032
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  fr:
+  - set_number: SAST-FR073
+    set_name: Savage Strike
+    rarities:
+    - Rare
+  - set_number: MP20-FR032
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  it:
+  - set_number: SAST-IT073
+    set_name: Savage Strike
+    rarities:
+    - Rare
+  - set_number: MP20-IT032
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  pt:
+  - set_number: SAST-PT073
+    set_name: Savage Strike
+    rarities:
+    - Rare
+  - set_number: MP20-PT032
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Common
+  ja:
+  - set_number: SAST-JP073
+    set_name: Savage Strike
+    rarities:
+    - Common
+  - set_number: SR11-JP037
+    set_name: 'Structure Deck R: Dragunity Drive'
+    rarities:
+    - Common
+  ko:
+  - set_number: SAST-KR073
+    set_name: Savage Strike
+    rarities:
+    - Common
+  - set_number: SR11-KR037
+    set_name: 'Structure Deck R: Dragunity Drive'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP3-SC045
+    set_name: Mega Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 577269
+master_duel_rarity: R

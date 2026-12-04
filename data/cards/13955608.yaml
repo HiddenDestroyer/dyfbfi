@@ -1,0 +1,304 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6153
+password: 13955608
+name:
+  en: Stronghold the Moving Fortress
+  de: Stronghold, die mobile Festung
+  es: Bastión, la Fortaleza Móvil
+  fr: Fortin, la Forteresse Ambulante
+  it: Roccaforte della Fortezza Movente
+  pt: Bastião, a Fortaleza Móvel
+  ja: <ruby>機<rt>き</rt></ruby><ruby>動<rt>どう</rt></ruby><ruby>砦<rt>とりで</rt></ruby> ストロング・ホールド
+  ja_romaji: Kidōtoride Sutorongu Hōrudo
+  ko: 기동요새 스트롱 홀드
+  ko_rr: Gidong-yosae Seuteurong Holdeu
+  zh-TW: 機動城 堡壘
+  zh-CN: 机动城 堡垒
+text:
+  en: |-
+    Special Summon this card in Defense Position as an Effect Monster (Machine/EARTH/Level 4/ATK 0/DEF 2000). (This card is also still a Trap.) While you control "Green Gadget", "Red Gadget", and "Yellow Gadget", this card gains 3000 ATK.
+  de: |-
+    Beschwöre diese Karte als Spezialbeschwörung als Effektmonster (Maschine/ERDE/Stufe 4/ATK 0/DEF 2000) in die Verteidigungsposition. (Diese Karte ist zusätzlich weiterhin eine Falle.) Solange du „Grüner Apparat“, „Roter Apparat“ und „Gelber Apparat“ kontrollierst, erhält diese Karte 3000 ATK.
+  es: |-
+    Invoca esta carta de Modo Especial en Posición de Defensa como un Monstruo de Efecto (Máquina/TIERRA/Nivel 4/ATK 0/DEF 2000). (Esta carta sigue siendo una Trampa). Mientras controles a "Artilugio Verde", "Artilugio Rojo" y "Artilugio Amarillo", esta carta gana 3000 ATK.
+  fr: |-
+    Invoquez Spécialement cette carte en Position de Défense comme un Monstre à Effet (Machine/TERRE/Niveau 4/ATK 0/DEF 2000). (Cette carte est toujours aussi un Piège.) Tant que vous contrôlez "Gadget Vert", "Gadget Rouge" et "Gadget Jaune", cette carte gagne 3000 ATK.
+  it: |-
+    Evoca Specialmente questa carta in Posizione di Difesa come Mostro con Effetto (Macchina/TERRA/Livello 4/ATK 0/DEF 2000). (Questa carta è ancora anche una Trappola.) Mentre controlli un "Congegno Verde", "Congegno Rosso" e "Congegno Giallo", questa carta guadagna 3000 ATK.
+  pt: |-
+    Invoque este card por Invocação-Especial em Posição de Defesa como um Monstro de Efeito (Máquina/TERRA/Nível 4/ATK 0/DEF 2000). (Este card também é considerado uma Armadilha.) Enquanto você controlar um "Dispositivo Verde", "Dispositivo Vermelho" e "Dispositivo Amarelo", este card ganha 3000 de ATK.
+  ja: |-
+    ①：このカードは発動後、効果モンスター（機械族・地・星４・攻０／守２０００）となり、モンスターゾーンに守備表示で特殊召喚する。このカードは罠カードとしても扱う。②：自分フィールドに「グリーン・ガジェット」「レッド・ガジェット」「イエロー・ガジェット」が存在する場合、このカードの効果で特殊召喚されたこのカードの攻撃力は３０００アップする。
+  ko: |-
+    ①: 이 카드는 발동 후, 효과 몬스터(기계족 / 땅 / 레벨 4 / 공 0 / 수 2000)가 되어, 몬스터 존에 수비 표시로 특수 소환한다. 이 카드는 함정 카드로도 취급한다. ②: 자신 필드에 "그린 가제트" "레드 가제트" "옐로 가제트"가 존재할 경우, 이 카드의 효과로 특수 소환된 이 카드의 공격력은 3000 올린다.
+  zh-TW:
+  zh-CN: |-
+    ①：这张卡发动后变成效果怪兽（机械族·地·4星·攻0／守2000），在怪兽区域守备表示特殊召唤。这张卡也当作陷阱卡使用。②：自己场上有「绿色零件」「红色零件」「黄色零件」存在的场合，这张卡的效果特殊召唤的这张卡的攻击力上升3000。
+card_type: Trap
+property: Continuous
+series:
+- Hole
+- Trap Monster
+images:
+- index: 1
+  image: StrongholdtheMovingFortress-OP11-EN-C-UE.png
+sets:
+  en:
+  - set_number: SD10-EN031
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: DPYG-EN030
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Common
+  - set_number: LCYW-EN101
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: BP02-EN188
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SDGR-EN030
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: YGLD-ENC39
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-EN024
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: OP11-EN021
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  - set_number: 26DE-ENE06
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  de:
+  - set_number: SD10-DE031
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: DPYG-DE030
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Common
+  - set_number: LCYW-DE101
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: BP02-DE188
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SDGR-DE030
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: YGLD-DEC39
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-DE024
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: OP11-DE021
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  - set_number: 26DE-DEE06
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  es:
+  - set_number: SD10-SP031
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: DPYG-SP030
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Common
+  - set_number: LCYW-SP101
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: BP02-SP188
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SDGR-SP030
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: YGLD-SPC39
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-SP024
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: OP11-SP021
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  - set_number: 26DE-SPE06
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: SD10-FR031
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: DPYG-FR030
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Common
+  - set_number: LCYW-FR101
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: BP02-FR188
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SDGR-FR030
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: YGLD-FRC39
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-FR024
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: OP11-FR021
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  - set_number: 26DE-FRE06
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  it:
+  - set_number: SD10-IT031
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: DPYG-IT030
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Common
+  - set_number: LCYW-IT101
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: BP02-IT188
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SDGR-IT030
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: YGLD-ITC39
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-IT024
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: OP11-IT021
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  - set_number: 26DE-ITE06
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: BP02-PT188
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SDGR-PT030
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: YGLD-PTC39
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-PT024
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: OP11-PT021
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Common
+  ja:
+  - set_number: VJC-JP006
+    set_name: V Jump June 2004 promotional card
+    rarities:
+    - Ultra Rare
+  - set_number: SD10-JP031
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: DS14-JPM26
+    set_name: 'Duelist Set: Version Machine-Gear Troopers'
+    rarities:
+    - Ultra Rare
+  - set_number: 15AY-JPC39
+    set_name: 'Memories of the Duel King: Ceremonial Battle Arc'
+    rarities:
+    - Common
+  - set_number: DP17-JP024
+    set_name: "Duelist Pack: Pharaoh's Memories"
+    rarities:
+    - Common
+  ko:
+  - set_number: SD10-KR031
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: DP00-KR029
+    set_name: 'Duelist Pack: Yugi (OCG)'
+    rarities:
+    - Common
+  - set_number: DS14-KRM29
+    set_name: 'Duelist Set: Version Machine-Gear Troopers'
+    rarities:
+    - Ultra Rare
+  - set_number: DP17-KR024
+    set_name: "Duelist Pack: Pharaoh's Memories"
+    rarities:
+    - Common
+  - set_number: 15AY-KRC39
+    set_name: 'Memories of the Duel King: Ceremonial Battle Arc'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 506810
+master_duel_rarity: N

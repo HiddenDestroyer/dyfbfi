@@ -1,0 +1,139 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4848
+password: 81820689
+name:
+  en: The Inexperienced Spy
+  de: Unerfahrener Spion
+  es: El Espía Inexperto
+  fr: L'Espion Novice
+  it: Spia Inesperta
+  pt: O Espião Inexperiente
+  ja: <ruby>未<rt>み</rt></ruby><ruby>熟<rt>じゅく</rt></ruby>な<ruby>密<rt>みっ</rt></ruby><ruby>偵<rt>てい</rt></ruby>
+  ja_romaji: Mijuku na Mittei
+  ko: 어설픈 스파이
+  ko_rr:
+  zh-TW: 菜鳥偵探
+  zh-CN: 菜鸟侦探
+text:
+  en: |-
+    Select and see 1 card in your opponent's hand.
+  de: |-
+    Wähle eine Karte in der Hand deines Gegners aus und sieh sie dir an.
+  es: |-
+    Selecciona y mira 1 carta en la mano de tu adversario.
+  fr: |-
+    Sélectionnez et regardez 1 carte dans la main de votre adversaire.
+  it: |-
+    Scegli e guarda 1 carta dalla mano del tuo avversario.
+  pt: |-
+    Escolha e veja 1 card na mão do seu adversário.
+  ja: |-
+    相手の手札を１枚指定して、見ることができる。
+  ko: |-
+    상대의 패를 1장 지정해서 볼 수 있다.
+  zh-TW:
+  zh-CN: |-
+    可以指定1张对方手卡观看。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: TheInexperiencedSpy-SKE-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: SKE-030
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SDK-037
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDK-E034
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDK-A037
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  de:
+  - set_number: SDK-G034
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SKE-DE030
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  es:
+  - set_number: BIK-S037
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SKE-SP030
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  fr:
+  - set_number: DDK-F034
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SKE-FR030
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DDK-C037
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  it:
+  - set_number: MIK-I034
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SKE-IT030
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  pt:
+  - set_number: DIK-P037
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SKE-PT030
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Booster 2
+    rarities:
+    - Common
+  - set_number: ''
+    set_name: EX Starter Box
+    rarities:
+    - Common
+  - set_number: B1-50
+    set_name: Booster R1
+    rarities:
+    - Common
+  - set_number: EX-78
+    set_name: EX-R Starter Box
+    rarities:
+    - Common
+  ko:
+  - set_number: SDK-K037
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SKE-KR030
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 7961
+master_duel_rarity: N

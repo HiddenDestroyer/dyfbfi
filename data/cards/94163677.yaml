@@ -1,0 +1,188 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5121
+password: 94163677
+name:
+  en: Infinite Cards
+  de: Unbegrenzte Karten
+  es: Cartas Infinitas
+  fr: Cartes Illimitées
+  it: Carte Infinite
+  pt: Cards Infinitos
+  ja: <ruby>無<rt>む</rt></ruby><ruby>限<rt>げん</rt></ruby>の<ruby>手<rt>て</rt></ruby><ruby>札<rt>ふだ</rt></ruby>
+  ja_romaji: Mugen no Tefuda
+  ko: 무한의 패
+  ko_rr:
+  zh-TW: 無限手牌
+  zh-CN: 无限手牌
+text:
+  en: |-
+    There is no limit to the hand size for each player.
+  de: |-
+    Es gibt keine Begrenzung für die Handgröße jedes Spielers.
+  es: |-
+    No hay límite al tamaño de la mano de cada jugador.
+  fr: |-
+    Il n'y a pas de limite de cartes dans la main de chaque joueur.
+  it: |-
+    Non c'è limite alla dimensione della mano per ogni giocatore.
+  pt: |-
+    Não há limite para o número de cards na mão de cada duelista.
+  ja: |-
+    このカードがフィールド上に存在する限り、お互いのプレイヤーは手札枚数制限が無くなる。
+  ko: |-
+    이 카드가 필드 위에 앞면 표시로 존재하는 한, 양쪽 플레이어의 패의 매수 제한은 없어진다.
+  zh-TW:
+  zh-CN: |-
+    只要这张卡在场上存在，双方玩家没有手卡数量限制。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: InfiniteCards-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: DB1-EN230
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LON-EN027
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: RP02-EN035
+    set_name: Retro Pack 2
+    rarities:
+    - Rare
+  - set_number: KICO-EN050
+    set_name: King's Court
+    rarities:
+    - Rare
+  - set_number: SBC1-ENH13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: LON-027
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: LON-E027
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  de:
+  - set_number: LON-G027
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: DB1-DE230
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: RP02-DE035
+    set_name: Retro Pack 2
+    rarities:
+    - Rare
+  - set_number: KICO-DE050
+    set_name: King's Court
+    rarities:
+    - Rare
+  - set_number: SBC1-DEH13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: DB1-SP230
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: RP02-SP035
+    set_name: Retro Pack 2
+    rarities:
+    - Rare
+  - set_number: KICO-SP050
+    set_name: King's Court
+    rarities:
+    - Rare
+  - set_number: SBC1-SPH13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: LDC-F027
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: RP02-FR035
+    set_name: Retro Pack 2
+    rarities:
+    - Rare
+  - set_number: KICO-FR050
+    set_name: King's Court
+    rarities:
+    - Rare
+  - set_number: SBC1-FRH13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: LDI-I027
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: RP02-IT035
+    set_name: Retro Pack 2
+    rarities:
+    - Rare
+  - set_number: KICO-IT050
+    set_name: King's Court
+    rarities:
+    - Rare
+  - set_number: SBC1-ITH13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: KICO-PT050
+    set_name: King's Court
+    rarities:
+    - Rare
+  - set_number: SBC1-PTH13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: SM-26
+    set_name: Spell of Mask
+    rarities:
+    - Common
+  - set_number: DL3-065
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Common
+  - set_number: SDM-049
+    set_name: 'Structure Deck: Marik (OCG)'
+    rarities:
+    - Common
+  - set_number: BE1-JP230
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP190
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LON-KR027
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: BP1-KR230
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 167
+master_duel_rarity: N

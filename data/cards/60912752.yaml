@@ -1,0 +1,165 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5844
+password: 60912752
+name:
+  en: D.D. Borderline
+  de: D.D. Grenze
+  es: D.D. Frontera
+  fr: Frontière D.D.
+  it: Confine D.D.
+  pt: Fronteira de D. D.
+  ja: <ruby>異<rt>い</rt></ruby><ruby>次<rt>じ</rt></ruby><ruby>元<rt>げん</rt></ruby>の<ruby>境<rt>きょう</rt></ruby><ruby>界<rt>かい</rt></ruby><ruby>線<rt>せん</rt></ruby>
+  ja_romaji: Ijigen no Kyōkaisen
+  ko: 이차원의 경계선
+  ko_rr:
+  zh-TW: 異次元的境界線
+  zh-CN: 异次元的境界线
+text:
+  en: |-
+    While there are no Spells in your GY, neither player can conduct their Battle Phase.
+  de: |-
+    Solange keine Zauber in deinem Friedhof liegen, kann kein Spieler seine Battle Phase durchführen.
+  es: |-
+    Mientras no hay Mágicas en tu Cementerio, ningún jugador puede realizar su Battle Phase.
+  fr: |-
+    Tant qu'il n'y a aucune Magie dans votre Cimetière, aucun joueur ne peut mener sa Battle Phase.
+  it: |-
+    Mentre non ci sono Magie nel tuo Cimitero, nessun giocatore può effettuare la propria Battle Phase.
+  pt: |-
+    Enquanto não houver Magias no seu Cemitério, nenhum duelista pode conduzir sua Fase de Batalha.
+  ja: |-
+    自分の墓地に魔法カードが存在しない場合、お互いのプレイヤーはバトルフェイズを行う事ができない。
+  ko: |-
+    자신의 묘지에 마법 카드가 존재하지 않을 경우, 양쪽 플레이어는 배틀 페이즈를 실행할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    自己墓地没有魔法卡存在的场合，双方玩家不能进行战斗阶段。
+card_type: Spell
+property: Continuous
+series:
+- D.D.
+images:
+- index: 1
+  image: DDBorderline-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN040
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN040
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SESL-EN055
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: IOC-EN040
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-040
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE040
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE040
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SESL-DE055
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: IOC-DE040
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP040
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP040
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SESL-SP055
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: IOC-SP040
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR040
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR040
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SESL-FR055
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: IOC-FR040
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT040
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT040
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SESL-IT055
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: IOC-IT040
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: SESL-PT055
+    set_name: Secret Slayers
+    rarities:
+    - Super Rare
+  - set_number: IOC-PT040
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 306-040
+    set_name: Controller of Chaos
+    rarities:
+    - Common
+  - set_number: EE2-JP040
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR040
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR040
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 11030
+master_duel_rarity: N

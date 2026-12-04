@@ -1,0 +1,93 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7469
+password: 38167722
+name:
+  en: Dark Spirit Art - Greed
+  de: Finstere Geisterkunst - Gier
+  es: Arte del Espíritu Oscuro - Codicia
+  fr: Art Spirituel des Ténèbres - Avarice
+  it: Arte dello Spirito Oscuro - Cupidigia
+  pt: Arte do Espírito das Trevas - Ganância
+  ja: <ruby>闇<rt>やみ</rt></ruby><ruby>霊<rt>れい</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>－「<ruby>欲<rt>よく</rt></ruby>」
+  ja_romaji: Yamireijutsu - "Yoku"
+  ko: 암령술－"욕망"
+  ko_rr:
+  zh-TW: 暗靈術－「欲」
+  zh-CN: 暗灵术－「欲」
+text:
+  en: |-
+    Tribute 1 DARK monster. Draw 2 cards. Your opponent can negate this effect by revealing 1 Spell Card in their hand.
+  de: |-
+    Biete 1 FINSTERNIS Monster als Tribut an. Ziehe 2 Karten. Dein Gegner kann diesen Effekt annullieren, indem er 1 Zauberkarte in seiner Hand vorzeigt.
+  es: |-
+    Sacrifica 1 monstruo de OSCURIDAD. Roba 2 cartas. Tu adversario puede negar este efecto mostrándote 1 Carta Mágica en su mano.
+  fr: |-
+    Sacrifiez 1 monstre TÉNÈBRES. Piochez 2 cartes. Votre adversaire peut annuler cet effet en révélant 1 Carte Magie de sa main.
+  it: |-
+    Offri come Tributo 1 mostro OSCURITÀ. Pesca 2 carte. Il tuo avversario può annullare quest'effetto mostrando 1 Carta Magia presente nella sua mano.
+  pt:
+  ja: |-
+    自分フィールド上の闇属性モンスター１体をリリースして発動できる。相手は手札から魔法カード１枚を見せてこのカードの効果を無効にできる。見せなかった場合、自分はデッキからカードを２枚ドローする。
+  ko: |-
+    자신 필드 위에 존재하는 어둠 속성 몬스터 1장을 제물로 바치고 발동한다. 상대는 패에서 마법 카드 1장을 보여주는 것으로 이 효과를 무효로 할 수 있다. 보여주지 않았을 경우, 자신은 덱에서 카드를 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：解放自己场上的１只暗属性怪兽可以发动。对手可从手牌出示１张魔法卡，将此效果无效。不出示的情况下，自己从牌组抽２张。
+card_type: Trap
+property: Normal
+series:
+- Greed
+- Spiritual Art
+images:
+- index: 1
+  image: DarkSpiritArtGreed-PTDN-EN-R-1E.png
+sets:
+  en:
+  - set_number: PTDN-EN070
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  de:
+  - set_number: PTDN-DE070
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  es:
+  - set_number: PTDN-SP070
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  fr:
+  - set_number: PTDN-FR070
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  it:
+  - set_number: PTDN-IT070
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  ja:
+  - set_number: PTDN-JP070
+    set_name: Phantom Darkness
+    rarities:
+    - Super Rare
+  - set_number: DE02-JP102
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: PTDN-KR070
+    set_name: Phantom Darkness
+    rarities:
+    - Super Rare
+  zh-CN:
+  - set_number: MGP7-SC199
+    set_name: Mega Pack 07
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 67213
+master_duel_rarity: R

@@ -1,0 +1,191 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5918
+password: 20374520
+name:
+  en: Begone, Knave!
+  de: Hinfort, Schurke!
+  es: ¡Atrás, Bribón!
+  fr: Hors d'Ici, Fripons !
+  it: Vattene Ladruncolo!
+  pt: Vai-te Embora, Tratante!
+  ja: <ruby>門<rt>もん</rt></ruby><ruby>前<rt>ぜん</rt></ruby><ruby>払<rt>ばら</rt></ruby>い
+  ja_romaji: Monzenbarai
+  ko: 문전박대
+  ko_rr: Munjenbakdae
+  zh-TW: 逐客令
+  zh-CN: 逐客令
+text:
+  en: |-
+    If a monster inflicts battle damage to a player: Return that monster to the hand.
+  de: |-
+    Falls ein Monster einem Spieler Kampfschaden zufügt: Gib das Monster auf die Hand zurück.
+  es: |-
+    Si un monstruo inflige daño de batalla a un jugador: devuelve ese monstruo a la mano.
+  fr: |-
+    Si un monstre inflige des dommages de combat à un joueur : renvoyez le monstre à la main.
+  it: |-
+    Se un mostro infligge danno da combattimento a un giocatore: fai ritornare quel mostro nella mano.
+  pt: |-
+    Se um monstro causar dano de batalha a um duelista: devolva esse monstro para a mão.
+  ja: |-
+    ①：このカードが既に魔法＆罠ゾーンに存在する状態で、モンスターがプレイヤーに戦闘ダメージを与えた場合に発動する。そのモンスターを持ち主の手札に戻す。
+  ko: |-
+    ①: 이 카드가 이미 마법 & 함정 존에 존재하는 상태에서, 몬스터가 플레이어에게 전투 데미지를 주었을 경우에 발동한다. 그 몬스터를 주인의 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    ①：这张卡已在魔法与陷阱区域存在的状态，怪兽给与玩家战斗伤害的场合发动。那只怪兽回到持有者手卡。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: BegoneKnave-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN108
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN107
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: GLD2-EN047
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: SR10-EN038
+    set_name: 'Structure Deck: Mechanized Madness'
+    rarities:
+    - Common
+  - set_number: IOC-EN107
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-107
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE108
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE107
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: GLD2-DE047
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: SR10-DE038
+    set_name: 'Structure Deck: Mechanized Madness'
+    rarities:
+    - Common
+  - set_number: IOC-DE107
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP108
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP107
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: GLD2-SP047
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: SR10-SP038
+    set_name: 'Structure Deck: Mechanized Madness'
+    rarities:
+    - Common
+  - set_number: IOC-SP107
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR108
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR107
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: GLD2-FR047
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: SR10-FR038
+    set_name: 'Structure Deck: Mechanized Madness'
+    rarities:
+    - Common
+  - set_number: IOC-FR107
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT108
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT107
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: GLD2-IT047
+    set_name: Gold Series 2009
+    rarities:
+    - Common
+  - set_number: SR10-IT038
+    set_name: 'Structure Deck: Mechanized Madness'
+    rarities:
+    - Common
+  - set_number: IOC-IT107
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: SR10-PT038
+    set_name: 'Structure Deck: Mechanized Madness'
+    rarities:
+    - Common
+  - set_number: IOC-PT107
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 307-052
+    set_name: Invader of Darkness (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP108
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SR10-JP038
+    set_name: 'Structure Deck R: Machiners Command'
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR107
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR108
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SR10-KR038
+    set_name: 'Structure Deck R: Machiners Command'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 152626
+master_duel_rarity: R

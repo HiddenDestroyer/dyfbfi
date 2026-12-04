@@ -1,0 +1,216 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6137
+password: 51562916
+name:
+  en: Big Wave Small Wave
+  de: Große Welle, Kleine Welle
+  es: Gran Ola Pequeña Ola
+  fr: Déferlante et Vaguelette
+  it: Piccola Onda Grande Onda
+  pt: Onda Pequena da Onda Grande
+  ja: <ruby>大<rt>おお</rt></ruby><ruby>波<rt>なみ</rt></ruby><ruby>小<rt>こ</rt></ruby><ruby>波<rt>なみ</rt></ruby>
+  ja_romaji: Oonami Konami
+  ko: 큰 파도 작은 파도
+  ko_rr:
+  zh-TW: 大波小波
+  zh-CN: 大波小波
+text:
+  en: |-
+    Destroy as many WATER monsters you control as possible, then you can Special Summon WATER monsters from your hand, up to the number of monsters destroyed by this effect.
+  de: |-
+    Zerstöre so viele WASSER Monster, die du kontrollierst, wie möglich, dann kannst du WASSER Monster bis zur Anzahl der durch diesen Effekt zerstörten Monster als Spezialbeschwörung von deiner Hand beschwören.
+  es: |-
+    Destruye tantos monstruos de AGUA que controles como sea posible, y después puedes Invocar de Modo Especial, desde tu mano, hasta tantos monstruos de AGUA como el número de monstruos destruidos por este efecto.
+  fr: |-
+    Détruisez autant de monstres EAU que vous contrôlez que possible, puis vous pouvez Invoquer Spécialement un nombre de monstres EAU depuis votre main, inférieur ou égal au nombre de monstres détruits par cet effet.
+  it: |-
+    Distruggi tanti mostri ACQUA che controlli quanti possibile, poi puoi Evocare Specialmente dalla tua mano mostri ACQUA, fino al numero di mostri distrutti da questo effetto.
+  pt: |-
+    Destrua tantos monstros de ÁGUA que você controla quanto possível e, depois, você pode Invocar por Invocação-Especial monstros de ÁGUA da sua mão, até o número de monstros destruídos por este efeito.
+  ja: |-
+    自分フィールド上に表側表示で存在する水属性モンスターを全て破壊する。その後、破壊した数と同じ数まで手札から水属性モンスターを特殊召喚する事ができる。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 물 속성 몬스터를 전부 파괴한다. 그 후, 파괴한 수와 같은 매수까지 패에서 물 속성 몬스터를 특수 소환할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的水属性怪兽全部破坏。那之后，可以从手卡把最多和破坏数量相同数量的水属性怪兽特殊召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: BigWaveSmallWave-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: SOD-EN046
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: SD4-EN025
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: DR3-EN046
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SDRE-EN032
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SBAD-EN032
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SBC1-ENC15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: SOD-DE046
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: SD4-DE025
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: DR3-DE046
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SDRE-DE032
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SBAD-DE032
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SBC1-DEC15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: SOD-SP046
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: SD4-SP025
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: DR3-SP046
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SDRE-SP032
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SBAD-SP032
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SBC1-SPC15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: SOD-FR046
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: SD4-FR025
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: DR3-FR046
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SDRE-FR032
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SBAD-FR032
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SBC1-FRC15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: SOD-IT046
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: SD4-IT025
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: DR3-IT046
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SDRE-IT032
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SBAD-IT032
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SBC1-ITC15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SOD-PT046
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: SD4-PT025
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: SBAD-PT032
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: SBC1-PTC15
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: SOD-JP046
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: SD4-JP025
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: EE3-JP046
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: SOD-KR046
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: SD4-KR025
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: HGP3-KR046
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 7652
+master_duel_rarity: N

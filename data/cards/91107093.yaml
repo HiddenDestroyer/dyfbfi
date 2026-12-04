@@ -1,0 +1,81 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8830
+password: 91107093
+name:
+  en: Electromagnetic Shield
+  de: Elektromagnetischer Schild
+  es: Escudo Electromagnético
+  fr: Bouclier Électromagnétique
+  it: Scudo Elettromagnetico
+  pt: Escudo Eletromagnético
+  ja: <ruby>電<rt>でん</rt></ruby><ruby>磁<rt>じ</rt></ruby>シールド
+  ja_romaji: Denji Shīrudo
+  ko: 전자 실드
+  ko_rr:
+  zh-TW: 電磁盾
+  zh-CN: 电磁盾
+text:
+  en: |-
+    Level 3 or lower Defense Position Thunder-Type monsters you control cannot be destroyed by battle. Destroy this card if you control a face-up Attack Position monster.
+  de: |-
+    Monster der Stufe 3 oder niedriger vom Typ Donner in Verteidigungsposition, die du kontrollierst, können nicht durch Kampf zerstört werden. Zerstöre diese Karte, falls du ein Monster in offener Angriffsposition kontrollierst.
+  es: |-
+    Los monstruos de Tipo Trueno de Nivel 3 o menor en Posición de Defensa que controles no pueden ser destruidos en batalla. Destruye esta carta si controlas un monstruo en Posición de Ataque boca arriba.
+  fr: |-
+    Les monstres de Type Tonnerre de Niveau 3 ou moins en Position de Défense que vous contrôlez ne peuvent pas être détruits au combat. Détruisez cette carte si vous contrôlez un monstre en Position d'Attaque face recto.
+  it: |-
+    I mostri di Tipo Tuono di Livello 3 o inferiore in Posizione di Difesa che controlli non possono essere distrutti in battaglia. Distruggi questa carta se controlli un mostro scoperto in Posizione di Attacco.
+  pt:
+  ja: |-
+    自分フィールド上に表側守備表示で存在するレベル３以下の雷族モンスターは戦闘では破壊されない。自分フィールド上にモンスターが表側攻撃表示で存在する場合、このカードを破壊する。
+  ko: |-
+    자신 필드 위에 앞면 수비 표시로 존재하는 레벨 3 이하의 번개족 몬스터는 전투로는 파괴되지 않는다. 자신 필드 위에 몬스터가 앞면 공격 표시로 존재할 경우, 이 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧守备表示存在的3星以下的雷族怪兽不会被战斗破坏。自己场上有怪兽表侧攻击表示存在的场合，这张卡破坏。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: ElectromagneticShield-TSHD-EN-R-1E.png
+sets:
+  en:
+  - set_number: TSHD-EN055
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  de:
+  - set_number: TSHD-DE055
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  es:
+  - set_number: TSHD-SP055
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  fr:
+  - set_number: TSHD-FR055
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  it:
+  - set_number: TSHD-IT055
+    set_name: The Shining Darkness
+    rarities:
+    - Rare
+  ja:
+  - set_number: TSHD-JP055
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  ko:
+  - set_number: TSHD-KR055
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 127929
+master_duel_rarity: N

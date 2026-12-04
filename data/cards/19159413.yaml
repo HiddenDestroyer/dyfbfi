@@ -1,0 +1,302 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4843
+password: 19159413
+name:
+  en: De-Spell
+  de: Fluchzerstörer
+  es: Exorcismo
+  fr: Exorcisme
+  it: Annulla Carta Magia
+  pt: Remover Magia
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>法<rt>ほう</rt></ruby><ruby>除<rt>じょ</rt></ruby><ruby>去<rt>きょ</rt></ruby>
+  ja_romaji: Mahō Jokyo
+  ko: 마법 제거
+  ko_rr:
+  zh-TW: 魔法除去
+  zh-CN: 魔法除去
+text:
+  en: |-
+    Target 1 face-up Spell, or 1 Set Spell/Trap, on the field; destroy that target if it is a Spell. (If the target is Set, reveal it.)
+  de: |-
+    Wähle 1 offenen Zauber oder 1 gesetzte/n Zauber/Falle auf dem Spielfeld; zerstöre das gewählte Ziel, falls es ein Zauber ist. (Falls das gewählte Ziel gesetzt ist, zeige es vor.)
+  es: |-
+    Selecciona 1 Mágica boca arriba, o 1 Mágica/Trampa Colocada, en el Campo; destruye ese objetivo si es una Mágica. (Si el objetivo está Colocado, muéstralo).
+  fr: |-
+    Ciblez 1 Magie face recto ou 1 Magie/Piège Posé sur le Terrain ; détruisez la cible si c'est une Magie. (Si la cible est Posée, révélez-la.)
+  it: |-
+    Scegli come bersaglio 1 Magia scoperta, oppure 1 Magia/Trappola Posizionata, sul Terreno; distruggi quel bersaglio se è una Magia. (Se il bersaglio è Posizionato, rivelalo.)
+  pt: |-
+    Escolha 1 Magia com a face para cima ou 1 Magia/Armadilha Baixada no campo; destrua o alvo se for uma Magia. (Se o alvo estiver Baixado, revele-o.)
+  ja: |-
+    ①：フィールドの表側表示の魔法カード１枚またはフィールドにセットされた魔法・罠カード１枚を対象として発動できる。その魔法カードを破壊する（そのカードがフィールドにセットされている場合、めくって確認する）。
+  ko: |-
+    필드 위의 마법 카드 1장을 파괴한다. 선택한 카드가 세트되어 있을 경우, 그 카드를 넘겨서 확인하여 마법 카드이면 파괴한다. 함정 카드일 경우에는 원래대로 되돌린다.
+  zh-TW: |-
+    选择场上1张魔法卡并破坏。被选择的卡牌处于被盖牌的场合，翻阅该卡确认，若为魔法卡进行破坏。陷阱卡的场合则恢复原状。
+  zh-CN: |-
+    ①：以场上1张表侧表示的魔法卡或者场上盖放的1张魔法·陷阱卡为对象才能发动。那张魔法卡破坏。（那张卡在场上盖放中的场合，翻开确认。）
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: DeSpell-SBLS-EN-C-1E.png
+sets:
+  en:
+  - set_number: SKE-028
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SBLS-EN037
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: SDY-029
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-035
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDJ-029
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-029
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SDY-E027
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-E032
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDY-A029
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-A035
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  de:
+  - set_number: SDY-G027
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-G032
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDJ-G029
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-G029
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SKE-DE028
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SBLS-DE037
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  es:
+  - set_number: BIY-S029
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: BIK-S035
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: BIJ-S029
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: BIP-S029
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SKE-SP028
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SBLS-SP037
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  fr:
+  - set_number: DDY-F027
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DDK-F032
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: DDJ-F029
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DDP-F029
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SKE-FR028
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SBLS-FR037
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: DDY-C029
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DDK-C035
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  it:
+  - set_number: MIY-I027
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: MIK-I032
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: MIJ-I029
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: MIP-I029
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SKE-IT028
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SBLS-IT037
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  pt:
+  - set_number: DIY-P029
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DIK-P035
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: DIJ-P029
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DIP-P029
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SKE-PT028
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SBLS-PT037
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.2
+    rarities:
+    - Common
+  - set_number: ''
+    set_name: EX Starter Box
+    rarities:
+    - Common
+  - set_number: PG-57
+    set_name: Phantom God
+    rarities:
+    - Rare
+  - set_number: B2-43
+    set_name: Booster R2
+    rarities:
+    - Rare
+  - set_number: EX-29
+    set_name: EX-R Starter Box
+    rarities:
+    - Common
+  - set_number: YU-43
+    set_name: 'Structure Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DL2-081
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  - set_number: HD13-JPL13
+    set_name: 'Half-Deck: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD13-JPD13
+    set_name: 'Half-Deck: DARK'
+    rarities:
+    - Common
+  - set_number: HD18-JPL13
+    set_name: 'Half Deck 2018: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD18-JPD13
+    set_name: 'Half Deck 2018: DARK'
+    rarities:
+    - Common
+  - set_number: YAS1-JP042
+    set_name: 'Original Artwork Duel Set: Yugi'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: SDY-K029
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-K035
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDJ-KR029
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-KR029
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SKE-KR028
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: HD13-TCL13
+    set_name: 'Half-Deck: LIGHT'
+    rarities:
+    - Common
+  - set_number: HD13-TCD13
+    set_name: 'Half-Deck: DARK'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 102
+master_duel_rarity: N

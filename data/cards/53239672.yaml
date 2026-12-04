@@ -1,0 +1,161 @@
+konami_id: 6142
+password: 53239672
+name:
+  en: Spirit Barrier
+  de: Geisterbarriere
+  es: Barrera Espiritual
+  fr: Barrière Spirituelle
+  it: Barriera dello Spirito
+  pt: Barreira Espiritual
+  ja: スピリットバリア
+  ja_romaji: Supiritto Baria
+  ko: 스피릿 베리어
+  ko_rr:
+  zh-TW: 靈魂障蔽
+  zh-CN: 灵魂障蔽
+text:
+  en: |-
+    While you control a monster, you take no battle damage.
+  de: |-
+    Solange du ein Monster kontrollierst, erhältst du keinen Kampfschaden.
+  es: |-
+    Mientras controles un monstruo, no recibes daño de batalla.
+  fr: |-
+    Tant que vous contrôlez un monstre, vous ne recevez aucun dommage de combat.
+  it: |-
+    Mentre controlli un mostro, non subisci danno da combattimento.
+  pt: |-
+    Enquanto você controlar um monstro, você não sofre dano de batalha.
+  ja: |-
+    自分フィールド上にモンスターが存在する限り、このカードのコントローラーへの戦闘ダメージは０になる。
+  ko: |-
+    자신 필드 위에 몬스터가 존재하는 한, 이 카드의 컨트롤러에게로의 전투 데미지는 0 이 된다.
+  zh-TW:
+  zh-CN: |-
+    只要自己场上有怪兽存在，对这张卡的控制者的战斗伤害变成0。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: SpiritBarrier-LCJW-EN-C-1E.png
+sets:
+  en:
+  - set_number: SOD-EN051
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-EN051
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: CP05-EN020
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: LCJW-EN296
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  de:
+  - set_number: SOD-DE051
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-DE051
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: CP05-DE020
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: LCJW-DE296
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: SOD-SP051
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-SP051
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: LCJW-SP296
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: SOD-FR051
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-FR051
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: CP05-FR020
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: LCJW-FR296
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: SOD-IT051
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-IT051
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: CP05-IT020
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Common
+  - set_number: LCJW-IT296
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  pt:
+  - set_number: SOD-PT051
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: LCJW-PT296
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  ja:
+  - set_number: SOD-JP051
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+  - set_number: EE3-JP051
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+  ko:
+  - set_number: SOD-KR051
+    set_name: Soul of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: HGP3-KR051
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12951
+master_duel_rarity: R

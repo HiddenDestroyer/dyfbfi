@@ -1,0 +1,83 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10084
+password: 87047074
+name:
+  en: Inzektor Crossbow - Zektarrow
+  de: Insektorarmbrust - Sektopfeil
+  es: Ballesta Inzektor
+  fr: Arbalète Inzektor - Zektarrow
+  it: Zektarrow - Balestra Inzektor
+  pt: Besta de Inzektor - Flechizekta
+  ja: <ruby>甲虫装機<rt>インゼクター</rt></ruby>の<ruby>魔<rt>ま</rt></ruby><ruby>弓<rt>きゅう</rt></ruby> ゼクトアロー
+  ja_romaji: Inzekutā no Makyū Zekutoarō
+  ko: 인잭터의 마궁 잭트애로우
+  ko_rr:
+  zh-TW: 甲蟲裝機的魔弓 蟲王弓
+  zh-CN: 甲虫装机的魔弓 虫王弓
+text:
+  en: |-
+    Equip only to an "Inzektor" monster. It gains 500 ATK. Your opponent cannot activate cards or effects in response to the activation of the equipped monster's effects.
+  de: |-
+    Rüste nur ein „Insektor“-Monster mit dieser Karte aus. Es erhält 500 ATK. Dein Gegner kann als Reaktion auf die Aktivierung der Effekte des ausgerüsteten Monsters keine Karten oder Effekte aktivieren.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo "Inzektor". Éste gana 500 ATK. Tu adversario no puede activar cartas o efectos en respuesta a la activación de los efectos del monstruo equipado.
+  fr: |-
+    Équipable uniquement à un monstre "Inzektor". Il gagne 500 ATK. Votre adversaire ne peut ni activer de cartes ni d'effets en réponse à l'activation des effets du monstre équipé.
+  it: |-
+    Equipaggia solo ad un mostro "Inzektor". Esso guadagna 500 ATK. Il tuo avversario non può attivare carte o effetti in risposta all'attivazione degli effetti del mostro equipaggiato.
+  pt:
+  ja: |-
+    「<ruby>甲虫装機<rt>インゼクター</rt></ruby>」と名のついたモンスターにのみ装備可能。装備モンスターの攻撃力は５００ポイントアップする。装備モンスターの効果の発動に対して相手は魔法・罠・効果モンスターの効果を発動できない。
+  ko: |-
+    "인잭터"라는 이름이 붙은 몬스터에만 장착 가능. 장착 몬스터의 공격력은 500 포인트 올린다. 장착 몬스터 효과의 발동에 대하여, 상대는 마법 / 함정 / 효과 몬스터의 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    名字带有「甲虫装机」的怪兽才能装备。装备怪兽的攻击力上升500。对方不能对应装备怪兽的效果的发动把魔法·陷阱·效果怪兽的效果发动。
+card_type: Spell
+property: Equip
+series:
+- Inzektor
+images:
+- index: 1
+  image: InzektorCrossbowZektarrow-GAOV-EN-R-1E.png
+sets:
+  en:
+  - set_number: GAOV-EN061
+    set_name: Galactic Overlord
+    rarities:
+    - Rare
+  de:
+  - set_number: GAOV-DE061
+    set_name: Galactic Overlord
+    rarities:
+    - Rare
+  es:
+  - set_number: GAOV-SP061
+    set_name: Galactic Overlord
+    rarities:
+    - Rare
+  fr:
+  - set_number: GAOV-FR061
+    set_name: Galactic Overlord
+    rarities:
+    - Rare
+  it:
+  - set_number: GAOV-IT061
+    set_name: Galactic Overlord
+    rarities:
+    - Rare
+  ja:
+  - set_number: GAOV-JP061
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  ko:
+  - set_number: GAOV-KR061
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 193266
+master_duel_rarity: N

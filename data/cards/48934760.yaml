@@ -1,0 +1,123 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7620
+password: 48934760
+name:
+  en: Demise of the Land
+  de: Untergang des Landes
+  es: Muerte del Territorio
+  fr: Terre du Jugement Dernier
+  it: Testamento della Terra
+  pt: Morte da Terra
+  ja: <ruby>終<rt>しゅう</rt></ruby><ruby>焉<rt>えん</rt></ruby>の<ruby>地<rt>ち</rt></ruby>
+  ja_romaji: Shūen no Chi
+  ko: 종언의 땅
+  ko_rr: Jong-eon-ui Ttang
+  zh-TW: 終焉之地
+  zh-CN: 终焉之地
+text:
+  en: |-
+    When your opponent Special Summons a monster(s): Activate 1 Field Spell Card directly from your Deck.
+  de: |-
+    Wenn dein Gegner ein oder mehr Monster als Spezialbeschwörung beschwört: Aktiviere 1 Spielfeldzauberkarte direkt von deinem Deck.
+  es: |-
+    Cuando tu adversario Invoca uno o más monstruos de Modo Especial: activa 1 Carta Mágica de Campo directamente desde tu Deck.
+  fr: |-
+    Lorsque votre adversaire Invoque Spécialement un ou plusieurs monstres : activez 1 Carte Magie de Terrain directement depuis votre Deck.
+  it: |-
+    Quando il tuo avversario Evoca Specialmente uno o più mostri: Attiva 1 Carta Magia Terreno direttamente dal tuo Deck.
+  pt: |-
+    Quando seu oponente Invocar um ou mais monstros por Invocação-Especial: ative 1 Card de Magia de Campo diretamente do seu Deck.
+  ja: |-
+    ①：相手がモンスターの特殊召喚に成功した時に発動できる。デッキからフィールド魔法カード１枚を選んで発動する。
+  ko: |-
+    ①: 상대가 몬스터의 특수 소환에 성공했을 때에 발동할 수 있다. 덱에서 필드 마법 카드 1장을 고르고 발동한다.
+  zh-TW:
+  zh-CN: |-
+    ①：对方对怪兽的特殊召唤成功时才能发动。从卡组选1张场地魔法卡发动。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: DemiseoftheLand-OP14-EN-C-UE.png
+sets:
+  en:
+  - set_number: LODT-EN047
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: OP14-EN019
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Common
+  de:
+  - set_number: LODT-DE047
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: OP14-DE019
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Common
+  es:
+  - set_number: LODT-SP047
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: OP14-SP019
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Common
+  fr:
+  - set_number: LODT-FR047
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: OP14-FR019
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Common
+  it:
+  - set_number: LODT-IT047
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: OP14-IT019
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Common
+  pt:
+  - set_number: OP14-PT019
+    set_name: OTS Tournament Pack 14
+    rarities:
+    - Common
+  ja:
+  - set_number: LODT-JP047
+    set_name: Light of Destruction
+    rarities:
+    - Rare
+  - set_number: 19TP-JP412
+    set_name: Tournament Pack 2019 Vol.4
+    rarities:
+    - Common
+  - set_number: SR12-JP026
+    set_name: 'Structure Deck R: Lost Sanctuary'
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR047
+    set_name: Light of Destruction
+    rarities:
+    - Rare
+  - set_number: AE15-KR024
+    set_name: Advanced Event Pack 2020 Vol.1
+    rarities:
+    - Common
+  - set_number: SR12-KR026
+    set_name: 'Structure Deck R: Lost Sanctuary'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 81355
+master_duel_rarity: SR

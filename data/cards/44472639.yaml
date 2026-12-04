@@ -1,0 +1,115 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5991
+password: 44472639
+name:
+  en: Solar Ray
+  de: Solarstrahl
+  es: Rayo Solar
+  fr: Rayon Solaire
+  it: Raggio Solare
+  pt: Raio Solar
+  ja: ソーラーレイ
+  ja_romaji: Sōrā Rei
+  ko: 솔라 레이
+  ko_rr:
+  zh-TW: 太陽光線
+  zh-CN: 太阳光线
+text:
+  en: |-
+    Inflict 600 points of damage to your opponent's Life Points for each face-up LIGHT monster on your side of the field.
+  de: |-
+    Füge den Life Points deines Gegners 600 Punkte Schaden zu für jedes offene LICHT Monster auf deiner Spielfeldseite.
+  es: |-
+    Inflige 600 puntos de daño a los Life Points de tu adversario por cada monstruo de LUZ boca arriba en tu Campo.
+  fr: |-
+    Inflige 600 points de dommages aux Life Points de votre adversaire pour chaque monstre LUMIÈRE face recto sur votre Terrain.
+  it: |-
+    Infliggi 600 punti di danno ai Life Points del tuo avversario per ogni mostro LUCE scoperto sul tuo Terreno.
+  pt: |-
+    Inflija 600 pontos de dano aos Life Points do seu adversário por cada monstro da LUZ no seu Campo com a face para cima.
+  ja: |-
+    自分フィールド上に表側表示で存在する光属性モンスターの数×６００ポイントダメージを相手に与える。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 빛 속성 몬스터의 수 × 600 포인트 데미지를 상대에게 준다.
+  zh-TW:
+  zh-CN: |-
+    给与对方为自己场上表侧表示存在的光属性怪兽数量×600的数值的伤害。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SolarRay-DR2-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR2-EN163
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: AST-051
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  de:
+  - set_number: AST-DE051
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-DE163
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP051
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-SP163
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR051
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-FR163
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT051
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-IT163
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT051
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  ja:
+  - set_number: 308-051
+    set_name: The Sanctuary in the Sky (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP163
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR051
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: HGP2-KR163
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16518
+master_duel_rarity: N

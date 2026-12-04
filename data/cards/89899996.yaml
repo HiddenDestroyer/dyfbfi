@@ -1,0 +1,155 @@
+konami_id: 6762
+password: 89899996
+name:
+  en: D - Spirit
+  de: Schicksalsgeist
+  es: Espíritu del Destino
+  fr: Esprit de la Destinée
+  it: Spirito del Destino
+  pt: Espírito-D
+  ja: <ruby>Ｄ<rt>ディー</rt></ruby>－スピリッツ
+  ja_romaji: Dī - Supirittsu
+  ko: D－스피릿
+  ko_rr:
+  zh-TW: D－精神
+  zh-CN: D－精神
+text:
+  en: |-
+    Special Summon 1 Level 4 or lower "Destiny HERO" monster from your hand. You must not control any "Destiny HERO" monsters to activate and to resolve this effect.
+  de: |-
+    Beschwöre 1 „Schicksals-HELD“-Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deiner Hand. Du darfst keine „Schicksals-HELD“-Monster kontrollieren, um diesen Effekt zu aktivieren und aufzulösen.
+  es: |-
+    Invoca de Modo Especial, desde tu mano, 1 monstruo "HÉROE del Destino" de Nivel 4 o menor. No debes controlar monstruos "HÉROE del Destino" para activar y resolver este efecto.
+  fr: |-
+    Invoquez Spécialement 1 monstre "HÉROS de la Destinée" de max. Niveau 4 depuis votre main. Vous ne devez contrôler aucun monstre "HÉROS de la Destinée" pour activer et résoudre cet effet.
+  it: |-
+    Evoca Specialmente 1 mostro "EROE del Destino" di Livello 4 o inferiore dalla tua mano. Non devi controllare nessun mostro "EROE del Destino" per attivare e risolvere questo effetto.
+  pt: |-
+    Invoque por Invocação-Especial 1 monstro "HERÓI do Destino" de Nível 4 ou menos da sua mão. Você não pode controlar nenhum monstro "HERÓI do Destino" para ativar e resolver este efeito.
+  ja: |-
+    自分フィールド上に「Ｄ－ＨＥＲＯ」と名のついたモンスターが表側表示で存在しない場合、手札からレベル４以下の「Ｄ－ＨＥＲＯ」と名のついたモンスター１体を特殊召喚する。
+  ko: |-
+    자신 필드 위에 "데스티니 히어로"라는 이름이 붙은 몬스터가 앞면 표시로 존재하지 않을 경우, 패에서 레벨 4 이하의 "데스티니 히어로"라는 이름이 붙은 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上没有名字带有「命运英雄」的怪兽存在的场合，从手卡把1只4星以下的名字带有「命运英雄」的怪兽特殊召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: DSpirit-SGX1-EN-C-1E.png
+sets:
+  en:
+  - set_number: POTD-EN041
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP05-EN017
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: LCGX-EN142
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: SGX1-ENB14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  de:
+  - set_number: POTD-DE041
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP05-DE017
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: LCGX-DE142
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: SGX1-DEB14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  es:
+  - set_number: POTD-SP041
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP05-SP017
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: SGX1-SPB14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: POTD-FR041
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP05-FR017
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: SGX1-FRB14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  it:
+  - set_number: POTD-IT041
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP05-IT017
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: LCGX-IT142
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: SGX1-ITB14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: SGX1-PTB14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: POTD-JP041
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP05-JP017
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: DE01-JP030
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: POTD-KR041
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP05-KR017
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: PC01-KR031
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 15597
+master_duel_rarity: N

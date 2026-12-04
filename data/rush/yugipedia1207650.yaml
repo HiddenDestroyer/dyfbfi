@@ -1,0 +1,44 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id:
+name:
+  en: Monster Reborn
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>死<rt>し</rt></ruby><ruby>者<rt>しゃ</rt></ruby><ruby>蘇<rt>そ</rt></ruby><ruby>生<rt>せい</rt></ruby>
+  ja_romaji: Shisha Sosei
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    Special Summon 1 monster from your Graveyard face-up to your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地のモンスター１体を選び、自分フィールドに表側表示で特殊召喚する。
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+cannot_be_used_in_official_duels: true
+images:
+- index: 1
+  image: MonsterReborn-WWRP-JP-OP.png
+sets:
+  ja:
+  - set_number: ''
+    set_name: Wai Wai Rush Party
+    rarities:
+    - Common
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1207650

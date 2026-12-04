@@ -1,0 +1,116 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9075
+password: 19186123
+name:
+  en: Vision Release
+  de: Visionsfreisetzung
+  es: Lanzamiento Visión
+  fr: Libération Vision
+  it: Rilascio Vision
+  pt: Liberar Visão
+  ja: <ruby>幻影<rt>ヴィジョン</rt></ruby><ruby>解<rt>かい</rt></ruby><ruby>放<rt>ほう</rt></ruby>
+  ja_romaji: Vijon Kaihō
+  ko: 비전 해방
+  ko_rr: Bijeon Haebang
+  zh-TW: 幻影解放
+  zh-CN: 幻影解放
+text:
+  en: |-
+    Target 1 "Vision HERO" Monster Card in your Spell & Trap Zone; Special Summon it. During your Main Phase, except the turn this card was sent to the GY: You can banish this card from your GY, then target 1 "Vision HERO" monster in your GY; add it to your hand.
+  de: |-
+    Wähle 1 „Visions-HELD“-Monsterkarte in deiner Zauber- & Fallenzone; beschwöre sie als Spezialbeschwörung. Während deiner Main Phase, außer in dem Spielzug, in dem diese Karte auf den Friedhof gelegt wurde: Du kannst diese Karte von deinem Friedhof verbannen und dann 1 „Visions-HELD“-Monster in deinem Friedhof wählen; füge es deiner Hand hinzu.
+  es: |-
+    Selecciona 1 Carta de Monstruo "HÉROE Visión" en tu Zona de Magia y Trampas; Invócala de Modo Especial. Durante tu Main Phase, excepto en el turno en el que esta carta fue mandada al Cementerio: puedes desterrar esta carta en tu Cementerio, y después seleccionar 1 monstruo "HÉROE Visión" en tu Cementerio; añádelo a tu mano.
+  fr: |-
+    Ciblez 1 Carte Monstre "HÉROS Vision" dans votre Zone Magie & Piège ; Invoquez-la Spécialement. Durant votre Main Phase, sauf le tour où cette carte a été envoyée au Cimetière : vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez 1 monstre "HÉROS Vision" dans votre Cimetière ; ajoutez-le à votre main.
+  it: |-
+    Scegli come bersaglio 1 Carta Mostro "EROE Vision" nella tua Zona Magie & Trappole; Evocala Specialmente. Durante la tua Main Phase, eccetto nel turno in cui questa carta è stata mandata al Cimitero: puoi bandire questa carta dal tuo Cimitero, poi scegliere come bersaglio 1 mostro "EROE Vision" nel tuo Cimitero; aggiungilo alla tua mano.
+  pt: |-
+    Escolha 1 Card de Monstro "HERÓI da Visão" na sua Zona de Magias & Armadilhas; Invoque-o por Invocação-Especial. Durante sua Fase Principal, exceto no turno em que este card foi enviado para o Cemitério: você pode banir este card do seu Cemitério e, depois, escolha 1 monstro "HERÓI da Visão" no seu Cemitério; adicione-o à sua mão.
+  ja: |-
+    ①：自分の魔法＆罠ゾーンの「Ｖ・ＨＥＲＯ」モンスターカード１枚を対象として発動できる。そのカードを特殊召喚する。②：墓地のこのカードを除外し、自分の墓地の「Ｖ・ＨＥＲＯ」モンスター１体を対象として発動できる。そのモンスターを手札に加える。この効果はこのカードが墓地へ送られたターンには発動できない。
+  ko: |-
+    ①: 자신의 마법 & 함정 존의 "비전 히어로" 몬스터 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드를 특수 소환한다. ②: 묘지의 이 카드를 제외하고, 자신 묘지의 "비전 히어로" 몬스터 1장을 대상으로 하여 발동할 수 있다. 그 몬스터를 패에 넣는다. 이 효과는 이 카드가 묘지로 보내진 턴에는 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己魔法与陷阱区域的１张“幻影－英雄”怪兽卡为对象可以发动。将该卡特殊召唤。②：将墓地的此卡除外，以自己墓地的１只“幻影－英雄”怪兽为对象可以发动。将该怪兽加入手牌。此效果在此卡被送至墓地的回合不可发动。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: VisionRelease-BLC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: BLHR-EN011
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-EN085
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  de:
+  - set_number: BLHR-DE011
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-DE085
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  es:
+  - set_number: BLHR-SP011
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-SP085
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  fr:
+  - set_number: BLHR-FR011
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-FR085
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  it:
+  - set_number: BLHR-IT011
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-IT085
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  pt:
+  - set_number: BLHR-PT011
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-PT085
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  ja:
+  - set_number: CP19-JP011
+    set_name: 'Collection Pack: Duelist of Revolution Version'
+    rarities:
+    - Rare
+  ko:
+  - set_number: CP19-KR011
+    set_name: 'Collection Pack: Duelist of Revolution Version'
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: CL02-SC031
+    set_name: Classic Pack 02
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 606150
+master_duel_rarity: N

@@ -1,0 +1,87 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10826
+password: 76766706
+name:
+  en: Chaos Seed
+  de: Chaossamen
+  es: Simiente del Caos
+  fr: Noyau du Chaos
+  it: Seme del Chaos
+  pt: Semente do Caos
+  ja: <ruby>混<rt>こん</rt></ruby><ruby>沌<rt>とん</rt></ruby>の<ruby>種<rt>たね</rt></ruby>
+  ja_romaji: Konton no Tane
+  ko: 혼돈의 종
+  ko_rr:
+  zh-TW: 混沌之種
+  zh-CN: 混沌之种
+text:
+  en: |-
+    If you control both LIGHT and DARK monster(s): You can target 1 of your banished LIGHT or DARK Warrior-Type monsters; add it to your hand. You can only activate 1 "Chaos Seed" per turn.
+  de: |-
+    Falls du sowohl LICHT als auch FINSTERNIS Monster kontrollierst ODER ein Monster, das die Eigenschaften LICHT und FINSTERNIS hat: Du kannst 1 deiner verbannten LICHT oder FINSTERNIS Monster vom Typ Krieger wählen; füge es deiner Hand hinzu. Du kannst nur 1 „Chaossamen“ pro Spielzug aktivieren.
+  es: |-
+    Si controlas monstruos de LUZ y OSCURIDAD al mismo tiempo, O un monstruo que tenga como Atributo LUZ y OSCURIDAD: puedes seleccionar 1 de tus monstruos de LUZ u OSCURIDAD de Tipo Guerrero que haya sido desterrado; añádelo a tu mano. Sólo puedes activar 1 "Simiente del Caos" por turno.
+  fr: |-
+    Si vous contrôlez un ou plusieurs monstres LUMIÈRE ainsi qu'un ou plusieurs monstres TÉNÈBRES, OU un monstre LUMIÈRE/TÉNÈBRES : vous pouvez cibler 1 de vos monstres LUMIÈRE ou TÉNÈBRES de Type Guerrier bannis ; ajoutez-le à votre main. Vous ne pouvez activer qu'1 "Noyau du Chaos" par tour.
+  it: |-
+    Se controlli sia mostri LUCE che mostri OSCURITÀ, OPPURE un mostro che ha sia LUCE che OSCURITÀ come Attributi: puoi scegliere come bersaglio 1 dei tuoi mostri LUCE o OSCURITÀ di Tipo Guerriero banditi; aggiungilo alla tua mano. Puoi attivare solo 1 "Seme del Chaos" per turno.
+  pt: |-
+    Se você controlar monstros tanto de LUZ como de TREVAS OU um monstro que tenha LUZ e TREVAS em seus Atributos: você pode escolher 1 dos seus monstros banidos de LUZ ou de TREVAS do Tipo Guerreiro; adicione-o à sua mão. Você só pode ativar 1 "Semente do Caos" por turno.
+  ja: |-
+    自分フィールド上に、光属性及び闇属性モンスターが存在する場合、除外されている自分の光属性または闇属性の戦士族モンスター１体を選択して発動できる。選択したモンスターを手札に加える。「混沌の種」は１ターンに１枚しか発動できない。
+  ko: |-
+    자신 필드 위에, 빛 속성 및 어둠 속성 몬스터가 존재할 경우, 제외되어 있는 자신의 빛 속성 또는 어둠 속성의 전사족 몬스터 1장을 선택하고 발동할 수 있다. 선택한 몬스터를 패에 넣는다. "혼돈의 종"은 1턴에 1장밖에 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有光属性以及暗属性怪兽存在的场合，选择除外的1只自己的光属性或者暗属性的　战士族　怪兽才能发动。选择的怪兽加入手卡。「混沌之种」在1回合只能发动1张。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: ChaosSeed-DUEA-EN-C-1E.png
+sets:
+  en:
+  - set_number: DUEA-EN092
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  de:
+  - set_number: DUEA-DE092
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  es:
+  - set_number: DUEA-SP092
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  fr:
+  - set_number: DUEA-FR092
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  it:
+  - set_number: DUEA-IT092
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  pt:
+  - set_number: DUEA-PT092
+    set_name: Duelist Alliance
+    rarities:
+    - Common
+  ja:
+  - set_number: VE09-JP004
+    set_name: V Jump Edition 9
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: PP09-KR024
+    set_name: Premium Pack Vol.9
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 270439
+master_duel_rarity: N

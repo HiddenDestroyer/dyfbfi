@@ -1,0 +1,149 @@
+konami_id: 15542
+password: 85325774
+name:
+  en: Charge Into a Dark World
+  de: Ansturm in einer Finsteren Welt
+  es: Carga a un Mundo Oscuro
+  fr: Charge dans un Monde Ténébreux
+  it: Carica in un Mondo Oscuro
+  pt: Investida ao Mundo Negro
+  ja: <ruby>暗<rt>あん</rt></ruby><ruby>黒<rt>こく</rt></ruby><ruby>界<rt>かい</rt></ruby>の<ruby>援<rt>えん</rt></ruby><ruby>軍<rt>ぐん</rt></ruby>
+  ja_romaji: Ankokukai no Engun
+  ko: 암흑계의 원군
+  ko_rr: Amheukgye-ui Wongun
+  zh-TW: 暗黑界的援軍
+  zh-CN: 暗黑界的援军
+text:
+  en: |-
+    Target 1 Level 4 or lower Fiend monster in your GY; Special Summon it, then discard 1 Fiend monster. You can only activate 1 "Charge Into a Dark World" per turn.
+  de: |-
+    Wähle 1 Unterweltler-Monster der Stufe 4 oder niedriger in deinem Friedhof; beschwöre es als Spezialbeschwörung, dann wirf 1 Unterweltler-Monster ab. Du kannst nur 1 „Ansturm in einer Finsteren Welt“ pro Spielzug aktivieren.
+  es: |-
+    Selecciona 1 monstruo Demonio de Nivel 4 o menor en tu Cementerio; Invócalo de Modo Especial, y después descarta 1 monstruo Demonio. Sólo puedes activar 1 "Carga a un Mundo Oscuro" por turno.
+  fr: |-
+    Ciblez 1 monstre Démon de max. Niveau 4 dans votre Cimetière ; Invoquez-le Spécialement, puis défaussez 1 monstre Démon. Vous ne pouvez activer qu'1 "Charge dans un Monde Ténébreux" par tour.
+  it: |-
+    Scegli come bersaglio 1 mostro Demone di Livello 4 o inferiore nel tuo Cimitero; Evocalo Specialmente, poi scarta 1 mostro Demone. Puoi attivare solo 1 "Carica in un Mondo Oscuro" per turno.
+  pt: |-
+    Escolha 1 monstro Demônio de Nível 4 ou menos no seu Cemitério; Invoque-o por Invocação-Especial e, depois, descarte 1 monstro Demônio. Você só pode ativar 1 "Investida ao Mundo Negro" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分の墓地のレベル４以下の悪魔族モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。その後、手札から悪魔族モンスター１体を選んで捨てる。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 묘지의 레벨 4 이하의 악마족 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 특수 소환한다. 그 후, 패에서 악마족 몬스터 1장을 고르고 버린다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：以自己墓地1只等级4以下的恶魔族怪兽为对象可以发动。将该怪兽特殊召唤。然后，从手牌挑选1只恶魔族怪兽舍弃。
+card_type: Spell
+property: Normal
+series:
+- Dark World
+images:
+- index: 1
+  image: ChargeIntoaDarkWorld-SR13-EN-C-1E.png
+sets:
+  en:
+  - set_number: PHRA-EN063
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-EN206
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SR13-EN028
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  de:
+  - set_number: PHRA-DE063
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-DE206
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SR13-DE028
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  es:
+  - set_number: PHRA-SP063
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-SP206
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SR13-SP028
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  fr:
+  - set_number: PHRA-FR063
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-FR206
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SR13-FR028
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  it:
+  - set_number: PHRA-IT063
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-IT206
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SR13-IT028
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  pt:
+  - set_number: PHRA-PT063
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  - set_number: MP21-PT206
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  - set_number: SR13-PT028
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  ja:
+  - set_number: PHRA-JP063
+    set_name: Phantom Rage
+    rarities:
+    - Rare
+  - set_number: SR13-JP028
+    set_name: "Structure Deck R: Devil's Gate"
+    rarities:
+    - Common
+  ko:
+  - set_number: PHRA-KR063
+    set_name: Phantom Rage
+    rarities:
+    - Rare
+  - set_number: SR13-KR028
+    set_name: "Structure Deck R: Devil's Gate"
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SGD1-SCD13
+    set_name: Classic Times Deck
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 714257
+master_duel_rarity: R

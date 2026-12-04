@@ -1,0 +1,131 @@
+konami_id: 7768
+password: 58873391
+name:
+  en: Fish Depth Charge
+  de: Fisch-Torpedo
+  es: Carga de Profundidad del Pez
+  fr: Attaque des Profondeurs
+  it: Carica del Pesce Abissale
+  pt: Torpedo Ictíico
+  ja: フィッシャーチャージ
+  ja_romaji: Fisshā Chāji
+  ko: 피셔 차지
+  ko_rr:
+  zh-TW: 魚彈突擊
+  zh-CN: 鱼弹突击
+text:
+  en: |-
+    Tribute 1 Fish monster, then target 1 card on the field; destroy that target, and if you do, draw 1 card.
+  de: |-
+    Biete 1 Fisch-Monster als Tribut an und wähle dann 1 Karte auf dem Spielfeld; zerstöre jenes gewählte Ziel und falls du dies tust, ziehe 1 Karte.
+  es: |-
+    Sacrifica 1 monstruo Pez, y después selecciona 1 carta en el Campo; destruye ese objetivo y, si lo haces, roba 1 carta.
+  fr: |-
+    Sacrifiez 1 monstre Poisson, puis ciblez 1 carte sur le Terrain ; détruisez la cible, et si vous le faites, piochez 1 carte.
+  it: |-
+    Offri come Tributo 1 mostro Pesce, poi scegli come bersaglio 1 carta sul Terreno; distruggi quel bersaglio e, se lo fai, pesca 1 carta.
+  pt: |-
+    Ofereça como Tributo 1 monstro Peixe e, depois, escolha 1 card no campo; destrua o alvo e, se isso acontecer, compre 1 card.
+  ja: |-
+    自分フィールド上の魚族モンスター１体をリリースし、フィールド上のカード１枚を選択して発動できる。選択したカードを破壊し、デッキからカードを１枚ドローする。
+  ko: |-
+    자신 필드 위에 존재하는 어류족 몬스터 1장을 릴리스하고 발동한다. 필드 위의 카드 1장을 파괴하고, 자신의 덱에서 카드를 1장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上1只鱼族怪兽解放，选择场上1张卡才能发动。选择的卡破坏，从卡组抽1张卡。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: FishDepthCharge-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: TDGS-EN078
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DL14-EN018
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: SBC1-ENC19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: TDGS-DE078
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DL14-DE018
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: SBC1-DEC19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: TDGS-SP078
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DL14-SP018
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: SBC1-SPC19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: TDGS-FR078
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DL14-FR018
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: SBC1-FRC19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: TDGS-IT078
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DL14-IT018
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: SBC1-ITC19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SBC1-PTC19
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: TDGS-JP078
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DE03-JP032
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: TDGS-KR078
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 32661
+master_duel_rarity: R

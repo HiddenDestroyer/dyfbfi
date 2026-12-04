@@ -1,0 +1,166 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9031
+password: 31383545
+name:
+  en: XX-Saber Darksoul
+  de: XX-Säbel-Finsterseele
+  es: Sable-XX Darksoul
+  fr: Âme Sombre, Sabre XX
+  it: Animanera Sciabola-XX
+  pt: Sabre-XX Darksoul
+  ja: <ruby>ＸＸ<rt>ダブルエックス</rt></ruby>－セイバー ダークソウル
+  ja_romaji: Daburu Ekkusu-Seibā Dākusouru
+  ko: <ruby>XX<rt>더블 엑스</rt></ruby>－세이버 다크 소울
+  ko_rr:
+  zh-TW: XX－軍刀 暗魂
+  zh-CN: XX－军刀 暗魂
+text:
+  en: |-
+    Once per turn, during the End Phase, if this card is in the GY because it was sent there from your field this turn: You can add 1 "X-Saber" monster from your Deck to your hand.
+  de: |-
+    Einmal pro Spielzug, während der End Phase, falls diese Karte im Friedhof liegt, weil sie in diesem Spielzug von deiner Spielfeldseite dorthin gelegt wurde: Du kannst deiner Hand 1 „X-Säbel“-Monster von deinem Deck hinzufügen.
+  es: |-
+    Una vez por turno, durante la End Phase, si esta carta está en el Cementerio porque fue mandada allí desde tu Campo este turno: puedes añadir a tu mano 1 monstruo "Sable-X" en tu Deck.
+  fr: |-
+    Une fois par tour, durant la End Phase, si cette carte est dans le Cimetière parce qu'elle y a été envoyée depuis votre Terrain ce tour : vous pouvez ajouter 1 monstre "Sabre X" depuis votre Deck à votre main.
+  it: |-
+    Una volta per turno, durante la End Phase, se questa carta è nel Cimitero perché è stata mandata lì dal tuo Terreno in questo turno: puoi aggiungere 1 mostro "Sciabola-X" dal tuo Deck alla tua mano.
+  pt: |-
+    Uma vez por turno, durante a Fase Final, se este card estiver no Cemitério porque foi enviado para lá do seu campo neste turno: você pode adicionar 1 monstro "Sabre-X" do seu Deck à sua mão.
+  ja: |-
+    ①：このカードが自分フィールドから墓地へ送られたターンのエンドフェイズに発動できる。デッキから「Ｘ－セイバー」モンスター１体を手札に加える。
+  ko: |-
+    ①: 이 카드가 자신 필드에서 묘지로 보내진 턴의 엔드 페이즈에 발동할 수 있다. 덱에서 "X－세이버" 몬스터 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    ①：在此卡从自己场上被送至墓地的回合的结束阶段可以发动。从牌组将1只“X－军刀”怪兽加入手牌。
+card_type: Monster
+monster_type_line: Beast / Effect
+attribute: EARTH
+level: 3
+atk: 100
+def: 100
+series:
+- Saber
+- X-Saber
+- XX-Saber
+images:
+- index: 1
+  image: XXSaberDarksoul-L26D-EN-C-1E.png
+sets:
+  en:
+  - set_number: TSHD-EN081
+    set_name: The Shining Darkness
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: CT08-EN017
+    set_name: Collectible Tins 2011 Wave 2
+    rarities:
+    - Super Rare
+  - set_number: L26D-ENX10
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: TSHD-DE081
+    set_name: The Shining Darkness
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: CT08-DE017
+    set_name: Collectible Tins 2011 Wave 2
+    rarities:
+    - Super Rare
+  - set_number: L26D-DEX10
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: TSHD-SP081
+    set_name: The Shining Darkness
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: CT08-SP017
+    set_name: Collectible Tins 2011 Wave 2
+    rarities:
+    - Super Rare
+  - set_number: L26D-SPX10
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: TSHD-FR081
+    set_name: The Shining Darkness
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: CT08-FR017
+    set_name: Collectible Tins 2011 Wave 2
+    rarities:
+    - Super Rare
+  - set_number: L26D-FRX10
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: TSHD-IT081
+    set_name: The Shining Darkness
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: CT08-IT017
+    set_name: Collectible Tins 2011 Wave 2
+    rarities:
+    - Super Rare
+  - set_number: L26D-ITX10
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: L26D-PTX10
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  ja:
+  - set_number: EXP4-JP002
+    set_name: Extra Pack Volume 4
+    rarities:
+    - Ultra Rare
+  - set_number: SPRG-JP021
+    set_name: 'Booster SP: Raging Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: TW03-JP010
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+    - Secret Parallel Rare
+  ko:
+  - set_number: EXP4-KR002
+    set_name: Extra Pack Volume 4
+    rarities:
+    - Ultra Rare
+  - set_number: SPRG-KR021
+    set_name: 'Booster SP: Raging Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: TW03-KR010
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+    - Secret Parallel Rare
+  zh-CN:
+  - set_number: TW03-SC015
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+    - Secret Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 135432
+master_duel_rarity: SR

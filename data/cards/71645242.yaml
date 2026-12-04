@@ -1,0 +1,283 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7904
+password: 71645242
+name:
+  en: Black Garden
+  de: Schwarzer Garten
+  es: Jardín Negro
+  fr: Jardin Infernal
+  it: Giardino Nero
+  pt: Jardim Negro
+  ja: ブラック・ガーデン
+  ja_romaji: Burakku Gāden
+  ko: 블랙 가든
+  ko_rr: Beullaek Gadeun
+  zh-TW: 漆黑花園
+  zh-CN: 黑花园
+text:
+  en: |-
+    If a monster(s) is Normal or Special Summoned face-up, except by the effect of "Black Garden": Halve its ATK, then, the controller of that monster Special Summons 1 "Rose Token" (Plant/DARK/Level 2/ATK 800/DEF 800) to their opponent's field in Attack Position. (This ATK loss remains even if this card leaves the field.) You can target 1 monster in your GY with ATK equal to the total ATK of all Plant monsters on the field; destroy this card and as many Plant monsters on the field as possible, then, if you destroyed all of them, Special Summon that targeted monster.
+  de: |-
+    Falls ein oder mehr Monster offen als Normal- oder Spezialbeschwörung beschworen werden, außer durch den Effekt von „Schwarzer Garten“: Halbiere ihre ATK, dann beschwört der Beherrscher jenes Monsters 1 „Rose-Spielmarke“ (Pflanze/FINSTERNIS/Stufe 2/ATK 800/DEF 800) als Spezialbeschwörung auf die Spielfeldseite seines Gegners in die Angriffsposition. (Dieser ATK-Verlust hält sogar an, falls diese Karte das Spielfeld verlässt.) Du kannst 1 Monster mit ATK in Höhe der Summe der ATK aller Pflanze-Monster auf dem Spielfeld in deinem Friedhof wählen; zerstöre diese Karte und so viele Pflanze-Monster auf dem Spielfeld wie möglich, dann, falls du sie alle zerstört hast, beschwöre jenes gewählte Monster als Spezialbeschwörung.
+  es: |-
+    Si uno o más monstruos son Invocados boca arriba de Modo Normal o Especial, excepto por el efecto de "Jardín Negro": divide a la mitad su ATK, y después, el controlador de ese o esos monstruos Invoca de Modo Especial 1 "Ficha Rosa" (Planta/OSCURIDAD/Nivel 2/ATK 800/DEF 800) en Posición de Ataque al Campo de su adversario. (Esta pérdida de ATK permanece aun si esta carta deja el Campo). Puedes seleccionar 1 monstruo en tu Cementerio con un ATK igual al ATK total de todos los monstruos Planta en el Campo; destruye esta carta y tantos monstruos Planta en el Campo como sea posible, y después, si los destruiste a todos, Invoca ese monstruo seleccionado de Modo Especial.
+  fr: |-
+    Si un ou plusieurs monstres sont Invoqués Normalement ou Spécialement face recto, sauf par l'effet de "Jardin Infernal" : divisez par deux son ATK, puis, le contrôleur du monstre Invoque Spécialement 1 "Jeton Rose" (Plante/TÉNÈBRES/Niveau 2/ATK 800/DEF 800) sur le Terrain de son adversaire en Position d'Attaque. (Cette perte d'ATK reste même si cette carte quitte le Terrain.) Vous pouvez cibler 1 monstre dans votre Cimetière avec une ATK égale à la somme des ATK de tous les monstres Plante sur le Terrain ; détruisez cette carte et autant de monstres Plante sur le Terrain que possible, puis, si vous les avez tous détruits, Invoquez Spécialement le monstre ciblé.
+  it: |-
+    Se uno o più mostri vengono Evocati Normalmente o Specialmente scoperti, eccetto dall'effetto di "Giardino Nero": dimezza il loro ATK, poi il controllore di quel mostro Evoca Specialmente 1 "Segna-Rosa" (Pianta/OSCURITÀ/Livello 2/ATK 800/DEF 800) sul Terreno del suo avversario in Posizione di Attacco. (Questa perdita di ATK rimane anche se questa carta lascia il Terreno.) Puoi scegliere come bersaglio 1 mostro nel tuo Cimitero con ATK pari alla somma degli ATK di tutti i mostri Pianta sul Terreno; distruggi questa carta e tanti mostri Pianta sul Terreno quanti possibile, poi, se li hai distrutti tutti, Evoca Specialmente quel mostro scelto come bersaglio.
+  pt: |-
+    Se um ou mais monstros forem Invocados por Invocação-Normal ou Especial com a face para cima, exceto pelo efeito de "Jardim Negro": diminua o ATK deles pela metade e, depois, o controlador desse(s) monstro(s) Invoca por Invocação-Especial 1 "Ficha de Rosa" (Planta/TREVAS/Nível 2/ATK 800/DEF 800) no campo do seu oponente, em Posição de Ataque. (Esta perda de ATK permanece mesmo que este card deixe o campo.) Você pode escolher 1 monstro no seu Cemitério com ATK igual à soma do ATK de todos os monstros Planta no campo; destrua este card e tantos monstros Planta no campo quanto possível e, depois, se você destruiu todos eles, Invoque o monstro alvo por Invocação-Especial.
+  ja: |-
+    ①：「ブラック・ガーデン」の効果以外でモンスターが表側表示で召喚・特殊召喚される度に発動する。そのモンスターの攻撃力を半分にする。その後、そのコントローラーは、相手のフィールドに「ローズ・トークン」（植物族・闇・星２・攻／守８００）１体を攻撃表示で特殊召喚する。②：フィールドの全ての植物族モンスターの攻撃力の合計と同じ攻撃力を持つ、自分の墓地のモンスター１体を対象として発動できる。このカード及びフィールドの植物族モンスターを全て破壊する。全て破壊した場合、さらに対象のモンスターを特殊召喚する。
+  ko: |-
+    ①: "블랙 가든"의 효과 이외로 몬스터가 앞면 표시로 일반 소환 / 특수 소환될 때마다 발동한다. 그 몬스터의 공격력을 절반으로 한다. 그 후, 그 컨트롤러는, 상대 필드에 "로즈 토큰"(식물족 / 어둠 / 레벨 2 / 공 800 / 수 800) 1장을 공격 표시로 특수 소환한다. ②: 필드의 모든 식물족 몬스터의 공격력의 합계와 같은 공격력을 가지는, 자신 묘지의 몬스터 1장을 대상으로 하고 발동할 수 있다. 이 카드 및 필드의 식물족 몬스터를 전부 파괴한다. 전부 파괴했을 경우, 대상 몬스터를 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：每当有怪兽以“黑花园”的效果以外的方法、以表侧表示被召唤・特殊召唤则发动。将该怪兽的攻击力改成一半。然后，其控制者将1只“蔷薇衍生物”（植物族・暗・星2・攻/守800）以攻击表示特殊召唤至其对手场上。②：以自己墓地的1只攻击力与场上所有植物族怪兽的攻击力合计相同的怪兽为对象可以发动。将此卡及场上的植物族怪兽全部破坏。全部都破坏了的情况下，进而将对象怪兽特殊召唤。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: BlackGarden-L5DD-EN-C-1E.png
+sets:
+  en:
+  - set_number: CSOC-EN048
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: TU06-EN009
+    set_name: 'Turbo Pack: Booster Six'
+    rarities:
+    - Rare
+  - set_number: AP04-EN025
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: LC5D-EN101
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED4-EN032
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: LDS2-EN116
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MP25-EN132
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: L5DD-ENA18
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+    - Ultra Rare
+  de:
+  - set_number: CSOC-DE048
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: TU06-DE009
+    set_name: 'Turbo Pack: Booster Six'
+    rarities:
+    - Rare
+  - set_number: AP04-DE025
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: LC5D-DE101
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED4-DE032
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: LDS2-DE116
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MP25-DE132
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: L5DD-DEA18
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+    - Ultra Rare
+  es:
+  - set_number: CSOC-SP048
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: TU06-SP009
+    set_name: 'Turbo Pack: Booster Six'
+    rarities:
+    - Rare
+  - set_number: AP04-SP025
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: LC5D-SP101
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED4-SP032
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: LDS2-SP116
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MP25-SP132
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: L5DD-SPA18
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+    - Ultra Rare
+  fr:
+  - set_number: CSOC-FR048
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: TU06-FR009
+    set_name: 'Turbo Pack: Booster Six'
+    rarities:
+    - Rare
+  - set_number: AP04-FR025
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: LC5D-FR101
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED4-FR032
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: LDS2-FR116
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MP25-FR132
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: L5DD-FRA18
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+    - Ultra Rare
+  it:
+  - set_number: CSOC-IT048
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: TU06-IT009
+    set_name: 'Turbo Pack: Booster Six'
+    rarities:
+    - Rare
+  - set_number: AP04-IT025
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: LC5D-IT101
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED4-IT032
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: LDS2-IT116
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MP25-IT132
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: L5DD-ITA18
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+    - Ultra Rare
+  pt:
+  - set_number: AP04-PT025
+    set_name: Astral Pack Four
+    rarities:
+    - Common
+  - set_number: LC5D-PT101
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED4-PT032
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: LDS2-PT116
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: MP25-PT132
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: L5DD-PTA18
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+    - Ultra Rare
+  ja:
+  - set_number: CSOC-JP048
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: DE03-JP056
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Rare
+  - set_number: DP21-JP032
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: DOOD-JPS07
+    set_name: Doom of Dimensions +1 Assist Pack
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: CSOC-KR048
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: DP21-KR032
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: SYP1-KR020
+    set_name: 'Synergy Pack 01: Syncro Acceleration'
+    rarities:
+    - Common
+    - Secret Rare
+  zh-CN:
+  - set_number: DP21-SC041
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: DOOD-SCS12
+    set_name: Doom of Dimensions +1 Assist Pack
+    rarities:
+    - Ultra Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 35639
+master_duel_rarity: SR

@@ -1,0 +1,443 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12175
+password: 43898403
+name:
+  en: Twin Twisters
+  de: Zwillings-Twister
+  es: Torbellinos Gemelos
+  fr: Tourbillons Jumeaux
+  it: Turbini Gemelli
+  pt: Tornados Gêmeos
+  ja: ツインツイスター
+  ja_romaji: Tsuin Tsuisutā
+  ko: 트윈트위스터
+  ko_rr: Teuwinteuwiseuteo
+  zh-TW: 雙龍捲
+  zh-CN: 双龙卷
+text:
+  en: |-
+    Discard 1 card, then target up to 2 Spells/Traps on the field; destroy them.
+  de: |-
+    Wirf 1 Karte ab und wähle dann bis zu 2 Zauber/Fallen auf dem Spielfeld; zerstöre sie.
+  es: |-
+    Descarta 1 carta, y después selecciona hasta 2 Mágicas/Trampas en el Campo; destrúyelas.
+  fr: |-
+    Défaussez 1 carte, puis ciblez max. 2 Magies/Pièges sur le Terrain ; détruisez-les.
+  it: |-
+    Scarta 1 carta, poi scegli come bersaglio fino a 2 Magie/Trappole sul Terreno; distruggile.
+  pt: |-
+    Descarte 1 card e, depois, escolha até 2 Magias/Armadilhas no campo; destrua-as.
+  ja: |-
+    ①：手札を１枚捨て、フィールドの魔法・罠カードを２枚まで対象として発動できる。そのカードを破壊する。
+  ko: |-
+    ①: 패를 1장 버리고, 필드의 마법 / 함정 카드를 2장까지 대상으로 하여 발동할 수 있다. 그 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：舍弃1张手牌，以场上的最多2张魔法・陷阱卡为对象可以发动。将该卡破坏。
+card_type: Spell
+property: Quick-Play
+series:
+- Cyclone
+images:
+- index: 1
+  image: TwinTwisters-OP30-EN-C-UE.png
+sets:
+  en:
+  - set_number: BOSH-EN067
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: MP16-EN221
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: SR04-EN024
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  - set_number: SHVA-EN059
+    set_name: Shadows in Valhalla
+    rarities:
+    - Secret Rare
+  - set_number: LEHD-ENC20
+    set_name: Legendary Hero Decks
+    rarities:
+    - Ultra Rare
+  - set_number: SDRR-EN032
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: OP12-EN002
+    set_name: OTS Tournament Pack 12
+    rarities:
+    - Ultimate Rare
+  - set_number: SDSH-EN032
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SDCH-EN026
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: MGED-EN043
+    set_name: 'Maximum Gold: El Dorado'
+    rarities:
+    - Premium Gold Rare
+  - set_number: RA02-EN060
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-EN020
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  de:
+  - set_number: BOSH-DE067
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: MP16-DE221
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: SR04-DE024
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  - set_number: SHVA-DE059
+    set_name: Shadows in Valhalla
+    rarities:
+    - Secret Rare
+  - set_number: LEHD-DEC20
+    set_name: Legendary Hero Decks
+    rarities:
+    - Ultra Rare
+  - set_number: SDRR-DE032
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: OP12-DE002
+    set_name: OTS Tournament Pack 12
+    rarities:
+    - Ultimate Rare
+  - set_number: SDSH-DE032
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SDCH-DE026
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: MGED-DE043
+    set_name: 'Maximum Gold: El Dorado'
+    rarities:
+    - Premium Gold Rare
+  - set_number: RA02-DE060
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-DE020
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  es:
+  - set_number: BOSH-SP067
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: MP16-SP221
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: SR04-SP024
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  - set_number: SHVA-SP059
+    set_name: Shadows in Valhalla
+    rarities:
+    - Secret Rare
+  - set_number: LEHD-SPC20
+    set_name: Legendary Hero Decks
+    rarities:
+    - Ultra Rare
+  - set_number: SDRR-SP032
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: OP12-SP002
+    set_name: OTS Tournament Pack 12
+    rarities:
+    - Ultimate Rare
+  - set_number: SDSH-SP032
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SDCH-SP026
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: MGED-SP043
+    set_name: 'Maximum Gold: El Dorado'
+    rarities:
+    - Premium Gold Rare
+  - set_number: RA02-SP060
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-SP020
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  fr:
+  - set_number: BOSH-FR067
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: MP16-FR221
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: SR04-FR024
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  - set_number: SHVA-FR059
+    set_name: Shadows in Valhalla
+    rarities:
+    - Secret Rare
+  - set_number: LEHD-FRC20
+    set_name: Legendary Hero Decks
+    rarities:
+    - Ultra Rare
+  - set_number: SDRR-FR032
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: OP12-FR002
+    set_name: OTS Tournament Pack 12
+    rarities:
+    - Ultimate Rare
+  - set_number: SDSH-FR032
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SDCH-FR026
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: MGED-FR043
+    set_name: 'Maximum Gold: El Dorado'
+    rarities:
+    - Premium Gold Rare
+  - set_number: RA02-FR060
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-FR020
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  it:
+  - set_number: BOSH-IT067
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: MP16-IT221
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: SR04-IT024
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  - set_number: SHVA-IT059
+    set_name: Shadows in Valhalla
+    rarities:
+    - Secret Rare
+  - set_number: LEHD-ITC20
+    set_name: Legendary Hero Decks
+    rarities:
+    - Ultra Rare
+  - set_number: SDRR-IT032
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: OP12-IT002
+    set_name: OTS Tournament Pack 12
+    rarities:
+    - Ultimate Rare
+  - set_number: SDSH-IT032
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SDCH-IT026
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: MGED-IT043
+    set_name: 'Maximum Gold: El Dorado'
+    rarities:
+    - Premium Gold Rare
+  - set_number: RA02-IT060
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-IT020
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  pt:
+  - set_number: BOSH-PT067
+    set_name: Breakers of Shadow
+    rarities:
+    - Super Rare
+  - set_number: MP16-PT221
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: SR04-PT024
+    set_name: Dinosmasher's Fury Structure Deck
+    rarities:
+    - Common
+  - set_number: SHVA-PT059
+    set_name: Shadows in Valhalla
+    rarities:
+    - Secret Rare
+  - set_number: LEHD-PTC20
+    set_name: Legendary Hero Decks
+    rarities:
+    - Ultra Rare
+  - set_number: SDRR-PT032
+    set_name: 'Structure Deck: Rokket Revolt'
+    rarities:
+    - Common
+  - set_number: OP12-PT002
+    set_name: OTS Tournament Pack 12
+    rarities:
+    - Ultimate Rare
+  - set_number: SDSH-PT032
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SDCH-PT026
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: MGED-PT043
+    set_name: 'Maximum Gold: El Dorado'
+    rarities:
+    - Premium Gold Rare
+  - set_number: RA02-PT060
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: OP30-PT020
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  ja:
+  - set_number: BOSH-JP067
+    set_name: Breakers of Shadow
+    rarities:
+    - Rare
+  - set_number: SR04-JP024
+    set_name: "Structure Deck R: Tyranno's Rage"
+    rarities:
+    - Common
+  - set_number: RC02-JP044
+    set_name: Rarity Collection 20th Anniversary Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Collector's Rare
+  - set_number: SD36-JP032
+    set_name: 'Structure Deck: Revolver'
+    rarities:
+    - Common
+  - set_number: SD39-JP029
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+  - set_number: TDS1-JP029
+    set_name: 'Structure Deck: Masters of the Spiritual Arts - The Legend of Duelist Quarter Century Edition'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: BOSH-KR067
+    set_name: Breakers of Shadow
+    rarities:
+    - Rare
+  - set_number: SR04-KR024
+    set_name: "Structure Deck R: Tyranno's Rage"
+    rarities:
+    - Common
+  - set_number: RC02-KR044
+    set_name: Rarity Collection 20th Anniversary Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SD36-KR032
+    set_name: 'Structure Deck: Revolver'
+    rarities:
+    - Common
+  - set_number: SD39-KR029
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: ST20-SCP17
+    set_name: Starter Deck 2020 Deck Enhancement Pack
+    rarities:
+    - Super Rare
+  - set_number: SD39-SC029
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+  - set_number: 22RC-SC045
+    set_name: Rarity Collection 20th Anniversary Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Collector's Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 428939
+master_duel_rarity: SR

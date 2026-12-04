@@ -1,0 +1,99 @@
+konami_id: 6706
+password: 54289683
+name:
+  en: Power Capsule
+  de: Energiekapsel
+  es: Cápsula de Poder
+  fr: Capsule de Puissance
+  it: Capsula d'Energia
+  pt: Cápsula de Poder
+  ja: パワーカプセル
+  ja_romaji: Pawā Kapuseru
+  ko: 파워 캡슐
+  ko_rr:
+  zh-TW: 力量膠囊
+  zh-CN: 力量胶囊
+text:
+  en: |-
+    Select 1 face-up "Victory Viper XX03" you control to activate this card. Select 1 effect of "Victory Viper XX03", and apply it as this card's effect.
+  de: |-
+    Wähle 1 offene „Siegesviper XX03“ auf deiner Spielfeldseite, um diese Karte zu aktivieren. Wähle 1 Effekt von „Siegesviper XX03“ und führe diesen Effekt als Effekt dieser Karte aus.
+  es: |-
+    Selecciona 1 "Viper Victory XX03" boca arriba en tu Campo para activar esta carta. Selecciona 1 efecto de "Viper Victory XX03" y aplica este efecto como el efecto de esta carta.
+  fr: |-
+    Sélectionnez 1 "Vipère de la Victoire XX03" face recto sur votre Terrain pour activer cette carte. Sélectionnez 1 effet de la "Vipère de la Victoire XX03" et appliquez cet effet comme effet de cette carte.
+  it: |-
+    Scegli 1 "Victory Viper XX03" scoperto sul tuo Terreno per attivare questa carta. Scegli 1 effetto di "Victory Viper XX03" ed applicalo come effetto di questa carta.
+  pt:
+  ja: |-
+    自分フィールド上に表側表示で存在する「ビクトリー・バイパー ＸＸ０３」１体を選択して発動する。「ビクトリー・バイパー ＸＸ０３」の効果から１つを選択し、このカードの効果として適用する。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "빅토리 바이퍼 XX03" 1장을 선택하고 발동한다. "빅토리 바이퍼 XX03"의 효과에서 1개를 선택하고 이 카드의 효과로서 적용한다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己场上的1只“胜利毒蛇 XX03”为对象可以发动。从该“胜利毒蛇 XX03”的效果中挑选1个适用。
+card_type: Spell
+property: Normal
+series:
+- Konami Arcade Games
+images:
+- index: 1
+  image: PowerCapsule-DR04-NA-C-UE.png
+sets:
+  en:
+  - set_number: EOJ-EN043
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DR04-EN223
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: EOJ-DE043
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  es:
+  - set_number: EOJ-SP043
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  fr:
+  - set_number: EOJ-FR043
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  it:
+  - set_number: EOJ-IT043
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  ja:
+  - set_number: EOJ-JP043
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: EE04-JP223
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: EOJ-KR043
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: HGP4-KR223
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25BZ-SC446
+    set_name: Blazing Dominion Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12618
+master_duel_rarity: N

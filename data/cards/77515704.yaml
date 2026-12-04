@@ -1,0 +1,177 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 14769
+password: 77515704
+name:
+  en: Dragonmaid Downtime
+  de: Pause der Drachenmädchen
+  es: Descanso Dragoncella
+  fr: Dragonirène Pause
+  it: Tempo Libero Dragonzella
+  pt: Descanso Dragãozela
+  ja: ドラゴンメイド・リラクゼーション
+  ja_romaji: Doragonmeido Rirakuzēshon
+  ko: 드래곤메이드 릴랙제이션
+  ko_rr: Deuraegonmeideu Rillaekjeisyeon
+  zh-TW: 龍女僕 休息
+  zh-CN: 龙女仆・休息
+text:
+  en: |-
+    You can target 1 "Dragonmaid" monster you control, then activate 1 of these effects;
+    ● Return it to the hand, and if you do, add 1 "Dragonmaid" card from your Deck to your hand, except "Dragonmaid Downtime".
+    ● Return it to the hand, and if you do, return 1 Spell/Trap your opponent controls to the hand.
+    You can only use this effect of "Dragonmaid Downtime" once per turn.
+  de: |-
+    Du kannst 1 „Drachenmädchen“-Monster wählen, das du kontrollierst, und dann 1 dieser Effekte aktivieren;
+    ● Gib es auf die Hand zurück und falls du dies tust, füge deiner Hand 1 „Drachenmädchen“-Karte von deinem Deck hinzu, außer „Pause der Drachenmädchen“.
+    ● Gib es auf die Hand zurück und falls du dies tust, gib 1 Zauber/Falle, den oder die dein Gegner kontrolliert, auf die Hand zurück.
+    Du kannst diesen Effekt von „Pause der Drachenmädchen“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Puedes seleccionar 1 monstruo "Dragoncella" que controles, y después activa 1 de estos efectos;
+    ● Devuélvelo a la mano y, si lo haces, añade a tu mano 1 carta "Dragoncella" en tu Deck, excepto "Descanso Dragoncella".
+    ● Devuélvelo a la mano y, si lo haces, devuelve a la mano 1 Mágica/Trampa que controle tu adversario.
+    Sólo puedes usar este efecto de "Descanso Dragoncella" una vez por turno.
+  fr: |-
+    Vous pouvez cibler 1 monstre "Dragonirène" que vous contrôlez, puis activez 1 de ces effets ;
+    ● Renvoyez-le à la main, et si vous le faites, ajoutez 1 carte "Dragonirène" ("Dragonirène Pause" exclu) depuis votre Deck à votre main.
+    ● Renvoyez-le à la main, et si vous le faites, renvoyez 1 Magie/Piège contrôlé par votre adversaire à la main.
+    Vous ne pouvez utiliser cet effet de "Dragonirène Pause" qu'une fois par tour.
+  it: |-
+    Puoi scegliere come bersaglio 1 mostro "Dragonzella" che controlli, poi attivare 1 di questi effetti;
+    ● Fallo ritornare nella mano e, se lo fai, aggiungi 1 carta "Dragonzella" dal tuo Deck alla tua mano, eccetto "Tempo Libero Dragonzella".
+    ● Fallo ritornare nella mano e, se lo fai, fai ritornare nella mano 1 Magia/Trappola controllata dal tuo avversario.
+    Puoi utilizzare questo effetto di "Tempo Libero Dragonzella" una sola volta per turno.
+  pt: |-
+    Você pode escolher 1 monstro "Dragãozela" que você controla e, depois, ative 1 desses efeitos;
+    ● Devolva-o para a mão e, se isso acontecer, adicione 1 card "Dragãozela" do seu Deck à sua mão, exceto "Descanso Dragãozela".
+    ● Devolva-o para a mão e, se isso acontecer, devolva 1 Magia/Armadilha que seu oponente controla para a mão.
+    Você só pode usar este efeito de "Descanso Dragãozela" uma vez por turno.
+  ja: |-
+    このカード名の①の効果は１ターンに１度しか使用できない。①：自分フィールドの「ドラゴンメイド」モンスター１体を対象とし、以下の効果から１つを選択して発動できる。
+    ●対象のモンスターを手札に戻し、デッキから「ドラゴンメイド・リラクゼーション」以外の「ドラゴンメイド」カード１枚を手札に加える。
+    ●対象のモンスターを手札に戻し、相手フィールドの魔法・罠カード１枚を手札に戻す。
+  ko: |-
+    이 카드명의 ①의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 자신 필드의 "드래곤메이드" 몬스터 1장을 대상으로 하고, 이하의 효과에서 1개를 선택하여 발동할 수 있다.
+    ●대상 몬스터를 패로 되돌리고, 덱에서 "드래곤메이드 릴랙제이션" 이외의 "드래곤메이드" 카드 1장을 패에 넣는다.
+    ●대상 몬스터를 패로 되돌리고, 상대 필드의 마법 / 함정 카드 1장을 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的①效果1回合仅可使用1次。①：以自己场上的1只“龙女仆”怪兽为对象，可从以下效果中选择1个发动。
+    ●将对象怪兽放回手牌，从牌组将“龙女仆・休息”以外的1张“龙女仆”卡加入手牌。
+    ●将对象怪兽放回手牌，将对手场上的1张魔法・陷阱卡放回手牌。
+card_type: Trap
+property: Continuous
+series:
+- Dragonmaid
+images:
+- index: 1
+  image: DragonmaidDowntime-QCTB-JP-NPR.png
+  illustration: DragonmaidDowntime-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: DragonmaidDowntime-BLMM-EN-UR-1E.png
+  illustration: DragonmaidDowntime-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: MYFI-EN026
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: BLMM-EN068
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: MYFI-DE026
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: BLMM-DE068
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: MYFI-SP026
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: BLMM-SP068
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: MYFI-FR026
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: BLMM-FR068
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: MYFI-IT026
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: BLMM-IT068
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: MYFI-PT026
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: BLMM-PT068
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: DBMF-JP026
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SLF1-JP072
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  - set_number: QCTB-JP017
+    set_name: Quarter Century Trinity Box
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: DBMF-KR026
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SLF1-KR072
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  - set_number: PRTB-KR017
+    set_name: Prismatic Trinity Box Limited Edition
+    rarities:
+    - Normal Parallel Rare
+  - set_number: PRTB-KR017
+    set_name: Prismatic Trinity Box
+    rarities:
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DBMF-SC026
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: WT01-SC020
+    set_name: 'Deluxe Duel Set: Dragonmaid'
+    rarities:
+    - Ultra Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 649131
+master_duel_rarity: N

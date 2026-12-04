@@ -1,0 +1,83 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23183
+name:
+  en: Pair Cycroid
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ペアサイクロイド
+  ja_romaji:
+  ko: 페어싸이크로이드
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect_types:
+- Continuous
+effect:
+  en: |-
+    This card can attack directly.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードは直接攻撃できる。
+  ko: |-
+    이 카드는 직접 공격할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Machine / Fusion / Effect
+attribute: EARTH
+level: 5
+atk: 1600
+def: 1200
+materials:
+  en: |-
+    2 Machine Type monsters with the same name
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    同名のモンスター（機械族）×２
+  ko: |-
+    같은 이름의 몬스터(기계족) × 2
+  zh-TW:
+  zh-CN:
+images:
+- index: 1
+  image: PairCycroid-RDSJMP-JP-NPR.png
+sets:
+  ja:
+  - set_number: RD/SJMP-JP063
+    set_name: Saikyō Jump June 2026 promotional card
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: RD/EV10-KR016
+    set_name: Event Pack 2026 Vol.2
+    rarities:
+    - Common
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1183579

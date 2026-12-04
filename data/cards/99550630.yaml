@@ -1,0 +1,224 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 13672
+password: 99550630
+name:
+  en: Sky Striker Maneuver - Afterburners!
+  de: Himmelsjäger-Manöver - Nachbrenner!
+  es: Caza del Cielo Maniobra - ¡Postquemadores!
+  fr: Assaut de l'Air - Manœuvre - Postcombustion !
+  it: Assaltatrice del Cielo Manovra - Postbruciatori!
+  pt: Força Celeste - Manobra - Pós-combustão!
+  ja: <ruby>閃<rt>せん</rt></ruby><ruby>刀<rt>とう</rt></ruby><ruby>術<rt>じゅつ</rt></ruby><ruby>式<rt>しき</rt></ruby>－アフターバーナー
+  ja_romaji: Sentōjutsushiki - Afutābānā
+  ko: 섬도술식－애프터버너
+  ko_rr: Seomdosulsin - Aepeuteobeoneo
+  zh-TW: 閃刀術式－烈火重燃
+  zh-CN: 闪刀术式－烈火重燃
+text:
+  en: |-
+    If you control no monsters in your Main Monster Zone: Target 1 face-up monster on the field; destroy it, then, if you have 3 or more Spells in your GY, you can destroy 1 Spell/Trap on the field.
+  de: |-
+    Falls du keine Monster in deiner Main-Monsterzone kontrollierst: Wähle 1 offenes Monster auf dem Spielfeld; zerstöre es, dann, falls du 3 oder mehr Zauber in deinem Friedhof hast, kannst du 1 Zauber/Falle auf dem Spielfeld zerstören.
+  es: |-
+    Si no controlas monstruos en tu Zona de Monstruos Principal: selecciona 1 monstruo boca arriba en el Campo; destrúyelo, y después, si tienes 3 o más Mágicas en tu Cementerio, puedes destruir 1 Mágica/Trampa en el Campo.
+  fr: |-
+    Si vous ne contrôlez aucun monstre dans votre Zone Monstre Main : ciblez 1 monstre face recto sur le Terrain ; détruisez-le, puis, si vous avez min. 3 Magies dans votre Cimetière, vous pouvez détruire 1 Magie/Piège sur le Terrain.
+  it: |-
+    Se non controlli nessun mostro nella tua Zona Mostri Main: scegli come bersaglio 1 mostro scoperto sul Terreno; distruggilo, poi, se hai 3 o più Magie nel tuo Cimitero, puoi distruggere 1 Magia/Trappola sul Terreno.
+  pt: |-
+    Se você não controlar nenhum monstro na sua Zona de Monstros Principal: escolha 1 monstro com a face para cima no campo; destrua-o e, depois, se você tiver 3 ou mais Magias no seu Cemitério, você pode destruir 1 Magia/Armadilha no campo.
+  ja: |-
+    ①：自分のメインモンスターゾーンにモンスターが存在しない場合、フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターを破壊する。その後、自分の墓地に魔法カードが３枚以上存在する場合、フィールドの魔法・罠カード１枚を破壊できる。
+  ko: |-
+    ①: 자신 메인 몬스터 존에 몬스터가 존재하지 않을 경우, 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 파괴한다. 그 후, 자신 묘지에 마법 카드가 3장 이상 존재할 경우, 필드의 마법 / 함정 카드 1장을 파괴할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己的主要怪兽区域不存在怪兽的情况下，以场上的1只表侧表示怪兽为对象可以发动。将该怪兽破坏。然后，自己墓地存在3张以上的魔法卡的情况下，可将场上的1张魔法・陷阱卡破坏。
+card_type: Spell
+property: Normal
+series:
+- Sky Striker
+images:
+- index: 1
+  image: SkyStrikerManeuverAfterburners-L26D-EN-C-1E.png
+sets:
+  en:
+  - set_number: DASA-EN031
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: BLHR-EN091
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-EN261
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: BLC1-EN024
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-ENS11
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: DASA-DE031
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: BLHR-DE091
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-DE261
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: BLC1-DE024
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-DES11
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: DASA-SP031
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: BLHR-SP091
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-SP261
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: BLC1-SP024
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-SPS11
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: DASA-FR031
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: BLHR-FR091
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-FR261
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: BLC1-FR024
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-FRS11
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: DASA-IT031
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: BLHR-IT091
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-IT261
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: BLC1-IT024
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-ITS11
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: DASA-PT031
+    set_name: Dark Saviors
+    rarities:
+    - Secret Rare
+  - set_number: BLHR-PT091
+    set_name: "Battles of Legend: Hero's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-PT261
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: BLC1-PT024
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Ultra Rare
+  - set_number: L26D-PTS11
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  ja:
+  - set_number: DBDS-JP031
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Super Rare
+  - set_number: SSB1-JP010
+    set_name: Secret Shiny Box
+    rarities:
+    - Normal Parallel Rare
+    - Secret Rare
+  - set_number: SLF1-JP044
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  - set_number: DDS2-JP019
+    set_name: 'Deluxe Duel Set: Sky Striker Ace'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: DBDS-KR031
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Super Rare
+  - set_number: SSB1-KR010
+    set_name: Secret Shiny Box
+    rarities:
+    - Normal Parallel Rare
+    - Secret Rare
+  - set_number: SLF1-KR044
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  - set_number: DDS1-KR019
+    set_name: 'Deluxe Duel Set: Sky Striker Ace'
+    rarities:
+    - Ultra Rare
+  zh-CN:
+  - set_number: DBDS-SC031
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Super Rare
+  - set_number: SGP1-SC046
+    set_name: Time Leap Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 552507
+master_duel_rarity: R

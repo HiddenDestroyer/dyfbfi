@@ -1,0 +1,72 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 20149
+name:
+  en: Cornful Charity
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>天<rt>てん</rt></ruby><ruby>使<rt>し</rt></ruby>のもろこし
+  ja_romaji: Tenshi no Morokoshi
+  ko: 천사의 옥수수
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    If you have a face-up Aqua Type monster on your field and an Aqua Type monster in your Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドに表側表示モンスター（水族）がいて、自分の墓地にモンスター（水族）がいる場合に発動できる。
+  ko: |-
+    자신 필드에 앞면 표시 몬스터(물족)가 있고, 자신 묘지에 몬스터(물족)가 있을 경우에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Draw 2 cards. Then, place 1 card from your hand on the bottom of the Deck.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分は２枚ドローする。その後、自分は手札１枚を選んでデッキの下に戻す。
+  ko: |-
+    자신은 2장 드로우한다. 그 후, 자신은 패 1장을 고르고 덱 아래로 되돌린다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Bubble Actress
+images:
+- index: 1
+  image: CornfulCharity-RDAP01-JP-C.png
+sets:
+  ja:
+  - set_number: RD/ORP2-JP076
+    set_name: Over Rush Pack 2
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: RD/AP01-JP088
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/ORP2-KR076
+    set_name: Over Rush Pack 2
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: RD/AP01-KR088
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Common
+yugipedia_page_id: 1052574

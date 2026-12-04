@@ -1,0 +1,153 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4871
+password: 99518961
+name:
+  en: Restructer Revolution
+  de: Restructer Revolution
+  es: Revolución Restructer
+  fr: Restructer Révolution
+  it: Rivoluzione Restructer
+  pt: Revolução Restructer
+  ja: <ruby>革<rt>かく</rt></ruby><ruby>命<rt>めい</rt></ruby>
+  ja_romaji: Kakumei
+  ko: 혁명
+  ko_rr:
+  zh-TW: 革命
+  zh-CN: 革命
+text:
+  en: |-
+    Inflict 200 points of damage to your opponent's Life Points for each card in your opponent's hand.
+  de: |-
+    Füge den Life Points deines Gegners 200 Punkte Schaden für jede Karte in der Hand deines Gegners zu.
+  es: |-
+    Inflige 200 puntos de daño a los Life Points de tu adversario por cada carta en la mano de tu adversario.
+  fr: |-
+    Infligez 200 points de dommages aux Life Points de votre adversaire pour chaque carte dans sa main.
+  it: |-
+    Infliggi 200 punti di danno ai Life Points del tuo avversario per ogni carta nella sua mano.
+  pt:
+  ja: |-
+    相手の手札の枚数×２００ポイントダメージを相手ライフに与える。
+  ko: |-
+    상대의 패의 매수 × 200 포인트 데미지를 상대 라이프에 준다.
+  zh-TW:
+  zh-CN: |-
+    给与对方基本分对方手卡数量×200的数值的伤害。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: RestructerRevolution-DB2-EN-C-UE.png
+sets:
+  en:
+  - set_number: DL5-EN001
+    set_name: Duelist League Series 5 participation card
+    rarities:
+    - Super Rare
+  - set_number: TP6-EN005
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: DB2-EN108
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  de:
+  - set_number: DL5-DE001
+    set_name: Duelist League Series 5 participation card
+    rarities:
+    - Super Rare
+  - set_number: TP6-DE005
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: DB2-DE108
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  es:
+  - set_number: DL5-SP001
+    set_name: Duelist League Series 5 participation card
+    rarities:
+    - Super Rare
+  - set_number: TP6-SP005
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: DB2-SP108
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  fr:
+  - set_number: DL5-FR001
+    set_name: Duelist League Series 5 participation card
+    rarities:
+    - Super Rare
+  - set_number: TP6-FR005
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: DB2-FR108
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  it:
+  - set_number: DL5-IT001
+    set_name: Duelist League Series 5 participation card
+    rarities:
+    - Super Rare
+  - set_number: TP6-IT005
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: DB2-IT108
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Booster 6
+    rarities:
+    - Common
+  - set_number: B3-49
+    set_name: Booster R3
+    rarities:
+    - Common
+  - set_number: BC-79
+    set_name: Booster Chronicle
+    rarities:
+    - Common
+  - set_number: DL4-121
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+  - set_number: SY2-047
+    set_name: 'Structure Deck: Yugi Volume 2'
+    rarities:
+    - Common
+  - set_number: BE2-JP108
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP082
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: YC1-KR002
+    set_name: Card Guide Book promotional cards
+    rarities:
+    - Super Rare
+  - set_number: BP2-KR108
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: TP6-KR005
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 2577
+master_duel_rarity: R

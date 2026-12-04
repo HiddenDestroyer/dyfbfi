@@ -1,0 +1,128 @@
+konami_id: 6489
+password: 46910446
+name:
+  en: Chthonian Alliance
+  de: Chthonian Allianz
+  es: Alianza del Infierno
+  fr: Alliance Chthonienne
+  it: Alleanza Chthoniana
+  pt: Aliança Ctoniana
+  ja: ヘル・アライアンス
+  ja_romaji: Heru Araiansu
+  ko: 헬 얼라이언스
+  ko_rr:
+  zh-TW: 地獄聯盟
+  zh-CN: 地狱联盟
+text:
+  en: |-
+    The equipped monster gains 800 ATK for each other face-up monster on the field that has the same name it does.
+  de: |-
+    Erhöhe die ATK des ausgerüsteten Monsters um 800 Punkte für jedes andere offene Monster auf dem Spielfeld mit dem gleichen Namen wie das ausgerüstete Monster.
+  es: |-
+    Aumenta el ATK del monstruo equipado en 800 puntos por cada otro monstruo boca arriba en el Campo que tenga el mismo nombre que el monstruo equipado.
+  fr: |-
+    Augmentez l'ATK du monstre équipé de 800 points pour chaque autre monstre face recto sur le Terrain avec le même nom de carte que le monstre équipé.
+  it: |-
+    Aumenta l'ATK del mostro equipaggiato di 800 punti per ogni altro mostro scoperto sul Terreno con lo stesso nome del mostro equipaggiato.
+  pt:
+  ja: |-
+    フィールド上に表側表示で存在する装備モンスターと同名のモンスター１体につき、装備モンスターの攻撃力は８００ポイントアップする。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 장착 몬스터와 같은 이름의 몬스터 1장당, 장착 몬스터의 공격력은 800 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的和装备怪兽同名的怪兽每有1只，装备怪兽的攻击力上升800。
+card_type: Spell
+property: Equip
+series:
+- Chthonian
+images:
+- index: 1
+  image: ChthonianAlliance-DR04-NA-C-UE.png
+sets:
+  en:
+  - set_number: EEN-EN044
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP2-EN022
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  - set_number: DR04-EN104
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: EEN-DE044
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP2-DE022
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  es:
+  - set_number: EEN-SP044
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP2-SP022
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  fr:
+  - set_number: EEN-FR044
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP2-FR022
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  it:
+  - set_number: EEN-IT044
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP2-IT022
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  ja:
+  - set_number: EEN-JP044
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+  - set_number: DP2-JP022
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  - set_number: EE04-JP104
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: DP2-KR022
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  - set_number: EEN-KR044
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: HGP4-KR104
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 5523
+master_duel_rarity: N

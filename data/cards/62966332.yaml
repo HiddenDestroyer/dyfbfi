@@ -1,0 +1,103 @@
+konami_id: 5392
+password: 62966332
+name:
+  en: Convulsion of Nature
+  de: Erschütterung der Natur
+  es: Convulsión de la Naturaleza
+  fr: Convulsion de la Nature
+  it: Sconvolgimento della Natura
+  pt:
+  ja: <ruby>天<rt>てん</rt></ruby><ruby>変<rt>ぺん</rt></ruby><ruby>地<rt>ち</rt></ruby><ruby>異<rt>い</rt></ruby>
+  ja_romaji: Tenpenchii
+  ko: 천재지변
+  ko_rr:
+  zh-TW:
+  zh-CN: 天变地异
+text:
+  en: |-
+    As long as this card remains face-up on the field, both players must turn their respective Decks upside down and proceed with the current Duel.
+  de: |-
+    Solange diese Karte offen auf dem Spielfeld liegt, drehen beide Spieler ihr Deck auf den Kopf, so dass nun die unterste Karte offen oben liegt, und setzen das Duell fort.
+  es: |-
+    Mientras esta carta permanezca boca arriba en el Campo, ambos jugadores deben girar sus respectivos Decks boca arriba y continuar con el Duelo actual.
+  fr: |-
+    Tant que cette carte reste face recto sur le Terrain, les deux joueurs doivent retourner leur Deck à l'envers et continuer ainsi ce Duel.
+  it: |-
+    Fino a quando questa carta resta scoperta sul Terreno, entrambi i giocatori girano a faccia in su i rispettivi Deck e continuano il Duello in corso.
+  pt:
+  ja: |-
+    このカードがフィールド上に存在する限り、お互いのプレイヤーはデッキを裏返しにしてデュエルを進行する。
+  ko: |-
+    이 카드가 필드 위에 존재하는 한, 양쪽의 플레이어는 덱을 뒤집어서 듀얼을 진행한다.
+  zh-TW:
+  zh-CN: |-
+    只要这张卡在场上存在，双方玩家把卡组翻转进行决斗。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: ConvulsionofNature-DB2-EN-C-UE.png
+sets:
+  en:
+  - set_number: LOD-EN084
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: DB2-EN193
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LOD-084
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: DB2-DE193
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP193
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR193
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT193
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  ja:
+  - set_number: MA-36
+    set_name: Mythological Age
+    rarities:
+    - Common
+  - set_number: DL5-075
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP193
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP158
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR084
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: BP2-KR193
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10329

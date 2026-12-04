@@ -1,0 +1,206 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10544
+password: 46448938
+name:
+  en: Spellbook of Judgment
+  de: Magiebuch des Urteils
+  es: Libro de Magia del Juicio
+  fr: Livre de Magie du Jugement
+  it: Libro di Magia del Giudizio
+  pt: Livro de Magia do Julgamento
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>導<rt>どう</rt></ruby><ruby>書<rt>しょ</rt></ruby>の<ruby>神<rt>しん</rt></ruby><ruby>判<rt>ぱん</rt></ruby>
+  ja_romaji: Madōsho no Shinpan
+  ko: 마도서의 신판
+  ko_rr: Madoseo-ui Sipan
+  zh-TW: 魔導書的神判
+  zh-CN: 魔导书的神判
+text:
+  en: |-
+    During the End Phase of the turn this card was activated, add "Spellbook" Spells from your Deck to your hand, except "Spellbook of Judgment", up to the number of Spell Cards activated after this card's resolution, then, you can Special Summon from your Deck 1 Spellcaster monster whose Level is less than or equal to the number of cards added to your hand by this effect. You can only activate 1 "Spellbook of Judgment" per turn.
+  de: |-
+    Während der End Phase des Spielzugs, in dem diese Karte aktiviert wurde, füge deiner Hand „Magiebuch“-Zauber, außer „Magiebuch des Urteils“, bis zur Anzahl der Zauberkarten, die nach der Auflösung dieser Karte aktiviert wurden, von deinem Deck hinzu, dann kannst du 1 Hexer-Monster, dessen Stufe kleiner oder gleich der Anzahl der durch diesen Effekt deiner Hand hinzugefügten Karten ist, als Spezialbeschwörung von deinem Deck beschwören. Du kannst nur 1 „Magiebuch des Urteils“ pro Spielzug aktivieren.
+  es: |-
+    Durante la End Phase del turno en el que esta carta fue activada, añade a tu mano Mágicas "Libro de Magia" en tu Deck, excepto "Libro de Magia del Juicio", hasta el número de Cartas Mágicas activadas después de que esta carta se resuelva, y después puedes Invocar de Modo Especial, desde tu Deck, 1 monstruo Lanzador de Conjuros cuyo Nivel sea igual o menor al número de cartas añadidas a tu mano por este efecto. Sólo puedes activar 1 "Libro de Magia del Juicio" por turno.
+  fr: |-
+    Durant la End Phase du tour où cette carte a été activée, ajoutez un nombre de Magies "Livre de Magie" ("Livre de Magie du Jugement" exclu) depuis votre Deck à votre main, inférieur ou égal au nombre de Cartes Magie activées après la résolution de cette carte, puis, vous pouvez Invoquer Spécialement 1 monstre Magicien depuis votre Deck dont le Niveau est inférieur ou égal au nombre de cartes ajoutées à votre main par cet effet. Vous ne pouvez activer qu'1 "Livre de Magie du Jugement" par tour.
+  it: |-
+    Durante la End Phase del turno in cui questa carta è stata attivata, aggiungi Magie "Libro di Magia", eccetto "Libro di Magia del Giudizio", dal tuo Deck alla tua mano, fino al numero di Carte Magia attivate dopo che questa carta si è risolta, poi puoi Evocare Specialmente dal tuo Deck 1 mostro Incantatore con un Livello pari o inferiore al numero di carte aggiunte alla tua mano da questo effetto. Puoi attivare solo 1 "Libro di Magia del Giudizio" per turno.
+  pt: |-
+    Durante a Fase Final do turno em que este card for ativado, adicione Magias "Livro de Magia" do seu Deck à sua mão, exceto "Livro de Magia do Julgamento", até o número de Cards de Magia ativados depois da resolução deste card e, depois, você pode Invocar por Invocação-Especial do seu Deck 1 monstro Mago cujo Nível seja igual ou menor que o número de cards adicionados à sua mão por este efeito. Você só pode ativar 1 "Livro de Magia do Julgamento" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：このカードを発動したターンのエンドフェイズに、このカードの発動後に自分または相手が発動した魔法カードの数まで、デッキから「魔導書の神判」以外の「魔導書」魔法カードを手札に加える。その後、この効果で手札に加えたカードの数以下のレベルを持つ魔法使い族モンスター１体をデッキから特殊召喚できる。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 이 카드를 발동한 턴의 엔드 페이즈에, 이 카드의 발동 후에 자신 또는 상대가 발동한 마법 카드의 수까지, 덱에서 "마도서의 신판" 이외의 "마도서" 마법 카드를 패에 넣는다. 그 후, 이 효과로 패에 넣은 카드의 수 이하의 레벨을 가지는 마법사족 몬스터 1장을 덱에서 특수 소환할 수 있다.
+  zh-TW: |-
+    此卡发动回合的结束阶段时，从我方牌组将除「魔導書的神判」以外的冠有「魔導書」之名的魔法卡加入手牌，其数量上限为此卡发动后我方或对手发动的魔法卡数量。之后，可从牌组特殊召唤1只持有等级为因此效果加入手牌卡牌张数或以下的魔法师族怪兽。「魔導書的神判」1回合只可发动1张。
+  zh-CN: |-
+    这张卡发动的回合的结束阶段时，把最多有这张卡的发动后自己或者对方发动的魔法卡数量的「魔导书的神判」以外的名字带有「魔导书」的魔法卡从自己卡组加入手卡。那之后，可以把持有这个效果加入手卡的卡数量以下的等级的1只魔法师族怪兽从卡组特殊召唤。「魔导书的神判」在1回合只能发动1张。
+card_type: Spell
+property: Quick-Play
+series:
+- Prophecy
+- Spellbook
+images:
+- index: 1
+  image: SpellbookofJudgment-LTGY-JP-C.png
+  illustration: SpellbookofJudgment-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: SpellbookofJudgment-RA01-EN-SR-1E.png
+  illustration: SpellbookofJudgment-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: LTGY-EN063
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Secret Rare
+  - set_number: MP14-EN039
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: RA01-EN054
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  de:
+  - set_number: LTGY-DE063
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Secret Rare
+  - set_number: MP14-DE039
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: RA01-DE054
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  es:
+  - set_number: LTGY-SP063
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Secret Rare
+  - set_number: MP14-SP039
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: RA01-SP054
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  fr:
+  - set_number: LTGY-FR063
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Secret Rare
+  - set_number: MP14-FR039
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: RA01-FR054
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  it:
+  - set_number: LTGY-IT063
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Secret Rare
+  - set_number: MP14-IT039
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: RA01-IT054
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  pt:
+  - set_number: LTGY-PT063
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Secret Rare
+  - set_number: MP14-PT039
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: RA01-PT054
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  ja:
+  - set_number: LTGY-JP063
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: RC04-JP055
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: LTGY-KR063
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+  - set_number: AE01-KR001
+    set_name: Advanced Event Pack 2013 Vol.1
+    rarities:
+    - Secret Rare
+  - set_number: RC04-KR055
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  zh-TW:
+  - set_number: LTGY-TC063
+    set_name: Lord of the Tachyon Galaxy
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 274074
+master_duel_rarity: SR

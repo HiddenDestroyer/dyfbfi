@@ -1,0 +1,89 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6915
+password: 51449743
+name:
+  en: Chain Detonation
+  de: Kettendetonation
+  es: Detonación de Cadena
+  fr: Détonations en Chaîne
+  it: Esplosioni a Catena
+  pt: Detonação em Cadeia
+  ja: チェーン・ブラスト
+  ja_romaji: Chēn Burasuto
+  ko: 체인 블래스트
+  ko_rr:
+  zh-TW: 連鎖爆破
+  zh-CN: 连锁爆破
+text:
+  en: |-
+    Inflict 500 damage to your opponent. If this card was activated as Chain Link 2 or 3, add this card to the Deck and shuffle it. If this card was activated as Chain Link 4 or higher, return this card to the hand.
+  de: |-
+    Füge deinem Gegner 500 Schaden zu. Falls diese Karte als Kettenglied 2 oder 3 aktiviert wurde, füge diese Karte dem Deck hinzu und mische es. Falls diese Karte als Kettenglied 4 oder höher aktiviert wurde, gib diese Karte auf die Hand zurück.
+  es: |-
+    Inflige 500 puntos de daño a tu adversario. Si esta carta fue activada como Eslabón de Cadena 2 ó 3, añade esta carta al Deck y barájalo. Si esta carta fue activada como Eslabón de Cadena 4 o mayor, devuelve esta carta a la mano.
+  fr: |-
+    Infligez 500 points de dommages à votre adversaire. Si cette carte a été activée en tant que Block Chaîne 2 ou 3, ajoutez cette carte au Deck et mélangez-le. Si cette carte a été activée en tant que Block Chaîne 4 ou supérieur, renvoyez cette carte dans la main.
+  it: |-
+    Infliggi 500 danni al tuo avversario. Se questa carta è stata attivata come Anello 2 o 3 della Catena, aggiungi questa carta al Deck e mischialo. Se questa carta è stata attivata come Anello 4 o più della Catena, fai ritornare questa carta in mano al proprietario.
+  pt:
+  ja: |-
+    相手ライフに５００ポイントダメージを与える。このカードをチェーン２またはチェーン３で発動した場合、発動後このカードは墓地へ送らず、持ち主のデッキに戻す。チェーン４以降に発動した場合、持ち主の手札に戻す。
+  ko: |-
+    상대 라이프에 500 포인트 데미지를 준다. 이 카드를 체인 2 또는 체인 3에 발동했을 경우, 발동 후 이 카드는 묘지로 보내지 않고, 주인의 덱으로 되돌린다. 체인 4 이상에 발동했을 경우, 주인의 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    给与对方基本分500分伤害。这张卡在连锁2或者连锁3发动的场合，发动后这张卡不送去墓地，回到持有者卡组。连锁4以后发动的场合，回到持有者手卡。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ChainDetonation-CDIP-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: CDIP-EN054
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  de:
+  - set_number: CDIP-DE054
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  es:
+  - set_number: CDIP-SP054
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  fr:
+  - set_number: CDIP-FR054
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  it:
+  - set_number: CDIP-IT054
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  ja:
+  - set_number: CDIP-JP054
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: DE01-JP070
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: CDIP-KR054
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: PC01-KR072
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12904
+master_duel_rarity: R

@@ -1,0 +1,209 @@
+konami_id: 5272
+password: 67287533
+name:
+  en: Spirit Message "N"
+  de: Geisternachricht „N“
+  es: Mensaje Espiritual "N"
+  fr: Message Spirituel "N"
+  it: Messaggio dello Spirito "N"
+  pt: Mensagem do Espírito "N"
+  ja: <ruby>死<rt>し</rt></ruby>のメッセージ「<ruby>Ａ<rt>エー</rt></ruby>」
+  ja_romaji: Shi no Messēji "Ē"
+  ko: 죽음의 메시지 "N"
+  ko_rr:
+  zh-TW: 死亡訊息「N」
+  zh-CN: 死之信息“N”
+text:
+  en: |-
+    Can only be placed on the field by the effect of "Destiny Board".
+  de: |-
+    Diese Karte kann nur durch den Effekt von „Schicksalstafel“ auf das Spielfeld gelegt werden.
+  es: |-
+    Esta carta sólo puede ser puesta en el Campo por efecto de "Tablero del Destino".
+  fr: |-
+    Cette carte ne peut être placée sur le Terrain que par l'effet de "Tableau de la Destinée".
+  it: |-
+    Questa carta può essere messa sul Terreno solamente dall'effetto di "Tavola del Destino".
+  pt: |-
+    Este card só pode ser colocado no campo pelo efeito de "Tábua do Destino".
+  ja: |-
+    このカードは「ウィジャ盤」の効果でしかフィールドに出す事ができない。
+  ko: |-
+    이 카드는 "위저 보드"의 효과로밖에 필드에 낼 수 없다.
+  zh-TW:
+  zh-CN: |-
+    这张卡不用「通灵盘」的效果不能在场上出现。
+card_type: Spell
+property: Continuous
+series:
+- Spirit Message
+images:
+- index: 1
+  image: SpiritMessageN-DP17-JP-C.png
+  illustration: SpiritMessageN-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: SpiritMessageN-SBC2-NA-C-1E.png
+  illustration: SpiritMessageN-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: LON-EN090
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: DB2-EN023
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: RP02-EN047
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: DPRP-EN043
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: LDS3-EN013
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: LON-090
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: SBC2-ENE15
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  - set_number: LON-E090
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  de:
+  - set_number: LON-G090
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: DB2-DE023
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: RP02-DE047
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: DPRP-DE043
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: LDS3-DE013
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP023
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: RP02-SP047
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: DPRP-SP043
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: LDS3-SP013
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  fr:
+  - set_number: LDC-F090
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: DB2-FR023
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: RP02-FR047
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: DPRP-FR043
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: LDS3-FR013
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  it:
+  - set_number: LDI-I090
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: DB2-IT023
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: RP02-IT047
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: DPRP-IT043
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: LDS3-IT013
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  pt:
+  - set_number: DPRP-PT043
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: LDS3-PT013
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  ja:
+  - set_number: LN-39
+    set_name: Labyrinth of Nightmare (Japanese)
+    rarities:
+    - Rare
+  - set_number: DL3-122
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Rare
+  - set_number: BE2-JP023
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP021
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: DP17-JP042
+    set_name: "Duelist Pack: Pharaoh's Memories"
+    rarities:
+    - Common
+  ko:
+  - set_number: LON-KR090
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Rare
+  - set_number: BP2-KR023
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: DP17-KR042
+    set_name: "Duelist Pack: Pharaoh's Memories"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 2999
+master_duel_rarity: N

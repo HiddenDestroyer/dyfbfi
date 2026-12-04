@@ -1,0 +1,220 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4965
+password: 43434803
+name:
+  en: The Shallow Grave
+  de: Seichtes Grab
+  es: La Tumba Superficial
+  fr: Le Tombeau Vide
+  it: La Tomba Vuota
+  pt: O Túmulo Pouco Profundo
+  ja: <ruby>浅<rt>あさ</rt></ruby>すぎた<ruby>墓<rt>はか</rt></ruby><ruby>穴<rt>あな</rt></ruby>
+  ja_romaji: Asasugita Hakaana
+  ko: 얕은 무덤
+  ko_rr:
+  zh-TW: 過淺的墓穴
+  zh-CN: 过浅的墓穴
+text:
+  en: |-
+    Each player targets 1 monster in their own GY; each player Special Summons the target from their GY in face-down Defense Position.
+  de: |-
+    Jeder Spieler wählt 1 Monster in seinem Friedhof; jeder Spieler beschwört das gewählte Ziel als Spezialbeschwörung von seinem Friedhof in die verdeckte Verteidigungsposition.
+  es: |-
+    Cada jugador selecciona 1 monstruo en su propio Cementerio; cada jugador Invoca el objetivo de Modo Especial desde su Cementerio en Posición de Defensa boca abajo.
+  fr: |-
+    Chaque joueur cible 1 monstre dans son Cimetière ; chaque joueur Invoque Spécialement la cible depuis son Cimetière en Position de Défense face verso.
+  it: |-
+    Ogni giocatore sceglie come bersaglio 1 mostro nel suo stesso Cimitero; ogni giocatore Evoca Specialmente il bersaglio dal suo Cimitero coperto in Posizione di Difesa.
+  pt: |-
+    Cada duelista escolhe 1 monstro no seu próprio Cemitério; cada duelista Invoca o alvo por Invocação-Especial do seu Cemitério com a face para baixo em Posição de Defesa.
+  ja: |-
+    お互いのプレイヤーはそれぞれの墓地のモンスター１体を選択し、それぞれのフィールド上に裏側守備表示でセットする。
+  ko: |-
+    양쪽 플레이어는 각각의 묘지의 몬스터 1장을 선택하고, 각각의 필드 위에 뒷면 수비 표시로 세트한다.
+  zh-TW:
+  zh-CN: |-
+    双方玩家选择各自墓地1只怪兽，在各自场上里侧守备表示盖放。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: TheShallowGrave-DS13-JP-C.png
+  illustration: TheShallowGrave-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: TheShallowGrave-PSV-EN-R-UE-25thAnniversaryEdition.png
+  illustration: TheShallowGrave-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DB1-EN090
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-EN036
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: SDRL-EN023
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  - set_number: SBLS-EN039
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: PSV-EN036
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: PSV-036
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: DT03-EN091
+    set_name: Duel Terminal 3
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: PSV-E036
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  de:
+  - set_number: PSV-G036
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: DB1-DE090
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SDRL-DE023
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  - set_number: SBLS-DE039
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: PSV-DE036
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  es:
+  - set_number: DB1-SP090
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SDRL-SP023
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  - set_number: SBLS-SP039
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: PSV-SP036
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  fr:
+  - set_number: SDP-F036
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: SDRL-FR023
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  - set_number: SBLS-FR039
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: PSV-FR036
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  it:
+  - set_number: SDF-I036
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: SDRL-IT023
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  - set_number: SBLS-IT039
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: PSV-IT036
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  pt:
+  - set_number: SBLS-PT039
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: PSV-PT036
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  ja:
+  - set_number: CA-37
+    set_name: Curse of Anubis (set)
+    rarities:
+    - Rare
+  - set_number: KA-26
+    set_name: 'Structure Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: DL1-125
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: BE1-JP090
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP082
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  - set_number: SD13-JP020
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  - set_number: DT06-JP041
+    set_name: Duel Terminal - Dragunity of the Hurricane!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DS13-JPD27
+    set_name: 'Duelist Set: Version Dark Returner'
+    rarities:
+    - Common
+  - set_number: YAS3-JP026
+    set_name: 'Original Artwork Duel Set: Kaiba'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: PSV-K036
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: BP1-KR090
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: SD13-KR020
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  - set_number: DS13-KRD27
+    set_name: 'Duelist Set: Version Dark Returner'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 4178
+master_duel_rarity: R

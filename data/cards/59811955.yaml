@@ -1,0 +1,116 @@
+konami_id: 6935
+password: 59811955
+name:
+  en: Ancient Gear Workshop
+  de: Antike Antriebswerkstatt
+  es: Taller de Mecanismo Antiguo
+  fr: Atelier Rouages Ancients
+  it: Laboratorio-Ingranaggio Antico
+  pt: Oficina do Mecanismo Antigo
+  ja: <ruby>古代の整備場<rt>アンティーク・ギアガレージ</rt></ruby>
+  ja_romaji: Antīku Gia Garēji
+  ko: 앤틱 기어 개라지
+  ko_rr:
+  zh-TW: 古代機械齒輪整備場
+  zh-CN: 古代机械齿轮整备场
+text:
+  en: |-
+    Target 1 "Ancient Gear" monster in your Graveyard; add that target to your hand.
+  de: |-
+    Wähle 1 „Antike/r/s Antrieb“-Monster in deinem Friedhof; füge das gewählte Ziel deiner Hand hinzu.
+  es: |-
+    Selecciona 1 monstruo "Mecanismo Antiguo" en tu Cementerio; añade ese objetivo a tu mano.
+  fr: |-
+    Ciblez 1 monstre "Rouages Ancients" dans votre Cimetière ; ajoutez la cible à votre main.
+  it: |-
+    Scegli come bersaglio 1 mostro "Ingranaggio Antico" nel tuo Cimitero; aggiungi quel bersaglio alla tua mano.
+  pt: |-
+    Escolha 1 monstro "Mecanismo Antigo" no seu Cemitério; adicione o alvo à sua mão.
+  ja: |-
+    ①：自分の墓地の「アンティーク・ギア」モンスター１体を対象として発動できる。そのモンスターを手札に加える。
+  ko: |-
+    ①: 자신 묘지의 "앤틱 기어" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己墓地1只「古代的机械」怪兽为对象才能发动。那只怪兽加入手卡。
+card_type: Spell
+property: Normal
+series:
+- Ancient Gear
+images:
+- index: 1
+  image: AncientGearWorkshop-SR03-EN-C-1E.png
+sets:
+  en:
+  - set_number: SD10-EN017
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SR03-EN024
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  de:
+  - set_number: SD10-DE017
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SR03-DE024
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: SD10-SP017
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SR03-SP024
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: SD10-FR017
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SR03-FR024
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: SD10-IT017
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SR03-IT024
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  pt:
+  - set_number: SR03-PT024
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  ja:
+  - set_number: SD10-JP017
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SR03-JP024
+    set_name: 'Structure Deck R: Machine Dragon Re-Volt'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD10-KR017
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SR03-KR024
+    set_name: 'Structure Deck R: Machine Dragon Re-Volt'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 18005
+master_duel_rarity: N

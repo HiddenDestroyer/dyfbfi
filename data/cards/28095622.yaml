@@ -1,0 +1,90 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 24024
+password: 28095622
+name:
+  en: Ghostrick Yoko
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ゴーストリックの<ruby>妖<rt>よう</rt></ruby><ruby>狐<rt>こ</rt></ruby>
+  ja_romaji: Gōsutorikku no Yōko
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN: 鬼计的妖狐
+text:
+  en: |-
+    2 Level 2 "Ghostrick" monsters
+    You can only Special Summon "Ghostrick Yoko(s)" from the Extra Deck once per turn. You can also Xyz Summon this card by using 1 face-down Defense Position "Ghostrick" monster you control that has a Level. Cannot be destroyed by your opponent's card effects. Once per turn: You can detach 1 material from this card; Special Summon 1 "Ghostrick" monster from your Deck, also you cannot Special Summon for the rest of this turn, except DARK monsters.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    レベル２「ゴーストリック」モンスター×２
+    自分は「ゴーストリックの妖狐」を１ターンに１度しかＥＸデッキから特殊召喚できない。このカードは自分フィールドの裏側守備表示のレベルを持つ「ゴーストリック」モンスターの上に重ねてＸ召喚する事もできる。①：このカードはモンスターゾーンに存在する限り、相手の効果では破壊されない。②：１ターンに１度、このカードのＸ素材を１つ取り除いて発動できる。デッキから「ゴーストリック」モンスター１体を特殊召喚する。このターン、自分は闇属性モンスターしか特殊召喚できない。
+  ko:
+  zh-TW:
+  zh-CN: |-
+    等级2“鬼计”怪兽×2
+    自己从额外牌组1回合仅可特殊召唤1次“鬼计的妖狐”。此卡也可重叠在自己场上里侧守备表示的、拥有等级的“鬼计”怪兽上面来超量召唤。①：此卡只要存在于怪兽区域，不会因对手的效果被破坏。②：1回合1次，去除此卡的1个超量素材可以发动。从牌组将1只“鬼计”怪兽特殊召唤。此回合，自己仅可特殊召唤暗属性怪兽。
+card_type: Monster
+monster_type_line: Spellcaster / Xyz / Effect
+attribute: DARK
+rank: 2
+atk: 900
+def: 900
+materials: 2 Level 2 "Ghostrick" monsters
+series:
+- Ghostrick
+images:
+- index: 1
+  image: GhostrickYoko-RV02-JP-UR.png
+sets:
+  en:
+  - set_number: MZMC-EN0??
+    set_name: Maze of Machines
+    rarities:
+  de:
+  - set_number: MZMC-DE0??
+    set_name: Maze of Machines
+    rarities:
+  es:
+  - set_number: MZMC-SP0??
+    set_name: Maze of Machines
+    rarities:
+  fr:
+  - set_number: MZMC-FR0??
+    set_name: Maze of Machines
+    rarities:
+  it:
+  - set_number: MZMC-IT0??
+    set_name: Maze of Machines
+    rarities:
+  pt:
+  - set_number: MZMC-PT0??
+    set_name: Maze of Machines
+    rarities:
+  ja:
+  - set_number: RV02-JP051
+    set_name: 'Revolution Booster: Cubic / Marincess / Ghostrick'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: RV02-SC051
+    set_name: 'Revolution Booster: Cubic / Marincess / Ghostrick'
+    rarities:
+limit_regulation:
+  tcg: Not yet released
+  ocg: Unlimited
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1237827

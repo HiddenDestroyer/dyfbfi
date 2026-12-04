@@ -1,0 +1,279 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5352
+password: 16435215
+name:
+  en: Dragged Down into the Grave
+  de: Ins Grab hinabziehen
+  es: Arrastrado a la Tumba
+  fr: Entraîné dans la Tombe
+  it: Trascinato nella Tomba
+  pt: Arrastado para a Cova
+  ja: <ruby>墓<rt>はか</rt></ruby><ruby>穴<rt>あな</rt></ruby>の<ruby>道<rt>みち</rt></ruby><ruby>連<rt>づ</rt></ruby>れ
+  ja_romaji: Hakaana no Michizure
+  ko: 무덤으로의 동반
+  ko_rr: Mudeom-euro-ui Dongban
+  zh-TW: 墓穴的同路人
+  zh-CN: 墓穴的同路人
+text:
+  en: |-
+    Both players reveal their hands, each chooses 1 card from their opponent's hand, then you discard the chosen cards from both players' hands, then both players draw 1 card.
+  de: |-
+    Beide Spieler zeigen ihre Hände vor, jeder bestimmt 1 Karte von der Hand seines Gegners, dann wirfst du die bestimmten Karten von den Händen beider Spieler ab, dann ziehen beide Spieler 1 Karte.
+  es: |-
+    Ambos jugadores muestran sus manos, cada uno elige 1 carta de la mano de su adversario, y después tú descartas las cartas elegidas de las manos de ambos jugadores, y después ambos jugadores roban 1 carta.
+  fr: |-
+    Chaque joueur révèle sa main, choisit 1 carte depuis la main de son adversaire, puis vous défaussez les cartes choisies depuis la main de chaque joueur, puis chaque joueur pioche 1 carte.
+  it: |-
+    Entrambi i giocatori rivelano la loro mano, selezionano 1 carta dalla mano del loro avversario, poi tu scarti le carte selezionate dalla mano di entrambi i giocatori, poi entrambi i giocatori pescano 1 carta.
+  pt: |-
+    Os dois duelistas revelam suas mãos, cada um seleciona 1 card da mão do seu oponente e, depois, você descarta o card selecionado das mãos dos dois duelistas e, depois, os dois duelistas compram 1 card.
+  ja: |-
+    ①：お互いは、それぞれ相手の手札を確認し、その中からカードを１枚選んで捨てる。その後、お互いはそれぞれデッキから１枚ドローする。
+  ko: |-
+    ①: 양쪽 플레이어는, 각각 상대의 패를 확인하고, 그 중에서 카드를 1장 골라 버린다. 그 후, 양쪽 플레이어는 각각 덱에서 1장 드로우한다.
+  zh-TW: |-
+    双方互相确认对方手牌，并分别挑选对方的1张手牌舍弃至墓地。之后，各自从己方牌组抽取1张卡牌。
+  zh-CN: |-
+    ①：双方各自确认对手手牌，挑选其中1张舍弃。然后，双方各抽1张。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: DraggedDownintotheGrave-SBC2-NA-C-1E.png
+sets:
+  en:
+  - set_number: DR1-EN246
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-EN084
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCYW-EN174
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DPBC-EN029
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SR07-EN031
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SR13-EN031
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  - set_number: DCR-EN084
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: DCR-084
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: SBC2-ENF15
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE246
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-DE084
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCYW-DE174
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DPBC-DE029
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SR07-DE031
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SR13-DE031
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  - set_number: DCR-DE084
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP246
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: LCYW-SP174
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DPBC-SP029
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SR07-SP031
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SR13-SP031
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  - set_number: DCR-SP084
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR246
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-FR084
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCYW-FR174
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DPBC-FR029
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SR07-FR031
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SR13-FR031
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  - set_number: DCR-FR084
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT246
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-IT084
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCYW-IT174
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: DPBC-IT029
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SR07-IT031
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SR13-IT031
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  - set_number: DCR-IT084
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT246
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DPBC-PT029
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SR07-PT031
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SR13-PT031
+    set_name: 'Structure Deck: Dark World'
+    rarities:
+    - Common
+  - set_number: DCR-PT084
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 305-031
+    set_name: Threat of the Dark Demon World
+    rarities:
+    - Common
+  - set_number: EE1-JP246
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: DP16-JP028
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SR07-JP031
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+  - set_number: PGB1-JP044
+    set_name: Prismatic God Box
+    rarities:
+    - Millennium Rare
+  - set_number: SR13-JP031
+    set_name: "Structure Deck R: Devil's Gate"
+    rarities:
+    - Common
+  ko:
+  - set_number: DCR-KR084
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: HGP1-KR246
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: AE04-KR009
+    set_name: Advanced Event Pack 2014 Vol.2
+    rarities:
+    - Super Rare
+  - set_number: DP16-KR028
+    set_name: 'Duelist Pack: Battle City'
+    rarities:
+    - Common
+  - set_number: SR07-KR031
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+  - set_number: SR13-KR031
+    set_name: "Structure Deck R: Devil's Gate"
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD21-TC028
+    set_name: "Structure Deck: Devil's Gate"
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SGD1-SCD16
+    set_name: Classic Times Deck
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 11105
+master_duel_rarity: SR

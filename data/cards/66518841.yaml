@@ -1,0 +1,171 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7922
+password: 66518841
+name:
+  en: Prideful Roar
+  de: Stolzes Gebrüll
+  es: Rugido Orgulloso
+  fr: Rugissement d'Orgueil
+  it: Ruggito Orgoglioso
+  pt: Rugido Orgulhoso
+  ja: プライドの<ruby>咆<rt>ほう</rt></ruby><ruby>哮<rt>こう</rt></ruby>
+  ja_romaji: Puraido no Hōkō
+  ko: 프라이드의 포효
+  ko_rr:
+  zh-TW: 尊嚴的咆哮
+  zh-CN: 尊严的咆哮
+text:
+  en: |-
+    During damage calculation, if your monster battles an opponent's monster with a higher ATK: Pay LP equal to the difference in ATK; your monster gains ATK equal to that difference +300, during damage calculation only.
+  de: |-
+    Während der Schadensberechnung, falls dein Monster gegen ein Monster deines Gegners mit höheren ATK kämpft: Zahle LP in Höhe der Differenz der ATK; dein Monster erhält nur während der Schadensberechnung ATK in Höhe der Differenz +300.
+  es: |-
+    Durante el cálculo de daño, si tu monstruo batalla con un monstruo del adversario cuyo ATK es mayor: paga tantos LP como la diferencia entre los ATK; tu monstruo gana ATK igual a esa diferencia +300, sólo durante el cálculo de daño.
+  fr: |-
+    Durant le calcul des dommages, si votre monstre combat un monstre de l'adversaire avec une ATK supérieure : payez des LP égaux à la différence en ATK ; durant le calcul des dommages uniquement, votre monstre gagne une ATK égale à la différence +300.
+  it: |-
+    Durante il calcolo dei danni, se un tuo mostro combatte con un mostro dell'avversario con un ATK superiore al suo: paga LP pari alla differenza in ATK; il tuo mostro guadagna ATK pari a quella differenza +300, solamente durante il calcolo dei danni.
+  pt: |-
+    Durante o cálculo de dano, se um monstro seu batalhar um monstro do oponente com um maior ATK: pague PV igual à diferença de ATK; seu monstro ganha ATK igual à diferença +300, apenas durante o cálculo de dano.
+  ja: |-
+    戦闘ダメージ計算時、自分のモンスターの攻撃力が相手モンスターより低い場合、その攻撃力の差分のライフポイントを払って発動する。ダメージ計算時のみ、自分のモンスターの攻撃力は相手モンスターとの攻撃力の差の数値＋３００ポイントアップする。
+  ko: |-
+    전투 데미지 계산시, 자신의 몬스터 공격력이 상대 몬스터보다 낮을 경우, 그 공격력의 차만큼 라이프 포인트를 지불하고 발동한다. 데미지 계산시에만 자신의 몬스터 공격력은, 상대 몬스터와의 공격력 차만큼의 수치 ＋ 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    战斗伤害计算时，自己怪兽的攻击力比对方怪兽低的场合，支付那个攻击力差的数值的基本分发动。只在伤害计算时，自己怪兽的攻击力上升和对方怪兽的攻击力差的数值＋300。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: PridefulRoar-SS05-EN-C-1E.png
+sets:
+  en:
+  - set_number: CSOC-EN067
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: BP01-EN100
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-EN199
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SS05-ENB30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  - set_number: DT02-EN097
+    set_name: Duel Terminal 2
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: CSOC-DE067
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: BP01-DE100
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-DE199
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SS05-DEB30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  es:
+  - set_number: CSOC-SP067
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: BP01-SP100
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-SP199
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SS05-SPB30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  fr:
+  - set_number: CSOC-FR067
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: BP01-FR100
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-FR199
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SS05-FRB30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  it:
+  - set_number: CSOC-IT067
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: BP01-IT100
+    set_name: 'Battle Pack: Epic Dawn'
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-IT199
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SS05-ITB30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  pt:
+  - set_number: BP02-PT199
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: SS05-PTB30
+    set_name: 'Speed Duel Starter Decks: Twisted Nightmares'
+    rarities:
+    - Common
+  ja:
+  - set_number: CSOC-JP067
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+  - set_number: DT04-JP047
+    set_name: Duel Terminal - Demon Roar God Revival!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  ko:
+  - set_number: CSOC-KR067
+    set_name: Crossroads of Chaos
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 28310
+master_duel_rarity: R

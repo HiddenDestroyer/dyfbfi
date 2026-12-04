@@ -1,0 +1,106 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6913
+password: 98666339
+name:
+  en: Dimensional Inversion
+  de: Dimensionsumkehrung
+  es: Inversión Dimensional
+  fr: Inversion Dimensionnelle
+  it: Inversione Dimensionale
+  pt: Inversão Dimensional
+  ja: リバースディメンション
+  ja_romaji: Ribāsu Dimenshon
+  ko: 리버스 디멘션
+  ko_rr:
+  zh-TW: 反轉次元
+  zh-CN: 反转次元
+text:
+  en: |-
+    Activate only when a monster(s) you own is removed from play by an opponent's effect. Special Summon 1 of those monsters.
+  de: |-
+    Aktiviere diese Karte nur, wenn ein oder mehrere Monster, die du besitzt, durch einen Effekt deines Gegners aus dem Spiel entfernt werden. Beschwöre 1 dieser Monster als Spezialbeschwörung.
+  es: |-
+    Activa esta carta sólo cuando un monstruo que te pertenezca sea retirado del juego por un efecto de tu adversario. Invoca mediante una Invocación Especial a ese monstruo.
+  fr: |-
+    Activable uniquement lorsqu'un (ou plusieurs) monstre(s) vous appartenant est(sont) retiré(s) du jeu par un effet de l'adversaire. Invoquez Spécialement 1 de ces monstres.
+  it: |-
+    Attiva solo quando uno o più mostri che controlli vengono rimossi dal gioco dall'effetto di un avversario. Evoca tramite Evocazione Speciale 1 di quei mostri.
+  pt:
+  ja: |-
+    元々の持ち主が自分であるモンスターが相手の効果によってゲームから除外された時に発動する事ができる。そのモンスター１体を自分フィールド上に特殊召喚する。
+  ko: |-
+    원래 주인이 자신인 몬스터가 상대의 효과에 의해서 게임에서 제외되었을 때 발동할 수 있다. 그 몬스터 1장을 자신 필드 위에 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    原本持有者是自己的怪兽被对方的效果从游戏中除外时才能发动。那1只怪兽在自己场上特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DimensionalInversion-CP07-EN-C-UE.png
+sets:
+  en:
+  - set_number: CDIP-EN052
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: CP07-EN018
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  de:
+  - set_number: CDIP-DE052
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: CP07-DE018
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  es:
+  - set_number: CDIP-SP052
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+    - Ultimate Rare
+  fr:
+  - set_number: CDIP-FR052
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: CP07-FR018
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  it:
+  - set_number: CDIP-IT052
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: CP07-IT018
+    set_name: 'Champion Pack: Game Seven'
+    rarities:
+    - Common
+  ja:
+  - set_number: CDIP-JP052
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+  ko:
+  - set_number: CDIP-KR052
+    set_name: Cyberdark Impact
+    rarities:
+    - Rare
+  - set_number: ESP1-KR053
+    set_name: Expansion Pack Vol.1
+    rarities:
+    - Ultra Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 18557
+master_duel_rarity: N

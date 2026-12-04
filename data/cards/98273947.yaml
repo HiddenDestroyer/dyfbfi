@@ -1,0 +1,150 @@
+konami_id: 7754
+password: 98273947
+name:
+  en: Graceful Revival
+  de: Anmutige Wiederbelebung
+  es: Reanimación Grácil
+  fr: Résurrection Angélique
+  it: Rinascita Generosa
+  pt: Renascimento Gracioso
+  ja: エンジェル・リフト
+  ja_romaji: Enjeru Rifuto
+  ko: 엔젤 리프트
+  ko_rr:
+  zh-TW: 天使升降
+  zh-CN: 天使升降
+text:
+  en: |-
+    Activate this card by targeting 1 Level 2 or lower monster in your Graveyard; Special Summon that target in Attack Position. When this card leaves the field, destroy that monster. When that monster leaves the field, destroy this card.
+  de: |-
+    Aktiviere diese Karte, indem du 1 Monster der Stufe 2 oder niedriger in deinem Friedhof wählst; beschwöre das gewählte Ziel als Spezialbeschwörung in die Angriffsposition. Wenn diese Karte das Spielfeld verlässt, zerstöre das Monster. Wenn das Monster das Spielfeld verlässt, zerstöre diese Karte.
+  es: |-
+    Activa esta carta seleccionando 1 monstruo de Nivel 2 o menor en tu Cementerio; Invoca ese objetivo de Modo Especial en Posición de Ataque. Cuando esta carta deja el Campo, destruye ese monstruo. Cuando ese monstruo deja el Campo, destruye esta carta.
+  fr: |-
+    Activez cette carte en ciblant 1 monstre de max. Niveau 2 monstre dans votre Cimetière ; Invoquez Spécialement la cible en Position d'Attaque. Lorsque cette carte quitte le Terrain, détruisez le monstre. Lorsque le monstre quitte le Terrain, détruisez cette carte.
+  it: |-
+    Attiva scegliendo come bersaglio 1 mostro di Livello 2 o inferiore nel tuo Cimitero; Evoca Specialmente quel bersaglio in Posizione di Attacco. Quando questa carta lascia il Terreno, distruggi quel mostro. Quando quel mostro lascia il Terreno, distruggi questa carta.
+  pt: |-
+    Ative este card ao escolher 1 monstro de Nível 2 ou menos no seu Cemitério; Invoque o alvo por Invocação-Especial em Posição de Ataque. Quando este card deixar o campo, destrua esse monstro. Quando esse monstro deixar o campo, destrua este card.
+  ja: |-
+    自分の墓地のレベル２以下のモンスター１体を選択し、表側攻撃表示で特殊召喚する。このカードがフィールド上から離れた時、そのモンスターを破壊する。そのモンスターがフィールド上から離れた時、このカードを破壊する。
+  ko: |-
+    자신의 묘지에 존재하는 레벨 2 이하의 몬스터 1장을 선택하고, 공격 표시로 특수 소환한다. 이 카드가 필드 위에 존재하지 않게 되었을 때, 그 몬스터를 파괴한다. 그 몬스터가 필드 위에서 벗어났을 때, 이 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    选择自己墓地1只2星以下的怪兽，表侧攻击表示特殊召唤。这张卡从场上离开时，那只怪兽破坏。那只怪兽从场上离开时，这张卡破坏。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: GracefulRevival-DE03-JP-C.png
+  illustration: GracefulRevival-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: GracefulRevival-LC5D-EN-C-1E.png
+  illustration: GracefulRevival-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: TDGS-EN064
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: DP08-EN022
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: LC5D-EN052
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: TDGS-DE064
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: DP08-DE022
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: LC5D-DE052
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: TDGS-SP064
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: DP08-SP022
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: LC5D-SP052
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: TDGS-FR064
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: DP08-FR022
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: LC5D-FR052
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: TDGS-IT064
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: DP08-IT022
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: LC5D-IT052
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT052
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: TDGS-JP064
+    set_name: The Duelist Genesis
+    rarities:
+    - Super Rare
+  - set_number: DP08-JP022
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: YSD5-JP038
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  - set_number: DE03-JP028
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: TDGS-KR064
+    set_name: The Duelist Genesis
+    rarities:
+    - Super Rare
+  - set_number: DP08-KR022
+    set_name: 'Duelist Pack: Yusei'
+    rarities:
+    - Common
+  - set_number: YSD5-KR038
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 24669
+master_duel_rarity: R

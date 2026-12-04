@@ -1,0 +1,111 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5403
+password: 29389368
+name:
+  en: Nutrient Z
+  de: Nährmittel Z
+  es: Nutriente Z
+  fr: Ration Z
+  it: Nutriente Z
+  pt: Nutriente Z
+  ja: <ruby>体<rt>たい</rt></ruby><ruby>力<rt>りょく</rt></ruby><ruby>増<rt>ぞう</rt></ruby><ruby>強<rt>きょう</rt></ruby><ruby>剤<rt>ざい</rt></ruby>スーパーＺ
+  ja_romaji: Tairyoku Zōkyōzai Sūpā Zetto
+  ko: 체력 증강제 슈퍼 Z
+  ko_rr:
+  zh-TW: 體力增強劑 超級Z
+  zh-CN: 体力增强剂 超级Z
+text:
+  en: |-
+    During damage calculation, when you are about to take 2000 or more battle damage: Gain 4000 LP first.
+  de: |-
+    Während der Schadensberechnung, wenn du gleich 2000 oder mehr Kampfschaden erhältst: Du erhältst zuerst 4000 LP.
+  es: |-
+    Durante el cálculo de daño, cuando estés a punto de recibir 2000 o más puntos de daño de batalla: primero, gana 4000 LP.
+  fr: |-
+    Durant le calcul des dommages, lorsque vous allez recevoir min. 2000 points de dommages de combat : gagnez d'abord 4000 LP.
+  it: |-
+    Durante il calcolo dei danni, quando stai per subire 2000 o più danni da combattimento: guadagni prima 4000 LP.
+  pt: |-
+    Durante o cálculo de dano, quando você estiver prestes a sofrer 2000 ou mais de dano de batalha: antes, ganhe 4000 PV.
+  ja: |-
+    ①：自分が２０００以上の戦闘ダメージを受ける場合、そのダメージ計算時に発動できる。自分は４０００ＬＰ回復する。
+  ko: |-
+    ①: 자신이 2000 이상의 전투 데미지를 받을 경우, 그 데미지 계산시에 발동할 수 있다. 자신은 4000 LP를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己受到2000以上的战斗伤害的场合，那次伤害计算时才能发动。自己回复4000基本分。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: NutrientZ-OP08-EN-C-UE.png
+sets:
+  en:
+  - set_number: LOD-EN096
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: OP08-EN024
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  - set_number: LOD-096
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: OP08-DE024
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  es:
+  - set_number: OP08-SP024
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  fr:
+  - set_number: OP08-FR024
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  it:
+  - set_number: OP08-IT024
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  pt:
+  - set_number: OP08-PT024
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  ja:
+  - set_number: MA-48
+    set_name: Mythological Age
+    rarities:
+    - Common
+  - set_number: DL5-087
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: SJ2-051
+    set_name: 'Structure Deck: Joey Volume 2'
+    rarities:
+    - Common
+  - set_number: AT06-JP008
+    set_name: Advanced Tournament Pack 2014 Vol.2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR096
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: AE05-KR019
+    set_name: Advanced Event Pack 2014 Vol.3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10177
+master_duel_rarity: N

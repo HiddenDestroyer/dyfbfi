@@ -1,0 +1,148 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 13630
+password: 84640866
+name:
+  en: Network Trap Hole
+  de: Netzwerk-Fallgrube
+  es: Agujero Trampa de la Red
+  fr: Trappe du Réseau
+  it: Buco Trappola Network
+  pt: Buraco Armadilha da Rede
+  ja: <ruby>電<rt>でん</rt></ruby><ruby>網<rt>もう</rt></ruby>の<ruby>落<rt>お</rt></ruby>とし<ruby>穴<rt>あな</rt></ruby>
+  ja_romaji: Denmō no Otoshiana
+  ko: 전망의 함정 속으로
+  ko_rr:
+  zh-TW: 電網的落穴
+  zh-CN: 电网落穴
+text:
+  en: |-
+    When your opponent Special Summons a monster(s) from the Main Deck or GY: Banish it face-down.
+  de: |-
+    Wenn dein Gegner ein oder mehr Monster als Spezialbeschwörung vom Main Deck oder Friedhof beschwört: Verbanne sie verdeckt.
+  es: |-
+    Cuando tu adversario Invoca de Modo Especial, desde su Deck Principal o su Cementerio, uno o más monstruos: destiérralos boca abajo.
+  fr: |-
+    Lorsque votre adversaire Invoque Spécialement un ou plusieurs monstres depuis le Main Deck ou Cimetière : bannissez-les face verso.
+  it: |-
+    Quando il tuo avversario Evoca Specialmente uno o più mostri dal Main Deck o Cimitero: bandiscili coperti.
+  pt: |-
+    Quando seu oponente Invocar um ou mais monstros por Invocação-Especial do Deck Principal ou Cemitério: bana-os com a face para baixo.
+  ja: |-
+    ①：相手がデッキ・墓地からモンスターを特殊召喚した時に発動できる。そのモンスターを裏側表示で除外する。
+  ko: |-
+    ①: 상대가 덱 / 묘지에서 몬스터를 특수 소환했을 때에 발동할 수 있다. 그 몬스터를 뒷면 표시로 제외한다.
+  zh-TW:
+  zh-CN: |-
+    ①：对手从牌组・墓地将怪兽特殊召唤时可以发动。将该怪兽以里侧表示除外。
+card_type: Trap
+property: Normal
+series:
+- Trap Hole
+images:
+- index: 1
+  image: NetworkTrapHole-OP21-EN-C-UE.png
+sets:
+  en:
+  - set_number: FLOD-EN076
+    set_name: Flames of Destruction
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-EN050
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: OP21-EN025
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  de:
+  - set_number: FLOD-DE076
+    set_name: Flames of Destruction
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-DE050
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: OP21-DE025
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  es:
+  - set_number: FLOD-SP076
+    set_name: Flames of Destruction
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-SP050
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: OP21-SP025
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  fr:
+  - set_number: FLOD-FR076
+    set_name: Flames of Destruction
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-FR050
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: OP21-FR025
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  it:
+  - set_number: FLOD-IT076
+    set_name: Flames of Destruction
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-IT050
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: OP21-IT025
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  pt:
+  - set_number: FLOD-PT076
+    set_name: Flames of Destruction
+    rarities:
+    - Ultra Rare
+  - set_number: MP19-PT050
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: OP21-PT025
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  ja:
+  - set_number: FLOD-JP076
+    set_name: Flames of Destruction
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: 20TP-JP415
+    set_name: Tournament Pack 2020 Vol.4
+    rarities:
+    - Common
+  ko:
+  - set_number: FLOD-KR076
+    set_name: Flames of Destruction
+    rarities:
+    - Super Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: MGP2-SC047
+    set_name: Mega Pack 02
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 546927
+master_duel_rarity: R

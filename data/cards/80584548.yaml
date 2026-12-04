@@ -1,0 +1,110 @@
+konami_id: 13793
+password: 80584548
+name:
+  en: Ballista Squad
+  de: Ballistentrupp
+  es: Escuadrón de Ballista
+  fr: Unité de Baliste
+  it: Squadra Ballista
+  pt: Pelotão de Balistas
+  ja: <ruby>弩<rt>ど</rt></ruby><ruby>弓<rt>きゅう</rt></ruby><ruby>部<rt>ぶ</rt></ruby><ruby>隊<rt>たい</rt></ruby>
+  ja_romaji: Dokyū Butai
+  ko: 궁수부대
+  ko_rr: Gungsubudae
+  zh-TW: 弩弓部隊
+  zh-CN: 弩弓部队
+text:
+  en: |-
+    Tribute 1 monster, then target 1 card your opponent controls; destroy it.
+  de: |-
+    Biete 1 Monster als Tribut an und wähle dann 1 Karte, die dein Gegner kontrolliert; zerstöre sie.
+  es: |-
+    Sacrifica 1 monstruo, y después selecciona 1 carta que controle tu adversario; destrúyela.
+  fr: |-
+    Sacrifiez 1 monstre, puis ciblez 1 carte contrôlée par votre adversaire ; détruisez-la.
+  it: |-
+    Offri come Tributo 1 mostro, poi scegli come bersaglio 1 carta controllata dal tuo avversario; distruggila.
+  pt: |-
+    Ofereça 1 monstro como Tributo e, depois, escolha 1 card que seu oponente controla; destrua-o.
+  ja: |-
+    ①：自分フィールドのモンスター１体をリリースし、相手フィールドのカード１枚を対象として発動できる。そのカードを破壊する。
+  ko: |-
+    ①: 자신 필드의 몬스터 1장을 릴리스하고, 상대 필드의 카드 1장을 대상으로 하여 발동할 수 있다. 그 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：把自己场上1只怪兽解放，以对方场上1张卡为对象才能发动。那张卡破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: BallistaSquad-MP19-EN-C-1E.png
+sets:
+  en:
+  - set_number: CYHO-EN077
+    set_name: Cybernetic Horizon
+    rarities:
+    - Common
+  - set_number: MP19-EN132
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: CYHO-DE077
+    set_name: Cybernetic Horizon
+    rarities:
+    - Common
+  - set_number: MP19-DE132
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: CYHO-SP077
+    set_name: Cybernetic Horizon
+    rarities:
+    - Common
+  - set_number: MP19-SP132
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: CYHO-FR077
+    set_name: Cybernetic Horizon
+    rarities:
+    - Common
+  - set_number: MP19-FR132
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: CYHO-IT077
+    set_name: Cybernetic Horizon
+    rarities:
+    - Common
+  - set_number: MP19-IT132
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: CYHO-PT077
+    set_name: Cybernetic Horizon
+    rarities:
+    - Common
+  - set_number: MP19-PT132
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: CYHO-JP077
+    set_name: Cybernetic Horizon
+    rarities:
+    - Common
+  ko:
+  - set_number: CYHO-KR077
+    set_name: Cybernetic Horizon
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 556172
+master_duel_rarity: R

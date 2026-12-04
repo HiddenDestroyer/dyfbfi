@@ -1,0 +1,187 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4986
+password: 98299011
+name:
+  en: Gift of The Mystical Elf
+  de: Gabe der Mystischen Elfe
+  es: Don del Duende Místico
+  fr: Cadeau de l'Elfe Mystique
+  it: Dono dell'Elfo Mistico
+  pt: Presente da Elfa Mística
+  ja: ホーリー・エルフの<ruby>祝<rt>しゅく</rt></ruby><ruby>福<rt>ふく</rt></ruby>
+  ja_romaji: Hōrī Erufu no Shukufuku
+  ko: 홀리 엘프의 축복
+  ko_rr:
+  zh-TW: 神聖精靈的祝福
+  zh-CN: 神圣精灵的祝福
+text:
+  en: |-
+    Gain 300 LP for each monster on the field.
+  de: |-
+    Erhöhe deine Life Points für jedes Monster auf dem Spielfeld um 300 Punkte.
+  es: |-
+    Aumenta tus Life Points en 300 puntos por cada monstruo en el Campo.
+  fr: |-
+    Augmentez vos Life Points de 300 points pour chaque monstre sur le Terrain.
+  it: |-
+    Aumenta i tuoi Life Points di 300 punti per ogni mostro sul Terreno.
+  pt: |-
+    Aumente seus PV em 300 para cada monstro no campo.
+  ja: |-
+    ①：自分はフィールドのモンスターの数×３００ＬＰ回復する。
+  ko: |-
+    필드 위에 존재하는 몬스터 1장당 300 라이프 포인트를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    自己回复场上存在的怪兽数量×300基本分。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: GiftofTheMysticalElf-KC01-EN-UR-UE.png
+sets:
+  en:
+  - set_number: SKE-044
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-EN073
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-EN009
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  - set_number: PSV-EN009
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: KC01-EN054
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  - set_number: PSV-009
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  - set_number: PSV-E009
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  de:
+  - set_number: PSV-G009
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  - set_number: SKE-DE044
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-DE073
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-DE009
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: SKE-SP044
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-SP073
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-SP009
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: SDP-F009
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  - set_number: SKE-FR044
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: PSV-FR009
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDF-I009
+    set_name: Pharaoh's Servant
+    rarities:
+    - Short Print
+  - set_number: SKE-IT044
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: PSV-IT009
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: SKE-PT044
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: PSV-PT009
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: CA-09
+    set_name: Curse of Anubis (set)
+    rarities:
+    - Common
+  - set_number: KA-31
+    set_name: 'Structure Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: DL1-097
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: SK2-055
+    set_name: 'Structure Deck: Kaiba Volume 2'
+    rarities:
+    - Common
+  - set_number: BE1-JP073
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP066
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  - set_number: KC01-JP054
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  - set_number: YAS3-JP031
+    set_name: 'Original Artwork Duel Set: Kaiba'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: PSV-K009
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: SKE-KR044
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: BP1-KR073
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 4821
+master_duel_rarity: N

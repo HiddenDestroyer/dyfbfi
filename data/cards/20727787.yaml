@@ -1,0 +1,98 @@
+konami_id: 5683
+password: 20727787
+name:
+  en: Disarmament
+  de: Entwaffnung
+  es: Desarmamiento
+  fr: Désarmement
+  it: Disarmo
+  pt: Desarmamento
+  ja: <ruby>武<rt>ぶ</rt></ruby><ruby>装<rt>そう</rt></ruby><ruby>解<rt>かい</rt></ruby><ruby>除<rt>じょ</rt></ruby>
+  ja_romaji: Busō Kaijo
+  ko: 무장 해제
+  ko_rr:
+  zh-TW: 武裝解除
+  zh-CN: 武装解除
+text:
+  en: |-
+    Destroy all Equip Cards on the field.
+  de: |-
+    Zerstöre alle Ausrüstungskarten auf dem Spielfeld.
+  es: |-
+    Destruye todas las Cartas de Equipo en el Campo.
+  fr: |-
+    Détruisez toutes les Cartes d'Équipement sur le Terrain.
+  it: |-
+    Distruggi tutte le Carte Equipaggiamento sul Terreno.
+  pt: |-
+    Destrúa todos os Card de Equipamento no Campo.
+  ja: |-
+    フィールド上の装備カードを全て破壊する。
+  ko: |-
+    필드 위의 장착 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    场上的装备卡全部破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: Disarmament-DR1-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR1-EN157
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: MFC-102
+    set_name: Magician's Force
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE157
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP157
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR157
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT157
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT157
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  ja:
+  - set_number: 303-048
+    set_name: Champion of Black Magic
+    rarities:
+    - Common
+  - set_number: EE1-JP157
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR102
+    set_name: Magician's Force
+    rarities:
+    - Common
+  - set_number: HGP1-KR157
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 13059
+master_duel_rarity: N

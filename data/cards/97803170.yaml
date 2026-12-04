@@ -1,0 +1,117 @@
+konami_id: 13446
+password: 97803170
+name:
+  en: Call of the Archfiend
+  de: Ruf des Erzunterweltlers
+  es: Llamada del Archidemonio
+  fr: Appel de l'Archdémon
+  it: Richiamo dell'Arcidemone
+  pt: Chamado do Arquidemônio
+  ja: デーモンの<ruby>呼<rt>よ</rt></ruby>び<ruby>声<rt>ごえ</rt></ruby>
+  ja_romaji: Dēmon no Yobigoe
+  ko: 데몬이 부르는 소리
+  ko_rr:
+  zh-TW: 惡魔的呼聲
+  zh-CN: 恶魔的呼唤
+text:
+  en: |-
+    You can target 1 Level 5 or higher Fiend monster in your GY; discard 1 Fiend monster, and if you do, Special Summon the targeted monster. You can only use this effect of "Call of the Archfiend" once per turn.
+  de: |-
+    Du kannst 1 Unterweltler-Monster der Stufe 5 oder höher in deinem Friedhof wählen; wirf 1 Unterweltler-Monster ab und falls du dies tust, beschwöre das als Ziel gewählte Monster als Spezialbeschwörung. Du kannst diesen Effekt von „Ruf des Erzunterweltlers“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Puedes seleccionar 1 monstruo Demonio de Nivel 5 o mayor en tu Cementerio; descarta 1 monstruo Demonio y, si lo haces, Invoca de Modo Especial al monstruo seleccionado. Sólo puedes usar este efecto de "Llamada del Archidemonio" una vez por turno.
+  fr: |-
+    Vous pouvez cibler 1 monstre Démon de min. Niveau 5 dans votre Cimetière ; défaussez 1 monstre Démon, et si vous le faites, Invoquez Spécialement le monstre ciblé. Vous ne pouvez utiliser cet effet de "Appel de l'Archdémon" qu'une fois par tour.
+  it: |-
+    Puoi scegliere come bersaglio 1 mostro Demone di Livello 5 o superiore nel tuo Cimitero; scarta 1 mostro Demone e, se lo fai, Evoca Specialmente il mostro scelto come bersaglio. Puoi utilizzare questo effetto di "Richiamo dell'Arcidemone" una sola volta per turno.
+  pt: |-
+    Você pode escolher 1 monstro Demônio de Nível 5 ou mais no seu Cemitério; descarte 1 monstro Demônio e, se isso acontecer, Invoque por Invocação-Especial o monstro escolhido. Você só pode usar este efeito de "Chamado do Arquidemônio" uma vez por turno.
+  ja: |-
+    このカード名の①の効果は１ターンに１度しか使用できない。①：自分の墓地のレベル５以上の悪魔族モンスター１体を対象として発動できる。手札から悪魔族モンスター１体を捨て、対象のモンスターを特殊召喚する。
+  ko: |-
+    이 카드명의 ①의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 자신 묘지의 레벨 5 이상의 악마족 몬스터 1장을 대상으로 하고 발동할 수 있다. 패에서 악마족 몬스터 1장을 버리고, 대상 몬스터를 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的①效果1回合仅可使用1次。①：以自己墓地的1只等级5以上的恶魔族怪兽为对象可以发动。从手牌挑选1只恶魔族怪兽舍弃，将对象怪兽特殊召唤。
+card_type: Trap
+property: Continuous
+series:
+- Archfiend
+images:
+- index: 1
+  image: CalloftheArchfiend-MP18-EN-C-1E.png
+sets:
+  en:
+  - set_number: EXFO-EN075
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-EN219
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: EXFO-DE075
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-DE219
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: EXFO-SP075
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-SP219
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: EXFO-FR075
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-FR219
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: EXFO-IT075
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-IT219
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: EXFO-PT075
+    set_name: Extreme Force
+    rarities:
+    - Common
+  - set_number: MP18-PT219
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: EXFO-JP075
+    set_name: Extreme Force
+    rarities:
+    - Rare
+  ko:
+  - set_number: EXFO-KR075
+    set_name: Extreme Force
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: WPS2-SC094
+    set_name: World Premiere Pack 2025
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 531590
+master_duel_rarity: N

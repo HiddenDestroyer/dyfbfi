@@ -1,0 +1,238 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7073
+password: 95326659
+name:
+  en: Crystal Beacon
+  de: Kristallleuchtfeuer
+  es: Faro de Cristal
+  fr: Balise de Cristal
+  it: Tentazione Cristallo
+  pt: Farol Cristalino
+  ja: <ruby>宝<rt>ほう</rt></ruby><ruby>玉<rt>ぎょく</rt></ruby>の<ruby>導<rt>みちび</rt></ruby>き
+  ja_romaji: Hōgyoku no Michibiki
+  ko: 보옥의 인도
+  ko_rr: Book-ui Indo
+  zh-TW: 寶玉的指引
+  zh-CN: 宝玉的指引
+text:
+  en: |-
+    Special Summon 1 "Crystal Beast" monster from your Deck. You must have 2 or more "Crystal Beast" cards in your Spell & Trap Zone to activate and to resolve this effect.
+  de: |-
+    Beschwöre 1 „Kristallungeheuer“-Monster als Spezialbeschwörung von deinem Deck. Du musst 2 oder mehr „Kristallungeheuer“-Karten in deiner Zauber- & Fallenzone haben, um diesen Effekt zu aktivieren und aufzulösen.
+  es: |-
+    Invoca de Modo Especial, desde tu Deck, 1 monstruo "Bestia de Cristal". Debes tener 2 o más cartas "Bestia de Cristal" en tu Zona de Magia y Trampas para activar y resolver este efecto.
+  fr: |-
+    Invoquez Spécialement 1 monstre "Bête Cristalline" depuis votre Deck. Vous devez avoir min. 2 cartes "Bête Cristalline" dans votre Zone Magie & Piège pour activer et résoudre cet effet.
+  it: |-
+    Evoca Specialmente 1 mostro "Bestia Cristallo" dal tuo Deck. Devi avere 2 o più carte "Bestia Cristallo" nella tua Zona Magie & Trappole per attivare e risolvere questo effetto.
+  pt: |-
+    Invoque por Invocação-Especial 1 monstro "Fera Cristalina" do seu Deck. Você deve ter 2 ou mais cards "Fera Cristalina" na sua Zona de Magias & Armadilhas para ativar e resolver este efeito.
+  ja: |-
+    ①：デッキから「宝玉獣」モンスター１体を特殊召喚する。この効果は自分の魔法＆罠ゾーンに「宝玉獣」カードが２枚以上存在する場合に発動と処理ができる。
+  ko: |-
+    ①: 덱에서 "보옥수" 몬스터 1장을 특수 소환한다. 이 효과는 자신의 마법 & 함정 존에 "보옥수" 카드가 2장 이상 존재할 경우에 발동과 처리를 할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    自己的魔法与陷阱卡区域有名字带有「宝玉兽」的卡2张以上存在的场合，从卡组把1只名字带有「宝玉兽」的怪兽特殊召唤。
+card_type: Spell
+property: Normal
+series:
+- Crystal
+images:
+- index: 1
+  image: CrystalBeacon-SDCB-EN-C-1E.png
+sets:
+  en:
+  - set_number: FOTB-EN032
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: HL05-EN003
+    set_name: Hobby League 5 participation card C
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: DP07-EN013
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: LCGX-EN163
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-EN048
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDS1-EN102
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-ENI18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-EN020
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  de:
+  - set_number: FOTB-DE032
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-DE013
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: LCGX-DE163
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-DE048
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDS1-DE102
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-DEI18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-DE020
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  es:
+  - set_number: FOTB-SP032
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-SP013
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: RYMP-SP048
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDS1-SP102
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-SPI18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-SP020
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  fr:
+  - set_number: FOTB-FR032
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-FR013
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: RYMP-FR048
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDS1-FR102
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-FRI18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-FR020
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  it:
+  - set_number: FOTB-IT032
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-IT013
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: LCGX-IT163
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-IT048
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDS1-IT102
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-ITI18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-IT020
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  pt:
+  - set_number: LDS1-PT102
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-PTI18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-PT020
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  ja:
+  - set_number: FOTB-JP032
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-JP015
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: DE01-JP139
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  - set_number: SD44-JP020
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+  ko:
+  - set_number: FOTB-KR032
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-KR015
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: PC02-KR062
+    set_name: Precious Pack Volume 2
+    rarities:
+    - Common
+  - set_number: SD44-KR020
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 20990
+master_duel_rarity: N

@@ -1,0 +1,240 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4964
+password: 17449108
+name:
+  en: Nobleman of Extermination
+  de: Adliger der Vernichtung
+  es: Noble de Exterminio
+  fr: Seigneur de l'Extermination
+  it: Nobiluomo dello Sterminio
+  pt: O Nobre da Exterminação
+  ja: <ruby>撲<rt>ぼく</rt></ruby><ruby>滅<rt>めつ</rt></ruby>の<ruby>使<rt>し</rt></ruby><ruby>徒<rt>と</rt></ruby>
+  ja_romaji: Bokumetsu no Shito
+  ko: 박멸의 사도
+  ko_rr:
+  zh-TW: 撲滅之使徒
+  zh-CN: 扑灭之使徒
+text:
+  en: |-
+    Target 1 face-down Spell/Trap on the field; destroy that target, and if you do, banish it, then, if it was a Trap, each player reveals their Main Deck, then banishes all cards from it with that card's name.
+  de: |-
+    Wähle 1 verdeckte/n Zauber/Falle auf dem Spielfeld; zerstöre jenes gewählte Ziel und falls du dies tust, verbanne es, dann, falls es eine Falle war, zeigt jeder Spieler sein Main Deck vor, dann verbannt er alle Karten mit dem Namen jener Karte davon.
+  es: |-
+    Selecciona 1 Mágica/Trampa boca abajo en el Campo; destruye ese objetivo y, si lo haces, destiérralo y después, si era una Trampa, cada jugador muestra su Deck Principal, y después destierra de éste todas las cartas con el nombre de esa carta.
+  fr: |-
+    Ciblez 1 Magie/Piège face verso sur le Terrain ; détruisez la cible, et si vous le faites, bannissez-la, puis, si c'était un Piège, chaque joueur révèle son Main Deck, puis en bannit toutes les cartes du nom de la carte.
+  it: |-
+    Scegli come bersaglio 1 Magia/Trappola coperta sul Terreno; distruggi quel bersaglio e, se lo fai, bandiscilo, poi, se era una Trappola, ogni giocatore rivela il suo Main Deck, poi bandisce da esso tutte le carte con il nome di quella carta.
+  pt: |-
+    Escolha 1 Magia/Armadilha com a face para baixo no campo; destrua o alvo e, se isso acontecer, bana-o e, depois, se era uma Armadilha, cada duelista revela seu Deck Principal e, depois, bane todos os cards dali com o nome desse card.
+  ja: |-
+    フィールド上にセットされた魔法・罠カード１枚を選択して破壊し、ゲームから除外する。それが罠カードだった場合、お互いのデッキを確認し、同名カードを全てゲームから除外する。
+  ko: |-
+    뒷면 표시의 마법 또는 함정 카드 1장을 파괴하여 게임에서 제외한다. 만약 그것이 함정 카드였을 경우 서로의 덱을 확인하여, 파괴한 함정 카드와 같은 이름의 카드를 전부 게임에서 제외한다. 그 후 덱을 셔플한다.
+  zh-TW:
+  zh-CN: |-
+    选择场上盖放的1张魔法·陷阱卡破坏并从游戏中除外。那是陷阱卡的场合，把双方卡组确认，同名卡全部从游戏中除外。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: NoblemanofExtermination-STP6-EN-C-UE.png
+sets:
+  en:
+  - set_number: DB1-EN089
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-EN035
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: DL11-EN015
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: SBCB-EN117
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: PSV-EN035
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: STP6-EN026
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: PSV-035
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: TP4-016
+    set_name: Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: DTP1-EN012
+    set_name: Duel Terminal - Preview Wave 1
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DTP1-EN012
+    set_name: Duel Terminal - Preview Wave 2
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DT01-EN038
+    set_name: Duel Terminal 1
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: PSV-E035
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  de:
+  - set_number: PSV-G035
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: DB1-DE089
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: DL11-DE015
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: SBCB-DE117
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: PSV-DE035
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: STP6-DE026
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  es:
+  - set_number: DB1-SP089
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: DL11-SP015
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: SBCB-SP117
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: PSV-SP035
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: STP6-SP026
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  fr:
+  - set_number: SDP-F035
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: DL11-FR015
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: SBCB-FR117
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: PSV-FR035
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: STP6-FR026
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  it:
+  - set_number: SDF-I035
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: DL11-IT015
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: SBCB-IT117
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: PSV-IT035
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: STP6-IT026
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  pt:
+  - set_number: PSV-PT035
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: STP6-PT026
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  ja:
+  - set_number: CA-36
+    set_name: Curse of Anubis (set)
+    rarities:
+    - Rare
+  - set_number: KA-27
+    set_name: 'Structure Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: DL1-124
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Rare
+  - set_number: BE1-JP089
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: DT01-JP038
+    set_name: Duel Terminal - Synchro Awakening!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: BE01-JP081
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Rare
+  - set_number: YAS3-JP027
+    set_name: 'Original Artwork Duel Set: Kaiba'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: PSV-K035
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: BP1-KR089
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: TP4-KR016
+    set_name: Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: ESP1-KR008
+    set_name: Expansion Pack Vol.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 5653
+master_duel_rarity: R

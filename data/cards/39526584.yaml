@@ -1,0 +1,85 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7234
+password: 39526584
+name:
+  en: Gift Card
+  de: Geschenkegutschein
+  es: Tarjeta de Regalo
+  fr: Coupon Cadeau
+  it: Carta Regalo
+  pt: Card de Presente
+  ja: ギフトカード
+  ja_romaji: Gifuto Kādo
+  ko: 기프트 카드
+  ko_rr:
+  zh-TW: 禮品卡
+  zh-CN: 礼品卡
+text:
+  en: |-
+    Your opponent gains 3000 Life Points.
+  de: |-
+    Dein Gegner erhält 3000 Life Points.
+  es: |-
+    Tu adversario gana 3000 Life Points.
+  fr: |-
+    Votre adversaire augmente ses Life Points de 3000 points.
+  it: |-
+    Il tuo avversario guadagna 3000 Life Points.
+  pt:
+  ja: |-
+    相手は３０００ライフポイント回復する。
+  ko: |-
+    상대는 3000 라이프 포인트를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    对方回复3000基本分。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: GiftCard-TAEV-EN-C-UE.png
+sets:
+  en:
+  - set_number: TAEV-EN078
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  de:
+  - set_number: TAEV-DE078
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  es:
+  - set_number: TAEV-SP078
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  fr:
+  - set_number: TAEV-FR078
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  it:
+  - set_number: TAEV-IT078
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  ja:
+  - set_number: TAEV-JP078
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: DE02-JP030
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: TAEV-KR078
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 512824
+master_duel_rarity: R

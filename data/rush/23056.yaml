@@ -1,0 +1,89 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23056
+name:
+  en: Lock Core the Mad Fiend of Despair
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>絶<rt>ぜつ</rt></ruby><ruby>望<rt>ぼう</rt></ruby><ruby>狂<rt>きょう</rt></ruby><ruby>魔<rt>ま</rt></ruby>ロック・コア
+  ja_romaji: Zetsubōkyōma Rokku Koa
+  ko: 절망광마 록 코어
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect_types:
+- Continuous
+effect:
+  en: |-
+    This card cannot be destroyed by card effects. This card cannot be Tributed for a Tribute Summon. Face-up non-Fiend Type monsters on your field lose 2000 ATK.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードは効果では破壊されない。このカードはアドバンス召喚のためにはリリースできない。自分フィールドの表側表示モンスター（悪魔族以外）の攻撃力は２０００ダウンする。
+  ko: |-
+    이 카드는 효과로는 파괴되지 않는다. 이 카드는 어드밴스 소환을 위해서는 릴리스할 수 없다. 자신 필드의 앞면 표시 몬스터(악마족 이외)의 공격력은 2000 내린다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Fiend / Fusion / Effect
+attribute: DARK
+level: 8
+atk: 3000
+def: 2400
+materials:
+  en: |-
+    "Dead Core the Mad Fiend of Despair" + "Dead Lock the Mad Fiend of Despair"
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    「絶望狂魔デッド・コア」＋「絶望狂魔デッド・ロック」
+  ko: |-
+    "절망광마 데드 코어" ＋ "절망광마 데드 록"
+  zh-TW:
+  zh-CN:
+series:
+- Mad Fiend of Despair
+images:
+- index: 1
+  image: LockCoretheMadFiendofDespair-RDORP4-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/ORP4-JP023
+    set_name: Over Rush Pack 4
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/ORP4-KR023
+    set_name: Over Rush Pack 4
+    rarities:
+    - Super Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1180070

@@ -1,0 +1,262 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10192
+password: 51405049
+name:
+  en: Where Arf Thou?
+  de: Wau bist du?
+  es: ¿Dónde Está Usted?
+  fr: Woùf es-tu ?
+  it: Dove Tu Abbai?
+  pt: Onde Estarás Tu?
+  ja: ワンチャン！？
+  ja_romaji: Wanchan!?
+  ko: 멍멍이!?
+  ko_rr: Eom-eom-i!?
+  zh-TW: 尋找小汪！？
+  zh-CN: 汪世一时！？
+text:
+  en: |-
+    If you control a Level 1 monster: Add 1 Level 1 monster from your Deck to your hand. During the End Phase of this turn, take 2000 damage if you did not Normal Summon the added monster, or a card with the same name, after activating this card.
+  de: |-
+    Falls du ein Monster der Stufe 1 kontrollierst: Füge deiner Hand 1 Monster der Stufe 1 von deinem Deck hinzu. Während der End Phase dieses Spielzugs erhältst du 2000 Schaden, falls du nicht das hinzugefügte Monster oder eine Karte mit demselben Namen als Normalbeschwörung beschworen hast, nachdem du diese Karte aktiviert hast.
+  es: |-
+    Si controlas un monstruo de Nivel 1: añade a tu mano 1 monstruo de Nivel 1 en tu Deck. Durante la End Phase de este turno, recibe 2000 puntos de daño si no Invocaste de Modo Normal el monstruo añadido, o una carta con el mismo nombre, después de activar esta carta.
+  fr: |-
+    Si vous contrôlez un monstre de Niveau 1 : ajoutez 1 monstre de Niveau 1 depuis votre Deck à votre main. Durant la End Phase de ce tour après avoir activé cette carte, recevez 2000 points de dommages si vous n'avez pas Invoqué Normalement le monstre ajouté ou une carte du même nom.
+  it: |-
+    Se controlli un mostro di Livello 1: aggiungi 1 mostro di Livello 1 dal tuo Deck alla tua mano. Durante la End Phase di questo turno, subisci 2000 danni se non hai Evocato Normalmente il mostro aggiunto, o una carta con lo stesso nome, dopo avere attivato questa carta.
+  pt: |-
+    Se você controlar um monstro de Nível 1: adicione 1 monstro de Nível 1 do seu Deck à sua mão. Durante a Fase Final deste turno, sofra 2000 de dano se você não Invocou por Invocação-Normal o monstro adicionado ou um card com o mesmo nome depois de ter ativado este card.
+  ja: |-
+    ①：自分フィールドにレベル１モンスターが存在する場合に発動できる。デッキからレベル１モンスター１体を手札に加え、このターン中、以下の効果を適用する。●自分がこの効果で手札に加えたモンスターまたはその同名カードの召喚に成功しない限り、エンドフェイズに自分は２０００ダメージを受ける。
+  ko: |-
+    ①: 자신 필드에 레벨 1 몬스터가 존재할 경우에 발동할 수 있다. 덱에서 레벨 1 몬스터 1장을 패에 넣고, 이 턴 중에, 이하의 효과를 적용한다. ●자신이 이 효과로 패에 넣은 몬스터 또는 그와 같은 이름의 카드의 일반 소환에 성공하지 않는 한, 엔드 페이즈에 자신은 2000 데미지를 받는다.
+  zh-TW: |-
+    我方場上存在等級1的怪獸的場合可發動。從牌組將1隻等級1怪獸加入手牌。此回合，以此效果無法成功召喚加入手牌的怪獸或同名卡的場合，結束階段時我方受到2000點傷害。
+  zh-CN: |-
+    ①：自己场上存在等级1怪兽的情况下可以发动。从牌组将1只等级1怪兽加入手牌，在此回合中适用以下效果。
+    ●只要自己未成功召唤以此效果加入手牌的怪兽或其同名卡，自己将在结束阶段受到2000伤害。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: WhereArfThou-JUSH-EN-R-1E.png
+sets:
+  en:
+  - set_number: REDU-EN062
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: LDK2-ENK29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDCL-EN031
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP13-EN010
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Super Rare
+  - set_number: SDFC-EN034
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: JUSH-EN028
+    set_name: Justice Hunters
+    rarities:
+    - Rare
+  de:
+  - set_number: REDU-DE062
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: LDK2-DEK29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDCL-DE031
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP13-DE010
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Super Rare
+  - set_number: SDFC-DE034
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: JUSH-DE028
+    set_name: Justice Hunters
+    rarities:
+    - Rare
+  es:
+  - set_number: REDU-SP062
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: LDK2-SPK29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDCL-SP031
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP13-SP010
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Super Rare
+  - set_number: SDFC-SP034
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: JUSH-SP028
+    set_name: Justice Hunters
+    rarities:
+    - Rare
+  fr:
+  - set_number: REDU-FR062
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: LDK2-FRK29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDCL-FR031
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP13-FR010
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Super Rare
+  - set_number: SDFC-FR034
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: JUSH-FR028
+    set_name: Justice Hunters
+    rarities:
+    - Rare
+  it:
+  - set_number: REDU-IT062
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: LDK2-ITK29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDCL-IT031
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP13-IT010
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Super Rare
+  - set_number: SDFC-IT034
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: JUSH-IT028
+    set_name: Justice Hunters
+    rarities:
+    - Rare
+  pt:
+  - set_number: LDK2-PTK29
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDCL-PT031
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: OP13-PT010
+    set_name: OTS Tournament Pack 13
+    rarities:
+    - Super Rare
+  - set_number: SDFC-PT034
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: JUSH-PT028
+    set_name: Justice Hunters
+    rarities:
+    - Rare
+  ja:
+  - set_number: REDU-JP062
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: SD32-JP031
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: SD40-JP033
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  - set_number: 23TP-JP102
+    set_name: Tournament Pack 2023 Vol.1
+    rarities:
+    - Super Rare
+  - set_number: 23TP-JP102
+    set_name: Top Prize Pack 2023 Vol.1
+    rarities:
+    - Super Parallel Rare
+  - set_number: DBJH-JP028
+    set_name: 'Deck-Build Pack: Justice Hunters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: REDU-KR062
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: SD32-KR031
+    set_name: 'Structure Deck: Cyberse Link'
+    rarities:
+    - Common
+  - set_number: SD40-KR033
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  - set_number: DBJH-KR028
+    set_name: 'Deck-Build Pack: Justice Hunters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-TW:
+  - set_number: REDU-TC062
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DP25-SC058
+    set_name: 'Duelist Pack: Duelists of Whirlwind'
+    rarities:
+    - Common
+  - set_number: DBJH-SC028
+    set_name: 'Deck-Build Pack: Justice Hunters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SGD1-SCE17
+    set_name: Classic Times Deck
+    rarities:
+    - Common
+  - set_number: SGSP-SC105
+    set_name: Classic Times Event Special Pack Vol.1
+    rarities:
+    - Secret Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 215187
+master_duel_rarity: R

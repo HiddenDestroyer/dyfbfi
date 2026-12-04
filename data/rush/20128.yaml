@@ -1,0 +1,68 @@
+konami_id: 20128
+name:
+  en: Lovely Study
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ラヴ・スタディ
+  ja_romaji: Ravu Sutadi
+  ko: 라브 스타디
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    You have 6 or more monsters in your Graveyard and their total ATK is 0.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地にモンスターが６体以上いて、その攻撃力の合計が０の場合に発動できる。
+  ko: |-
+    자신 묘지에 몬스터가 6장 이상 있고, 그 공격력의 합계가 0 일 경우에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Place 1 card from your opponent's field on the bottom of the owner's Deck.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手フィールドのカード１枚を選んで持ち主のデッキの下に戻す。
+  ko: |-
+    상대 필드의 카드 1장을 고르고 주인의 덱 아래로 되돌린다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Lovely
+images:
+- index: 1
+  image: LovelyStudy-RDORP2-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/ORP2-JP049
+    set_name: Over Rush Pack 2
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/ORP2-KR049
+    set_name: Over Rush Pack 2
+    rarities:
+    - Super Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1047346

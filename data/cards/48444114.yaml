@@ -1,0 +1,219 @@
+konami_id: 12453
+password: 48444114
+name:
+  en: Luna Light Perfume
+  de: Mondlicht-Parfüm
+  es: Perfume Luna Luz
+  fr: Parfum de Clair-de-Lune
+  it: Profumo di Luce Lunare
+  pt: Perfume Luz Lunar
+  ja: <ruby>月<rt>げっ</rt></ruby><ruby>光<rt>こう</rt></ruby><ruby>香<rt>が</rt></ruby>
+  ja_romaji: Gekkōga
+  ko: 월광향
+  ko_rr: Wolgwanghyang
+  zh-TW: 月華香
+  zh-CN: 月华香
+text:
+  en: |-
+    Target 1 "Lunalight" monster in your GY; Special Summon it. You can banish this card from your GY, then discard 1 card; add 1 "Lunalight" monster from your Deck to your hand.
+  de: |-
+    Wähle 1 „Lunalicht“-Monster in deinem Friedhof; beschwöre es als Spezialbeschwörung. Du kannst diese Karte von deinem Friedhof verbannen und dann 1 Karte abwerfen; füge deiner Hand 1 „Lunalicht“-Monster von deinem Deck hinzu.
+  es: |-
+    Selecciona 1 monstruo "Lunaluz" en tu Cementerio; Invócalo de Modo Especial. Puedes desterrar esta carta en tu Cementerio, y después descartar 1 carta; añade a tu mano 1 monstruo "Lunaluz" en tu Deck.
+  fr: |-
+    Ciblez 1 monstre "Clair de Lune" dans votre Cimetière ; Invoquez-le Spécialement. Vous pouvez bannir cette carte depuis votre Cimetière, puis défaussez 1 carte ; ajoutez 1 monstre "Clair de Lune" depuis votre Deck à votre main.
+  it: |-
+    Scegli come bersaglio 1 mostro "Lucelunare" nel tuo Cimitero; Evocalo Specialmente. Puoi bandire questa carta dal tuo Cimitero, poi scartare 1 carta; aggiungi 1 mostro "Lucelunare" dal tuo Deck alla tua mano.
+  pt: |-
+    Escolha 1 monstro "Luzlunar" no seu Cemitério; Invoque-o por Invocação-Especial. Você pode banir este card do seu Cemitério e, depois, descartar 1 card; adicione 1 monstro "Luzlunar" do seu Deck à sua mão.
+  ja: |-
+    ①：自分の墓地の「ムーンライト」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。②：墓地のこのカードを除外し、手札を１枚捨てて発動できる。デッキから「ムーンライト」モンスター１体を手札に加える。
+  ko: |-
+    ①: 자신 묘지의 "문라이트" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 특수 소환한다. ②: 묘지의 이 카드를 제외하고, 패를 1장 버리고 발동할 수 있다. 덱에서 "문라이트" 몬스터 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己墓地的1只“月光”怪兽为对象可以发动。将该怪兽特殊召唤。②：将墓地的此卡除外，舍弃1张手牌可以发动。从牌组将1只“月光”怪兽加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: LunaLightPerfume-LAVD-EN-C-1E.png
+sets:
+  en:
+  - set_number: TDIL-EN054
+    set_name: The Dark Illusion
+    rarities:
+    - Super Rare
+  - set_number: LED4-EN055
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: RA04-EN090
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-ENL17
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  de:
+  - set_number: TDIL-DE054
+    set_name: The Dark Illusion
+    rarities:
+    - Super Rare
+  - set_number: LED4-DE055
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: RA04-DE090
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-DEL17
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  es:
+  - set_number: TDIL-SP054
+    set_name: The Dark Illusion
+    rarities:
+    - Super Rare
+  - set_number: LED4-SP055
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: RA04-SP090
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-SPL17
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: TDIL-FR054
+    set_name: The Dark Illusion
+    rarities:
+    - Super Rare
+  - set_number: LED4-FR055
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: RA04-FR090
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-FRL17
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  it:
+  - set_number: TDIL-IT054
+    set_name: The Dark Illusion
+    rarities:
+    - Super Rare
+  - set_number: LED4-IT055
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: RA04-IT090
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-ITL17
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: TDIL-PT054
+    set_name: The Dark Illusion
+    rarities:
+    - Super Rare
+  - set_number: LED4-PT055
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: RA04-PT090
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: LAVD-PTL17
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: TDIL-JP054
+    set_name: The Dark Illusion
+    rarities:
+    - Common
+  - set_number: DP21-JP055
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: DUAD-JPS11
+    set_name: Duelist Advance +1 Assist Pack
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: TDIL-KR054
+    set_name: The Dark Illusion
+    rarities:
+    - Common
+  - set_number: DP21-KR055
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: DUAD-KRS11
+    set_name: Duelist Advance +1 Assist Pack
+    rarities:
+    - Ultra Rare
+  zh-CN:
+  - set_number: DP21-SC071
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: DUAD-SCS11
+    set_name: Duelist Advance +1 Assist Pack
+    rarities:
+    - Ultra Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 367635
+master_duel_rarity: R

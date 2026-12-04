@@ -1,0 +1,115 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9695
+password: 85352446
+name:
+  en: Attention!
+  de: Stillgestanden!
+  es: ¡Atención!
+  fr: Garde-à-Vous !
+  it: Attenzione!
+  pt: Atenção!
+  ja: <ruby>統<rt>とう</rt></ruby><ruby>制<rt>せい</rt></ruby><ruby>訓<rt>くん</rt></ruby><ruby>練<rt>れん</rt></ruby>
+  ja_romaji: Tōsei Kunren
+  ko: 통제 훈련
+  ko_rr:
+  zh-TW: 統制訓練
+  zh-CN: 统制训练
+text:
+  en: |-
+    Target 1 face-up Level 5 or lower monster your opponent controls; destroy all face-up monsters on the field with a different Level than it.
+  de: |-
+    Wähle 1 offenes Monster der Stufe 5 oder niedriger, das dein Gegner kontrolliert; zerstöre alle offenen Monster auf dem Spielfeld, die eine andere Stufe haben.
+  es: |-
+    Selecciona 1 monstruo boca arriba de Nivel 5 o menor que controle tu adversario; destruye todos los monstruos boca arriba en el Campo cuyo Nivel sea diferente al del monstruo.
+  fr: |-
+    Ciblez 1 monstre de max. Niveau 5 face recto contrôlé par votre adversaire ; détruisez tous les monstres face recto sur le Terrain d'un Niveau différent de celui-ci.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto di Livello 5 o inferiore controllato dal tuo avversario; distruggi tutti i mostri scoperti sul Terreno con un Livello diverso da quello.
+  pt: |-
+    Escolha 1 monstro com a face para cima de Nível 5 ou menos que seu oponente controla; destrua todos os monstros com a face para cima no campo com um Nível diferente do Nível do monstro escolhido.
+  ja: |-
+    相手フィールド上に表側表示で存在するレベル５以下のモンスター１体を選択して発動する。フィールド上に表側表示で存在する、それ以外のレベルを持つモンスターを全て破壊する。
+  ko: |-
+    상대 필드 위에 앞면 표시로 존재하는 레벨 5 이하의 몬스터 1장을 선택하고 발동한다. 필드 위에 앞면 표시로 존재하는, 그 이외의 레벨을 가진 몬스터를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    选择对方场上表侧表示存在的1只5星以下的怪兽发动。场上表侧表示存在的持有那以外的等级的怪兽全部破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: Attention-GENF-JP-R.jpg
+  illustration: Attention-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: Attention-BPW2-NA-C-1E.png
+  illustration: Attention-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: GENF-EN078
+    set_name: Generation Force
+    rarities:
+    - Rare
+  - set_number: BPW2-EN090
+    set_name: 'War of the Giants: Round 2'
+    rarities:
+    - Common
+  - set_number: WGRT-EN090
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  de:
+  - set_number: GENF-DE078
+    set_name: Generation Force
+    rarities:
+    - Rare
+  - set_number: WGRT-DE090
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  es:
+  - set_number: GENF-SP078
+    set_name: Generation Force
+    rarities:
+    - Rare
+  - set_number: WGRT-SP090
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  fr:
+  - set_number: GENF-FR078
+    set_name: Generation Force
+    rarities:
+    - Rare
+  - set_number: WGRT-FR090
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  it:
+  - set_number: GENF-IT078
+    set_name: Generation Force
+    rarities:
+    - Rare
+  - set_number: WGRT-IT090
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  pt:
+  - set_number: WGRT-PT090
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Common
+  ja:
+  - set_number: GENF-JP078
+    set_name: Generation Force
+    rarities:
+    - Rare
+  ko:
+  - set_number: GENF-KR078
+    set_name: Generation Force
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 174953
+master_duel_rarity: R

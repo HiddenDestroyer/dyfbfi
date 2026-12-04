@@ -1,0 +1,142 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7789
+password: 82633308
+name:
+  en: Psychic Overload
+  de: Psi-Überladung
+  es: Sobrecarga Psíquica
+  fr: Surcharge Psychique
+  it: Sovraccarico Psichico
+  pt: Sobrecarga Psíquica
+  ja: サイコ・チャージ
+  ja_romaji: Saiko Chāji
+  ko: 사이코 차지
+  ko_rr:
+  zh-TW: 念力聚能
+  zh-CN: 念力聚能
+text:
+  en: |-
+    Target 3 Psychic-Type monsters in your Graveyard; shuffle all 3 into the Deck, then draw 2 cards.
+  de: |-
+    Wähle 3 Monster vom Typ Psi in deinem Friedhof; mische alle 3 ins Deck, dann ziehe 2 Karten.
+  es: |-
+    Selecciona 3 monstruos de Tipo Psíquico en tu Cementerio; baraja los 3 al Deck, y después roba 2 cartas.
+  fr: |-
+    Ciblez 3 monstres de Type Psychique dans votre Cimetière ; mélangez-les tous les 3 dans le Deck, puis piochez 2 cartes.
+  it: |-
+    Scegli come bersaglio 3 mostri di Tipo Psichico nel tuo Cimitero; mischia tutti e 3 nel Deck, poi pesca 2 carte.
+  pt: |-
+    Escolha 3 monstros do Tipo Psíquico no seu Cemitério; embaralhe os 3 no Deck e, depois, compre 2 cards.
+  ja: |-
+    自分の墓地に存在するサイキック族モンスター３体を選択し、デッキに加えてシャッフルする。その後、自分のデッキからカードを２枚ドローする。
+  ko: |-
+    자신의 묘지에 존재하는 사이킥족 몬스터 3장을 선택하여 덱에 넣고 셔플한다. 그 후, 자신의 덱에서 카드를 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    选择自己墓地存在的3只念动力族怪兽，加入卡组洗切。那之后，从自己卡组抽2张卡。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: PsychicOverload-HSRD-EN-C-1E.png
+sets:
+  en:
+  - set_number: TDGS-EN070
+    set_name: The Duelist Genesis
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: BP03-EN207
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: HSRD-EN060
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  de:
+  - set_number: TDGS-DE070
+    set_name: The Duelist Genesis
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: BP03-DE207
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: HSRD-DE060
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  es:
+  - set_number: TDGS-SP070
+    set_name: The Duelist Genesis
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: BP03-SP207
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: HSRD-SP060
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  fr:
+  - set_number: TDGS-FR070
+    set_name: The Duelist Genesis
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: BP03-FR207
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: HSRD-FR060
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  it:
+  - set_number: TDGS-IT070
+    set_name: The Duelist Genesis
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: BP03-IT207
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: HSRD-IT060
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  pt:
+  - set_number: BP03-PT207
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: HSRD-PT060
+    set_name: High-Speed Riders
+    rarities:
+    - Common
+  ja:
+  - set_number: TDGS-JP070
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  ko:
+  - set_number: TDGS-KR070
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 31471
+master_duel_rarity: R

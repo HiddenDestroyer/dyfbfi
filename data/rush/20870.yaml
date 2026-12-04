@@ -1,0 +1,69 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 20870
+name:
+  en: Legend Slash
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>受け継がれし一閃<rt>レジェンド・スラッシュ</rt></ruby>
+  ja_romaji: Rejendo Surasshu
+  ko: 레전드 슬래시
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Send 1 Legend Card from your hand to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    手札のレジェンドカード１枚を墓地へ送って発動できる。
+  ko: |-
+    패의 레전드 카드 1장을 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Destroy 1 card on your opponent's field. Then, if you have a Warrior Type Legend monster in your Graveyard, you can draw 1 card.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手フィールドのカード１枚を選んで破壊する。その後、自分の墓地にレジェンドモンスター（戦士族）がいる場合、自分は１枚ドローできる。
+  ko: |-
+    상대 필드의 카드 1장을 고르고 파괴한다. 그 후, 자신 묘지에 레전드 몬스터(전사족)가 있을 경우, 자신은 1장 드로우할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Legend
+images:
+- index: 1
+  image: LegendSlash-RDLGP2-JP-UR.png
+sets:
+  ja:
+  - set_number: RD/LGP2-JP052
+    set_name: Neo Legend Awakening Pack
+    rarities:
+    - Ultra Rare
+    - Over Rush Rare
+  ko:
+  - set_number: RD/LGP2-KR052
+    set_name: Neo Legend Awakening Pack
+    rarities:
+    - Ultra Rare
+    - Over Rush Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1077903

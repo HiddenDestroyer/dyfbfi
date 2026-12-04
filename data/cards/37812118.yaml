@@ -1,0 +1,106 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7623
+password: 37812118
+name:
+  en: Cup of Ace
+  de: Pokal des Asses
+  es: Golpe de Ases
+  fr: Coupe des As
+  it: Coppa di Assi
+  pt: Taça de Ases
+  ja: カップ・オブ・エース
+  ja_romaji: Kappu Obu Ēsu
+  ko: 컵 오브 에이스
+  ko_rr:
+  zh-TW: 王牌聖杯
+  zh-CN: 圣杯Ace
+text:
+  en: |-
+    Toss a coin and apply this effect.
+    ● Heads: Draw 2 cards.
+    ● Tails: Your opponent draws 2 cards.
+  de: |-
+    Wirf eine Münze: ● Kopf: Ziehe 2 Karten. ● Zahl: Dein Gegner zieht 2 Karten.
+  es: |-
+    Lanza una moneda: ● Cara: Roba dos cartas. ● Cruz: Tu adversario roba 2 cartas.
+  fr: |-
+    Lancez une pièce : ● Face : Piochez 2 cartes. ● Pile : Votre adversaire pioche 2 cartes.
+  it: |-
+    Lancia una moneta: ● Testa: Pesca 2 carte. ● Croce: Il tuo avversario pesca 2 carte.
+  pt:
+  ja: |-
+    ①：コイントスを１回行う。表だった場合、自分はデッキから２枚ドローする。裏だった場合、相手はデッキから２枚ドローする。
+  ko: |-
+    ①: 코인 토스를 1회 실행한다. 앞면인 경우, 자신은 2장 드로우한다. 뒷면인 경우, 상대는 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：掷1次硬币。正面的情况下，自己抽2张。背面的情况下，对手抽2张。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: CupofAce-SGX4-NA-C-1E.png
+sets:
+  en:
+  - set_number: LODT-EN050
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: SGX4-ENB13
+    set_name: 'Speed Duel GX: Midterm Destruction'
+    rarities:
+    - Common
+  de:
+  - set_number: LODT-DE050
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  es:
+  - set_number: LODT-SP050
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  fr:
+  - set_number: LODT-FR050
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  it:
+  - set_number: LODT-IT050
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ja:
+  - set_number: LODT-JP050
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: DE02-JP141
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  - set_number: 22TP-JP413
+    set_name: Tournament Pack 2022 Vol.4
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR050
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: SYP3-KR085
+    set_name: 'Synergy Pack 03: Heroes Universe'
+    rarities:
+    - Normal Parallel Rare
+    - Super Rare
+  zh-CN:
+  - set_number: 24SP-SC519
+    set_name: Entry Pack 2024 Vol.5
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Limited 2
+yugipedia_page_id: 506272
+master_duel_rarity: R

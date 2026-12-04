@@ -1,0 +1,81 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7329
+password: 19763315
+name:
+  en: An Unfortunate Report
+  de: Ein bedauerlicher Bericht
+  es: Un Reporte Desafortunado
+  fr: Compte-Rendu Regrettable
+  it: Una Notizia Inopportuna
+  pt: Um Relatório Infeliz
+  ja: <ruby>不<rt>ふ</rt></ruby><ruby>運<rt>うん</rt></ruby>なリポート
+  ja_romaji: Fuun na Ripōto
+  ko: 불운한 리포트
+  ko_rr:
+  zh-TW: 不幸的報告
+  zh-CN: 不运的报告
+text:
+  en: |-
+    Your opponent conducts their next Battle Phase twice.
+  de: |-
+    Dein Gegner führt seine nächste Battle Phase zweimal durch.
+  es: |-
+    Tu adversario realiza su próxima Battle Phase 2 veces.
+  fr: |-
+    Votre adversaire peut mener sa prochaine Battle Phase deux fois.
+  it: |-
+    Il tuo avversario effettua la sua successiva Battle Phase due volte.
+  pt:
+  ja: |-
+    相手は次のバトルフェイズを２回行う。
+  ko: |-
+    상대는 다음 배틀 페이즈를 2회 실행한다.
+  zh-TW:
+  zh-CN: |-
+    对方下次的战斗阶段进行2次。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: AnUnfortunateReport-GLAS-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: GLAS-EN080
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  de:
+  - set_number: GLAS-DE080
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  es:
+  - set_number: GLAS-SP080
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  fr:
+  - set_number: GLAS-FR080
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  it:
+  - set_number: GLAS-IT080
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ja:
+  - set_number: GLAS-JP080
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ko:
+  - set_number: GLAS-KR080
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 505266
+master_duel_rarity: N

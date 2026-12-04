@@ -1,0 +1,166 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6138
+password: 27967615
+name:
+  en: Fusion Weapon
+  de: Fusionswaffe
+  es: Arma de Fusión
+  fr: Arme de Fusion
+  it: Arma Fusione
+  pt: Arma de Fusão
+  ja: フュージョン・ウェポン
+  ja_romaji: Fyūjon Wepon
+  ko: 퓨전 웨폰
+  ko_rr:
+  zh-TW: 結合武器
+  zh-CN: 结合武器
+text:
+  en: |-
+    Equip only to a Level 6 or lower Fusion Monster. It gains 1500 ATK/DEF.
+  de: |-
+    Rüste nur ein Fusionsmonster der Stufe 6 oder niedriger mit dieser Karte aus. Es erhält 1500 ATK/DEF.
+  es: |-
+    Sólo puedes equipar esta carta a un Monstruo de Fusión de Nivel 6 o menor. Éste gana 1500 ATK/DEF.
+  fr: |-
+    Équipable uniquement à un Monstre Fusion de max. Niveau 6. Il gagne 1500 ATK/DEF.
+  it: |-
+    Equipaggia solo a un Mostro Fusione di Livello 6 o inferiore. Esso guadagna 1500 ATK/DEF.
+  pt: |-
+    Só pode ser equipado a um Monstro de Fusão de Nível 6 ou menos. Ele ganha 1500 de ATK/DEF.
+  ja: |-
+    レベル６以下の融合モンスターのみ装備可能。装備モンスターの攻撃力と守備力は１５００ポイントアップする。
+  ko: |-
+    레벨 6 이하의 융합 몬스터만 장착 가능. 장착 몬스터의 공격력과 수비력은 1500 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    6星以下的融合怪兽才能装备。装备怪兽的攻击力和守备力上升1500。
+card_type: Spell
+property: Equip
+series:
+- Fusion
+images:
+- index: 1
+  image: FusionWeapon-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: SOD-EN047
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: DR3-EN047
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SGX1-ENI16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-ENI29
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: SOD-DE047
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: DR3-DE047
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SGX1-DEI16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-DEI29
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: SOD-SP047
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: DR3-SP047
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SGX1-SPI16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-SPI29
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: SOD-FR047
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: DR3-FR047
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SGX1-FRI16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-FRI29
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: SOD-IT047
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: DR3-IT047
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SGX1-ITI16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-ITI29
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SOD-PT047
+    set_name: Soul of the Duelist
+    rarities:
+    - Short Print
+  - set_number: SGX1-PTI16
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-PTI29
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: SOD-JP047
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: EE3-JP047
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: SOD-KR047
+    set_name: Soul of the Duelist
+    rarities:
+    - Common
+  - set_number: HGP3-KR047
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 12916
+master_duel_rarity: N

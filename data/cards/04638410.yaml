@@ -1,0 +1,85 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9156
+password: 4638410
+name:
+  en: Tyrant's Temper
+  de: Laune des Tyrannen
+  es: El Mal Humor del Tirano
+  fr: Intimidation du Tyran
+  it: Irascibilità del Tiranno
+  pt: Temperamento do Tirano
+  ja: <ruby>暴<rt>ぼう</rt></ruby><ruby>君<rt>くん</rt></ruby>の<ruby>威<rt>い</rt></ruby><ruby>圧<rt>あつ</rt></ruby>
+  ja_romaji: Bōkun no Iatsu
+  ko: 폭군의 위압
+  ko_rr:
+  zh-TW: 暴君的威壓
+  zh-CN: 暴君的威压
+text:
+  en: |-
+    Tribute 1 monster to activate this card. All face-up monsters on the field that you own are unaffected by other Trap Cards.
+  de: |-
+    Biete 1 Monster als Tribut an, um diese Karte zu aktivieren. Alle offenen Monster auf dem Spielfeld, die du besitzt, bleiben von anderen Fallenkarten unberührt.
+  es: |-
+    Sacrifica 1 monstruo para activar esta carta. Todos los monstruos boca arriba en el Campo que te pertenezcan no son afectados por otras Cartas de Trampa.
+  fr: |-
+    Sacrifiez 1 monstre pour activer cette carte. Tous vos monstres face recto sur le Terrain ne sont pas affectés par les autres Cartes Piège.
+  it: |-
+    Offri come Tributo 1 mostro per attivare questa carta. Tutti i mostri scoperti sul Terreno di tua proprietà sono immuni alle altre Carte Trappola.
+  pt:
+  ja: |-
+    自分フィールド上に存在するモンスター１体をリリースして発動する。このカードがフィールド上に存在する限り、フィールド上に表側表示で存在する元々の持ち主が自分となるモンスターは、このカード以外の罠カードの効果を受けない。
+  ko: |-
+    자신 필드 위에 존재하는 몬스터 1장을 릴리스하고 발동한다. 이 카드가 필드 위에 존재하는 한, 필드 위에 앞면 표시로 존재하는 원래 주인이 자신이 되는 몬스터는, 이 카드 이외의 함정 카드의 효과를 받지 않는다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上存在的1只怪兽解放发动。只要这张卡在场上存在，场上表侧表示存在的原本持有者是自己的怪兽不受这张卡以外的陷阱卡的效果影响。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: TyrantsTemper-STBL-JP-R.jpg
+  illustration: TyrantsTemper-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: TyrantsTemper-STBL-EN-SR-1E.jpg
+  illustration: TyrantsTemper-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: STBL-EN079
+    set_name: Starstrike Blast
+    rarities:
+    - Super Rare
+  de:
+  - set_number: STBL-DE079
+    set_name: Starstrike Blast
+    rarities:
+    - Super Rare
+  es:
+  - set_number: STBL-SP079
+    set_name: Starstrike Blast
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: STBL-FR079
+    set_name: Starstrike Blast
+    rarities:
+    - Super Rare
+  it:
+  - set_number: STBL-IT079
+    set_name: Starstrike Blast
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: STBL-JP079
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  ko:
+  - set_number: STBL-KR079
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 131560
+master_duel_rarity: SR

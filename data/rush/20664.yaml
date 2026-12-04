@@ -1,0 +1,67 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 20664
+name:
+  en: Constructor Arsenal Wyrmyard
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>幻<rt>げん</rt></ruby><ruby>刃<rt>ば</rt></ruby><ruby>攻<rt>こう</rt></ruby><ruby>廠<rt>しょう</rt></ruby>ウォームヤード
+  ja_romaji: Genbakōshō Wōmuyādo
+  ko: 환인공창 웜야드
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    While this card is face-up in the Field Zone, face-up "Constructor Wyrm Buildragon" and Level 10 Wyrm Type monsters on the field gain 600 ATK, and they inflict piercing battle damage.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードがフィールドゾーンに表側表示である限り、お互いのフィールドの表側表示の「幻刃竜ビルド・ドラゴン」とモンスター（レベル１０／幻竜族）の攻撃力は６００アップし、その攻撃は貫通する。
+  ko: |-
+    이 카드가 필드 존에 앞면 표시인 한, 서로의 필드의 앞면 표시의 "환인룡 빌드 드래곤"과 몬스터(레벨 10 / 환룡족)의 공격력은 600 올리고, 그 공격은 관통한다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Field
+series:
+- Constructor
+images:
+- index: 1
+  image: ConstructorArsenalWyrmyard-RDKP18-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP18-JP055
+    set_name: Dark Matter of Phantoms
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP18-KR055
+    set_name: Dark Matter of Phantoms
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1067965

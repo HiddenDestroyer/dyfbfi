@@ -1,0 +1,177 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5113
+password: 21598948
+name:
+  en: Fairy Box
+  de: Elfenbox
+  es: Caja de Hada
+  fr: Boîte Féérique
+  it: Scatola Fatata
+  pt: Caixa Fada
+  ja: モンスター<ruby>ＢＯＸ<rt>ボックス</rt></ruby>
+  ja_romaji: Monsutā Bokkusu
+  ko: 몬스터 BOX
+  ko_rr:
+  zh-TW: 怪獸箱
+  zh-CN: 怪兽箱
+text:
+  en: |-
+    When your opponent's monster declares an attack: Toss a coin and call it. If you call it right, the attacking monster's ATK becomes 0 until the end of the Battle Phase. Once per turn, during your Standby Phase, pay 500 LP, or destroy this card.
+  de: |-
+    Wenn ein Monster deines Gegners einen Angriff deklariert: Wirf eine Münze und sage das Ergebnis voraus. Falls du richtig vorausgesagt hast, werden die ATK des angreifenden Monsters bis zum Ende der Battle Phase zu 0. Während jeder deiner Standby Phasen, zahle 500 Life Points oder zerstöre diese Karte.
+  es: |-
+    Cuando un monstruo de tu adversario declara un ataque: lanza una moneda y elige Cara o Cruz. Si aciertas, el ATK del monstruo atacante se convierte en 0 hasta el final de la Battle Phase. Durante cada una de tus Standby Phases, paga 500 Life Points o destruye esta carta.
+  fr: |-
+    Lorsqu'un monstre de votre adversaire déclare une attaque : jouez à pile ou face. Si vous gagnez, jusqu'à la fin de la Battle Phase, l'ATK du monstre attaquant devient 0. Durant chacune de vos Standby Phases, payez 500 Life Points ou détruisez cette carte.
+  it: |-
+    Quando un mostro del tuo avversario dichiara un attacco: lancia una moneta e scegli testa o croce. Se indovini, l'ATK del mostro attaccante diventa 0 fino alla fine della Battle Phase. Durante ogni tua Standby Phase, paga 500 Life Point o distruggi questa carta.
+  pt: |-
+    Quando um monstro do oponente declarar um ataque: lance uma moeda e escolha cara ou coroa. Se você ganhar, o ATK do monstro atacante se torna 0 até o final da Fase de Batalha. Durante cada uma das suas Fases de Apoio, pague 500 Pontos de Vida ou destrua este card.
+  ja: |-
+    このカードのコントローラーは自分スタンバイフェイズ毎に５００ＬＰを払う。またはＬＰを払わずにこのカードを破壊する。①：相手モンスターの攻撃宣言時に発動する。コイントスを１回行い、裏表を当てる。当たった場合、その攻撃モンスターの攻撃力は、このカードが魔法＆罠ゾーンに存在する限り、バトルフェイズ終了時まで０になる。
+  ko: |-
+    상대 몬스터가 공격할 때마다, 코인 토스로 앞뒷면을 맞춘다. 맞추면 공격 몬스터의 공격력은 0 이 된다. 자신의 스텐바이 페이즈마다 500 라이프 포인트를 지불한다. 지불하지 않으면, 이 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    此卡的控制者在每个自己的准备阶段，支付500LP或将此卡破坏。①：对手怪兽攻击宣言时发动。掷1次硬币，猜正反。猜中的情况下，只要此卡存在于魔法与陷阱区域，该攻击怪兽的攻击力直至战斗阶段结束时为止变为0。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: FairyBox-SBC2-NA-C-1E.png
+sets:
+  en:
+  - set_number: DB1-EN227
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: LON-EN024
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  - set_number: DL11-EN018
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: LCJW-EN076
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LON-024
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  - set_number: SBC2-ENC18
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  - set_number: LON-E024
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  de:
+  - set_number: LON-G024
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  - set_number: DB1-DE227
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: DL11-DE018
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: LCJW-DE076
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: DB1-SP227
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: DL11-SP018
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: LCJW-SP076
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: LDC-F024
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  - set_number: DL11-FR018
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: LCJW-FR076
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: LDI-I024
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  - set_number: DL11-IT018
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: LCJW-IT076
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT076
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  ja:
+  - set_number: SM-23
+    set_name: Spell of Mask
+    rarities:
+    - Common
+  - set_number: DL3-062
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Common
+  - set_number: SJ2-033
+    set_name: 'Structure Deck: Joey Volume 2'
+    rarities:
+    - Common
+  - set_number: BE1-JP227
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP187
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Rare
+  - set_number: DR01-JPC32
+    set_name: Duel Royale Deck Set EX
+    rarities:
+    - Common
+  ko:
+  - set_number: LON-KR024
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: BP1-KR227
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26BZ-SC208
+    set_name: Beyond the Brave Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 5376
+master_duel_rarity: R

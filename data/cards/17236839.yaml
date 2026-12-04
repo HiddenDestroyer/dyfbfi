@@ -1,0 +1,137 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11161
+password: 17236839
+name:
+  en: Flash Fusion
+  de: Blitzfusion
+  es: Fusión Súbita
+  fr: Fusion Flash
+  it: Fusione Lampo
+  pt: Fusão Cintilante
+  ja: <ruby>瞬<rt>しゅん</rt></ruby><ruby>間<rt>かん</rt></ruby><ruby>融<rt>ゆう</rt></ruby><ruby>合<rt>ごう</rt></ruby>
+  ja_romaji: Shunkan Yūgō
+  ko: 순간융합
+  ko_rr:
+  zh-TW: 瞬間融合
+  zh-CN: 瞬间融合
+text:
+  en: |-
+    Fusion Summon 1 Fusion Monster from your Extra Deck, using monsters you control as Fusion Material. Destroy it during the End Phase.
+  de: |-
+    Beschwöre 1 Fusionsmonster als Fusionsbeschwörung von deinem Extra Deck und verwende dafür Monster, die du kontrollierst, als Fusionsmaterial. Zerstöre es während der End Phase.
+  es: |-
+    Invoca por Fusión 1 Monstruo de Fusión en tu Deck Extra, usando monstruos que controlas como Material de Fusión. Destrúyelo durante la End Phase.
+  fr: |-
+    Invoquez par Fusion 1 Monstre Fusion depuis votre Extra Deck, en utilisant des monstres que vous contrôlez comme Matériel Fusion. Durant la End Phase, détruisez-le.
+  it: |-
+    Evoca tramite Fusione 1 Mostro Fusione dal tuo Extra Deck, utilizzando mostri che controlli come Materiale da Fusione. Distruggilo durante la End Phase.
+  pt: |-
+    Invoque por Invocação-Fusão 1 Monstro de Fusão do seu Deck Adicional, usando monstros que você controla como Matéria de Fusão. Destrua-o durante a Fase Final.
+  ja: |-
+    ①：自分フィールドから融合モンスターカードによって決められた融合素材モンスターを墓地へ送り、その融合モンスター１体をエクストラデッキから融合召喚する。この効果で融合召喚したモンスターはエンドフェイズに破壊される。
+  ko: |-
+    ①: 자신 필드에서 융합 몬스터 카드에 기재된 융합 소재 몬스터를 묘지로 보내고, 그 융합 몬스터 1장을 엑스트라 덱에서 융합 소환한다. 이 효과로 융합 소환한 몬스터는 엔드 페이즈에 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    ①：从自己场上把融合怪兽卡决定的融合素材怪兽送去墓地，把那1只融合怪兽从额外卡组融合召唤。这个效果融合召唤的怪兽在结束阶段破坏。
+card_type: Spell
+property: Quick-Play
+series:
+- Polymerization
+images:
+- index: 1
+  image: FlashFusion-DLCS-EN-C-1E.png
+sets:
+  en:
+  - set_number: DRLG-EN016
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: HISU-EN057
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: DLCS-EN018
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  de:
+  - set_number: DRLG-DE016
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: HISU-DE057
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: DLCS-DE018
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  es:
+  - set_number: DRLG-SP016
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: HISU-SP057
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: DLCS-SP018
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  fr:
+  - set_number: DRLG-FR016
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: HISU-FR057
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: DLCS-FR018
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  it:
+  - set_number: DRLG-IT016
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: HISU-IT057
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: DLCS-IT018
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  pt:
+  - set_number: DRLG-PT016
+    set_name: Dragons of Legend
+    rarities:
+    - Super Rare
+  - set_number: HISU-PT057
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: DLCS-PT018
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  ja:
+  - set_number: CPL1-JP016
+    set_name: "Collector's Pack: Duelist of Legend Version"
+    rarities:
+    - Common
+  ko:
+  - set_number: CPL1-KR016
+    set_name: 'Collectors Pack: Duelist of Legend Version'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 109496
+master_duel_rarity: R

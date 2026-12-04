@@ -1,0 +1,81 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9533
+password: 15103313
+name:
+  en: Self-Mummification
+  de: Selbstmumifizierung
+  es: Automomificación
+  fr: Auto-Momification
+  it: Auto-Mummificazione
+  pt: Automumificação
+  ja: <ruby>即<rt>そく</rt></ruby><ruby>神<rt>しん</rt></ruby><ruby>仏<rt>ぶつ</rt></ruby>
+  ja_romaji: Sokushinbutsu
+  ko: 육신보살
+  ko_rr:
+  zh-TW: 肉身佛
+  zh-CN: 肉身佛
+text:
+  en: |-
+    Select 1 monster you control, and send it to the Graveyard.
+  de: |-
+    Wähle 1 Monster, das du kontrollierst, und lege es auf den Friedhof.
+  es: |-
+    Selecciona 1 monstruo que controles y mándalo al Cementerio.
+  fr: |-
+    Sélectionnez 1 monstre que vous contrôlez et envoyez-le au Cimetière.
+  it: |-
+    Scegli 1 mostro che controlli, e mandalo al Cimitero.
+  pt:
+  ja: |-
+    自分フィールド上に存在するモンスター１体を選択して墓地へ送る。
+  ko: |-
+    자신 필드 위에 존재하는 몬스터 1장을 선택하고 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    选择自己场上存在的1只怪兽送去墓地。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: SelfMummification-EXVC-EN-SP-1E.jpg
+sets:
+  en:
+  - set_number: EXVC-EN062
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  de:
+  - set_number: EXVC-DE062
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  es:
+  - set_number: EXVC-SP062
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  fr:
+  - set_number: EXVC-FR062
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  it:
+  - set_number: EXVC-IT062
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  ja:
+  - set_number: EXVC-JP062
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  ko:
+  - set_number: EXVC-KR062
+    set_name: Extreme Victory
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 160345
+master_duel_rarity: N

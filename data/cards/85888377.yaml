@@ -1,0 +1,186 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 17728
+password: 85888377
+name:
+  en: Apophis the Swamp Deity
+  de: Apophis die Sumpfgottheit
+  es: Apophis la Deidad del Pantano
+  fr: Apophis le Dieu des Marais
+  it: Apophis la Divinità della Palude
+  pt: Apophis, a Divindade do Pântano
+  ja: <ruby>澱<rt>でん</rt></ruby><ruby>神<rt>しん</rt></ruby>アポピス
+  ja_romaji: Denshin Apopisu
+  ko: 전신 아포피스
+  ko_rr: Jeonsin Apopiseu
+  zh-TW: 澱神阿波菲斯
+  zh-CN: 淀神 阿波菲斯
+text:
+  en: |-
+    During the Main Phase: Special Summon this card as a Normal Monster (Reptile/EARTH/Level 6/ATK 2000/DEF 2200) (this card is also still a Trap), then, you can negate the effects of face-up cards your opponent controls, up to the number of other Continuous Traps you control, until the end of this turn.
+  de: |-
+    Während der Main Phase: Beschwöre diese Karte als Spezialbeschwörung als Normales Monster (Reptil/ERDE/Stufe 6/ATK 2000/DEF 2200) (diese Karte ist zusätzlich weiterhin eine Falle), dann kannst du bis zum Ende dieses Spielzugs die Effekte von offenen Karten, die dein Gegner kontrolliert, bis zur Anzahl der anderen Permanenten Fallen, die du kontrollierst, annullieren.
+  es: |-
+    Durante la Main Phase: Invoca esta carta de Modo Especial como un Monstruo Normal (Reptil/TIERRA/Nivel 6/ATK 2000/DEF 2200) (esta carta también sigue siendo una Trampa), y después puedes negar los efectos de tantas cartas boca arriba que controle tu adversario, hasta el número de otras Trampas Continuas que tú controles, hasta el final de este turno.
+  fr: |-
+    Durant la Main Phase : Invoquez Spécialement cette carte comme Monstre Normal (Reptile/TERRE/Niveau 6/ATK 2000/DEF 2200) (cette carte est toujours aussi un Piège), puis, vous pouvez annuler un nombre d'effets de cartes face recto contrôlées par votre adversaire, inférieur ou égal au nombre d'autres Pièges Continus que vous contrôlez, jusqu'à la fin de ce tour.
+  it: |-
+    Durante la Main Phase: Evoca Specialmente questa carta come Mostro Normale (Rettile/TERRA/Livello 6/ATK 2000/DEF 2200) (questa carta è ancora anche una Trappola), poi, puoi annullare gli effetti di carte scoperte controllate dal tuo avversario, fino al numero di altre Trappole Continue che controlli, fino alla fine di questo turno.
+  pt: |-
+    Durante a Fase Principal: Invoque este card por Invocação-Especial como um Monstro Normal (Réptil/TERRA/Nível 6/ATK 2000/DEF 2200) (este card ainda é considerado uma Armadilha) e, depois, você pode negar os efeitos dos cards com a face para cima que seu oponente controla, até o número de outras Armadilhas Contínuas que você controla, até o final deste turno.
+  ja: |-
+    ①：自分・相手のメインフェイズにこのカードを発動できる。このカードは通常モンスター（爬虫類族・地・星６・攻２０００／守２２００）となり、モンスターゾーンに特殊召喚する（罠カードとしても扱う）。その後、自分フィールドに他の永続罠カードが存在する場合、その数まで相手フィールドの表側表示カードの効果をターン終了時まで無効にできる。
+  ko: |-
+    ①: 자신 / 상대의 메인 페이즈에 이 카드를 발동할 수 있다. 이 카드는 일반 몬스터(파충류족 / 땅 / 레벨 6 / 공 2000 / 수 2200)가 되고, 몬스터 존에 특수 소환한다(함정 카드로도 취급한다). 그 후, 자신 필드에 다른 지속 함정 카드가 존재할 경우, 그 수까지 상대 필드의 앞면 표시 카드의 효과를 턴 종료시까지 무효로 할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：在自己・对手的主要阶段可以发动此卡。此卡变为通常怪兽（爬虫类族・地・星6・攻2000/守2200），特殊召唤至怪兽区域（也视为陷阱卡）。然后，自己场上存在其他永续陷阱卡的情况下，可最多依其数量将对手场上的表侧表示卡的效果直至回合结束时为止无效。
+card_type: Trap
+property: Continuous
+series:
+- Apophis
+- Trap Monster
+images:
+- index: 1
+  image: ApophistheSwampDeity-MP25-EN-UR-1E.png
+sets:
+  en:
+  - set_number: PHHY-EN097
+    set_name: Photon Hypernova
+    rarities:
+    - Super Rare
+  - set_number: VASM-EN060
+    set_name: Valiant Smashers
+    rarities:
+    - Rare
+  - set_number: MZTM-EN110
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  - set_number: MP25-EN292
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: PHHY-DE097
+    set_name: Photon Hypernova
+    rarities:
+    - Super Rare
+  - set_number: VASM-DE060
+    set_name: Valiant Smashers
+    rarities:
+    - Rare
+  - set_number: MZTM-DE110
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  - set_number: MP25-DE292
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: PHHY-SP097
+    set_name: Photon Hypernova
+    rarities:
+    - Super Rare
+  - set_number: VASM-SP060
+    set_name: Valiant Smashers
+    rarities:
+    - Rare
+  - set_number: MZTM-SP110
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  - set_number: MP25-SP292
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: PHHY-FR097
+    set_name: Photon Hypernova
+    rarities:
+    - Super Rare
+  - set_number: VASM-FR060
+    set_name: Valiant Smashers
+    rarities:
+    - Rare
+  - set_number: MZTM-FR110
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  - set_number: MP25-FR292
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: PHHY-IT097
+    set_name: Photon Hypernova
+    rarities:
+    - Super Rare
+  - set_number: VASM-IT060
+    set_name: Valiant Smashers
+    rarities:
+    - Rare
+  - set_number: MZTM-IT110
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  - set_number: MP25-IT292
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: PHHY-PT097
+    set_name: Photon Hypernova
+    rarities:
+    - Super Rare
+  - set_number: VASM-PT060
+    set_name: Valiant Smashers
+    rarities:
+    - Rare
+  - set_number: MZTM-PT110
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  - set_number: MP25-PT292
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: VP22-JP003
+    set_name: Pharaonic Legend Pack
+    rarities:
+    - Ultra Rare
+  - set_number: WPP6-JP014
+    set_name: World Premiere Pack 2025
+    rarities:
+    - Rare
+    - Secret Rare
+  ko:
+  - set_number: 23PP-KRB11
+    set_name: Premium Pack 2023 2nd Wave
+    rarities:
+    - Common
+    - Normal Parallel Rare
+    - Super Rare
+    - Secret Rare
+  - set_number: WPP6-KR014
+    set_name: World Premiere Pack 2025
+    rarities:
+    - Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: NE01-SC010
+    set_name: 'Nature Pack: Blazing Heroes'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Secret Rare (Special Red Version)
+  - set_number: WPS2-SC042
+    set_name: World Premiere Pack 2025
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 712956
+master_duel_rarity: SR

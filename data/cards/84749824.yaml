@@ -1,0 +1,494 @@
+konami_id: 9008
+password: 84749824
+name:
+  en: Solemn Warning
+  de: Ernste Warnung
+  es: Advertencia Solemne
+  fr: Avertissement Divin
+  it: Avvertimento Solenne
+  pt: Aviso Solene
+  ja: <ruby>神<rt>かみ</rt></ruby>の<ruby>警<rt>けい</rt></ruby><ruby>告<rt>こく</rt></ruby>
+  ja_romaji: Kami no Keikoku
+  ko: 신의 경고
+  ko_rr: Sin-ui Gyeonggo
+  zh-TW: 神之警告
+  zh-CN: 神之警告
+text:
+  en: |-
+    When a monster(s) would be Summoned, OR when a Spell/Trap Card, or monster effect, is activated that includes an effect that Special Summons a monster(s): Pay 2000 LP; negate the Summon or activation, and if you do, destroy it.
+  de: |-
+    Wenn ein oder mehr Monster beschworen würden ODER wenn eine Zauber-/Fallenkarte oder ein Monstereffekt aktiviert wird, die oder der einen Effekt enthält, der ein oder mehr Monster als Spezialbeschwörung beschwört: Zahle 2000 LP; annulliere die Beschwörung oder Aktivierung und falls du dies tust, zerstöre sie oder es.
+  es: |-
+    Cuando uno o más monstruos fueran a ser Invocados, O cuando es activada una Carta Mágica/de Trampa o efecto de monstruo, que incluya un efecto que Invoque de Modo Especial uno o más monstruos: paga 2000 LP; niega la Invocación o activación y, si lo haces, destrúyela.
+  fr: |-
+    Lorsqu'un ou plusieurs monstres vont être Invoqués, OU lorsqu'une Carte Magie/Piège ou un effet de monstre qui inclut un effet qui Invoque Spécialement un ou plusieurs monstres est activé : payez 2000 LP ; annulez l'Invocation ou l'activation, et si vous le faites, détruisez-les.
+  it: |-
+    Quando uno o più mostri stanno per essere Evocati OPPURE quando viene attivata una Carta Magia/Trappola, o l'effetto di un mostro, che include un effetto che Evoca Specialmente uno o più mostri: paga 2000 LP; annulla l'Evocazione o l'attivazione e, se lo fai, distruggila.
+  pt: |-
+    Quando um ou mais monstros seriam Invocados, OU quando um Card de Magia/Armadilha, ou efeito de monstro, for ativado que inclua um efeito que Invoque um ou mais monstros por Invocação-Especial: pague 2000 PV; negue a Invocação ou ativação e, se isso acontecer, destrua-o.
+  ja: |-
+    ①：２０００ＬＰを払って以下の効果を発動できる。
+    ●モンスターを特殊召喚する効果を含む、モンスターの効果・魔法・罠カードが発動した時に発動できる。その発動を無効にし破壊する。
+    ●自分か相手がモンスターを召喚・反転召喚・特殊召喚する際に発動できる。それを無効にし、そのモンスターを破壊する。
+  ko: |-
+    ①: 2000 LP를 지불하고 이하의 효과를 발동할 수 있다.
+    ●몬스터를 특수 소환하는 효과를 포함하는, 몬스터의 효과 / 마법 / 함정 카드가 발동했을 때에 발동할 수 있다. 그 발동을 무효로 하고 파괴한다.
+    ●자신이나 상대가 몬스터를 일반 소환 / 반전 소환 / 특수 소환할 시기에 발동할 수 있다. 그것을 무효로 하고, 그 몬스터를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：支付2000LP可以发动以下效果。
+    ●包含将怪兽特殊召唤的效果在内的、怪兽的效果・魔法・陷阱卡发动时可以发动。将该发动无效并破坏。
+    ●自己或对手召唤・反转召唤・特殊召唤怪兽之际可以发动。将其无效，将该怪兽破坏。
+card_type: Trap
+property: Counter
+series:
+- Solemn
+images:
+- index: 1
+  image: SolemnWarning-RA02-EN-SR-1E.png
+  illustration: SolemnWarning-MADU-EN-VG-artwork.png
+- index: 2
+  image: SolemnWarning-RA05-EN-UR-1E.png
+sets:
+  en:
+  - set_number: DREV-EN077
+    set_name: Duelist Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: CT08-EN015
+    set_name: Collectible Tins 2011 Wave 2
+    rarities:
+    - Super Rare
+  - set_number: LCYW-EN301
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DL18-EN019
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: NKRT-EN035
+    set_name: Noble Knights of the Round Table Box Set
+    rarities:
+    - Platinum Rare
+  - set_number: PGL2-EN068
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDSE-EN039
+    set_name: Synchron Extreme Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-EN085
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: SR05-EN037
+    set_name: 'Structure Deck: Wave of Light'
+    rarities:
+    - Common
+  - set_number: SDCH-EN036
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: RA02-EN078
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: RA05-EN126
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  de:
+  - set_number: DREV-DE077
+    set_name: Duelist Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: CT08-DE015
+    set_name: Collectible Tins 2011 Wave 2
+    rarities:
+    - Super Rare
+  - set_number: LCYW-DE301
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DL18-DE019
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: NKRT-DE035
+    set_name: Noble Knights of the Round Table Box Set
+    rarities:
+    - Platinum Rare
+  - set_number: PGL2-DE068
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDSE-DE039
+    set_name: Synchron Extreme Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-DE085
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: SR05-DE037
+    set_name: 'Structure Deck: Wave of Light'
+    rarities:
+    - Common
+  - set_number: SDCH-DE036
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: RA02-DE078
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: RA05-DE126
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  es:
+  - set_number: DREV-SP077
+    set_name: Duelist Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: CT08-SP015
+    set_name: Collectible Tins 2011 Wave 2
+    rarities:
+    - Super Rare
+  - set_number: LCYW-SP301
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DL18-SP019
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: NKRT-SP035
+    set_name: Noble Knights of the Round Table Box Set
+    rarities:
+    - Platinum Rare
+  - set_number: PGL2-SP068
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDSE-SP039
+    set_name: Synchron Extreme Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-SP085
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: SR05-SP037
+    set_name: 'Structure Deck: Wave of Light'
+    rarities:
+    - Common
+  - set_number: SDCH-SP036
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: RA02-SP078
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: RA05-SP126
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  fr:
+  - set_number: DREV-FR077
+    set_name: Duelist Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: CT08-FR015
+    set_name: Collectible Tins 2011 Wave 2
+    rarities:
+    - Super Rare
+  - set_number: LCYW-FR301
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DL18-FR019
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: NKRT-FR035
+    set_name: Noble Knights of the Round Table Box Set
+    rarities:
+    - Platinum Rare
+  - set_number: PGL2-FR068
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDSE-FR039
+    set_name: Synchron Extreme Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-FR085
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: SR05-FR037
+    set_name: 'Structure Deck: Wave of Light'
+    rarities:
+    - Common
+  - set_number: SDCH-FR036
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: RA02-FR078
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: RA05-FR126
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  it:
+  - set_number: DREV-IT077
+    set_name: Duelist Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: CT08-IT015
+    set_name: Collectible Tins 2011 Wave 2
+    rarities:
+    - Super Rare
+  - set_number: LCYW-IT301
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DL18-IT019
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: NKRT-IT035
+    set_name: Noble Knights of the Round Table Box Set
+    rarities:
+    - Platinum Rare
+  - set_number: PGL2-IT068
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDSE-IT039
+    set_name: Synchron Extreme Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-IT085
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: SR05-IT037
+    set_name: 'Structure Deck: Wave of Light'
+    rarities:
+    - Common
+  - set_number: SDCH-IT036
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: RA02-IT078
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: RA05-IT126
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  pt:
+  - set_number: DL18-PT019
+    set_name: Duelist League 18 participation cards
+    rarities:
+    - Rare
+  - set_number: NKRT-PT035
+    set_name: Noble Knights of the Round Table Box Set
+    rarities:
+    - Platinum Rare
+  - set_number: PGL2-PT068
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: SDSE-PT039
+    set_name: Synchron Extreme Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-PT085
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: SR05-PT037
+    set_name: 'Structure Deck: Wave of Light'
+    rarities:
+    - Common
+  - set_number: SDCH-PT036
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: RA02-PT078
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: RA05-PT126
+    set_name: Rarity Collection 5
+    rarities:
+    - Ultra Rare
+    - Starlight Rare
+  ja:
+  - set_number: DREV-JP077
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: GS05-JP020
+    set_name: Gold Series 2013
+    rarities:
+    - Common
+    - Gold Rare
+    - Gold Secret Rare
+  - set_number: SD27-JP040
+    set_name: "Structure Deck: HERO's Strike"
+    rarities:
+    - Common
+  - set_number: 20AP-JP079
+    set_name: 20th Anniversary Pack 2nd Wave
+    rarities:
+    - Super Parallel Rare
+  - set_number: SR05-JP038
+    set_name: 'Structure Deck R: Surge of Divine Light'
+    rarities:
+    - Common
+  - set_number: SD39-JP040
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+  - set_number: TDS1-JP040
+    set_name: 'Structure Deck: Masters of the Spiritual Arts - The Legend of Duelist Quarter Century Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: 24EP-JP315
+    set_name: Event Pack 2024 Vol.3
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: TTP1-JP091
+    set_name: 'Tactical-Try Pack: Dark Magic / HERO / Mikanko'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: LPST-JP044
+    set_name: 'Limited Pack: Stamp Edition'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  ko:
+  - set_number: DREV-KR077
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: EV11-KR003
+    set_name: National Championship 2011 (Korean)
+    rarities:
+    - Secret Rare
+  - set_number: GS05-KR020
+    set_name: Gold Series 2013
+    rarities:
+    - Common
+    - Gold Rare
+    - Gold Secret Rare
+  - set_number: SD27-KR040
+    set_name: "Structure Deck: HERO's Strike"
+    rarities:
+    - Common
+  - set_number: 20AP-KR079
+    set_name: 20th Anniversary Pack 2nd Wave
+    rarities:
+    - Super Parallel Rare
+  - set_number: SR05-KR038
+    set_name: 'Structure Deck R: Surge of Divine Light'
+    rarities:
+    - Common
+  - set_number: SD39-KR040
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+  - set_number: SYP1-KR104
+    set_name: 'Synergy Pack 01: Syncro Acceleration'
+    rarities:
+    - Common
+    - Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TTP1-KR091
+    set_name: 'Tactical-Try Pack: Dark Magic / HERO / Mikanko'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: LPST-KR044
+    set_name: 'Limited Pack: Stamp Edition'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: SD39-SC040
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+  - set_number: SD27-SC040
+    set_name: "Structure Deck: HERO's Strike"
+    rarities:
+    - Common
+  - set_number: SGD1-SCB22
+    set_name: Classic Times Deck
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Semi-Limited
+yugipedia_page_id: 127997
+master_duel_rarity: SR

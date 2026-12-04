@@ -1,0 +1,151 @@
+konami_id: 12730
+password: 50501121
+name:
+  en: Darklord Rebellion
+  de: Finsterlord-Rebellion
+  es: Rebelión del Señoroscuro
+  fr: Rébellion Ange Déchu
+  it: Ribellione Signore Oscuro
+  pt: Rebelião do Senhor Obscuro
+  ja: <ruby>背<rt>はい</rt></ruby><ruby>徳<rt>とく</rt></ruby>の<ruby>堕<rt>だ</rt></ruby><ruby>天<rt>てん</rt></ruby><ruby>使<rt>し</rt></ruby>
+  ja_romaji: Haitoku no Datenshi
+  ko: 배덕의 타락천사
+  ko_rr:
+  zh-TW: 背德的墮天使
+  zh-CN: 背德的堕天使
+text:
+  en: |-
+    Send 1 "Darklord" monster from your hand or face-up field to the GY; destroy 1 card on the field. You can only activate 1 "Darklord Rebellion" per turn.
+  de: |-
+    Lege 1 „Finsterlord“-Monster von deiner Hand oder offen von deiner Spielfeldseite auf den Friedhof; zerstöre 1 Karte auf dem Spielfeld. Du kannst nur 1 „Finsterlord-Rebellion“ pro Spielzug aktivieren.
+  es: |-
+    Manda al Cementerio 1 monstruo "Señoroscuro/a" en tu mano o Campo boca arriba; destruye 1 carta en el Campo. Sólo puedes activar 1 "Rebelión del Señoroscuro" por turno.
+  fr: |-
+    Envoyez 1 monstre "Ange Déchu" depuis votre main ou Terrain face recto au Cimetière ; détruisez 1 carte sur le Terrain. Vous ne pouvez activer qu'1 "Rébellion Ange Déchu" par tour.
+  it: |-
+    Manda 1 mostro "Signore Oscuro" dalla tua mano o Terreno scoperto al Cimitero; distruggi 1 carta sul Terreno. Puoi attivare solo 1 "Ribellione Signore Oscuro" per turno.
+  pt: |-
+    Envie 1 monstro "Senhor(a) Obscuro(a)" da sua mão ou do campo com a face para cima para o Cemitério; destrua 1 card no campo. Você só pode ativar 1 "Rebelião do Senhor Obscuro" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分の手札・フィールド（表側表示）から「堕天使」モンスター１体を墓地へ送って発動できる。フィールドのカード１枚を破壊する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신의 패 / 필드(앞면 표시)에서 "타락천사" 몬스터 1장을 묘지로 보내고 발동할 수 있다. 필드의 카드 1장을 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：从自己手牌・场上（表侧表示）将1只“堕天使”怪兽送至墓地可以发动。将场上的1张卡破坏。
+card_type: Trap
+property: Normal
+series:
+- Darklord
+images:
+- index: 1
+  image: DarklordRebellion-MZMU-EN-R-1E.png
+sets:
+  en:
+  - set_number: DESO-EN036
+    set_name: Destiny Soldiers
+    rarities:
+    - Secret Rare
+  - set_number: MAGO-EN109
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: MZMU-EN123
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  de:
+  - set_number: DESO-DE036
+    set_name: Destiny Soldiers
+    rarities:
+    - Secret Rare
+  - set_number: MAGO-DE109
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: MZMU-DE123
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  es:
+  - set_number: DESO-SP036
+    set_name: Destiny Soldiers
+    rarities:
+    - Secret Rare
+  - set_number: MAGO-SP109
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: MZMU-SP123
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  fr:
+  - set_number: DESO-FR036
+    set_name: Destiny Soldiers
+    rarities:
+    - Secret Rare
+  - set_number: MAGO-FR109
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: MZMU-FR123
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  it:
+  - set_number: DESO-IT036
+    set_name: Destiny Soldiers
+    rarities:
+    - Secret Rare
+  - set_number: MAGO-IT109
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: MZMU-IT123
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  pt:
+  - set_number: DESO-PT036
+    set_name: Destiny Soldiers
+    rarities:
+    - Secret Rare
+  - set_number: MAGO-PT109
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: MZMU-PT123
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  ja:
+  - set_number: SPDS-JP036
+    set_name: 'Booster SP: Destiny Soldiers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: BPRO-JPS13
+    set_name: Burst Protocol +1 Assist Pack
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: SPDS-KR036
+    set_name: 'Booster SP: Destiny Soldiers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: BPRO-KRS13
+    set_name: Burst Protocol +1 Assist Pack
+    rarities:
+    - Ultra Rare
+  zh-CN:
+  - set_number: WPS2-SC079
+    set_name: World Premiere Pack 2025
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 467238
+master_duel_rarity: SR

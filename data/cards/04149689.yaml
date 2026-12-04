@@ -1,0 +1,103 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4693
+password: 4149689
+name:
+  en: Goblin Fan
+  de: Goblinfächer
+  es: Abanico Goblin
+  fr: Ventilateur Gobelin
+  it: Ventaglio Goblin
+  pt: Leque Goblin
+  ja: <ruby>天<rt>てん</rt></ruby><ruby>狗<rt>ぐ</rt></ruby>のうちわ
+  ja_romaji: Tengu no Uchiwa
+  ko: 탱구의 부채
+  ko_rr: Raenggu-ui Buchae
+  zh-TW: 天狗之羽扇
+  zh-CN: 天狗之羽扇
+text:
+  en: |-
+    When a Level 2 or lower monster is Flip Summoned, destroy it. Its effects do not activate at that time.
+  de: |-
+    Wenn ein Monster der Stufe 2 oder niedriger als Flippbeschwörung beschworen wird, zerstöre es. Seine Effekte werden dabei nicht aktiviert.
+  es: |-
+    Cuando un monstruo de Nivel 2 o menor es Invocado por Volteo, destrúyelo. Sus efectos no se activan en ese momento.
+  fr: |-
+    Lorsqu'un monstre de max. Niveau 2 est Invoqué par Flip, détruisez-le. Ses effets ne s'activent pas à ce moment.
+  it: |-
+    Quando un mostro di Livello 2 o inferiore viene Evocato per Scoperta, distruggilo. I suoi effetti non vengono attivati in questa occasione.
+  pt:
+  ja: |-
+    ①：このカードが魔法＆罠ゾーンに存在する限り、レベル２以下のモンスターは反転召喚に成功した時に破壊される。この時、そのモンスターはフィールドで発動する効果を発動できない。
+  ko: |-
+    ①: 이 카드가 마법 & 함정 존에 존재하는 한, 레벨 2 이하의 몬스터는 반전 소환에 성공했을 때에 파괴된다. 이때, 그 몬스터는 필드에서 발동하는 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要这张卡在魔法与陷阱区域存在，2星以下的怪兽在反转召唤成功时破坏。这个时候，那只怪兽不能把场上发动的效果发动。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: GoblinFan-LCYW-EN-C-1E.png
+sets:
+  en:
+  - set_number: WP11-EN019
+    set_name: World Championship 2011 Card Pack
+    rarities:
+    - Super Rare
+  - set_number: LCYW-EN287
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: TFK-003
+    set_name: Yu-Gi-Oh! The Falsebound Kingdom promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  de:
+  - set_number: LCYW-DE287
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: LCYW-SP287
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: LCYW-FR287
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: LCYW-IT287
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  ja:
+  - set_number: G3-04
+    set_name: 'Yu-Gi-Oh! Duel Monsters III: Tri-Holy God Advent promotional cards'
+    rarities:
+    - Ultra Rare
+  - set_number: TP23-JP010
+    set_name: Tournament Pack 2012 Vol.3
+    rarities:
+    - Common
+  - set_number: 15AX-JPY56
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+  ko:
+  - set_number: TP16-KR010
+    set_name: Tournament Pack 2013 Vol.16
+    rarities:
+    - Common
+  - set_number: 15AX-KRY56
+    set_name: 'Duelist Road -Piece of Memory- Side: Yami Yugi'
+    rarities:
+    - Common
+    - Millennium Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 17851
+master_duel_rarity: R

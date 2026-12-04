@@ -1,0 +1,149 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6210
+password: 75560629
+name:
+  en: Flint
+  de: Flint
+  es: Flint
+  fr: Flint
+  it: Flint
+  pt: Flint
+  ja: フリント
+  ja_romaji: Furinto
+  ko: 플린트
+  ko_rr:
+  zh-TW: 火石
+  zh-CN: 火石
+text:
+  en: |-
+    The equipped monster loses 300 ATK and cannot change its battle position or declare an attack. If this card is destroyed because the equipped monster is destroyed: Target 1 monster on the field; equip this card to that monster.
+  de: |-
+    Das ausgerüstete Monster verliert 300 ATK und kann weder seine Kampfposition ändern noch einen Angriff deklarieren. Falls diese Karte zerstört wird, weil das ausgerüstete Monster zerstört wird: Wähle 1 Monster auf dem Spielfeld; rüste das Monster mit dieser Karte aus.
+  es: |-
+    El monstruo equipado pierde 300 ATK y no puede cambiar su posición de batalla o declarar un ataque. Si esta carta es destruida porque el monstruo equipado es destruido: selecciona 1 monstruo en el Campo; equipa esta carta a ese monstruo.
+  fr: |-
+    Le monstre équipé perd 300 ATK et ne peut ni changer sa position de combat ni déclarer d'attaque. Si cette carte est détruite parce que le monstre équipé est détruit : ciblez 1 monstre sur le Terrain ; équipez cette carte au monstre.
+  it: |-
+    Il mostro equipaggiato con questa carta perde 300 ATK e non può cambiare la sua posizione o dichiarare un attacco. Se questa carta viene distrutta perché il mostro equipaggiato viene distrutto: scegli come bersaglio 1 mostro sul Terreno; equipaggia questa carta a quel mostro.
+  pt: |-
+    O monstro equipado perde 300 de ATK e não pode mudar sua posição de batalha ou declarar um ataque. Se este card for destruído porque o monstro equipado foi destruído: escolha 1 monstro no campo; equipe este card a esse monstro.
+  ja: |-
+    このカードの装備モンスターは、表示形式の変更と攻撃宣言ができなくなり、攻撃力が３００ポイントダウンする。装備モンスターが破壊された場合、フィールド上のモンスターを１体選択し、そのモンスターにこのカードを装備する。
+  ko: |-
+    이 카드의 장착 몬스터는 표시 형식의 변경과 공격 선언을 할 수 없게 되고, 공격력을 300 포인트 내린다. 장착 몬스터가 파괴되었을 경우, 필드 위의 몬스터를 1장 선택하고, 그 몬스터에 이 카드를 장착한다.
+  zh-TW:
+  zh-CN: |-
+    这张卡的装备怪兽变成不能作表示形式的变更和攻击宣言，攻击力下降300。装备怪兽破坏的场合，选择场上1只怪兽，那只怪兽把这张卡装备。
+card_type: Spell
+property: Equip
+series:
+- Flint
+images:
+- index: 1
+  image: Flint-SBTK-EN-C-1E.png
+sets:
+  en:
+  - set_number: RDS-EN042
+    set_name: Rise of Destiny
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-EN102
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: SBTK-EN033
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  de:
+  - set_number: RDS-DE042
+    set_name: Rise of Destiny
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-DE102
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: SBTK-DE033
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  es:
+  - set_number: RDS-SP042
+    set_name: Rise of Destiny
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-SP102
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: SBTK-SP033
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  fr:
+  - set_number: RDS-FR042
+    set_name: Rise of Destiny
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-FR102
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: SBTK-FR033
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  it:
+  - set_number: RDS-IT042
+    set_name: Rise of Destiny
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-IT102
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  - set_number: SBTK-IT033
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  pt:
+  - set_number: RDS-PT042
+    set_name: Rise of Destiny
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: SBTK-PT033
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  ja:
+  - set_number: RDS-JP042
+    set_name: Rise of Destiny
+    rarities:
+    - Rare
+  - set_number: EE3-JP102
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+  ko:
+  - set_number: RDS-KR042
+    set_name: Rise of Destiny
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: HGP3-KR102
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 2891
+master_duel_rarity: N

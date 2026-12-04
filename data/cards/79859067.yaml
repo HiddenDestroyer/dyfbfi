@@ -1,0 +1,94 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 22078
+password: 79859067
+name:
+  en: R.B. Next Phase
+  de: Nächste R.B.-Phase
+  es: R.B. Siguiente Fase
+  fr: Prochaine Phase R.B.
+  it: Prossima Fase R.B.
+  pt: Próxima Fase R.B.
+  ja: <ruby>Ｒ．Ｂ．<rt>リボルボット</rt></ruby>ネクスト・フェーズ
+  ja_romaji: Riborubotto Nekusuto Fēzu
+  ko: R.B.넥스트 페이즈
+  ko_rr:
+  zh-TW: R.B.後續屏障
+  zh-CN: R.B.下一阶段
+text:
+  en: |-
+    When your opponent activates a monster effect, while you control an "R.B." monster: Destroy 1 monster you control, and if you do, negate the activation, and if you do that, destroy that card, then gain 2000 LP. You can only activate 1 "R.B. Next Phase" per turn.
+  de: |-
+    Wenn dein Gegner einen Monstereffekt aktiviert, solange du ein „R.B.“-Monster kontrollierst: Zerstöre 1 Monster, das du kontrollierst, und falls du dies tust, annulliere die Aktivierung und falls du dies tust, zerstöre jene Karte, dann erhältst du 2000 LP. Du kannst nur 1 „Nächste R.B.-Phase“ pro Spielzug aktivieren.
+  es: |-
+    Cuando tu adversario activa un efecto de monstruo, mientras controlas un monstruo "R.B.": destruye 1 monstruo que controles y, si lo haces, niega la activación y, si haces eso, destruye esa carta, y después ganas 2000 LP. Sólo puedes activar 1 "R.B. Siguiente Fase" por turno.
+  fr: |-
+    Lorsque votre adversaire active un effet de monstre, tant que vous contrôlez un monstre "R.B." : détruisez 1 monstre que vous contrôlez, et si vous le faites, annulez l'activation, et si vous faites ça, détruisez la carte, puis gagnez 2000 LP. Vous ne pouvez activer qu'1 "Prochaine Phase R.B." par tour.
+  it: |-
+    Quando il tuo avversario attiva l'effetto di un mostro, mentre controlli un mostro "R.B.": distruggi 1 mostro che controlli e, se lo fai, annulla l'attivazione e, se fai quello, distruggi quella carta, poi guadagni 2000 LP. Puoi attivare solo 1 "Prossima Fase R.B." per turno.
+  pt: |-
+    Quando seu oponente ativar um efeito de monstro, enquanto você controlar um monstro "R.B.": destrua 1 monstro que você controla e, se isso acontecer, negue a ativação e, se isso acontecer, destrua esse card e, depois, ganhe 2000 PV. Você só pode ativar 1 "Próxima Fase R.B." por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドに「Ｒ．Ｂ．」モンスターが存在し、相手がモンスターの効果を発動した時に発動できる。自分フィールドのモンスター１体を破壊し、その発動を無効にし破壊する。その後、自分は２０００ＬＰ回復する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드에 "R.B.(리볼봇)" 몬스터가 존재하고, 상대가 몬스터의 효과를 발동했을 때에 발동할 수 있다. 자신 필드의 몬스터 1장을 파괴하고, 그 발동을 무효로 하여 파괴한다. 그 후, 자신은 2000 LP 회복한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：自己场上存在“R.B.”怪兽，且对手发动怪兽的效果时可以发动。将自己场上的1只怪兽破坏，将该发动无效并破坏。然后，自己恢复2000LP。
+card_type: Trap
+property: Counter
+series:
+- R.B.
+images:
+- index: 1
+  image: RBNextPhase-DOOD-EN-C-1E.png
+sets:
+  en:
+  - set_number: DOOD-EN096
+    set_name: Doom of Dimensions
+    rarities:
+    - Common
+  de:
+  - set_number: DOOD-DE096
+    set_name: Doom of Dimensions
+    rarities:
+    - Common
+  es:
+  - set_number: DOOD-SP096
+    set_name: Doom of Dimensions
+    rarities:
+    - Common
+  fr:
+  - set_number: DOOD-FR096
+    set_name: Doom of Dimensions
+    rarities:
+    - Common
+  it:
+  - set_number: DOOD-IT096
+    set_name: Doom of Dimensions
+    rarities:
+    - Common
+  pt:
+  - set_number: DOOD-PT096
+    set_name: Doom of Dimensions
+    rarities:
+    - Common
+  ja:
+  - set_number: WPP7-JP025
+    set_name: World Premiere Pack 2026
+    rarities:
+    - Common
+  ko:
+  - set_number: WPP7-KR025
+    set_name: World Premiere Pack 2026
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: WPS3-SC025
+    set_name: World Premiere Pack 2026
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1145488
+master_duel_rarity: N

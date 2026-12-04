@@ -1,0 +1,175 @@
+konami_id: 13277
+password: 93104632
+name:
+  en: One-Time Passcode
+  de: Einmal-Passcode
+  es: Código de Seguridad de Un Solo Uso
+  fr: Code à Usage Unique
+  it: One-Time Passcodice
+  pt: Senha Única
+  ja: ワンタイム・パスコード
+  ja_romaji: Wantaimu Pasukōdo
+  ko: 원타임 패스코드
+  ko_rr: Wontaim Paeseukodeu
+  zh-TW: 動態密碼
+  zh-CN: 动态认证码
+text:
+  en: |-
+    Special Summon 1 "Security Token" (Cyberse/LIGHT/Level 4/ATK 2000/DEF 2000) in Defense Position. You can only activate 1 "One-Time Passcode" per turn.
+  de: |-
+    Beschwöre 1 „Sicherheit-Spielmarke“ (Cyberse/LICHT/Stufe 4/ATK 2000/DEF 2000) als Spezialbeschwörung in die Verteidigungsposition. Du kannst nur 1 „Einmal-Passcode“ pro Spielzug aktivieren.
+  es: |-
+    Invoca de Modo Especial 1 "Ficha de Seguridad" (Ciberso/LUZ/Nivel 4/ATK 2000/DEF 2000) en Posición de Defensa. Sólo puedes activar 1 "Código de Seguridad de Un Solo Uso" por turno.
+  fr: |-
+    Invoquez Spécialement 1 "Jeton Sécurité" (Cyberse/LUMIÈRE/Niveau 4/ATK 2000/DEF 2000) en Position de Défense. Vous ne pouvez activer qu'1 "Code à Usage Unique" par tour.
+  it: |-
+    Evoca Specialmente 1 "Segna-Sicurezza" (Cyberso/LUCE/Livello 4/ATK 2000/DEF 2000) in Posizione di Difesa. Puoi attivare solo 1 "One-Time Passcodice" per turno.
+  pt: |-
+    Invoque por Invocação-Especial 1 "Ficha de Segurança" (Ciberso/LUZ/Nível 4/ATK 2000/DEF 2000) em Posição de Defesa. Você só pode ativar 1 "Senha Única" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドに「セキュリティトークン」（サイバース族・光・星４・攻／守２０００）１体を守備表示で特殊召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드에 "시큐리티 토큰"(사이버스족 / 빛 / 레벨 4 / 공 2000 / 수 2000) 1장을 수비 표시로 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：将1只"安全衍生物"（电子界族・光・星4・攻/守2000）以守备表示特殊召唤至自己场上。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: OneTimePasscode-STAS-EN-C-1E.png
+sets:
+  en:
+  - set_number: CIBR-EN061
+    set_name: Circuit Break
+    rarities:
+    - Rare
+  - set_number: MP18-EN141
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: EGS1-EN031
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: STAS-EN016
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  de:
+  - set_number: CIBR-DE061
+    set_name: Circuit Break
+    rarities:
+    - Rare
+  - set_number: MP18-DE141
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: EGS1-DE031
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: STAS-DE016
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  es:
+  - set_number: CIBR-SP061
+    set_name: Circuit Break
+    rarities:
+    - Rare
+  - set_number: MP18-SP141
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: EGS1-SP031
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: STAS-SP016
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  fr:
+  - set_number: CIBR-FR061
+    set_name: Circuit Break
+    rarities:
+    - Rare
+  - set_number: MP18-FR141
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: EGS1-FR031
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: STAS-FR016
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  it:
+  - set_number: CIBR-IT061
+    set_name: Circuit Break
+    rarities:
+    - Rare
+  - set_number: MP18-IT141
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: EGS1-IT031
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: STAS-IT016
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  pt:
+  - set_number: CIBR-PT061
+    set_name: Circuit Break
+    rarities:
+    - Rare
+  - set_number: MP18-PT141
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: EGS1-PT031
+    set_name: 'Egyptian God Deck: Slifer the Sky Dragon'
+    rarities:
+    - Common
+  - set_number: STAS-PT016
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  ja:
+  - set_number: CIBR-JP061
+    set_name: Circuit Break
+    rarities:
+    - Rare
+  - set_number: SD34-JP025
+    set_name: 'Structure Deck: Master Link'
+    rarities:
+    - Common
+  ko:
+  - set_number: CIBR-KR061
+    set_name: Circuit Break
+    rarities:
+    - Rare
+  - set_number: SD34-KR025
+    set_name: 'Structure Deck: Master Link'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP1-SC088
+    set_name: Mega Pack 01
+    rarities:
+    - Rare
+  - set_number: EGS1-SC031
+    set_name: "Structure Deck: Egyptian Gods' Advent: Slifer the Sky Dragon & Obelisk the Tormentor"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 499982
+master_duel_rarity: R

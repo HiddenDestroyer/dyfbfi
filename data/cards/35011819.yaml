@@ -1,0 +1,125 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7520
+password: 35011819
+name:
+  en: By Order of the Emperor
+  de: Auf Anordnung des Kaisers
+  es: Por Orden del Emperador
+  fr: Ordonnance Impériale
+  it: Per Ordine dell'Imperatore
+  pt: Por Ordem do Imperador
+  ja: エンペラー・オーダー
+  ja_romaji: Enperā Ōdā
+  ko: 엠페러 오더
+  ko_rr:
+  zh-TW: 帝皇勒令
+  zh-CN: 帝皇勒令
+text:
+  en: |-
+    When a monster effect is activated that activates when a monster is Normal Summoned: You can negate the activation, then the player whose effect activation was negated draws 1 card.
+  de: |-
+    Wenn ein Monstereffekt aktiviert wird, der aktiviert wird, wenn ein Monster als Normalbeschwörung beschworen wird: Du kannst die Aktivierung annullieren, dann zieht der Spieler, dessen Effektaktivierung annulliert wurde, 1 Karte.
+  es: |-
+    Cuando se activa el efecto de un monstruo que se activa cuando un monstruo es Invocado de Modo Normal: puedes negar la activación, después el jugador cuya activación de un efecto fue negada roba 1 carta.
+  fr: |-
+    Lorsqu'un effet de monstre qui s'active quand un monstre est Invoqué Normalement s'active : vous pouvez annuler l'activation, puis le joueur dont l'effet d'activation a été annulé pioche 1 carte.
+  it: |-
+    Quando viene attivato l'effetto di un mostro che si attiva quando viene Evocato Normalmente un mostro: puoi annullare l'attivazione, poi il giocatore a cui è stata annullata l'attivazione dell'effetto pesca 1 carta.
+  pt: |-
+    Quando um efeito de monstro que ativa quando um monstro é Invocado por Invocação-Normal for ativado: você pode negar a ativação e, depois, o duelista cuja ativação do efeito foi negada compra 1 card.
+  ja: |-
+    ①：モンスターが召喚に成功した時に発動するモンスターの効果が発動した時、この効果を発動できる。その発動を無効にする。その後、発動を無効にされたプレイヤーはデッキから１枚ドローする。
+  ko: |-
+    ①: 몬스터가 일반 소환에 성공했을 때에 발동하는 몬스터의 효과가 발동했을 때, 이 효과를 발동할 수 있다. 그 발동을 무효로 한다. 그 후, 발동이 무효로 된 플레이어는 덱에서 1장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：在怪兽召唤时发动的怪兽效果发动时可以发动。将该发动无效。然后，发动被无效的玩家抽1张。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: ByOrderoftheEmperor-SGX4-NA-C-1E.png
+sets:
+  en:
+  - set_number: SDDE-EN029
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SR01-EN039
+    set_name: Emperor of Darkness Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX4-ENB19
+    set_name: 'Speed Duel GX: Midterm Destruction'
+    rarities:
+    - Common
+  de:
+  - set_number: SDDE-DE029
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SR01-DE039
+    set_name: Emperor of Darkness Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: SDDE-SP029
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SR01-SP039
+    set_name: Emperor of Darkness Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: SDDE-FR029
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SR01-FR039
+    set_name: Emperor of Darkness Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: SDDE-IT029
+    set_name: The Dark Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SR01-IT039
+    set_name: Emperor of Darkness Structure Deck
+    rarities:
+    - Common
+  pt:
+  - set_number: SR01-PT039
+    set_name: Emperor of Darkness Structure Deck
+    rarities:
+    - Common
+  ja:
+  - set_number: SD14-JP030
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+  - set_number: SR01-JP039
+    set_name: 'Structure Deck R: Advent of the True Monarch'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD14-KR030
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+  - set_number: SR01-KR039
+    set_name: 'Structure Deck R: Advent of the True Monarch'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25SP-SC223
+    set_name: Entry Pack 2025 Vol.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 63992
+master_duel_rarity: N

@@ -1,0 +1,65 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 19997
+name:
+  en: Graceful Dice
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>天<rt>てん</rt></ruby><ruby>使<rt>し</rt></ruby>のサイコロ
+  ja_romaji:
+  ko: 천사의 주사위
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Roll a six-sided die. All face-up monsters on your field gain ATK/DEF equal to [the result] x 100 until the end of this turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    サイコロを１回振る。自分フィールドの全ての表側表示モンスターの攻撃力・守備力はターン終了時まで、［出た目の数］×１００アップする。
+  ko: |-
+    주사위를 1회 던진다. 자신 필드의 모든 앞면 표시 몬스터의 공격력 / 수비력은 턴 종료시까지, [나온 눈의 수] × 100 올린다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Dice
+images:
+- index: 1
+  image: GracefulDice-RDKP16-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP16-JP049
+    set_name: Transam of Transcendence
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP16-KR049
+    set_name: Transam of Transcendence
+    rarities:
+    - Common
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1038467

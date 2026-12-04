@@ -1,0 +1,191 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4352
+password: 19523799
+name:
+  en: Ookazi
+  de: Ookazi
+  es: Ookazi
+  fr: Ookazi
+  it: Ookazi
+  pt: Ookazi
+  ja: <ruby>昼<rt>ちゅう</rt></ruby><ruby>夜<rt>や</rt></ruby>の<ruby>大<rt>おお</rt></ruby><ruby>火<rt>か</rt></ruby><ruby>事<rt>じ</rt></ruby>
+  ja_romaji: Chūya no Ōkaji
+  ko: 대화재
+  ko_rr:
+  zh-TW: 晝夜大火災
+  zh-CN: 昼夜大火灾
+text:
+  en: |-
+    Inflict 800 damage to your opponent.
+  de: |-
+    Füge deinem Gegner 800 Schaden zu.
+  es: |-
+    Inflige 800 puntos de daño a tu adversario.
+  fr: |-
+    Infligez 800 points de dommages à votre adversaire.
+  it: |-
+    Infliggi 800 danni al tuo avversario.
+  pt: |-
+    Inflija 800 pontos de dano aos Life Points do seu adversário.
+  ja: |-
+    <ruby>相<rt>あい</rt></ruby><ruby>手<rt>て</rt></ruby>ライフに８００ポイントダメージを<ruby>与<rt>あた</rt></ruby>える。
+  ko: |-
+    상대의 라이프 포인트에 800 포인트의 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    给与对方基本分800分伤害。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Ookazi-5DS2-EN-C-1E.png
+sets:
+  en:
+  - set_number: SKE-026
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: YSD-EN020
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  - set_number: 5DS2-EN031
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: SDK-023
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: MRL-E108
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SDK-A023
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  de:
+  - set_number: SRL-G108
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SKE-DE026
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: YSD-DE020
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  - set_number: 5DS2-DE031
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  es:
+  - set_number: BIK-S023
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SKE-SP026
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: YSD-SP020
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  - set_number: 5DS2-SP031
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F108
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SKE-FR026
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: YSD-FR020
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  - set_number: 5DS2-FR031
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: DDK-C023
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I108
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SKE-IT026
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: YSD-IT020
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  - set_number: 5DS2-IT031
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  pt:
+  - set_number: DIK-P023
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SKE-PT026
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Booster 2
+    rarities:
+    - Common
+  - set_number: ''
+    set_name: EX Starter Box
+    rarities:
+    - Common
+  - set_number: B1-31
+    set_name: Booster R1
+    rarities:
+    - Common
+  - set_number: EX-69
+    set_name: EX-R Starter Box
+    rarities:
+    - Common
+  - set_number: YSD-JP020
+    set_name: Starter Deck 2006
+    rarities:
+    - Common
+  - set_number: YSD4-JP031
+    set_name: Starter Deck 2009
+    rarities:
+    - Common
+  ko:
+  - set_number: SDK-K023
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SKE-KR026
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: YSD4-KR031
+    set_name: Starter Deck 2009
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 4531
+master_duel_rarity: N

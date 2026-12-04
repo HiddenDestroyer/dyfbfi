@@ -1,0 +1,65 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 23244
+name:
+  en: Galactica Fusion Space
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ギャラクティカ・フュージョン・スペース
+  ja_romaji: Gyarakutika Fyūjon Supēsu
+  ko: 갤럭티카 퓨전 스페이스
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    While this card is face-up in the Field Zone, if a player would Fusion Summon a LIGHT or DARK Attribute Galaxy Type monster by the effect of "Fusion", they can also use LIGHT or DARK Attribute Galaxy Type monsters in their hand as material.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードがフィールドゾーンに表側表示である限り、お互いは「フュージョン」の効果でモンスター（光属性・闇属性／ギャラクシー族）をフュージョン召喚する場合、自身の手札のモンスター（光属性・闇属性／ギャラクシー族）を素材とする事もできる。
+  ko: |-
+    이 카드가 필드 존에 앞면 표시인 한, 양쪽 플레이어는 "퓨전"의 효과로 몬스터(빛 속성・어둠 속성 / 갤럭시족)를 퓨전 소환할 경우, 자신의 패의 몬스터(빛 속성・어둠 속성 / 갤럭시족)를 소재로 할 수도 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Field
+series:
+- Galactica
+images:
+- index: 1
+  image: GalacticaFusionSpace-RDKP25-JP-R.png
+sets:
+  ja:
+  - set_number: RD/KP25-JP047
+    set_name: Rising of the Aurora
+    rarities:
+    - Rare
+  ko:
+  - set_number: RD/KP25-KR047
+    set_name: Rising of the Aurora
+    rarities:
+    - Rare
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1185739

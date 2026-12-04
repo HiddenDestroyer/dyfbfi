@@ -1,0 +1,167 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4911
+password: 74191942
+name:
+  en: Painful Choice
+  de: Qual der Wahl
+  es: Elección Dolorosa
+  fr: Choix Douloureux
+  it: Scelta Dolorosa
+  pt: Escolha Dolorosa
+  ja: <ruby>苦<rt>く</rt></ruby><ruby>渋<rt>じゅう</rt></ruby>の<ruby>選<rt>せん</rt></ruby><ruby>択<rt>たく</rt></ruby>
+  ja_romaji: Kujū no Sentaku
+  ko: 고통의 선택
+  ko_rr:
+  zh-TW: 苦澀的選擇
+  zh-CN: 苦涩的选择
+text:
+  en: |-
+    Select 5 cards from your Deck and show them to your opponent. Your opponent selects 1 card among them. Add that card to your hand and discard the remaining cards to the Graveyard.
+  de: |-
+    Wähle 5 Karten von deinem Deck und zeige sie deinem Gegner. Dein Gegner wählt 1 Karte davon. Füge die gewählte Karte deiner Hand hinzu und wirf die anderen Karten ab.
+  es: |-
+    Selecciona 5 cartas de tu Deck y muéstralas a tu adversario. Tu adversario selecciona 1 carta de entre ellas. Añade la carta seleccionada a tu mano y descarta las cartas restantes al Cementerio.
+  fr: |-
+    Sélectionnez 5 cartes de votre Deck et révélez-les à votre adversaire. Votre adversaire sélectionne 1 carte parmi elles. Ajoutez cette carte à votre main et défaussez les autres.
+  it: |-
+    Scegli 5 carte dal tuo Deck e mostrale al tuo avversario. Il tuo avversario sceglie 1 carta tra di esse. Aggiungi quella carta alla tua mano e scarta le altre carte.
+  pt: |-
+    Selecione 5 cards do seu Deck e mostre-os ao seu oponente. Seu oponente seleciona 1 card dentre eles. Adicione esse card à sua mão e descarte os cards restantes para o Cemitério.
+  ja: |-
+    自分のデッキからカードを５枚選択して相手に見せる。相手はその中から１枚を選択する。相手が選択したカード１枚を自分の手札に加え、残りのカードを墓地へ捨てる。
+  ko: |-
+    덱에서 카드를 5장 선택하여 상대에게 보여준다. 상대는 그 중에서 1장을 선택한다. 그 카드를 자신의 패에 넣고, 나머지는 묘지에 버린다.
+  zh-TW:
+  zh-CN: |-
+    从自己卡组选择5张卡给对方观看。对方从那之中选择1张。对方选择的1张卡加入自己手卡，剩下的卡丢弃去墓地。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: PainfulChoice-SRL-EN-SR-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DB1-EN033
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-EN049
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: SRL-EN049
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: MRL-049
+    set_name: Magic Ruler
+    rarities:
+    - Super Rare
+  - set_number: SRL-049
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: DLG1-EN060
+    set_name: Dark Legends
+    rarities:
+    - Common
+  - set_number: MRL-E049
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: RP01-EN059
+    set_name: Retro Pack
+    rarities:
+    - Rare
+  de:
+  - set_number: SRL-G049
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: DB1-DE033
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: RP01-DE059
+    set_name: Retro Pack
+    rarities:
+    - Rare
+  - set_number: SRL-DE049
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  es:
+  - set_number: SDH-S049
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: DB1-SP033
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-SP049
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: MDM-F049
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: RP01-FR059
+    set_name: Retro Pack
+    rarities:
+    - Rare
+  - set_number: SRL-FR049
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  it:
+  - set_number: SDM-I049
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: RP01-IT059
+    set_name: Retro Pack
+    rarities:
+    - Rare
+  - set_number: SRL-IT049
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: SRL-PT049
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: MR-49
+    set_name: Magic Ruler (Japanese)
+    rarities:
+    - Common
+  - set_number: DL1-038
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: BE1-JP033
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP029
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: SRL-K049
+    set_name: Spell Ruler
+    rarities:
+    - Super Rare
+  - set_number: BP1-KR033
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Forbidden
+  ocg: Forbidden
+yugipedia_page_id: 149
+master_duel_rarity: UR

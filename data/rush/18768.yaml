@@ -1,0 +1,69 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 18768
+name:
+  en: B.B.B. - Beast Brave Brandish
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>Ｂ・Ｂ・Ｂ<rt>ビースト・ブレイブ・ブランディッシュ</rt></ruby>
+  ja_romaji: Bīsuto Bureibu Burandisshu
+  ko: <ruby>B·B·B<rt>비스트 브레이브 브랜디시</rt></ruby>
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Shuffle 2 Maximum Monsters from your Graveyard into the Deck.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地のマキシマムモンスター２体をデッキに戻して発動できる。
+  ko: |-
+    자신 묘지의 맥시멈 몬스터 2장을 덱으로 되돌리고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Draw 1 card. Then, you can choose 1 monster in Maximum Mode on your field. While that monster is face-up, it inflicts piercing battle damage.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分は１枚ドローする。その後、自分フィールドのマキシマムモードのモンスター１体を選ぶ事ができる。選んだ場合、そのモンスターが表側表示でいる限り、その攻撃は貫通する。
+  ko: |-
+    자신은 1장 드로우한다. 그 후, 자신 필드의 맥시멈 모드의 몬스터 1장을 고를 수 있다. 고른 경우, 그 몬스터가 앞면 표시인 한, 그 공격은 관통한다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Magnum Overlord
+images:
+- index: 1
+  image: BBBBeastBraveBrandish-RDVSP1-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/VSP1-JP026
+    set_name: Versus Pack Maximum Force
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/VSP1-KR026
+    set_name: Versus Pack Maximum Force
+    rarities:
+    - Super Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 806130

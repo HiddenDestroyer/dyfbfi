@@ -1,0 +1,85 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7308
+password: 99013397
+name:
+  en: Gladiator Beast's Battle Halberd
+  de: Kampfhellebarde der Gladiatorungeheuer
+  es: Alabarda de Guerra de las Bestias Gladiador
+  fr: Hallebarde de Combat des Bêtes Gladiateurs
+  it: Alabarda da Battaglia del Gladiatore Bestia
+  pt: Alabarda de Batalha da Besta Gladiadora
+  ja: <ruby>剣闘獣<rt>グラディアルビースト</rt></ruby>の<ruby>闘<rt>とう</rt></ruby><ruby>器<rt>き</rt></ruby>ハルバード
+  ja_romaji: Guradiaru Bīsuto no Tōki Harubādo
+  ko: 검투수의 투기 할 버드
+  ko_rr:
+  zh-TW: 劍鬥獸的鬥器 長戟
+  zh-CN: 剑斗兽之斗器长戟
+text:
+  en: |-
+    Equip only to a "Gladiator Beast" monster. When it attacks, destroy 1 Spell or Trap Card at the end of the Damage Step. When the equipped monster is returned from your side of the field to the Deck and this card is sent to the Graveyard, return this card to your hand.
+  de: |-
+    Du kannst nur ein „Gladiatorungeheuer“-Monster mit dieser Karte ausrüsten. Wenn es angreift, zerstöre am Ende des Damage Steps 1 Zauber- oder Fallenkarte. Wenn das ausgerüstete Monster von deiner Spielfeldseite ins Deck zurückgelegt und diese Karte auf den Friedhof gelegt wird, bringe diese Karte auf deine Hand zurück.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo "Bestia Gladiador". Cuando ese monstruo ataca, destruye 1 Carta Mágica o de Trampa al final del Damage Step. Cuando el monstruo equipado es devuelto de tu Campo al Deck y esta carta es mandada al Cementerio, devuélvela a tu mano.
+  fr: |-
+    Équipable uniquement sur un monstre "Bête Gladiateur". Lorsqu'il attaque, détruisez 1 Carte Magie ou Piège à la fin du Damage Step. Lorsque le monstre équipé est renvoyé depuis votre Terrain au Deck et que cette carte est envoyée au Cimetière, renvoyez cette carte dans votre main.
+  it: |-
+    Equipaggia solo ad un mostro "Gladiatore Bestia". Quando questo attacca, distruggi 1 Carta Magia o Trappola alla fine del Damage Step. Quando il mostro equipaggiato torna dal Terreno nel Deck e questa carta è mandata al Cimitero, fai ritornare questa carta nella tua mano.
+  pt:
+  ja: |-
+    「剣闘獣」と名のついたモンスターにのみ装備可能。装備モンスターが攻撃を行ったダメージステップ終了時、フィールド上の魔法または罠カード１枚を破壊する。装備モンスターが自分フィールド上からデッキに戻る事によってこのカードが墓地へ送られた時、このカードを手札に戻す。
+  ko: |-
+    "검투수"라는 이름이 붙은 몬스터에만 장착 가능. 장착 몬스터가 공격을 실행한 데미지 스텝 종료시, 필드 위의 마법 또는 함정 카드 1장을 파괴한다. 장착 몬스터가 자신 필드 위에서 덱으로 되돌아가는 것에 의해서 이 카드가 묘지로 보내졌을 때, 이 카드를 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    名字带有「剑斗兽」的怪兽才能装备。装备怪兽进行攻击的伤害步骤结束时，场上1张魔法或者陷阱卡破坏。装备怪兽从自己场上回到卡组让这张卡被送去墓地时，这张卡回到手卡。
+card_type: Spell
+property: Equip
+series:
+- Dueling Equipment
+- Gladiator
+- Gladiator Beast
+images:
+- index: 1
+  image: GladiatorBeastsBattleHalberd-GLAS-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: GLAS-EN055
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  de:
+  - set_number: GLAS-DE055
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  es:
+  - set_number: GLAS-SP055
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  fr:
+  - set_number: GLAS-FR055
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  it:
+  - set_number: GLAS-IT055
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ja:
+  - set_number: GLAS-JP055
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ko:
+  - set_number: GLAS-KR055
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 539973
+master_duel_rarity: N

@@ -1,0 +1,141 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7714
+password: 96782886
+name:
+  en: Mind Master
+  de: Meister der Gedanken
+  es: Amo de las Mentes
+  fr: Maître à Penser
+  it: Maestro della Mente
+  pt: Mestre da Mente
+  ja: メンタルマスター
+  ja_romaji: Mentaru Masutā
+  ko: 멘탈마스터
+  ko_rr:
+  zh-TW: 精神腦魔
+  zh-CN: 心灵主宰
+text:
+  en: |-
+    You can pay 800 LP and Tribute 1 Psychic monster; Special Summon 1 Level 4 or lower Psychic monster from your Deck in Attack Position. You can only use this effect of "Mind Master" once per turn.
+  de: |-
+    Du kannst 800 LP zahlen und 1 Psi-Monster als Tribut anbieten; beschwöre 1 Psi-Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deinem Deck in die Angriffsposition. Du kannst diesen Effekt von „Meister der Gedanken“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Puedes pagar 800 LP y Sacrificar 1 monstruo Psíquico; Invoca de Modo Especial, desde tu Deck, 1 monstruo Psíquico de Nivel 4 o menor en Posición de Ataque. Sólo puedes usar este efecto de "Amo de las Mentes" una vez por turno.
+  fr: |-
+    Vous pouvez payer 800 LP, et Sacrifiez 1 monstre Psychique ; Invoquez Spécialement 1 monstre Psychique de max. Niveau 4 depuis votre Deck en Position d'Attaque. Vous ne pouvez utiliser cet effet de "Maître à Penser" qu'une fois par tour.
+  it: |-
+    Puoi pagare 800 LP e offrire come Tributo 1 mostro Psichico; Evoca Specialmente 1 mostro Psichico di Livello 4 o inferiore dal tuo Deck in Posizione di Attacco. Puoi utilizzare questo effetto di "Maestro della Mente" una sola volta per turno.
+  pt: |-
+    Você pode pagar 800 PV e oferecer como Tributo 1 monstro Psíquico; Invoque por Invocação-Especial 1 monstro Psíquico de Nível 4 ou menos do seu Deck em Posição de Ataque. Você só pode usar este efeito de "Mestre da Mente" uma vez por turno.
+  ja: |-
+    このカード名の効果は１ターンに１度しか使用できない。①：８００ＬＰを払い、自分フィールドのサイキック族モンスター１体をリリースして発動できる。デッキからレベル４以下のサイキック族モンスター１体を攻撃表示で特殊召喚する。
+  ko: |-
+    이 카드명의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 800 LP를 지불하고, 자신 필드의 사이킥족 몬스터 1장을 릴리스하여 발동할 수 있다. 덱에서 레벨 4 이하의 사이킥족 몬스터 1장을 공격 표시로 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的效果1回合仅可使用1次。①：支付800LP，解放自己场上的1只念动力族怪兽可以发动。从牌组将1只等级4以下的念动力族怪兽以攻击表示特殊召唤。
+card_type: Monster
+monster_type_line: Psychic / Tuner / Effect
+attribute: LIGHT
+level: 1
+atk: 100
+def: 200
+images:
+- index: 1
+  image: MindMaster-UT01-JP-UR.png
+  illustration: MindMaster-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: MindMaster-TDGS-EN-R-UE.png
+  illustration: MindMaster-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: TDGS-EN016
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: UP02-EN026
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  de:
+  - set_number: TDGS-DE016
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: UP02-DE026
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  es:
+  - set_number: TDGS-SP016
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: UP02-SP026
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  fr:
+  - set_number: TDGS-FR016
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: UP02-FR026
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  it:
+  - set_number: TDGS-IT016
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: UP02-IT026
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  pt:
+  - set_number: UP02-PT026
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  ja:
+  - set_number: TDGS-JP016
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: DE03-JP006
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  - set_number: UT01-JP025
+    set_name: Utility Selection
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Collector's Rare
+  ko:
+  - set_number: TDGS-KR016
+    set_name: The Duelist Genesis
+    rarities:
+    - Rare
+  - set_number: UT01-KR025
+    set_name: Utility Selection
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Collector's Rare
+  zh-CN:
+  - set_number: UT01-SC024
+    set_name: Utility Selection
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Collector's Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 81816
+master_duel_rarity: SR

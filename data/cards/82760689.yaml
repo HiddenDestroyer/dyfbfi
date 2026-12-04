@@ -1,0 +1,81 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7271
+password: 82760689
+name:
+  en: Lucky Cloud
+  de: Glückliche Wolke
+  es: Nube Afortunada
+  fr: Nuage de Chance
+  it: Nuvola Fortunata
+  pt: Nuvem da Sorte
+  ja: <ruby>宝札雲<rt>ラッキークラウド</rt></ruby>
+  ja_romaji: Rakkī Kuraudo
+  ko: 행운 구름
+  ko_rr:
+  zh-TW: 寶牌雲
+  zh-CN: 宝牌云
+text:
+  en: |-
+    During the End Phase, if you Summoned 2 or more "Cloudian" monsters with the same name this turn, draw 2 cards.
+  de: |-
+    Während deiner End Phase, falls du in diesem Spielzug 2 oder mehr „Wolkian“-Monster mit demselben Namen beschworen hast, ziehe 2 Karten.
+  es: |-
+    Durante la End Phase, si Invocaste 2 o más monstruos "Cloudian" con el mismo nombre este turno, roba 2 cartas.
+  fr: |-
+    Durant la End Phase, si vous avez Invoqué 2 monstres "Nuagien" ou plus avec le même nom ce tour, piochez 2 cartes.
+  it: |-
+    Durante l'End Phase, se hai Evocato 2 o più mostri "Nubiano" con lo stesso nome in questo turno, pesca 2 carte.
+  pt:
+  ja: |-
+    発動ターン中に「雲魔物」と名のついた同名モンスターを２体以上召喚・反転召喚・特殊召喚した場合、エンドフェイズ時に自分のデッキからカードを２枚ドローする。
+  ko: |-
+    발동 턴 중에 "운마물"이라는 이름이 붙은 같은 이름의 몬스터를 2장 이상 일반 소환/반전 소환/특수 소환했을 경우, 엔드 페이즈시에 자신의 덱에서 카드를 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    发动回合中把2只以上名字带有「云魔物」的同名怪兽召唤·反转召唤·特殊召唤的场合，结束阶段时从自己卡组抽2张卡。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: LuckyCloud-GLAS-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: GLAS-EN050
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  de:
+  - set_number: GLAS-DE050
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  es:
+  - set_number: GLAS-SP050
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  fr:
+  - set_number: GLAS-FR050
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  it:
+  - set_number: GLAS-IT050
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ja:
+  - set_number: GLAS-JP050
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ko:
+  - set_number: GLAS-KR050
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 505375
+master_duel_rarity: N

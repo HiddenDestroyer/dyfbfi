@@ -1,0 +1,121 @@
+konami_id: 8844
+password: 51717541
+name:
+  en: Infernity Break
+  de: Ewig infernales Zerreißen
+  es: Escape Inférnico
+  fr: Foudre Enfernité
+  it: Frattura Demoneterna
+  pt: Fuga Inférnica
+  ja: インフェルニティ・ブレイク
+  ja_romaji: Inferuniti Bureiku
+  ko: 인페르니티 브레이크
+  ko_rr:
+  zh-TW: 無限獄爆碎
+  zh-CN: 无限狱爆碎
+text:
+  en: |-
+    If you have no cards in your hand: Target 1 "Infernity" card in your Graveyard and 1 card your opponent controls; banish the first target, and if you do, destroy the second target.
+  de: |-
+    Falls du keine Karten in deiner Hand hast: Wähle 1 „Ewig infernal“-Karte in deinem Friedhof und 1 Karte, die dein Gegner kontrolliert; verbanne das erste gewählte Ziel und falls du dies tust, zerstöre das zweite gewählte Ziel.
+  es: |-
+    Si no tienes cartas en tu mano: selecciona 1 carta "Inférnico/a" en tu Cementerio y 1 carta que controle tu adversario; destierra el primer objetivo y, si lo haces, destruye el segundo objetivo.
+  fr: |-
+    Si vous n'avez aucune carte dans votre main : ciblez 1 carte "Enfernité" dans votre Cimetière et 1 carte contrôlée par votre adversaire ; bannissez la première cible, et si vous le faites, détruisez la seconde cible.
+  it: |-
+    Se non hai carte nella tua mano: scegli come bersaglio 1 carta "Demoneterno" nel tuo Cimitero e 1 carta controllata dal tuo avversario; bandisci il primo bersaglio e, se lo fai, distruggi il secondo bersaglio.
+  pt: |-
+    Se você não tiver cards na sua mão: escolha 1 card "Inférnico(a)" no seu Cemitério e 1 card que seu oponente controla; bana o primeiro alvo e, se isso acontecer, destrua o segundo alvo.
+  ja: |-
+    自分の手札が０枚の場合に発動できる。自分の墓地の「インフェルニティ」と名のついたカード１枚を選択してゲームから除外し、相手フィールド上のカード１枚を選択して破壊する。
+  ko: |-
+    ①: 자신의 패가 0장일 경우, 자신 묘지의 "인페르니티" 카드 1장과 상대 필드의 카드 1장을 대상으로 하고 발동할 수 있다. 그 자신 묘지의 카드를 제외하고, 그 상대 필드의 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己手卡是0张的场合才能发动。选择自己墓地1张名字带有「永火」的卡从游戏中除外，选择对方场上1张卡破坏。
+card_type: Trap
+property: Normal
+series:
+- Infernity
+images:
+- index: 1
+  image: InfernityBreak-DE04-JP-C.png
+  illustration: InfernityBreak-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: InfernityBreak-AP06-EN-SR-UE.png
+  illustration: InfernityBreak-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: TSHD-EN069
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: AP06-EN013
+    set_name: Astral Pack Six
+    rarities:
+    - Super Rare
+  de:
+  - set_number: TSHD-DE069
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: AP06-DE013
+    set_name: Astral Pack Six
+    rarities:
+    - Super Rare
+  es:
+  - set_number: TSHD-SP069
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: AP06-SP013
+    set_name: Astral Pack Six
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: TSHD-FR069
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: AP06-FR013
+    set_name: Astral Pack Six
+    rarities:
+    - Super Rare
+  it:
+  - set_number: TSHD-IT069
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: AP06-IT013
+    set_name: Astral Pack Six
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: AP06-PT013
+    set_name: Astral Pack Six
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: TSHD-JP069
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: DE04-JP154
+    set_name: Duelist Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: TSHD-KR069
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  - set_number: SYP1-KR060
+    set_name: 'Synergy Pack 01: Syncro Acceleration'
+    rarities:
+    - Common
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 514391
+master_duel_rarity: R

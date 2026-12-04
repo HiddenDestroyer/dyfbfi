@@ -1,0 +1,169 @@
+konami_id: 10343
+password: 60222582
+name:
+  en: Galaxy Expedition
+  de: Galaxieexpedition
+  es: Expedición de la Galaxia
+  fr: Expédition Galactique
+  it: Spedizione Galattica
+  pt: Expedição da Galáxia
+  ja: <ruby>銀河遠征<rt>ギャラクシー・エクスペディション</rt></ruby>
+  ja_romaji: Gyarakushī Ekusupedishon
+  ko: 갤럭시 익스페디션
+  ko_rr:
+  zh-TW: 銀河遠征
+  zh-CN: 银河远征
+text:
+  en: |-
+    If you control a Level 5 or higher "Photon" or "Galaxy" monster: Special Summon 1 Level 5 or higher "Photon" or "Galaxy" monster from your Deck in Defense Position. You can only activate 1 "Galaxy Expedition" per turn.
+  de: |-
+    Falls du ein „Photon“- oder „Galaxie“-Monster der Stufe 5 oder höher kontrollierst: Beschwöre 1 „Photon“- oder „Galaxie“-Monster der Stufe 5 oder höher als Spezialbeschwörung von deinem Deck in die Verteidigungsposition. Du kannst nur 1 „Galaxieexpedition“ pro Spielzug aktivieren.
+  es: |-
+    Si controlas un monstruo "Fotónico/a", "Galaxia" o "Galáctico/a" de Nivel 5 o mayor: Invoca de Modo Especial, desde tu Deck, 1 monstruo "Fotónico/a", "Galaxia" o "Galáctico/a" de Nivel 5 o mayor, en Posición de Defensa. Sólo puedes activar 1 "Expedición de la Galaxia" por turno.
+  fr: |-
+    Si vous contrôlez un monstre "Photon" ou "Galactique" de min. Niveau 5 : Invoquez Spécialement 1 monstre "Photon" ou "Galactique" de min. Niveau 5 depuis votre Deck en Position de Défense. Vous ne pouvez activer qu'1 "Expédition Galactique" par tour.
+  it: |-
+    Se controlli un mostro "Fotonico" o "Galattico" di Livello 5 o superiore: Evoca Specialmente 1 mostro "Fotonico" o "Galattico" di Livello 5 o superiore dal tuo Deck in Posizione di Difesa. Puoi attivare solo 1 "Spedizione Galattica" per turno.
+  pt: |-
+    Se você controlar um monstro "Fóton" ou "Galáxia" de Nível 5 ou mais: Invoque por Invocação-Especial 1 monstro "Fóton" ou "Galáxia" de Nível 5 ou mais do seu Deck em Posição de Defesa. Você só pode ativar 1 "Expedição da Galáxia" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドにレベル５以上の、「フォトン」モンスターか「ギャラクシー」モンスターが存在する場合に発動できる。デッキからレベル５以上の、「フォトン」モンスターか「ギャラクシー」モンスター１体を守備表示で特殊召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드에 레벨 5 이상인, "포톤" 몬스터나 "갤럭시" 몬스터가 존재할 경우에 발동할 수 있다. 덱에서 레벨 5 이상인, "포톤" 몬스터나 "갤럭시" 몬스터 1장을 수비 표시로 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。①：自己场上有等级５以上的“光子”怪兽或“银河”怪兽存在的情况下可以发动。从牌组将１只等级５以上的“光子”怪兽或“银河”怪兽以守备表示特殊召唤。
+card_type: Spell
+property: Normal
+series:
+- Galaxy
+images:
+- index: 1
+  image: GalaxyExpedition-OP21-EN-C-UE.png
+sets:
+  en:
+  - set_number: ZTIN-EN017
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: OP09-EN010
+    set_name: OTS Tournament Pack 9
+    rarities:
+    - Super Rare
+  - set_number: OP21-EN020
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  de:
+  - set_number: ZTIN-DE017
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: OP09-DE010
+    set_name: OTS Tournament Pack 9
+    rarities:
+    - Super Rare
+  - set_number: OP21-DE020
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  es:
+  - set_number: ZTIN-SP017
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: OP09-SP010
+    set_name: OTS Tournament Pack 9
+    rarities:
+    - Super Rare
+  - set_number: OP21-SP020
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  fr:
+  - set_number: ZTIN-FR017
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: OP09-FR010
+    set_name: OTS Tournament Pack 9
+    rarities:
+    - Super Rare
+  - set_number: OP21-FR020
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  it:
+  - set_number: ZTIN-IT017
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: OP09-IT010
+    set_name: OTS Tournament Pack 9
+    rarities:
+    - Super Rare
+  - set_number: OP21-IT020
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  pt:
+  - set_number: ZTIN-PT017
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: OP09-PT010
+    set_name: OTS Tournament Pack 9
+    rarities:
+    - Super Rare
+  - set_number: OP21-PT020
+    set_name: OTS Tournament Pack 21
+    rarities:
+    - Common
+  ja:
+  - set_number: DP13-JP028
+    set_name: 'Duelist Pack: Kite'
+    rarities:
+    - Rare
+  - set_number: CPF1-JP044
+    set_name: 'Collectors Pack: Duelist of Flash Version'
+    rarities:
+    - Common
+  - set_number: SUB1-JP069
+    set_name: Secret Utility Box
+    rarities:
+    - Normal Parallel Rare
+  - set_number: QCCP-JP064
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: DP13-KR028
+    set_name: 'Duelist Pack: Kite'
+    rarities:
+    - Rare
+  - set_number: CPF1-KR044
+    set_name: 'Collectors Pack: Duelist of Flash Version'
+    rarities:
+    - Common
+  - set_number: QCCP-KR064
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  zh-CN:
+  - set_number: SCTP-SC064
+    set_name: Entry Pack Volume 4
+    rarities:
+    - Common
+  - set_number: CL03-SC077
+    set_name: Classic Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 242985
+master_duel_rarity: R

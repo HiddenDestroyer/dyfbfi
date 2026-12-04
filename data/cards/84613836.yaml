@@ -1,0 +1,93 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7322
+password: 84613836
+name:
+  en: Swiftstrike Armor
+  de: Rüstung des schnellen Schlages
+  es: Armadura Golpecertero
+  fr: Armure de Rapidité Divine
+  it: Armatura
+  pt: Armadura de Ataque Sagaz
+  ja: <ruby>神<rt>しん</rt></ruby><ruby>速<rt>そく</rt></ruby>の<ruby>具<rt>ぐ</rt></ruby><ruby>足<rt>そく</rt></ruby>
+  ja_romaji: Shinsoku no Gusoku
+  ko: 신속한 구족
+  ko_rr:
+  zh-TW: 神速的盔甲
+  zh-CN: 神速的盔甲
+text:
+  en: |-
+    During your Draw Phase, each time you draw a "Six Samurai" Monster Card(s): You can reveal it; Special Summon it.
+  de: |-
+    Während deiner Draw Phase, jedes Mal, wenn du „Sechs Samurai“-Monsterkarten ziehst: Du kannst sie vorzeigen; beschwöre sie als Spezialbeschwörung.
+  es: |-
+    Durante tu Draw Phase, si robaste un monstruo "Seis Samuráis" puedes Invocarlo de Modo Especial.
+  fr: |-
+    Durant votre Draw Phase, si vous piochez une Carte Monstre "Six Samouraïs", vous pouvez l'Invoquer Spécialement.
+  it: |-
+    Durante la tua Draw Phase, ogni volta che peschi una o più Carte Mostro "Sei Samurai": puoi rivelarle; Evocale Specialmente.
+  pt:
+  ja: |-
+    自分のドローフェイズにドローしたカードが「六武衆」と名のついたモンスターカードだった場合、そのカードを相手に見せる事で自分フィールド上に特殊召喚する事ができる。
+  ko: |-
+    자신의 드로우 페이즈에 드로우한 카드가 "여섯 무사"라는 이름이 붙은 몬스터 카드였을 경우, 그 카드를 상대에게 보여주는 것으로 자신 필드 위에 특수 소환할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    自己的抽卡阶段抽到的卡是名字带有「六武众」的怪兽卡的场合，可以通过把那张卡给对方观看在自己场上特殊召唤。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: SwiftstrikeArmor-LCGX-EN-R-1E.png
+sets:
+  en:
+  - set_number: GLAS-EN073
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: LCGX-EN263
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  de:
+  - set_number: GLAS-DE073
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: LCGX-DE263
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  es:
+  - set_number: GLAS-SP073
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  fr:
+  - set_number: GLAS-FR073
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  it:
+  - set_number: GLAS-IT073
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: LCGX-IT263
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  ja:
+  - set_number: GLAS-JP073
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ko:
+  - set_number: GLAS-KR073
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 505198
+master_duel_rarity: N

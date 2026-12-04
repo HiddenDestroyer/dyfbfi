@@ -1,0 +1,225 @@
+konami_id: 4338
+password: 50913601
+name:
+  en: Mountain
+  de: Berg
+  es: Montaña
+  fr: Montagne
+  it: Montagna
+  pt: Montanha
+  ja: <ruby>山<rt>やま</rt></ruby>
+  ja_romaji: Yama
+  ko: 산
+  ko_rr:
+  zh-TW: 山
+  zh-CN: 山
+text:
+  en: |-
+    All Dragon, Winged Beast, and Thunder monsters on the field gain 200 ATK/DEF.
+  de: |-
+    Alle Drache-, Geflügeltes Ungeheuer- und Donner-Monster auf dem Spielfeld erhalten 200 ATK/DEF.
+  es: |-
+    Todos los monstruos Dragón, Bestia Alada y Trueno en el Campo ganan 200 ATK/DEF.
+  fr: |-
+    Tous les monstres Dragon, Bête Ailée et Tonnerre sur le Terrain gagnent 200 ATK/DEF.
+  it: |-
+    Tutti i mostri Drago, Bestia Alata e Tuono sul Terreno guadagnano 200 ATK/DEF.
+  pt: |-
+    Todos os monstros Dragão, Besta Alada e Trovão no campo ganham 200 de ATK/DEF.
+  ja: |-
+    フィールド上に表側表示で存在するドラゴン族・鳥獣族・雷族モンスターの攻撃力・守備力は２００ポイントアップする。
+  ko: |-
+    모든 드래곤족, 비행야수족, 번개족의 공격력과 수비력은 200 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的龙族·鸟兽族·雷族怪兽的攻击力·守备力上升200。
+card_type: Spell
+property: Field
+series:
+- Type Booster
+images:
+- index: 1
+  image: Mountain-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: SKE-034
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: LOB-EN048
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SS02-ENA14
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LOB-EN048
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-048
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SDJ-037
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: MRL-E119
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: LOB-A048
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  de:
+  - set_number: SRL-G119
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SDJ-G037
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SKE-DE034
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SS02-DEA14
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LOB-DE048
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S048
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: BIJ-S037
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SKE-SP034
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SS02-SPA14
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LOB-SP048
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F119
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: DDJ-F037
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SKE-FR034
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SS02-FRA14
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LOB-FR048
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C048
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I119
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: MIJ-I037
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SKE-IT034
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SS02-ITA14
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LOB-IT048
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P048
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: DIJ-P037
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SKE-PT034
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: SS02-PTA14
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LOB-PT048
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: 'Starter Box: Theatrical Release'
+    rarities:
+    - Super Rare
+  - set_number: ''
+    set_name: Starter Box
+    rarities:
+    - Super Rare
+  - set_number: LB-47
+    set_name: Legend of Blue Eyes White Dragon (Japanese)
+    rarities:
+    - Rare
+  - set_number: DL2-029
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  - set_number: TP12-JP011
+    set_name: Tournament Pack 2009 Vol.4
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K048
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SDJ-KR037
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SKE-KR034
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 561
+master_duel_rarity: N

@@ -1,0 +1,82 @@
+konami_id: 7131
+password: 33725271
+name:
+  en: Volcanic Recharge
+  de: Vulkanische Wiederaufladung
+  es: Recarga Volcánica
+  fr: Recharge Volcanique
+  it: Ricarica Vulcanica
+  pt: Recarga Vulcânica
+  ja: ヴォルカニック・チャージ
+  ja_romaji: Vorukanikku Chāji
+  ko: 볼캐닉 차지
+  ko_rr:
+  zh-TW: 火山性充填
+  zh-CN: 火山性充填
+text:
+  en: |-
+    Return up to 3 "Volcanic" Monster Cards from your Graveyard to your Deck.
+  de: |-
+    Gib bis zu 3 „Vulkanisch“-Monster von deinem Friedhof in dein Deck zurück.
+  es: |-
+    Regresa hasta 3 monstruos "Volcánico" de tu Cementerio a tu Deck.
+  fr: |-
+    Retournez dans votre Deck jusqu'à 3 monstres "Volcanique" depuis votre Cimetière.
+  it: |-
+    Fai ritornare fino a 3 Carte Mostro "Vulcanici" dal tuo Cimitero al tuo Deck.
+  pt:
+  ja: |-
+    自分の墓地に存在する「ヴォルカニック」と名のついたモンスターカードを３枚までデッキに戻す。
+  ko: |-
+    자신의 묘지에 존재하는 "볼캐닉"이라는 이름이 붙은 몬스터 카드를 3장까지 덱으로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    自己墓地存在的最多3张名字带有「火山」的怪兽卡回到卡组。
+card_type: Trap
+property: Normal
+series:
+- Volcanic
+images:
+- index: 1
+  image: VolcanicRecharge-FOTB-EN-C-UE.png
+sets:
+  en:
+  - set_number: FOTB-EN049
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  de:
+  - set_number: FOTB-DE049
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  es:
+  - set_number: FOTB-SP049
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  fr:
+  - set_number: FOTB-FR049
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  it:
+  - set_number: FOTB-IT049
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  ja:
+  - set_number: FOTB-JP049
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  ko:
+  - set_number: FOTB-KR049
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 21402
+master_duel_rarity: N

@@ -1,0 +1,200 @@
+konami_id: 12851
+password: 47679935
+name:
+  en: Magical Meltdown
+  de: Magische Schmelze
+  es: Derretimiento Mágico
+  fr: Effondrement Magique
+  it: Collasso Magico
+  pt: Derretimento Mágico
+  ja: <ruby>暴<rt>ぼう</rt></ruby><ruby>走<rt>そう</rt></ruby><ruby>魔<rt>ま</rt></ruby><ruby>法<rt>ほう</rt></ruby><ruby>陣<rt>じん</rt></ruby>
+  ja_romaji: Bōsō Mahōjin
+  ko: 폭주마법진
+  ko_rr: Pokjumabeopjin
+  zh-TW: 失控魔法陣
+  zh-CN: 暴走魔法阵
+text:
+  en: |-
+    When this card is activated: You can add 1 "Aleister the Invoker" from your Deck to your hand. The activation of your cards and effects that include an effect that Fusion Summons a Fusion Monster cannot be negated, also your opponent's cards and effects cannot activate when a monster is Fusion Summoned this way. You can only activate 1 "Magical Meltdown" per turn.
+  de: |-
+    Wenn diese Karte aktiviert wird: Du kannst deiner Hand 1 „Aleister der Beschwörer“ von deinem Deck hinzufügen. Die Aktivierung deiner Karten und Effekte, die einen Effekt enthalten, der ein Fusionsmonster als Fusionsbeschwörung beschwört, kann nicht annulliert werden, zusätzlich können Karten und Effekte deines Gegners nicht aktiviert werden, wenn ein Monster auf diese Art als Fusionsbeschwörung beschworen wird. Du kannst nur 1 „Magische Schmelze“ pro Spielzug aktivieren.
+  es: |-
+    Cuando esta carta es activada: puedes añadir a tu mano, desde tu Deck, 1 "Aleister, el que Invoka". La activación de tus cartas y efectos que incluyan un efecto que Invoque por Fusión a un Monstruo de Fusión no puede ser negada, y además no pueden activarse las cartas y efectos de tu adversario cuando un monstruo es Invocado por Fusión de esta forma. Sólo puedes activar 1 "Derretimiento Mágico" por turno.
+  fr: |-
+    Lorsque cette carte est activée : vous pouvez ajouter 1 "Aleister l'Invokhateur" depuis votre Deck à votre main. L'activation de vos cartes et effets qui incluent un effet qui Invoque par Fusion un Monstre Fusion ne peut pas être annulée, et aussi, les cartes et effets de votre adversaire ne peuvent pas être activés lorsqu'un monstre est Invoqué par Fusion de cette façon. Vous ne pouvez activer qu'1 "Effondrement Magique" par tour.
+  it: |-
+    Quando questa carta viene attivata: puoi aggiungere 1 "Aleister l'Invocatore" dal tuo Deck alla tua mano. Le attivazioni delle tue carte e effetti che includono un effetto che Evoca tramite Fusione un Mostro Fusione non possono essere annullate, inoltre le carte e gli effetti del tuo avversario non possono essere attivate quando un mostro viene Evocato tramite Fusione in questo modo. Puoi attivare solo 1 "Collasso Magico" per turno.
+  pt: |-
+    Quando este card for ativado: você pode adicionar 1 "Aleister, Aquele que Invoka" do seu Deck à sua mão. A ativação dos seus cards e efeitos que incluem um efeito que Invoca um Monstro de Fusão por Invocação-Fusão não podem ser negados e, além disso, os cards e efeitos do seu oponente não podem ser ativados quando um monstro é Invocado por Invocação-Fusão desta forma. Você só pode ativar 1 "Derretimento Mágico" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：このカードの発動時の効果処理として、デッキから「召喚師アレイスター」１体を手札に加える事ができる。②：このカードがフィールドゾーンに存在する限り、融合モンスターを融合召喚する効果を含む効果を自分が発動した場合、その発動は無効化されず、その融合召喚成功時に相手は魔法・罠・モンスターの効果を発動できない。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 이 카드의 발동시의 효과 처리로서, 덱에서 "소환사 알레이스터" 1장을 패에 넣을 수 있다. ②: 이 카드가 필드 존에 존재하는 한, 융합 몬스터를 융합 소환하는 효과를 포함하는 효과를 자신이 발동했을 경우, 그 발동은 무효화되지 않으며, 그 융합 소환 성공시에 상대는 마법 / 함정 / 몬스터의 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：作为此卡发动时的效果处理，可从牌组将1只“召唤师 阿莱斯特”加入手牌。②：只要此卡存在于场地区域，自己发动包含将融合怪兽融合召唤的效果在内的效果的情况下，该发动不会被无效化，该融合召唤成功时，对手不可发动魔法・陷阱・怪兽的效果。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: MagicalMeltdown-RA04-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: FUEN-EN034
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-EN042
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  - set_number: MAGO-EN152
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA04-EN280
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  de:
+  - set_number: FUEN-DE034
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-DE042
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  - set_number: MAGO-DE152
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA04-DE280
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  es:
+  - set_number: FUEN-SP034
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-SP042
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  - set_number: MAGO-SP152
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA04-SP280
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  fr:
+  - set_number: FUEN-FR034
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-FR042
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  - set_number: MAGO-FR152
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA04-FR280
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  it:
+  - set_number: FUEN-IT034
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-IT042
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  - set_number: MAGO-IT152
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA04-IT280
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  pt:
+  - set_number: FUEN-PT034
+    set_name: Fusion Enforcers
+    rarities:
+    - Secret Rare
+  - set_number: SHVA-PT042
+    set_name: Shadows in Valhalla
+    rarities:
+    - Super Rare
+  - set_number: MAGO-PT152
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: RA04-PT280
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: SPFE-JP034
+    set_name: 'Booster SP: Fusion Enforcers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: 20TP-JP113
+    set_name: Tournament Pack 2020 Vol.1
+    rarities:
+    - Common
+  - set_number: SLF1-JP031
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: SPFE-KR034
+    set_name: 'Booster SP: Fusion Enforcers'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: AE17-KR010
+    set_name: Advanced Event Pack 2022 Vol.1 Version 1
+    rarities:
+    - Super Rare
+  - set_number: AE17-KRS10
+    set_name: Advanced Event Pack 2022 Vol.1 Version 2
+    rarities:
+    - Super Rare
+  - set_number: SLF1-KR031
+    set_name: Selection 5
+    rarities:
+    - Common
+    - Super Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: CL03-SC187
+    set_name: Classic Pack 03
+    rarities:
+    - Super Rare
+  - set_number: CORI-SCS02
+    set_name: Chaos Origins +1 Expansion Pack
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 476579
+master_duel_rarity: R

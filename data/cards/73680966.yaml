@@ -1,0 +1,178 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7452
+password: 73680966
+name:
+  en: The Beginning of the End
+  de: Der Anfang vom Ende
+  es: El Principio del Fin
+  fr: Le Début de la Fin
+  it: L'Inizio della Fine
+  pt: O Começo do Fim
+  ja: <ruby>終<rt>お</rt></ruby>わりの<ruby>始<rt>はじ</rt></ruby>まり
+  ja_romaji: Owari no Hajimari
+  ko: 끝의 시작
+  ko_rr: Kkeut-ui Sijak
+  zh-TW: 終結之起始
+  zh-CN: 终结之起始
+text:
+  en: |-
+    If you have 7 or more DARK monsters in your GY: Banish 5 DARK monsters from your GY; draw 3 cards.
+  de: |-
+    Falls du 7 oder mehr FINSTERNIS Monster in deinem Friedhof hast: Verbanne 5 FINSTERNIS Monster von deinem Friedhof; ziehe 3 Karten.
+  es: |-
+    Si tienes 7 o más monstruos de OSCURIDAD en tu Cementerio: destierra 5 monstruos de OSCURIDAD en tu Cementerio; roba 3 cartas.
+  fr: |-
+    Si vous avez min. 7 monstres TÉNÈBRES dans votre Cimetière : bannissez 5 monstres TÉNÈBRES depuis votre Cimetière ; piochez 3 cartes.
+  it: |-
+    Se hai 7 o più mostri OSCURITÀ nel tuo Cimitero: bandisci 5 mostri OSCURITÀ dal tuo Cimitero; pesca 3 carte.
+  pt: |-
+    Se você tiver 7 ou mais monstros de TREVAS no seu Cemitério: bana 5 monstros de TREVAS do seu Cemitério; compre 3 cards.
+  ja: |-
+    ①：自分の墓地に闇属性モンスターが７体以上存在する場合、その内の５体を除外して発動できる。自分はデッキから３枚ドローする。
+  ko: |-
+    ①: 자신 묘지에 어둠 속성 몬스터가 7장 이상 존재할 경우, 그 중의 5장을 제외하고 발동할 수 있다. 자신은 덱에서 3장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己的墓地有7只以上的暗属性怪兽存在的情况下，将其中5只除外可以发动。自己从牌组抽3张。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: TheBeginningoftheEnd-SDSA-EN-C-1E.png
+sets:
+  en:
+  - set_number: PTDN-EN053
+    set_name: Phantom Darkness
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DESO-EN053
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  - set_number: SBSC-EN040
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SDSA-EN028
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  de:
+  - set_number: PTDN-DE053
+    set_name: Phantom Darkness
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DESO-DE053
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  - set_number: SBSC-DE040
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SDSA-DE028
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  es:
+  - set_number: PTDN-SP053
+    set_name: Phantom Darkness
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DESO-SP053
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  - set_number: SBSC-SP040
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SDSA-SP028
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  fr:
+  - set_number: PTDN-FR053
+    set_name: Phantom Darkness
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DESO-FR053
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  - set_number: SBSC-FR040
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SDSA-FR028
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  it:
+  - set_number: PTDN-IT053
+    set_name: Phantom Darkness
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DESO-IT053
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  - set_number: SBSC-IT040
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SDSA-IT028
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  pt:
+  - set_number: DESO-PT053
+    set_name: Destiny Soldiers
+    rarities:
+    - Super Rare
+  - set_number: SBSC-PT040
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: SDSA-PT028
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  ja:
+  - set_number: PTDN-JP053
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: 19TP-JP410
+    set_name: Tournament Pack 2019 Vol.4
+    rarities:
+    - Common
+  - set_number: SD38-JP028
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+  ko:
+  - set_number: PTDN-KR053
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: SD38-KR028
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD38-SC028
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 76412
+master_duel_rarity: SR

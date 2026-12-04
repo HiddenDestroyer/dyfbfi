@@ -1,0 +1,110 @@
+konami_id: 12341
+password: 48310593
+name:
+  en: Finite Cards
+  de: Begrenzte Karten
+  es: Cartas Limitadas
+  fr: Cartes Limitées
+  it: Carte Finite
+  pt: Cards Finitos
+  ja: <ruby>無<rt>む</rt></ruby><ruby>念<rt>ねん</rt></ruby>の<ruby>手<rt>て</rt></ruby><ruby>札<rt>ふだ</rt></ruby>
+  ja_romaji: Munen no Tefuda
+  ko: 무념의 패
+  ko_rr:
+  zh-TW: 遺憾的手牌
+  zh-CN: 无念的手牌
+text:
+  en: |-
+    The hand size limit of each player becomes 3.
+  de: |-
+    Die maximale Handgröße jedes Spielers wird zu 3.
+  es: |-
+    El límite de mano de cada jugador se convierte en 3.
+  fr: |-
+    La limite de cartes dans la main de chaque joueur devient 3.
+  it: |-
+    Il limite di carte nella mano di ogni giocatore diventa 3.
+  pt: |-
+    O limite de cards na mão de cada duelista se torna 3.
+  ja: |-
+    ①：このカードが魔法＆罠ゾーンに存在する限り、お互いの手札制限枚数は３枚になる。
+  ko: |-
+    ①: 이 카드가 마법 & 함정 존에 존재하는 한, 서로 패 제한 매수는 3장이 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要这张卡在魔法与陷阱区域存在，双方的手卡限制数量变成3张。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: FiniteCards-MP17-EN-C-1E.png
+sets:
+  en:
+  - set_number: SHVI-EN069
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-EN037
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: SHVI-DE069
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-DE037
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: SHVI-SP069
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-SP037
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: SHVI-FR069
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-FR037
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: SHVI-IT069
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-IT037
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: SHVI-PT069
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-PT037
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: SHVI-JP069
+    set_name: Shining Victories
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: SHVI-KR069
+    set_name: Shining Victories
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 398533
+master_duel_rarity: SR

@@ -1,0 +1,140 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6216
+password: 13626450
+name:
+  en: Malice Dispersion
+  de: Boshaftigkeit streuen
+  es: Dispersión de Malicia
+  fr: Dispersion de Malveillance
+  it: Dispersione di Malignità
+  pt: Dispersão Maldosa
+  ja: <ruby>邪<rt>じゃ</rt></ruby><ruby>気<rt>き</rt></ruby><ruby>退<rt>たい</rt></ruby><ruby>散<rt>さん</rt></ruby>
+  ja_romaji: Jaki Taisan
+  ko: 사기퇴산
+  ko_rr:
+  zh-TW: 邪氣退散
+  zh-CN: 邪气退散
+text:
+  en: |-
+    Discard 1 card; destroy all face-up Continuous Traps on the field.
+  de: |-
+    Wirf 1 Karte ab; zerstöre alle offenen Permanenten Fallen auf dem Spielfeld.
+  es: |-
+    Descarta 1 carta; destruye todas las Trampas Continuas boca arriba en el Campo.
+  fr: |-
+    Défaussez 1 carte ; détruisez tous les Pièges Continus face recto sur le Terrain.
+  it: |-
+    Scarta 1 carta; distruggi tutte le Trappole Continue scoperte sul Terreno.
+  pt: |-
+    Descarte 1 card; destrua todas as Armadilhas Contínuas com a face para cima no campo.
+  ja: |-
+    手札を１枚捨てる。フィールド上に表側表示で存在する永続罠カードを全て破壊する。
+  ko: |-
+    패를 1장 버린다. 필드 위에 앞면 표시로 존재하는 지속 함정 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    丢弃1张手卡。场上表侧表示存在的永续陷阱卡全部破坏。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: MaliceDispersion-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: RDS-EN048
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-EN108
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBC1-ENA12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: RDS-DE048
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-DE108
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBC1-DEA12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: RDS-SP048
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-SP108
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBC1-SPA12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: RDS-FR048
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-FR108
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBC1-FRA12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: RDS-IT048
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-IT108
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBC1-ITA12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: RDS-PT048
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: SBC1-PTA12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: RDS-JP048
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: EE3-JP108
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: RDS-KR048
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: HGP3-KR108
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 12413
+master_duel_rarity: N

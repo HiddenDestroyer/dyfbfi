@@ -1,0 +1,165 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 19901
+password: 66730191
+name:
+  en: Sangen Kaimen
+  de: Sangen Kaimen
+  es: Kaimen Sangen
+  fr: Sangen Kaimen
+  it: Kaimen Sangen
+  pt: Kaimen Sangen
+  ja: <ruby>燦<rt>さん</rt></ruby><ruby>幻<rt>げん</rt></ruby><ruby>開<rt>カイ</rt></ruby><ruby>門<rt>メン</rt></ruby>
+  ja_romaji: Sangen Kaimen
+  ko: 찬환 카이멘
+  ko_rr: Janhwan Kaimen
+  zh-TW: 燦幻開門
+  zh-CN: 灿幻开门
+text:
+  en: |-
+    Apply 1 of these effects, or if you activated this card during the Battle Phase, you can apply any of them, in sequence.
+    ● Add 1 Level 4 or lower FIRE Dragon monster from your Deck to your hand.
+    ● Special Summon 1 FIRE Dragon monster from your hand.
+    You can only activate 1 "Sangen Kaimen" per turn.
+  de: |-
+    Führe 1 dieser Effekte aus oder falls du diese Karte während der Battle Phase aktiviert hast, kannst du beliebig viele von ihnen nacheinander ausführen.
+    ● Füge deiner Hand 1 FEUER Drache-Monster der Stufe 4 oder niedriger von deinem Deck hinzu.
+    ● Beschwöre 1 FEUER Drache-Monster als Spezialbeschwörung von deiner Hand.
+    Du kannst nur 1 „Sangen Kaimen“ pro Spielzug aktivieren.
+  es: |-
+    Aplica 1 de estos efectos o, si activaste esta carta durante la Battle Phase, puedes aplicar cualquiera de ellos, en secuencia.
+    ● Añade a tu mano 1 monstruo Dragón de FUEGO de Nivel 4 o menor en tu Deck.
+    ● Invoca de Modo Especial 1 monstruo Dragón de FUEGO desde tu mano.
+    Sólo puedes activar 1 "Kaimen Sangen" por turno.
+  fr: |-
+    Appliquez 1 de ces effets, ou si vous avez activé cette carte durant la Battle Phase, vous pouvez les appliquer, dans l'ordre.
+    ● Ajoutez 1 monstre FEU Dragon de max. Niveau 4 depuis votre Deck à votre main.
+    ● Invoquez Spécialement 1 monstre FEU Dragon depuis votre main.
+    Vous ne pouvez activer qu'1 "Sangen Kaimen" par tour.
+  it: |-
+    Applica 1 di questi effetti o, se hai attivato questa carta durante la Battle Phase, puoi applicare qualsiasi di essi, in ordine.
+    ● Aggiungi 1 mostro FUOCO Drago di Livello 4 o inferiore dal tuo Deck alla tua mano.
+    ● Evoca Specialmente 1 mostro FUOCO Drago dalla tua mano.
+    Puoi attivare solo 1 "Kaimen Sangen" per turno.
+  pt: |-
+    Aplique 1 desses efeitos ou, se você ativou este card durante a Fase de Batalha, você pode aplicar quaisquer deles, em sequência.
+    ● Adicione 1 monstro Dragão de FOGO de Nível 4 ou menos do seu Deck à sua mão.
+    ● Invoque por Invocação-Especial 1 monstro Dragão de FOGO da sua mão.
+    Você só pode ativar 1 "Kaimen Sangen" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：このカードをバトルフェイズに発動した場合、以下の効果をそれぞれ適用できる。このカードをバトルフェイズ以外で発動した場合、以下の効果から１つを選んで適用する。
+    ●デッキからレベル４以下のドラゴン族・炎属性モンスター１体を手札に加える。
+    ●手札からドラゴン族・炎属性モンスター１体を特殊召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 이 카드를 배틀 페이즈에 발동했을 경우, 이하의 효과를 각각 적용할 수 있다. 이 카드를 배틀 페이즈 이외에서 발동했을 경우, 이하의 효과에서 1개를 고르고 적용한다.
+    ●덱에서 레벨 4 이하의 드래곤족 / 화염 속성 몬스터 1장을 패에 넣는다.
+    ●패에서 드래곤족 / 화염 속성 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。①：在战斗阶段发动此卡的情况下，可分别适用以下效果。在战斗阶段以外发动此卡的情况下，从以下效果中挑选１个适用。
+    ●从牌组将等级４以下的１只龙族・炎属性怪兽加入手牌。
+    ●从手牌将１只龙族・炎属性怪兽特殊召唤。
+card_type: Spell
+property: Quick-Play
+series:
+- Sangen
+images:
+- index: 1
+  image: SangenKaimen-MP25-EN-C-1E.png
+sets:
+  en:
+  - set_number: LEDE-EN060
+    set_name: Legacy of Destruction
+    rarities:
+    - Common
+  - set_number: 25LP-EN008
+    set_name: Limited Pack World Championship 2025
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  - set_number: MP25-EN359
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  de:
+  - set_number: LEDE-DE060
+    set_name: Legacy of Destruction
+    rarities:
+    - Common
+  - set_number: MP25-DE359
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  es:
+  - set_number: LEDE-SP060
+    set_name: Legacy of Destruction
+    rarities:
+    - Common
+  - set_number: MP25-SP359
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  fr:
+  - set_number: LEDE-FR060
+    set_name: Legacy of Destruction
+    rarities:
+    - Common
+  - set_number: MP25-FR359
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  it:
+  - set_number: LEDE-IT060
+    set_name: Legacy of Destruction
+    rarities:
+    - Common
+  - set_number: MP25-IT359
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  pt:
+  - set_number: LEDE-PT060
+    set_name: Legacy of Destruction
+    rarities:
+    - Common
+  - set_number: MP25-PT359
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  ja:
+  - set_number: LEDE-JP060
+    set_name: Legacy of Destruction
+    rarities:
+    - Common
+  - set_number: 25LP-JP008
+    set_name: Limited Pack World Championship 2025
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  ko:
+  - set_number: LEDE-KR060
+    set_name: Legacy of Destruction
+    rarities:
+    - Common
+  - set_number: AE22-KR011
+    set_name: Advanced Event Pack 2025 Vol.1 Version 1
+    rarities:
+    - Super Rare
+  - set_number: AE22-KRS11
+    set_name: Advanced Event Pack 2025 Vol.1 Version 2
+    rarities:
+    - Super Rare
+  zh-CN:
+  - set_number: LEDE-SC060
+    set_name: Legacy of Destruction
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: LEDE-SC060
+    set_name: Legacy of Destruction +1 Bonus Pack
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Limited
+  ocg: Limited
+yugipedia_page_id: 1034236
+master_duel_rarity: UR

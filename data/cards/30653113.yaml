@@ -1,0 +1,114 @@
+konami_id: 6052
+password: 30653113
+name:
+  en: Blessings of the Nile
+  de: Segen des Nils
+  es: Bendiciones del Nilo
+  fr: Faveurs du Nil
+  it: Benedizioni del Nilo
+  pt: Bençãos do Nilo
+  ja: ナイルの<ruby>恵<rt>めぐ</rt></ruby>み
+  ja_romaji: Nairu no Megumi
+  ko: 나일의 은혜
+  ko_rr:
+  zh-TW: 尼羅河的恩惠
+  zh-CN: 尼罗河的恩惠
+text:
+  en: |-
+    Each time card(s) are discarded from your hand to the Graveyard by the effect of a card controlled by your opponent, increase your Life Points by 1000 points.
+  de: |-
+    Jedesmal, wenn Karten durch den Effekt einer Karte, die dein Gegner kontrolliert, aus deiner Hand auf den Friedhof abgeworfen werden, erhöhe deine Life Points um 1000 Punkte.
+  es: |-
+    Cada vez que se descartan cartas de tu mano al Cementerio por el efecto de una carta controlada por tu adversario, aumenta tus Life Points en 1000 puntos.
+  fr: |-
+    A chaque fois qu'une ou plusieurs cartes sont défaussées de votre main au Cimetière par l'effet d'une carte controlée par votre adversaire, augmentez vos Life Points de 1000 points.
+  it: |-
+    Ogni volta che delle carte vengono mandate dalla tua mano al Cimitero per effetto di una carta controllata dal tuo avversario, aumenta i tuoi Life Points di 1000 punti.
+  pt: |-
+    Cada vez que um card é descartado da sua mão para o Cemitério pelo efeito de um card controlado pelo seu adversário, aumente os seus Life Points em 1000 pontos.
+  ja: |-
+    相手がコントロールするカードの効果によって、カードが自分の手札から墓地へ捨てられる度に、自分は１０００ライフポイント回復する。
+  ko: |-
+    상대가 컨트롤하는 카드의 효과에 의해서, 카드가 자신의 패에서 묘지에 버려질 때마다, 자신은 1000 라이프 포인트를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    每次对方控制的卡的效果把卡从自己手卡丢弃去墓地，自己回复1000基本分。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: BlessingsoftheNile-DR2-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR2-EN203
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: AST-090
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  de:
+  - set_number: AST-DE090
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-DE203
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP090
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-SP203
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR090
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-FR203
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT090
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-IT203
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT090
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  ja:
+  - set_number: 309-035
+    set_name: Pharaoh's Inheritance
+    rarities:
+    - Common
+  - set_number: EE2-JP203
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR090
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: HGP2-KR203
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 17044
+master_duel_rarity: N

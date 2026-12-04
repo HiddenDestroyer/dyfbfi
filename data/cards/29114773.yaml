@@ -1,0 +1,125 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 16429
+password: 29114773
+name:
+  en: Speedroid Scratch
+  de: Geschwindigkeitsroid-Kratzen
+  es: Velociroid Rasca
+  fr: Égratignure Vitesseroid
+  it: Velociroid Graffio
+  pt: Velocidaroide Raspar
+  ja: <ruby>ＳＲ<rt>スピードロイド</rt></ruby>スクラッチ
+  ja_romaji: Supīdoroido Sukuratchi
+  ko: <ruby>SR<rt>스피드로이드</rt></ruby> 스크래치
+  ko_rr: Seupidoroideu Seukeuraechi
+  zh-TW: 疾行機人刮刮樂
+  zh-CN: 疾行机人刮刮乐
+text:
+  en: |-
+    Send 1 "Speedroid" card from your hand to the GY; add 1 "Speedroid" monster from your Deck to your hand. You can only activate 1 "Speedroid Scratch" per turn.
+  de: |-
+    Lege 1 „Geschwindigkeitsroid“-Karte von deiner Hand auf den Friedhof; füge deiner Hand 1 „Geschwindigkeitsroid“-Monster von deinem Deck hinzu. Du kannst nur 1 „Geschwindigkeitsroid-Kratzen“ pro Spielzug aktivieren.
+  es: |-
+    Manda al Cementerio 1 carta "Velociroid" en tu mano; añade a tu mano 1 monstruo "Velociroid" en tu Deck. Sólo puedes activar 1 "Velociroid Rasca" por turno.
+  fr: |-
+    Envoyez 1 carte "Vitesseroid" depuis votre main au Cimetière ; ajoutez 1 monstre "Vitesseroid" depuis votre Deck à votre main. Vous ne pouvez activer qu'1 "Égratignure Vitesseroid" par tour.
+  it: |-
+    Manda 1 carta "Velociroid" dalla tua mano al Cimitero; aggiungi 1 mostro "Velociroid" dal tuo Deck alla tua mano. Puoi attivare solo 1 "Velociroid Graffio" per turno.
+  pt: |-
+    Envie 1 card "Velocidaroide" da sua mão para o Cemitério; adicione 1 monstro "Velocidaroide" do seu Deck à sua mão. Você só pode ativar 1 "Velocidaroide Raspar" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：手札から「スピードロイド」カード１枚を墓地へ送って発動できる。デッキから「スピードロイド」モンスター１体を手札に加える。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 패에서 "스피드로이드" 카드 1장을 묘지로 보내고 발동할 수 있다. 덱에서 "스피드로이드" 몬스터 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：从手牌将1张“疾行机人”卡送至墓地可以发动。从牌组将1只“疾行机人”怪兽加入手牌。
+card_type: Spell
+property: Normal
+series:
+- roid
+- Speedroid
+images:
+- index: 1
+  image: SpeedroidScratch-LAVD-EN-C-1E.png
+sets:
+  en:
+  - set_number: BROL-EN035
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  - set_number: LAVD-ENS20
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  de:
+  - set_number: BROL-DE035
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  - set_number: LAVD-DES20
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  es:
+  - set_number: BROL-SP035
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  - set_number: LAVD-SPS20
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: BROL-FR035
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  - set_number: LAVD-FRS20
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  it:
+  - set_number: BROL-IT035
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  - set_number: LAVD-ITS20
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: BROL-PT035
+    set_name: Brothers of Legend
+    rarities:
+    - Secret Rare
+  - set_number: LAVD-PTS20
+    set_name: Legendary Arc-V Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: AC01-JP035
+    set_name: Animation Chronicle 2021
+    rarities:
+    - Super Rare
+    - Collector's Rare
+  - set_number: 24TP-JP410
+    set_name: Tournament Pack 2024 Vol.4
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: AC01-KR035
+    set_name: Animation Chronicle 2021
+    rarities:
+    - Super Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: DP25-SC023
+    set_name: 'Duelist Pack: Duelists of Whirlwind'
+    rarities:
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 708358
+master_duel_rarity: SR

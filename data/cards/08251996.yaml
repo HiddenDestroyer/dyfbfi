@@ -1,0 +1,199 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5839
+password: 8251996
+name:
+  en: Ojama Delta Hurricane!!
+  de: Ojama Delta Hurrikan
+  es: ¡¡Huracán Ojama Delta!!
+  fr: Ouragan Ojama Delta !!
+  it: Uragano Ojama Delta!!
+  pt: Furacão Delta Ojama!!
+  ja: おジャマ・デルタハリケーン！！
+  ja_romaji: Ojama Deruta Harikēn!!
+  ko: 방해꾼 델타 허리케인!!
+  ko_rr:
+  zh-TW: 擾亂怪三角颶風！！
+  zh-CN: 扰乱怪三角飓风！！
+text:
+  en: |-
+    If you control "Ojama Green", "Ojama Yellow", and "Ojama Black": Destroy all cards your opponent controls.
+  de: |-
+    Falls du „Grüner Ojama“, „Gelber Ojama“ und „Schwarzer Ojama“ kontrollierst: Zerstöre alle Karten, die dein Gegner kontrolliert.
+  es: |-
+    Si controlas "Ojama Verde", "Ojama Amarillo" y "Ojama Negro": destruye todas las cartas que controle tu adversario.
+  fr: |-
+    Si vous contrôlez "Ojama Vert", "Ojama Jaune" et "Ojama Noir" : détruisez toutes les cartes contrôlées par votre adversaire.
+  it: |-
+    Se controlli "Ojama Verde", "Ojama Giallo" e "Ojama Nero": distruggi tutte le carte controllate dal tuo avversario.
+  pt: |-
+    Se você controlar "Ojama Verde", "Ojama Amarelo" e "Ojama Negro": destrua todos os cards que seu oponente controla.
+  ja: |-
+    自分フィールド上に「おジャマ・グリーン」「おジャマ・イエロー」「おジャマ・ブラック」が表側表示で存在する場合に発動する事ができる。相手フィールド上に存在するカードを全て破壊する。
+  ko: |-
+    ①: 자신 필드에 "방해꾼 그린" "방해꾼 옐로" "방해꾼 블랙"이 전부 존재할 경우에 발동할 수 있다. 상대 필드의 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有「扰乱·绿」「扰乱·黄」「扰乱·黑」表侧表示存在的场合才能发动。对方场上存在的卡全部破坏。
+card_type: Spell
+property: Normal
+series:
+- Ojama
+images:
+- index: 1
+  image: OjamaDeltaHurricane-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN034
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DP2-EN018
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  - set_number: IOC-EN034
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: SGX1-ENC13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-EN034
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-034
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  de:
+  - set_number: DR2-DE034
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DP2-DE018
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  - set_number: IOC-DE034
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: SGX1-DEC13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-DE034
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP034
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DP2-SP018
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  - set_number: IOC-SP034
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: SGX1-SPC13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-SP034
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR034
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DP2-FR018
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  - set_number: IOC-FR034
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: SGX1-FRC13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-FR034
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT034
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DP2-IT018
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  - set_number: IOC-IT034
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: SGX1-ITC13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-IT034
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: SGX1-PTC13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: IOC-PT034
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 306-034
+    set_name: Controller of Chaos
+    rarities:
+    - Common
+  - set_number: EE2-JP034
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: DP2-JP018
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR034
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR034
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: DP2-KR018
+    set_name: 'Duelist Pack: Chazz Princeton'
+    rarities:
+    - Common
+  - set_number: SYP2-KR068
+    set_name: 'Synergy Pack 02: The Generation Next'
+    rarities:
+    - Normal Parallel Rare
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 5496
+master_duel_rarity: R

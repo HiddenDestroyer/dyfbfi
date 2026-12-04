@@ -1,0 +1,129 @@
+konami_id: 15579
+password: 22634473
+name:
+  en: Destined Rivals
+  de: Zu Rivalen bestimmt
+  es: Rivales Predestinados
+  fr: Rivaux Destinés
+  it: Rivali Predestinati
+  pt: Rivais Destinados
+  ja: <ruby>対<rt>たい</rt></ruby><ruby>峙<rt>じ</rt></ruby>する<ruby>宿<rt>しゅく</rt></ruby><ruby>命<rt>めい</rt></ruby>
+  ja_romaji: Taijisuru Shukumei
+  ko: 대치의 숙명
+  ko_rr: Daechi-ui Sukmyeong
+  zh-TW: 對峙的宿命
+  zh-CN: 对峙的宿命
+text:
+  en: |-
+    If you control "Blue-Eyes White Dragon" or "Dark Magician": Negate the effects of all face-up monsters your opponent currently controls, until the end of this turn. You can only activate 1 "Destined Rivals" per turn.
+  de: |-
+    Falls du „Blauäugiger w. Drache“ oder „Dunkler Magier“ kontrollierst: Annulliere bis zum Ende dieses Spielzugs die Effekte aller offenen Monster, die dein Gegner derzeit kontrolliert. Du kannst nur 1 „Zu Rivalen bestimmt“ pro Spielzug aktivieren.
+  es: |-
+    Si controlas "Dragón Blanco de Ojos Azules" o "Mago Oscuro": niega los efectos de todos los monstruos boca arriba que controle tu adversario en este momento, hasta el final de este turno. Sólo puedes activar 1 "Rivales Predestinados" por turno.
+  fr: |-
+    Si vous contrôlez "Dragon Blanc aux Yeux Bleus" ou "Magicien Sombre" : jusqu'à la fin de ce tour, annulez les effets de tous les monstres face recto actuellement contrôlés par votre adversaire. Vous ne pouvez activer qu'1 "Rivaux Destinés" par tour.
+  it: |-
+    Se controlli "Drago Bianco Occhi Blu" o "Mago Nero": annulla gli effetti di tutti i mostri scoperti attualmente controllati dal tuo avversario, fino alla fine di questo turno. Puoi attivare solo 1 "Rivali Predestinati" per turno.
+  pt: |-
+    Se você controlar "Dragão Branco de Olhos Azuis" ou "Mago Negro": até o final deste turno, negue os efeitos de todos os monstros com a face para cima que seu oponente controla atualmente. Você só pode ativar 1 "Rivais Destinados" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドに「青眼の白龍」か「ブラック・マジシャン」が存在する場合に発動できる。相手フィールドの全ての表側表示モンスターの効果はターン終了時まで無効化される。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드에 "푸른 눈의 백룡"이나 "블랙 매지션"이 존재할 경우에 발동할 수 있다. 상대 필드의 모든 앞면 표시 몬스터의 효과는 턴 종료시까지 무효화된다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。①：自己场上有“青眼白龙”或“黑魔导”存在的情况下可以发动。对手场上所有表侧表示怪兽的效果直至回合结束时为止无效化。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DestinedRivals-SDWD-EN-C-1E.png
+sets:
+  en:
+  - set_number: MP20-EN248
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: SDWD-EN030
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  de:
+  - set_number: MP20-DE248
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: SDWD-DE030
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  es:
+  - set_number: MP20-SP248
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: SDWD-SP030
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  fr:
+  - set_number: MP20-FR248
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: SDWD-FR030
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  it:
+  - set_number: MP20-IT248
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: SDWD-IT030
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  pt:
+  - set_number: MP20-PT248
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: SDWD-PT030
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  ja:
+  - set_number: PGB1-JP010
+    set_name: Prismatic God Box
+    rarities:
+    - Millennium Ultra Rare
+    - Ultimate Rare
+  - set_number: SD47-JP030
+    set_name: 'Structure Deck: Advent of the Eyes of Blue'
+    rarities:
+    - Common
+  ko:
+  - set_number: 23PP-KRB33
+    set_name: Premium Pack 2023 2nd Wave
+    rarities:
+    - Secret Rare
+  - set_number: SD47-KR030
+    set_name: 'Structure Deck: Advent of the Eyes of Blue'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL02-SC019
+    set_name: Classic Pack 02
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  - set_number: SD47-SC030
+    set_name: 'Structure Deck: Advent of the Eyes of Blue'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 714520
+master_duel_rarity: SR

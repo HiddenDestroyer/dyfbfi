@@ -1,0 +1,69 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 18784
+name:
+  en: Abysskite Prevent Wall
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: アビスカイト・プリベントウォール
+  ja_romaji: Abisukaito Puribento Wōru
+  ko: 어비스카이트 프리벤트월
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    When an opponent's monster declares an attack targeting your face-up Sea Serpent Type monster.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の表側表示モンスター（海竜族）が攻撃を受ける相手モンスターの攻撃宣言時に発動できる。
+  ko: |-
+    자신의 앞면 표시 몬스터(해룡족)가 공격을 받는 상대 몬스터의 공격 선언시에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    The attack target cannot be destroyed by that battle. Then, if the attack target is in Maximum Mode, gain 1000 LP.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    攻撃を受けるモンスターはその戦闘では破壊されない。攻撃を受けるモンスターがマキシマムモードの場合、さらに自分は１０００ＬＰ回復する。
+  ko: |-
+    공격을 받는 몬스터는 그 전투로는 파괴되지 않는다. 공격을 받는 몬스터가 맥시멈 모드일 경우, 추가로 자신은 1000 LP 회복한다.
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+series:
+- Abysskite
+images:
+- index: 1
+  image: AbysskitePreventWall-RDVSP1-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/VSP1-JP049
+    set_name: Versus Pack Maximum Force
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/VSP1-KR049
+    set_name: Versus Pack Maximum Force
+    rarities:
+    - Super Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 806122

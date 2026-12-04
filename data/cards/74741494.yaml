@@ -1,0 +1,81 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7632
+password: 74741494
+name:
+  en: Level Tuning
+  de: Stufeneinstellung
+  es: Calibración del Nivel
+  fr: Réglage de Niveau
+  it: Aggiustamento di Livello
+  pt: Afinação de Nível
+  ja: <ruby>能力調整<rt>パワー・チューン</rt></ruby>
+  ja_romaji: Pawā Chūn
+  ko: 능력조정
+  ko_rr:
+  zh-TW: 能力調整
+  zh-CN: 能力调整
+text:
+  en: |-
+    Reduce the Level of all face-up monsters you control by 1, until the End Phase.
+  de: |-
+    Reduziere bis zur End Phase die Stufe aller offenen Monster, die du kontrollierst, um 1.
+  es: |-
+    Reduce en 1 el Nivel de todos los monstruos boca arriba que controles, hasta la End Phase.
+  fr: |-
+    Réduisez le Niveau de tous les monstres face recto que vous contrôlez de 1, jusqu'à la End Phase.
+  it: |-
+    Riduci il Livello di tutti i mostri scoperti che controlli di 1, fino all'End Phase.
+  pt:
+  ja: |-
+    自分フィールド上に表側表示で存在する全てのモンスターのレベルをエンドフェイズ時まで１つ下げる。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 모든 몬스터의 레벨을 엔드 페이즈시까지 1개 내린다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的全部怪兽的等级直到结束阶段时下降1星。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: LevelTuning-LODT-EN-C-1E.png
+sets:
+  en:
+  - set_number: LODT-EN059
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  de:
+  - set_number: LODT-DE059
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  es:
+  - set_number: LODT-SP059
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  fr:
+  - set_number: LODT-FR059
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  it:
+  - set_number: LODT-IT059
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ja:
+  - set_number: LODT-JP059
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR059
+    set_name: Light of Destruction
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 81569
+master_duel_rarity: N

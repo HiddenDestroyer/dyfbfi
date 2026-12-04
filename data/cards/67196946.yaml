@@ -1,0 +1,133 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8042
+password: 67196946
+name:
+  en: Star Blast
+  de: Sternenexplosion
+  es: Explosión Estelar
+  fr: Explosion Stellaire
+  it: Colpo Stellare
+  pt: Explosão Estelar
+  ja: スター・ブラスト
+  ja_romaji: Sutā Burasuto
+  ko: 스타 블래스트
+  ko_rr:
+  zh-TW: 星級爆破
+  zh-CN: 星级爆破
+text:
+  en: |-
+    Pay any number of Life Points in multiples of 500; reduce the Level of 1 monster you control or that is in your hand by 1 for each 500 Life Points you paid, until the End Phase.
+  de: |-
+    Zahle eine beliebige Anzahl Life Points in Vielfachen von 500; reduziere die Stufe von 1 Monster, das du kontrollierst oder das sich in deiner Hand befindet, bis zur End Phase um 1 für je 500 Life Points, die du gezahlt hast.
+  es: |-
+    Paga cualquier cantidad de Life Points en múltiplos de 500; reduce en 1 el Nivel de 1 monstruo que controles o que esté en tu mano por cada 500 Life Points que pagaste, hasta la End Phase.
+  fr: |-
+    Payez un nombre de votre choix de Life Points en multiples de 500 ; jusqu'à la End Phase, réduisez le Niveau d'1 monstre que vous contrôlez ou qui est dans votre main de 1 pour chaque 500 Life Points que vous avez payés.
+  it: |-
+    Paga un qualsiasi numero di Life Point in multipli di 500; diminuisci il Livello di 1 mostro che controlli o che hai in mano di 1 per ogni 500 Life Point che hai pagato, fino alla End Phase.
+  pt: |-
+    Pague qualquer número de Pontos de Vida em múltiplos de 500; até a Fase Final, reduza o Nível de 1 monstro que você controla ou que esteja em sua mão em 1 para cada 500 Pontos de Vida que você pagou.
+  ja: |-
+    ５００の倍数のライフポイントを払って発動できる。自分の手札または自分フィールド上に表側表示で存在するモンスター１体を選び、そのモンスターのレベルをエンドフェイズ時まで、払ったライフポイント５００ポイントにつき１つ下げる。
+  ko: |-
+    500 배수의 라이프 포인트를 지불하고 발동할 수 있다. 자신의 패 또는 필드 위에 앞면 표시로 존재하는 몬스터 1장을 고르고, 그 몬스터의 레벨을 엔드 페이즈시까지, 지불한 라이프 포인트 500 포인트당 1개 내린다.
+  zh-TW:
+  zh-CN: |-
+    支付500的倍数的基本分才能发动。选自己手卡或者自己场上表侧表示存在的1只怪兽，那只怪兽的等级直到结束阶段时下降支付的基本分每500分1星。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: StarBlast-BP02-EN-C-1E.png
+sets:
+  en:
+  - set_number: CRMS-EN047
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: BP02-EN154
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: DT05-EN095
+    set_name: Duel Terminal 5b
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: CRMS-DE047
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: BP02-DE154
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  es:
+  - set_number: CRMS-SP047
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: BP02-SP154
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  fr:
+  - set_number: CRMS-FR047
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: BP02-FR154
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  it:
+  - set_number: CRMS-IT047
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: BP02-IT154
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  pt:
+  - set_number: BP02-PT154
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  ja:
+  - set_number: CRMS-JP047
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: DT10-JP045
+    set_name: Duel Terminal - Raid of the Inverz!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DE03-JP097
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  - set_number: DS13-JPL26
+    set_name: 'Duelist Set: Version Lightning Star'
+    rarities:
+    - Common
+  ko:
+  - set_number: CRMS-KR047
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: DS13-KRL26
+    set_name: 'Duelist Set: Version Lightning Star'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 34752
+master_duel_rarity: R

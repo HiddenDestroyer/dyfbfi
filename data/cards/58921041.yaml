@@ -1,0 +1,422 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5008
+password: 58921041
+name:
+  en: Anti-Spell Fragrance
+  de: Antimagischer Duft
+  es: Fragancia Anti-Hechizos
+  fr: Parfum Anti-Magie
+  it: Essenza Anti-Magia
+  pt: Fragrância Anti-Magia
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>封<rt>ふう</rt></ruby>じの<ruby>芳<rt>ほう</rt></ruby><ruby>香<rt>こう</rt></ruby>
+  ja_romaji: Mafūji no Hōkō
+  ko: 마법 봉인의 방향제
+  ko_rr: Mabeop Bong-in-ui Banghyangje
+  zh-TW: 魔封之芳香
+  zh-CN: 魔封之芳香
+text:
+  en: |-
+    Both players must Set Spell Cards before activating them, and cannot activate them until their next turn after Setting them.
+  de: |-
+    Beide Spieler müssen Zauberkarten setzen, bevor sie sie aktivieren, und sie können diese bis zu ihrem nächsten Spielzug nach dem Setzen nicht aktivieren.
+  es: |-
+    Ambos jugadores deben Colocar las Cartas Mágicas antes de activarlas, y no pueden activarlas hasta su próximo turno después de Colocarlas.
+  fr: |-
+    Chaque joueur doit Poser les Cartes Magie avant de les activer, et il ne peut pas les activer jusqu'à son prochain tour après les avoir Posées.
+  it: |-
+    Entrambi i giocatori devono Posizionare le Carte Magia prima di attivarle, e non possono attivarle fino al loro prossimo turno dopo averle Posizionate.
+  pt: |-
+    Os dois duelistas devem Baixar Cards de Magia antes de ativá-los e não podem ativá-los até seu próximo turno depois de Baixá-los.
+  ja: |-
+    ①：このカードが魔法＆罠ゾーンに存在する限り、お互いに魔法カードはセットしなければ発動できず、セットしたプレイヤーから見て次の自分ターンが来るまで発動できない。
+  ko: |-
+    ①: 이 카드가 마법 & 함정 존에 존재하는 한, 서로 마법 카드는 세트하지 않으면 발동할 수 없으며, 세트한 플레이어의 다음 자신 턴이 올 때까지 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要此卡存在于魔法与陷阱区域，双方不放置魔法卡就不可发动，且站在放置的玩家的角度，直到自己的下个回合到来为止不可发动。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: AntiSpellFragrance-UP01-EN-C-LE.png
+sets:
+  en:
+  - set_number: CP05-EN011
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Rare
+  - set_number: TU02-EN012
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  - set_number: OP01-EN011
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: BLLR-EN078
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SR07-EN039
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: DUDE-EN052
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: TAMA-EN056
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-EN092
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA02-EN076
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-EN047
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  - set_number: PCY-002
+    set_name: 'Yu-Gi-Oh! Power of Chaos: Yugi the Destiny promotional cards'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: DT04-EN100
+    set_name: Duel Terminal 4
+    rarities:
+    - Duel Terminal Rare Parallel Rare
+  - set_number: PCY-E002
+    set_name: 'Yu-Gi-Oh! Power of Chaos: Yugi the Destiny promotional cards'
+    rarities:
+    - Prismatic Secret Rare
+  de:
+  - set_number: PCY-G002
+    set_name: 'Yu-Gi-Oh! Power of Chaos: Yugi the Destiny promotional cards'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: CP05-DE011
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Rare
+  - set_number: TU02-DE012
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  - set_number: OP01-DE011
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: BLLR-DE078
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SR07-DE039
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: DUDE-DE052
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: TAMA-DE056
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-DE092
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA02-DE076
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-DE047
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  es:
+  - set_number: PCY-S002
+    set_name: 'Yu-Gi-Oh! Power of Chaos: Yugi the Destiny promotional cards'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: TU02-SP012
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  - set_number: OP01-SP011
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: BLLR-SP078
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SR07-SP039
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: DUDE-SP052
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: TAMA-SP056
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-SP092
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA02-SP076
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-SP047
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  fr:
+  - set_number: PCY-F002
+    set_name: 'Yu-Gi-Oh! Power of Chaos: Yugi the Destiny promotional cards'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: CP05-FR011
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Rare
+  - set_number: TU02-FR012
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  - set_number: OP01-FR011
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: BLLR-FR078
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SR07-FR039
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: DUDE-FR052
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: TAMA-FR056
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-FR092
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA02-FR076
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-FR047
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  it:
+  - set_number: PCY-I002
+    set_name: 'Yu-Gi-Oh! Power of Chaos: Yugi the Destiny promotional cards'
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: CP05-IT011
+    set_name: 'Champion Pack: Game Five'
+    rarities:
+    - Rare
+  - set_number: TU02-IT012
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Common
+  - set_number: OP01-IT011
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: BLLR-IT078
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SR07-IT039
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: DUDE-IT052
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: TAMA-IT056
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-IT092
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA02-IT076
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-IT047
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  pt:
+  - set_number: OP01-PT011
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Super Rare
+  - set_number: BLLR-PT078
+    set_name: "Battles of Legend: Light's Revenge"
+    rarities:
+    - Ultra Rare
+  - set_number: SR07-PT039
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: DUDE-PT052
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: TAMA-PT056
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: MAMA-PT092
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA02-PT076
+    set_name: 25th Anniversary Rarity Collection II
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP01-PT047
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  ja:
+  - set_number: G4-07
+    set_name: 'Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist: Yugi Deck promotional cards'
+    rarities:
+    - Ultra Rare
+  - set_number: DT08-JP050
+    set_name: Duel Terminal - Pulse of the Trishula!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: AT03-JP003
+    set_name: Advanced Tournament Pack 2013 Vol.3
+    rarities:
+    - Normal Parallel Rare
+  - set_number: TRC1-JP049
+    set_name: The Rarity Collection
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Collector's Rare
+  - set_number: SR07-JP039
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+  - set_number: RC03-JP045
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Collector's Rare
+  ko:
+  - set_number: ESP3-KR066
+    set_name: Expansion Pack Vol.3
+    rarities:
+    - Secret Rare
+  - set_number: AE02-KR013
+    set_name: Advanced Event Pack 2013 Vol.2
+    rarities:
+    - Super Rare
+  - set_number: TRC1-KR049
+    set_name: The Rarity Collection
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SR07-KR039
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+  - set_number: RC03-KR045
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Extra Secret Rare
+  zh-CN:
+  - set_number: RC03-SC045
+    set_name: Rarity Collection Premium Gold Edition
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Extra Secret Rare
+  - set_number: TRC1-SC049
+    set_name: The Rarity Collection
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Collector's Rare
+  - set_number: BB01-SC142
+    set_name: Secret Treasures Pack
+    rarities:
+    - Super Rare
+    - Quarter Century Secret Rare
+limit_regulation:
+  tcg: Forbidden
+  ocg: Limited
+yugipedia_page_id: 55
+master_duel_rarity: SR

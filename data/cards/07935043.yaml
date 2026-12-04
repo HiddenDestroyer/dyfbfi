@@ -1,0 +1,124 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8366
+password: 7935043
+name:
+  en: Aegis of the Ocean Dragon Lord
+  de: Obhut des Ozeandrachenherrschers
+  es: Égida del Señor Dragón del Océano
+  fr: Égide du Seigneur Dragon des Océans
+  it: Egida del Signore dei Draghi dell'Oceano
+  pt: Égide do Dragão Senhor do Oceano
+  ja: <ruby>海<rt>かい</rt></ruby><ruby>竜<rt>りゅう</rt></ruby><ruby>神<rt>しん</rt></ruby>の<ruby>加<rt>か</rt></ruby><ruby>護<rt>ご</rt></ruby>
+  ja_romaji: Kairyūshin no Kago
+  ko: 해룡신의 가호
+  ko_rr:
+  zh-TW: 海龍神的加護
+  zh-CN: 海龙神的加护
+text:
+  en: |-
+    Until the End Phase, face-up Level 3 or lower WATER monsters you control cannot be destroyed by battle or by card effects.
+  de: |-
+    Bis zur End Phase können offene WASSER Monster der Stufe 3 oder niedriger, die du kontrollierst, nicht durch Kampf oder Karteneffekte zerstört werden.
+  es: |-
+    Hasta la End Phase, los monstruos de AGUA boca arriba de Nivel 3 o menor que controles no pueden ser destruidos en batalla o por efectos de cartas.
+  fr: |-
+    Jusqu'à la End Phase, les monstres EAU de max. Niveau 3 face recto que vous contrôlez ne peuvent être détruits ni au combat ni par des effets de carte.
+  it: |-
+    Fino alla End Phase, i mostri ACQUA di Livello 3 o inferiore scoperti che controlli non possono essere distrutti in battaglia o dagli effetti delle carte.
+  pt:
+  ja: |-
+    このターンのエンドフェイズ時まで、自分フィールド上の全てのレベル３以下の水属性モンスターは、戦闘及びカードの効果では破壊されない。
+  ko: |-
+    이 턴의 엔드 페이즈시까지, 자신 필드 위의 모든 레벨 3 이하의 물 속성 몬스터는, 전투 및 카드의 효과로는 파괴되지 않는다.
+  zh-TW: |-
+    直至回合结束时，我方场上全部的等级3或以下的水属性怪兽不会因战斗及卡牌效果而被破坏。
+  zh-CN: |-
+    ①：此回合中，自己场上的等级3以下的水属性怪兽不会因战斗・效果被破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: AegisoftheOceanDragonLord-SDRE-EN-C-1E.png
+sets:
+  en:
+  - set_number: ANPR-EN076
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: SDRE-EN033
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  de:
+  - set_number: ANPR-DE076
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: SDRE-DE033
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: ANPR-SP076
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: SDRE-SP033
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: ANPR-FR076
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: SDRE-FR033
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: ANPR-IT076
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: SDRE-IT033
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  ja:
+  - set_number: ANPR-JP076
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: SD23-JP032
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+  - set_number: DE04-JP040
+    set_name: Duelist Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: ANPR-KR076
+    set_name: Ancient Prophecy
+    rarities:
+    - Common
+  - set_number: SD23-KR032
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD23-TC032
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26BZ-SC224
+    set_name: Beyond the Brave Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 102529
+master_duel_rarity: R

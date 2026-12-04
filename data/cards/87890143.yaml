@@ -1,0 +1,126 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10193
+password: 87890143
+name:
+  en: Generation Force
+  de: Generation Stärke
+  es: Fuerza Generación
+  fr: La Force des Générations
+  it: Generazione Forza
+  pt: Força de Geração
+  ja: ジェネレーション・フォース
+  ja_romaji: Jenerēshon Fōsu
+  ko: 제너레이션 포스
+  ko_rr:
+  zh-TW: 世代之力
+  zh-CN: 世代之力
+text:
+  en: |-
+    If you control an Xyz Monster: Add 1 "Xyz" card from your Deck to your hand.
+  de: |-
+    Falls du ein Xyz-Monster kontrollierst: Füge deiner Hand 1 „Xyz“-Karte von deinem Deck hinzu.
+  es: |-
+    Si controlas un Monstruo Xyz: añade a tu mano 1 carta "Xyz" en tu Deck.
+  fr: |-
+    Si vous contrôlez un Monstre Xyz : ajoutez 1 carte "Xyz" depuis votre Deck à votre main.
+  it: |-
+    Se controlli un Mostro Xyz: aggiungi 1 carta "Xyz" dal tuo Deck alla tua mano.
+  pt: |-
+    Se você controlar um Monstro Xyz: adicione 1 card "Xyz" do seu Deck à sua mão.
+  ja: |-
+    ①：自分フィールドにＸモンスターが存在する場合に発動できる。デッキから「エクシーズ」カード１枚を手札に加える。
+  ko: |-
+    자신 필드 위에 엑시즈 몬스터가 존재할 경우에 발동할 수 있다. 덱에서 "엑시즈"라는 이름이 붙은 카드 1장을 패에 넣는다.
+  zh-TW: |-
+    我方场上存在超量怪兽的场合可发动。从牌组将1张冠有「超量」之名的卡牌加入手牌。
+  zh-CN: |-
+    ①：自己场上有超量怪兽存在的情况下可以发动。从牌组将1张"超量"卡加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: GenerationForce-OP30-EN-C-UE.png
+sets:
+  en:
+  - set_number: REDU-EN063
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: OP30-EN019
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  de:
+  - set_number: REDU-DE063
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: OP30-DE019
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  es:
+  - set_number: REDU-SP063
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: OP30-SP019
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  fr:
+  - set_number: REDU-FR063
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: OP30-FR019
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  it:
+  - set_number: REDU-IT063
+    set_name: Return of the Duelist
+    rarities:
+    - Common
+  - set_number: OP30-IT019
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  pt:
+  - set_number: OP30-PT019
+    set_name: OTS Tournament Pack 30
+    rarities:
+    - Common
+  ja:
+  - set_number: REDU-JP063
+    set_name: Return of the Duelist
+    rarities:
+    - Rare
+  - set_number: 20TP-JP313
+    set_name: Tournament Pack 2020 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: REDU-KR063
+    set_name: Return of the Duelist
+    rarities:
+    - Rare
+  zh-TW:
+  - set_number: ST14-TC020
+    set_name: Duel Starter Deck
+    rarities:
+    - Common
+  - set_number: REDU-TC063
+    set_name: Return of the Duelist
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: SCTP-SC158
+    set_name: Entry Pack Volume 10
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 214060
+master_duel_rarity: SR

@@ -1,0 +1,216 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5346
+password: 27770341
+name:
+  en: Super Rejuvenation
+  de: Superverjüngung
+  es: Súper Rejuvenecimiento
+  fr: Super Rajeunissement
+  it: Super Ringiovanimento
+  pt: Super Rejuvenescimento
+  ja: <ruby>超<rt>ちょう</rt></ruby><ruby>再<rt>さい</rt></ruby><ruby>生<rt>せい</rt></ruby><ruby>能<rt>のう</rt></ruby><ruby>力<rt>りょく</rt></ruby>
+  ja_romaji: Chōsaisei Nōryoku
+  ko: 초재생능력
+  ko_rr: Chojaesaengneungnyeok
+  zh-TW: 超再生能力
+  zh-CN: 超再生能力
+text:
+  en: |-
+    During the End Phase of the turn this card was activated, draw a number of cards equal to the combined number of Dragon monsters you discarded or Tributed from your hand or field this turn.
+  de: |-
+    Während der End Phase des Spielzugs, in dem diese Karte aktiviert wurde, ziehe Karten in Höhe der Gesamtanzahl der Drache-Monster, die du in diesem Spielzug abgeworfen oder von deiner Hand oder Spielfeldseite als Tribut angeboten hast.
+  es: |-
+    Durante la End Phase del turno en el que esta carta fue activada, roba una cantidad de cartas igual a la cantidad combinada de monstruos Dragón que este turno descartaste o Sacrificaste desde tu mano o tu Campo.
+  fr: |-
+    Durant la End Phase du tour où cette carte a été activée, piochez un nombre de cartes égal à la somme des monstres Dragon que vous avez défaussés ou Sacrifiés depuis votre main ou Terrain ce tour.
+  it: |-
+    Durante la End Phase del turno in cui questa carta è stata attivata, pesca un numero di carte pari al numero totale di mostri Drago che hai scartato o offerto come Tributo dalla tua mano o Terreno in questo turno.
+  pt: |-
+    Durante a Fase Final do turno em que este card foi ativado, compre um número de cards igual ao número combinado de monstros Dragão que você descartou ou ofereceu como Tributo da sua mão ou do campo neste turno.
+  ja: |-
+    ①：このカードを発動したターンのエンドフェイズに、このターン自分の手札から捨てられたドラゴン族モンスター、及びこのターン自分の手札・フィールドからリリースされたドラゴン族モンスターの数だけ、自分はデッキからドローする。
+  ko: |-
+    ①: 이 카드를 발동한 턴의 엔드 페이즈에, 이 턴에 자신의 패에서 버려진 드래곤족 몬스터, 및 이 턴에 자신의 패 / 필드에서 릴리스된 드래곤족 몬스터의 수만큼, 자신은 덱에서 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：此卡发动的回合的结束阶段，自己从牌组抽与此回合从自己手牌扔掉的龙族怪兽以及此回合从自己手牌・场上解放的龙族怪兽数量等量的卡。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: SuperRejuvenation-LART-EN-UR-LE.png
+  illustration: SuperRejuvenation-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: SuperRejuvenation-MYFI-EN-SR-1E.png
+  illustration: SuperRejuvenation-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: LOD-EN047
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: DB2-EN162
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LCJW-EN287
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-EN052
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: LART-EN013
+    set_name: The Lost Art Promotion 2020 A
+    rarities:
+    - Ultra Rare
+  - set_number: LOD-047
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: DB2-DE162
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LCJW-DE287
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-DE052
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: LART-DE013
+    set_name: The Lost Art Promotion 2020 A
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: DB2-SP162
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LCJW-SP287
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-SP052
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: LART-SP013
+    set_name: The Lost Art Promotion 2020 A
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: DB2-FR162
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LCJW-FR287
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-FR052
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: LART-FR013
+    set_name: The Lost Art Promotion 2020 A
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: DB2-IT162
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LCJW-IT287
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-IT052
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: LART-IT013
+    set_name: The Lost Art Promotion 2020 A
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: LCJW-PT287
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: MYFI-PT052
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: LART-PT013
+    set_name: The Lost Art Promotion 2020 A
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: SC-47
+    set_name: Struggle of Chaos
+    rarities:
+    - Common
+  - set_number: DL5-043
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP162
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP129
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: SR02-JP027
+    set_name: 'Structure Deck R: Revival of the Great Divine Dragon'
+    rarities:
+    - Common
+  - set_number: DBMF-JP043
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: LOD-KR047
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: BP2-KR162
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: AE01-KR008
+    set_name: Advanced Event Pack 2013 Vol.1
+    rarities:
+    - Super Rare
+  - set_number: SR02-KR027
+    set_name: 'Structure Deck R: Revival of the Great Divine Dragon'
+    rarities:
+    - Common
+  - set_number: DBMF-KR043
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: LART-KR013
+    set_name: The Lost Art Promotion Vol.2
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: DBMF-SC043
+    set_name: 'Deck-Build Pack: Mystic Fighters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 9759
+master_duel_rarity: SR

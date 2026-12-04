@@ -1,0 +1,92 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7648
+password: 97234686
+name:
+  en: Gladiator Lash
+  de: Gladiatorpeitsche
+  es: Látigo de Gladiador
+  fr: Fouet du Gladiateur
+  it: Frusta del Gladiatore
+  pt: Chicote do Gladiador
+  ja: グラディアル・チェンジ
+  ja_romaji: Guradiaru Chenji
+  ko: 글래디얼 체인지
+  ko_rr:
+  zh-TW: 劍鬥交替
+  zh-CN: 剑斗交替
+text:
+  en: |-
+    Activate only when you Special Summon a "Gladiator Beast" monster. Your opponent discards 1 card of their choice.
+  de: |-
+    Aktiviere diese Karte nur, wenn du ein „Gladiatorungeheuer“-Monster als Spezialbeschwörung beschwörst. Dein Gegner wirft eine Karte seiner Wahl ab.
+  es: |-
+    Sólo puedes activar esta carta cuando Invocas de Modo Especial a un monstruo "Bestia Gladiador". Tu adversario descarta 1 carta a su elección.
+  fr: |-
+    Activable uniquement lorsque vous Invoquez Spécialement un monstre "Bête Gladiateur". Votre adversaire défausse 1 carte de son choix.
+  it: |-
+    Attiva solo quando Evochi tramite Evocazione Speciale un mostro "Gladiatore Bestia". Il tuo avversario scarta 1 carta a sua scelta.
+  pt:
+  ja: |-
+    自分フィールド上に「剣闘獣」と名のついたモンスターが特殊召喚された時に発動する事ができる。相手は手札を１枚選択して捨てる。
+  ko: |-
+    ①: 자신 필드에 "검투수" 몬스터가 특수 소환되었을 때 발동할 수 있다. 상대는 자신의 패를 1장 고르고 버린다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有名字带有「剑斗兽」的怪兽特殊召唤时才能发动。对方选择1张手卡丢弃。
+card_type: Trap
+property: Normal
+series:
+- Change
+- Gladiator
+images:
+- index: 1
+  image: GladiatorLash-LODT-EN-C-1E.png
+sets:
+  en:
+  - set_number: LODT-EN075
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  de:
+  - set_number: LODT-DE075
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  es:
+  - set_number: LODT-SP075
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  fr:
+  - set_number: LODT-FR075
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  it:
+  - set_number: LODT-IT075
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ja:
+  - set_number: LODT-JP075
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR075
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: AE22-KR024
+    set_name: Advanced Event Pack 2025 Vol.1 Version 1
+    rarities:
+    - Common
+  - set_number: AE22-KRS24
+    set_name: Advanced Event Pack 2025 Vol.1 Version 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 80567
+master_duel_rarity: N

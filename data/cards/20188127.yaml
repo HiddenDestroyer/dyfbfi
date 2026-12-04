@@ -1,0 +1,187 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5732
+password: 20188127
+name:
+  en: Fairy of the Spring
+  de: Fee der Quelle
+  es: Hada del Verano
+  fr: Faérie du Printemps
+  it: Fata della Sorgente
+  pt: Anjo da Fonte
+  ja: <ruby>泉<rt>いずみ</rt></ruby>の<ruby>精<rt>せい</rt></ruby><ruby>霊<rt>れい</rt></ruby>
+  ja_romaji: Izumi no Seirei
+  ko: 샘의 정령
+  ko_rr:
+  zh-TW: 泉之精靈
+  zh-CN: 泉之精灵
+text:
+  en: |-
+    Target 1 Equip Spell Card in your Graveyard; add that target to your hand. That Equip Spell Card cannot be activated this turn.
+  de: |-
+    Wähle 1 Ausrüstungszauberkarte in deinem Friedhof; füge das gewählte Ziel deiner Hand hinzu. Die Ausrüstungszauberkarte kann in diesem Spielzug nicht aktiviert werden.
+  es: |-
+    Selecciona 1 Carta Mágica de Equipo en tu Cementerio; añade ese objetivo a tu mano. Este turno, no puedes activar esa Carta Mágica de Equipo.
+  fr: |-
+    Ciblez 1 Carte Magie d'Équipement dans votre Cimetière ; ajoutez la cible à votre main. La Carte Magie d'Équipement ne peut pas être activée ce tour.
+  it: |-
+    Scegli come bersaglio 1 Carta Magia Equipaggiamento nel tuo Cimitero; aggiungi quel bersaglio alla tua mano. Quella Carta Magia Equipaggiamento non può essere attivata in questo turno.
+  pt: |-
+    Escolha 1 Card de Magia de Equipamento no seu Cemitério; adicione o alvo à sua mão. Esse Card de Magia de Equipamento não pode ser ativado neste turno.
+  ja: |-
+    自分の墓地から装備魔法カード１枚を手札に加える。その装備魔法カードはこのターン発動できない。
+  ko: |-
+    자신의 묘지에서 장착 마법 카드 1장을 패에 넣는다. 그 장착 마법 카드는 이 턴에 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    从自己墓地把1张装备魔法卡加入手卡。那张装备魔法卡在这个回合不能发动。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: FairyoftheSpring-DCR-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR1-EN202
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SD5-EN028
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: DCR-EN040
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DL17-EN016
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: DCR-EN040
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: DCR-040
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE202
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SD5-DE028
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: DCR-DE040
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DL17-DE016
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: DCR-DE040
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP202
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL17-SP016
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: DCR-SP040
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR202
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SD5-FR028
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: DCR-FR040
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DL17-FR016
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: DCR-FR040
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT202
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SD5-IT028
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: DCR-IT040
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DL17-IT016
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: DCR-IT040
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT202
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL17-PT016
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: DCR-PT040
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 304-040
+    set_name: Power of the Guardian
+    rarities:
+    - Common
+  - set_number: EE1-JP202
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: SD5-JP028
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  ko:
+  - set_number: DCR-KR040
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: HGP1-KR202
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: SD5-KR028
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 11513
+master_duel_rarity: N

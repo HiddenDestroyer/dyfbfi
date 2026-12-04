@@ -1,0 +1,188 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4806
+password: 86198326
+name:
+  en: 7 Completed
+  de: 7 vollendet
+  es: 7 Completado
+  fr: Brelan de 7
+  it: 7 Completati
+  pt: 7 Completados
+  ja: <ruby>７<rt>セブン</rt></ruby>カード
+  ja_romaji: Sebun Kādo
+  ko: 7 카드
+  ko_rr:
+  zh-TW: 卡牌７
+  zh-CN: 卡牌７
+text:
+  en: |-
+    Activate this card by choosing ATK or DEF; equip only to a Machine monster. It gains 700 ATK or DEF, depending on the choice.
+  de: |-
+    Aktiviere diese Karte, indem du ATK oder DEF bestimmst; rüste nur ein Maschine-Monster mit dieser Karte aus. Es erhält 700 ATK oder DEF, abhängig von der Entscheidung.
+  es: |-
+    Activa esta carta eligiendo ATK o DEF; sólo puedes equiparla a un monstruo Máquina. Éste gana 700 ATK o DEF, dependiendo de tu elección.
+  fr: |-
+    Activez cette carte en choisissant ATK ou DEF ; équipable uniquement à un monstre Machine. Il gagne 700 ATK ou DEF, selon le choix.
+  it: |-
+    Attiva questa carta selezionando ATK o DEF; equipaggia solo a un mostro Macchina. Esso guadagna 700 ATK o DEF, a seconda della tua scelta.
+  pt: |-
+    Ative este card ao escolher ATK ou DEF; só pode ser equipado a um monstro Máquina. Ele ganha 700 de ATK ou DEF, dependendo da sua escolha.
+  ja: |-
+    機械族モンスターのみ装備可能。装備モンスターの攻撃力または守備力は７００ポイントアップする。
+  ko: |-
+    기계족 몬스터 1장의 공격력이나 수비력을 선택한다. 선택한 수치는 700 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    机械族怪兽才能装备。装备怪兽的攻击力或者守备力上升700。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: 7Completed-CA-JP-C.jpg;
+- index: '1.1'
+  image: 7Completed-DL1-JP-C.jpg;
+- index: '1.2'
+  image: 7Completed-PSV-NA-C-1E.jpg;
+- index: '1.3'
+  image: 7Completed-DT03-JP-DNPR-DT.jpg
+  illustration: 7Completed-MADU-JP-VG-artwork.png
+- index: '1.4'
+  image: 7Completed-PSV-EN-C-UE-25thAnniversaryEdition.png
+  illustration: 7Completed-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: PSV-EN004
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: BP03-EN135
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBSC-EN029
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: PSV-EN004
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: PSV-004
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: DT02-EN038
+    set_name: Duel Terminal 2
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: PSV-E004
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  de:
+  - set_number: PSV-G004
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: BP03-DE135
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBSC-DE029
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: PSV-DE004
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: BP03-SP135
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBSC-SP029
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: PSV-SP004
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: SDP-F004
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: BP03-FR135
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBSC-FR029
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: PSV-FR004
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDF-I004
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+  - set_number: BP03-IT135
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBSC-IT029
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: PSV-IT004
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: BP03-PT135
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBSC-PT029
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: PSV-PT004
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: CA-04
+    set_name: Curse of Anubis (set)
+    rarities:
+    - Common
+  - set_number: DL1-092
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: DT03-JP038
+    set_name: Duel Terminal - Justice Strikes Back!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  ko:
+  - set_number: PSV-K004
+    set_name: Pharaoh's Servant
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 4520
+master_duel_rarity: N

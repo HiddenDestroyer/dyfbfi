@@ -1,0 +1,178 @@
+konami_id: 5629
+password: 24096228
+name:
+  en: Double Spell
+  de: Doppel-Zauber
+  es: Hechizo Doble
+  fr: Double Sort
+  it: Duplica Magia
+  pt: Magia Dupla
+  ja: <ruby>二重魔法<rt>ダブルマジック</rt></ruby>
+  ja_romaji: Daburu Majikku
+  ko: 이중마법
+  ko_rr: Ijungmabeop
+  zh-TW:
+  zh-CN: 二重魔法
+text:
+  en: |-
+    Discard 1 Spell, then target 1 Spell in your opponent's GY; place that target in the appropriate Zone on your field, and as this card's effect resolution, follow its card text as if you had used it yourself.
+  de: |-
+    Wirf 1 Zauber ab und wähle dann 1 Zauber im Friedhof deines Gegners; lege jenes gewählte Ziel in die geeignete Zone auf deiner Spielfeldseite und folge als Auflösung des Effekts dieser Karte seinem Kartentext, als ob du es selbst verwendet hättest.
+  es: |-
+    Descarta 1 Mágica, y después selecciona 1 Mágica en el Cementerio de tu adversario; pon ese objetivo en la zona apropiada en tu Campo y, como resolución del efecto de esta carta, sigue el texto de la carta seleccionada como si la hubieras usado tú.
+  fr: |-
+    Défaussez 1 Magie, puis ciblez 1 Magie dans le Cimetière de votre adversaire ; placez la cible dans la zone appropriée sur votre Terrain, et comme résolution de l'effet de cette carte, suivez son texte de carte comme si vous l'aviez utilisée vous-même.
+  it: |-
+    Scarta 1 Magia, poi scegli come bersaglio 1 Magia nel Cimitero del tuo avversario; metti quel bersaglio nella zona appropriata sul tuo Terreno e, come risoluzione dell'effetto di questa carta, segui il testo di quella carta come se l'avessi utilizzata tu.
+  pt: |-
+    Descarte 1 Magia e, depois, escolha 1 Magia no Cemitério do seu oponente; coloque o alvo na zona apropriada no seu campo e, como parte da resolução deste efeito de card, siga seu texto do card como se você o tivesse usado.
+  ja: |-
+    手札から魔法カード１枚を捨て、相手の墓地の魔法カード１枚を選択して発動できる。選択した魔法カードを自分フィールド上の正しいカードゾーンに置き、使用する。
+  ko: |-
+    ①: 패에서 마법 카드 1장을 버리고, 상대 묘지의 마법 카드 1장을 대상으로 하여 발동할 수 있다. 그 마법 카드를 자신의 적절한 존에 놓고, 사용한다.
+  zh-TW:
+  zh-CN: |-
+    从手卡丢弃1张魔法卡，选择对方墓地1张魔法卡才能发动。选择的魔法卡在自己场上的正确卡区域放置并使用。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: DoubleSpell-15AY-JP-C.png
+  illustration: DoubleSpell-TF05-JP-VG-artwork.png
+- index: '1.1'
+  image: DoubleSpell-SGX3-EN-C-1E.png
+  illustration: DoubleSpell-TF04-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DR1-EN161
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Ultra Rare
+  - set_number: LCYW-EN065
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: YGLD-ENB23
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SGX3-ENE17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: MFC-106
+    set_name: Magician's Force
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: DR1-DE161
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Ultra Rare
+  - set_number: LCYW-DE065
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: YGLD-DEB23
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SGX3-DEE17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP161
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Ultra Rare
+  - set_number: LCYW-SP065
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: YGLD-SPB23
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SGX3-SPE17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR161
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Ultra Rare
+  - set_number: LCYW-FR065
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: YGLD-FRB23
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SGX3-FRE17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT161
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Ultra Rare
+  - set_number: LCYW-IT065
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: YGLD-ITB23
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SGX3-ITE17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT161
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Ultra Rare
+  - set_number: YGLD-PTB23
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SGX3-PTE17
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  ja:
+  - set_number: 303-052
+    set_name: Champion of Black Magic
+    rarities:
+    - Secret Rare
+  - set_number: EE1-JP161
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Ultra Rare
+  - set_number: 15AY-JPB23
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR106
+    set_name: Magician's Force
+    rarities:
+    - Ultra Rare
+  - set_number: HGP1-KR161
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Ultra Rare
+  - set_number: 15AY-KRB23
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 4101

@@ -1,0 +1,429 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5430
+password: 2204140
+name:
+  en: Book of Life
+  de: Buch des Lebens
+  es: Libro de la Vida
+  fr: Le Livre de la Vie
+  it: Libro della Vita
+  pt: Livro da Vida
+  ja: <ruby>生<rt>せい</rt></ruby><ruby>者<rt>じゃ</rt></ruby>の<ruby>書<rt>しょ</rt></ruby>－<ruby>禁<rt>きん</rt></ruby><ruby>断<rt>だん</rt></ruby>の<ruby>呪<rt>じゅ</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>－
+  ja_romaji: Seija no Sho -Kindan no Jujutsu-
+  ko: 생자의 서－금단의 주술－
+  ko_rr: Saengja-ui Seo -Geumdan-ui Jusul-
+  zh-TW: 生者之書－禁斷的咒術－
+  zh-CN: 生者之书－禁断的咒术－
+text:
+  en: |-
+    Target 1 Zombie monster in your GY and 1 monster in your opponent's GY; Special Summon the first target, also banish the second target.
+  de: |-
+    Wähle 1 Zombie-Monster in deinem Friedhof und 1 Monster im Friedhof deines Gegners; beschwöre das erste gewählte Ziel als Spezialbeschwörung, zusätzlich verbanne das zweite gewählte Ziel.
+  es: |-
+    Selecciona 1 monstruo Zombi en tu Cementerio y 1 monstruo en el Cementerio de tu adversario; Invoca el primer objetivo de Modo Especial, y además destierra el segundo objetivo.
+  fr: |-
+    Ciblez 1 monstre Zombie dans votre Cimetière et 1 monstre dans le Cimetière de votre adversaire ; Invoquez Spécialement la première cible, et aussi, bannissez la seconde cible.
+  it: |-
+    Scegli come bersaglio 1 mostro Zombie nel tuo Cimitero e 1 mostro nel Cimitero del tuo avversario; Evoca Specialmente il primo bersaglio, inoltre bandisci il secondo bersaglio.
+  pt: |-
+    Escolha 1 monstro Zumbi no seu Cemitério e 1 monstro no Cemitério do seu oponente; Invoque por Invocação-Especial o primeiro alvo e, além disso, bana o segundo alvo.
+  ja: |-
+    ①：自分の墓地のアンデット族モンスター１体と相手の墓地のモンスター１体を対象として発動できる。その自分のアンデット族モンスターを特殊召喚する。その相手のモンスターを除外する。
+  ko: |-
+    ①: 자신 묘지의 언데드족 몬스터 1장과 상대 묘지의 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 자신의 언데드족 몬스터를 특수 소환한다. 그 상대 몬스터를 제외한다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己墓地的１只不死族怪兽和对手墓地的１只怪兽为对象可以发动。将该自己的不死族怪兽特殊召唤。将该对手的怪兽除外。
+card_type: Spell
+property: Normal
+series:
+- Book of
+images:
+- index: 1
+  image: BookofLife-SD2-EN-C-UE.png
+  illustration: BookofLife-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: BookofLife-SGX3-EN-C-1E.png
+  illustration: BookofLife-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: TP5-EN008
+    set_name: Tournament Pack 5
+    rarities:
+    - Rare
+  - set_number: SD2-EN021
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: DB2-EN230
+    set_name: Dark Beginning 2
+    rarities:
+    - Super Rare
+  - set_number: SDZW-EN023
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: GLD5-EN039
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: LCJW-EN211
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: DL17-EN014
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-EN145
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: OP07-EN017
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SR07-EN027
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SBSC-EN013
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: STP4-EN024
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: SGX3-ENC15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: PGD-033
+    set_name: Pharaonic Guardian
+    rarities:
+    - Super Rare
+  de:
+  - set_number: TP5-DE008
+    set_name: Tournament Pack 5
+    rarities:
+    - Rare
+  - set_number: DB2-DE230
+    set_name: Dark Beginning 2
+    rarities:
+    - Super Rare
+  - set_number: SD2-DE021
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: SDZW-DE023
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: GLD5-DE039
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: LCJW-DE211
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: DL17-DE014
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-DE145
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: OP07-DE017
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SR07-DE027
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SBSC-DE013
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: STP4-DE024
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: SGX3-DEC15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  es:
+  - set_number: TP5-SP008
+    set_name: Tournament Pack 5
+    rarities:
+    - Rare
+  - set_number: DB2-SP230
+    set_name: Dark Beginning 2
+    rarities:
+    - Super Rare
+  - set_number: SD2-SP021
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: SDZW-SP023
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: GLD5-SP039
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: LCJW-SP211
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: DL17-SP014
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-SP145
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: OP07-SP017
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SR07-SP027
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SBSC-SP013
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: STP4-SP024
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: SGX3-SPC15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  fr:
+  - set_number: TP5-FR008
+    set_name: Tournament Pack 5
+    rarities:
+    - Rare
+  - set_number: SD2-FR021
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: DB2-FR230
+    set_name: Dark Beginning 2
+    rarities:
+    - Super Rare
+  - set_number: SDZW-FR023
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: GLD5-FR039
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: LCJW-FR211
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: DL17-FR014
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-FR145
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: OP07-FR017
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SR07-FR027
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SBSC-FR013
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: STP4-FR024
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: SGX3-FRC15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  it:
+  - set_number: TP5-IT008
+    set_name: Tournament Pack 5
+    rarities:
+    - Rare
+  - set_number: DB2-IT230
+    set_name: Dark Beginning 2
+    rarities:
+    - Super Rare
+  - set_number: SD2-IT021
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: SDZW-IT023
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: GLD5-IT039
+    set_name: 'Gold Series: Haunted Mine'
+    rarities:
+    - Common
+  - set_number: LCJW-IT211
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: DL17-IT014
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-IT145
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: OP07-IT017
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SR07-IT027
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SBSC-IT013
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: STP4-IT024
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: SGX3-ITC15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  pt:
+  - set_number: SD2-PT021
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: LCJW-PT211
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: DL17-PT014
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: BP03-PT145
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: OP07-PT017
+    set_name: OTS Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SR07-PT027
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  - set_number: SBSC-PT013
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: STP4-PT024
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: SGX3-PTC15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  ja:
+  - set_number: PH-32
+    set_name: Pharaonic Guardian (Japanese)
+    rarities:
+    - Super Rare
+  - set_number: DL5-117
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Super Rare
+  - set_number: SD2-JP021
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: BE2-JP230
+    set_name: Beginner's Edition 2
+    rarities:
+    - Super Rare
+  - set_number: SD15-JP024
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: BE02-JP188
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Super Rare
+  - set_number: SR07-JP027
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR033
+    set_name: Pharaonic Guardian
+    rarities:
+    - Super Rare
+  - set_number: SD2-KR021
+    set_name: 'Structure Deck: Zombie Madness'
+    rarities:
+    - Common
+  - set_number: TP5-KR008
+    set_name: Tournament Pack 5
+    rarities:
+    - Rare
+  - set_number: BP2-KR230
+    set_name: Beginner's Edition 2
+    rarities:
+    - Super Rare
+  - set_number: ESP2-KR039
+    set_name: Expansion Pack Vol.2
+    rarities:
+    - Common
+  - set_number: SD15-KR024
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: SR07-KR027
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: TM02-SC086
+    set_name: 'Theme Pack: Undead Rondo'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 2203
+master_duel_rarity: R

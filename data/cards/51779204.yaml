@@ -1,0 +1,130 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 19017
+password: 51779204
+name:
+  en: Absolute Powerforce
+  de: Absolute Superkraft
+  es: Fuerza del Poder Absoluto
+  fr: Force de la Puissance Absolue
+  it: Forzapotere Assoluto
+  pt: Força de Poder Absoluta
+  ja: アブソリュート・パワーフォース
+  ja_romaji: Abusoryūto Pawāfōsu
+  ko: 앱솔루트 파워포스
+  ko_rr: Aebsolluteu Pawoposeu
+  zh-TW: 絕對力量威壓
+  zh-CN: 绝对力量威压
+text:
+  en: |-
+    Target 1 "Red Dragon Archfiend" you control; if that monster you control battles an opponent's monster this turn, apply these effects until the end of the Damage Step.
+    ● It gains 1000 ATK.
+    ● Your opponent cannot activate cards or effects.
+    ● If it attacks a Defense Position monster, inflict piercing battle damage to your opponent.
+    ● Any battle damage your opponent takes from that battle is doubled.
+  de: |-
+    Wähle 1 „Rotdrachen-Erzunterweltler“, den du kontrollierst; falls jenes Monster, das du kontrollierst, in diesem Spielzug gegen ein Monster eines Gegners kämpft, wende bis zum Ende des Damage Steps diese Effekte an.
+    ● Es erhält 1000 ATK.
+    ● Dein Gegner kann weder Karten noch Effekte aktivieren.
+    ● Falls es ein Monster in Verteidigungsposition angreift, füge deinem Gegner durchschlagenden Kampfschaden zu.
+    ● Der Kampfschaden, den dein Gegner von jenem Kampf erhält, wird verdoppelt.
+  es: |-
+    Selecciona 1 "Dragón Rojo Archidemonio" que controles; si ese monstruo que controles batalla con un monstruo del adversario este turno, aplica estos efectos hasta el final del Damage Step.
+    ● Éste gana 1000 ATK.
+    ● Tu adversario no puede activar cartas o efectos.
+    ● Si éste ataca a un monstruo en Posición de Defensa, inflige daño de batalla de penetración a tu adversario.
+    ● Cualquier daño de batalla que tu adversario reciba de esa batalla se duplica.
+  fr: |-
+    Ciblez 1 "Dragon Rouge Archdémon" que vous contrôlez ; si le monstre que vous contrôlez combat un monstre de l'adversaire ce tour, appliquez ces effets jusqu'à la fin de la Damage Step.
+    ● Il gagne 1000 ATK.
+    ● Votre adversaire ne peut activer ni de cartes ni d'effets.
+    ● S'il attaque un monstre en Position de Défense, infligez des dommages de combat perçants à votre adversaire.
+    ● Les dommages de combat reçus par votre adversaire de ce combat sont doublés.
+  it: |-
+    Scegli come bersaglio 1 "Arcidemone Drago Rosso" che controlli; se quel mostro che controlli combatte con un mostro dell'avversario in questo turno, applica questi effetti fino alla fine del Damage Step.
+    ● Esso guadagna 1000 ATK.
+    ● Il tuo avversario non può attivare carte o effetti.
+    ● Se esso attacca un mostro in Posizione di Difesa, infliggi danno da combattimento perforante al tuo avversario.
+    ● Qualsiasi danno da combattimento che il tuo avversario subisce da quella battaglia viene raddoppiato.
+  pt: |-
+    Escolha 1 "Dragão Vermelho Arquidemônio" que você controla; se esse monstro que você controla batalhar um monstro do oponente neste turno, aplique esses efeitos até o final da Etapa de Dano.
+    ● Ele ganha 1000 de ATK.
+    ● Seu oponente não pode ativar cards ou efeitos.
+    ● Se ele atacar um monstro em Posição de Defesa, cause dano de batalha perfurante ao seu oponente.
+    ● Qualquer dano de batalha que seu oponente sofrer dessa batalha é dobrado.
+  ja: |-
+    ①：自分フィールドの「レッド・デーモンズ・ドラゴン」１体を対象として発動できる。このターン、その自分のモンスターが相手モンスターと戦闘を行う場合、ダメージステップ終了時まで以下の効果を適用する。
+    ●対象のモンスターの攻撃力は１０００アップする。
+    ●相手は魔法・罠・モンスターの効果を発動できない。
+    ●対象のモンスターが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。
+    ●その戦闘で発生する相手への戦闘ダメージは倍になる。
+  ko: |-
+    ①: 자신 필드의 "레드 데몬즈 드래곤" 1장을 대상으로 하고 발동할 수 있다. 이 턴에, 그 자신 몬스터가 상대 몬스터와 전투를 실행할 경우, 데미지 스텝 종료시까지 이하의 효과를 적용한다.
+    ●대상 몬스터의 공격력은 1000 올린다.
+    ●상대는 마법 / 함정 / 몬스터의 효과를 발동할 수 없다.
+    ●대상 몬스터가 수비 표시 몬스터를 공격했을 경우, 그 수비력을 공격력이 넘은 만큼만 상대에게 전투 데미지를 준다.
+    ●그 전투로 발생하는 상대에게로의 전투 데미지는 배가 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己场上的１只“暗红恶魔龙”为对象可以发动。此回合，该自己的怪兽与对手怪兽进行战斗的情况下，直至伤害步骤结束时为止适用以下效果。
+    ●对象怪兽的攻击力上升１０００。
+    ●对手不可发动魔法・陷阱・怪兽的效果。
+    ●对象怪兽攻击守备表示怪兽的情况下，依攻击力超出该怪兽守备力的数值来给予对手战斗伤害。
+    ●因该战斗对对手造成的战斗伤害变为两倍。
+card_type: Spell
+property: Quick-Play
+series:
+- Signature move
+images:
+- index: 1
+  image: AbsolutePowerforce-SDCK-EN-C-1E.png
+sets:
+  en:
+  - set_number: SDCK-EN025
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  de:
+  - set_number: SDCK-DE025
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  es:
+  - set_number: SDCK-SP025
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  fr:
+  - set_number: SDCK-FR025
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  it:
+  - set_number: SDCK-IT025
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  pt:
+  - set_number: SDCK-PT025
+    set_name: 'Structure Deck: The Crimson King'
+    rarities:
+    - Common
+  ja:
+  - set_number: SD46-JP025
+    set_name: 'Structure Deck: Pulse of the King'
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: SD46-KR025
+    set_name: 'Structure Deck: Pulse of the King'
+    rarities:
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: SD46-SC025
+    set_name: 'Structure Deck: Pulse of the King'
+    rarities:
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 959557
+master_duel_rarity: N

@@ -1,0 +1,122 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10298
+password: 96474800
+name:
+  en: Magic Deflector
+  de: Magiedeflektor
+  es: Deflector Mágico
+  fr: Déflecteur de Magie
+  it: Deflettore Magico
+  pt: Defletor Mágico
+  ja: マジック・ディフレクター
+  ja_romaji: Majikku Difurekutā
+  ko: 매직 디플렉터
+  ko_rr:
+  zh-TW: 魔法偏針儀
+  zh-CN: 魔法偏转器
+text:
+  en: |-
+    For the rest of this turn, negate all Equip, Field, Continuous and Quick-Play Spell Card effects on the field.
+  de: |-
+    Annulliere für den Rest dieses Spielzugs alle Ausrüstungs-, Spielfeld-, Permanenten und Schnellzauberkarten-Effekte auf dem Spielfeld.
+  es: |-
+    Por el resto del turno, niega todo los efectos de Cartas Mágicas de Equipo, Campo, Continuas y Juego Rápido en el Campo.
+  fr: |-
+    Le reste de ce tour, annulez tous les effets de Carte Magie d'Équipement/de Terrain/Continue/Jeu-Rapide sur le Terrain.
+  it: |-
+    Per il resto di questo turno, annulla tutti gli effetti delle Carte Magia Equipaggiamento, Terreno, Continue e Rapide sul Terreno.
+  pt: |-
+    Pelo resto deste turno, negue todos os efeitos dos Cards de Magia de Equipamento, de Campo, Contínua e Rápida no campo.
+  ja: |-
+    このターン、フィールド上の装備・フィールド・永続・速攻魔法カードの効果を無効にする。
+  ko: |-
+    이 턴에, 필드 위의 장착 / 필드 / 지속 / 속공 마법 카드의 효과를 무효로 한다.
+  zh-TW: |-
+    此回合，场上的装备、场地、永续、速攻魔法卡的效果均无效。
+  zh-CN: |-
+    ①：此回合中，场上的装备・场地・永续・速攻魔法卡的效果无效化。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: MagicDeflector-OP03-EN-SR-UE.png
+sets:
+  en:
+  - set_number: ABYR-EN076
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  - set_number: OP03-EN011
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  de:
+  - set_number: ABYR-DE076
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  - set_number: OP03-DE011
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  es:
+  - set_number: ABYR-SP076
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  - set_number: OP03-SP011
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: ABYR-FR076
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  - set_number: OP03-FR011
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  it:
+  - set_number: ABYR-IT076
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  - set_number: OP03-IT011
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: OP03-PT011
+    set_name: OTS Tournament Pack 3
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: ABYR-JP076
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  ko:
+  - set_number: ABYR-KR076
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: ABYR-TC076
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: HB01-SCP20
+    set_name: 'Hundred Battles Deck: Glamour of Traptrix Deck Enhancement Pack'
+    rarities:
+    - Super Rare
+  - set_number: SGP1-SC070
+    set_name: Time Leap Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 242738
+master_duel_rarity: SR

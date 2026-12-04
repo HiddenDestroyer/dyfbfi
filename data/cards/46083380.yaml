@@ -1,0 +1,107 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9763
+password: 46083380
+name:
+  en: Attraffic Control
+  de: Angriffs-Verkehrskontrolle
+  es: Control de Ataque
+  fr: Contrôle Attractif
+  it: Controllo degli Attacchi
+  pt: Controle de Atráfico
+  ja: <ruby>攻<rt>こう</rt></ruby><ruby>通<rt>つう</rt></ruby><ruby>規<rt>き</rt></ruby><ruby>制<rt>せい</rt></ruby>
+  ja_romaji: Kōtsūkisei
+  ko: 공통 규제
+  ko_rr:
+  zh-TW: 攻通規則
+  zh-CN: 攻通规则
+text:
+  en: |-
+    If your opponent controls 3 or more monsters, they cannot declare an attack.
+  de: |-
+    Falls dein Gegner 3 oder mehr Monster kontrolliert, kann er keinen Angriff deklarieren.
+  es: |-
+    Si tu adversario controla 3 o más monstruos, no puede declarar un ataque.
+  fr: |-
+    Si votre adversaire contrôle min. 3 monstres, ils ne peuvent pas déclarer d'attaque.
+  it: |-
+    Se il tuo avversario controlla 3 o più mostri, essi non possono dichiarare un attacco.
+  pt: |-
+    Se seu oponente controlar 3 ou mais monstros, eles não podem declarar um ataque.
+  ja: |-
+    相手フィールド上にモンスターが３体以上存在する場合、相手は攻撃宣言をする事ができない。
+  ko: |-
+    상대 필드 위에 몬스터가 3장 이상 존재할 경우, 상대는 공격 선언을 할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    对方场上有怪兽3只以上存在的场合，对方不能攻击宣言。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: AttrafficControl-STAX-EN-C-1E.png
+sets:
+  en:
+  - set_number: PHSW-EN045
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: STAX-EN036
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  de:
+  - set_number: PHSW-DE045
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: STAX-DE036
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  es:
+  - set_number: PHSW-SP045
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: STAX-SP036
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  fr:
+  - set_number: PHSW-FR045
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: STAX-FR036
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  it:
+  - set_number: PHSW-IT045
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: STAX-IT036
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  pt:
+  - set_number: STAX-PT036
+    set_name: 2-Player Starter Set
+    rarities:
+    - Common
+  ja:
+  - set_number: PHSW-JP045
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  ko:
+  - set_number: PHSW-KR045
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 175732
+master_duel_rarity: N

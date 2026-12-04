@@ -1,0 +1,234 @@
+konami_id: 5907
+password: 69542930
+name:
+  en: Dedication through Light and Darkness
+  de: Engagement durch Licht und Finsternis
+  es: Dedicación a través de Luz y Oscuridad
+  fr: Consécration par la Lumière et les Ténèbres
+  it: Dedizione alla Luce e all'Oscurità
+  pt: Dedicação Através da Luz e das Trevas
+  ja: <ruby>光<rt>ひかり</rt></ruby>と<ruby>闇<rt>やみ</rt></ruby>の<ruby>洗<rt>せん</rt></ruby><ruby>礼<rt>れい</rt></ruby>
+  ja_romaji: Hikari to Yami no Senrei
+  ko: 빛과 어둠의 세례
+  ko_rr: Bitgwa Eodum-ui Serye
+  zh-TW: 光與暗的洗禮
+  zh-CN: 光与暗的洗礼
+text:
+  en: |-
+    Tribute 1 "Dark Magician"; Special Summon 1 "Dark Magician of Chaos" from your hand, Deck, or Graveyard.
+  de: |-
+    Biete 1 „Dunkler Magier“ als Tribut an; beschwöre 1 „Dunkler Magier des Chaos“ als Spezialbeschwörung von deiner Hand, deinem Deck oder deinem Friedhof.
+  es: |-
+    Sacrifica 1 "Mago Oscuro"; Invoca de Modo Especial, desde tu mano, Deck o Cementerio, 1 "Mago Oscuro del Caos".
+  fr: |-
+    Sacrifiez 1 "Magicien Sombre" ; Invoquez Spécialement 1 "Magicien Sombre du Chaos" depuis votre main, Deck ou Cimetière.
+  it: |-
+    Offri come Tributo 1 "Mago Nero"; Evoca Specialmente 1 "Mago Nero del Chaos" dalla tua mano, Deck o Cimitero.
+  pt: |-
+    Ofereça como Tributo 1 "Mago Negro"; Invoque por Invocação-Especial 1 "Mago Negro do Caos" da sua mão, Deck ou Cemitério.
+  ja: |-
+    ①：自分フィールドの「ブラック・マジシャン」１体をリリースして発動できる。自分の手札・デッキ・墓地から「混沌の黒魔術師」１体を選んで特殊召喚する。
+  ko: |-
+    ①: 자신 필드의 "블랙 매지션" 1장을 릴리스하고 발동할 수 있다. 자신의 패 / 덱 / 묘지에서 "혼돈의 흑마술사" 1장을 고르고 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：解放自己场上的1只“黑魔导”可以发动。从自己手牌・牌组・墓地将1只“混沌黑魔术师”特殊召唤。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: DedicationthroughLightandDarkness-EE2-JP-SR.jpg
+  illustration: DedicationthroughLightandDarkness-TF05-JP-VG-artwork.png
+- index: '1.1'
+  image: DedicationthroughLightandDarkness-IOC-EN-SR-UE-25thAnniversaryEdition.png
+  illustration: DedicationthroughLightandDarkness-MADU-EN-VG-artwork.png
+- index: '1.2'
+  image: DedicationthroughLightandDarkness-DP17-JP-C.png
+  illustration: DedicationthroughLightandDarkness-MADU-JP-VG-artwork.png
+sets:
+  en:
+  - set_number: DR2-EN096
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Super Rare
+  - set_number: IOC-EN095
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: LCYW-EN069
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: YGLD-ENC31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-EN014
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: IOC-EN095
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: IOC-095
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  de:
+  - set_number: DR2-DE096
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Super Rare
+  - set_number: IOC-DE095
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: LCYW-DE069
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: YGLD-DEC31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-DE014
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: IOC-DE095
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  es:
+  - set_number: DR2-SP096
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Super Rare
+  - set_number: IOC-SP095
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: LCYW-SP069
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: YGLD-SPC31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-SP014
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: IOC-SP095
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: DR2-FR096
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Super Rare
+  - set_number: IOC-FR095
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: LCYW-FR069
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: YGLD-FRC31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-FR014
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: IOC-FR095
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  it:
+  - set_number: DR2-IT096
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Super Rare
+  - set_number: IOC-IT095
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: LCYW-IT069
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: YGLD-ITC31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-IT014
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: IOC-IT095
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: YGLD-PTC31
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DPRP-PT014
+    set_name: 'Duelist Pack: Rivals of the Pharaoh'
+    rarities:
+    - Common
+  - set_number: IOC-PT095
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: 307-040
+    set_name: Invader of Darkness (set)
+    rarities:
+    - Super Rare
+  - set_number: EE2-JP096
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Super Rare
+  - set_number: 15AY-JPC31
+    set_name: 'Memories of the Duel King: Ceremonial Battle Arc'
+    rarities:
+    - Common
+  - set_number: DP17-JP013
+    set_name: "Duelist Pack: Pharaoh's Memories"
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR095
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: HGP2-KR096
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Super Rare
+  - set_number: DP17-KR013
+    set_name: "Duelist Pack: Pharaoh's Memories"
+    rarities:
+    - Common
+  - set_number: 15AY-KRC31
+    set_name: 'Memories of the Duel King: Ceremonial Battle Arc'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26BZ-SC103
+    set_name: Chaos Origins Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 91
+master_duel_rarity: R

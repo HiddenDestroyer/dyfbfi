@@ -1,0 +1,151 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9135
+password: 19578592
+name:
+  en: Axe of Fools
+  de: Axt der Narren
+  es: Hacha de Tontos
+  fr: Hache des Fous
+  it: Ascia dei Folli
+  pt: Machado dos Tolos
+  ja: <ruby>愚<rt>ぐ</rt></ruby><ruby>鈍<rt>どん</rt></ruby>の<ruby>斧<rt>おの</rt></ruby>
+  ja_romaji: Gudon no Ono
+  ko: 우둔한 도끼
+  ko_rr:
+  zh-TW: 愚鈍之斧
+  zh-CN: 愚钝之斧
+text:
+  en: |-
+    The equipped monster gains 1000 ATK, also its effects are negated. Once per turn, during your Standby Phase: Inflict 500 damage to the controller of the equipped monster.
+  de: |-
+    Das ausgerüstete Monster erhält 1000 ATK, zusätzlich werden seine Effekte annulliert. Einmal pro Spielzug, während deiner Standby Phase: Füge dem Beherrscher des ausgerüsteten Monsters 500 Schaden zu.
+  es: |-
+    El monstruo equipado gana 1000 ATK, y además sus efectos son negados. Una vez por turno, durante tu Standby Phase: inflige 500 puntos de daño al controlador del monstruo equipado.
+  fr: |-
+    Le monstre équipé gagne 1000 ATK, et aussi, ses effets sont annulés. Une fois par tour, durant votre Standby Phase : infligez 500 points de dommages au contrôleur du monstre équipé.
+  it: |-
+    Il mostro equipaggiato guadagna 1000 ATK, inoltre i suoi effetti sono annullati. Una volta per turno, durante la tua Standby Phase: infliggi 500 danni al controllore del mostro equipaggiato.
+  pt: |-
+    O monstro equipado ganha 1000 de ATK e, além disso, seus efeitos são negados. Uma vez por turno, durante sua Fase de Apoio: cause 500 de dano ao controlador do monstro equipado.
+  ja: |-
+    ①：装備モンスターの攻撃力は１０００アップし、効果は無効化される。②：自分スタンバイフェイズに発動する。装備モンスターのコントローラーに５００ダメージを与える。
+  ko: |-
+    ①: 장착 몬스터의 공격력은 1000 올리고, 효과는 무효화된다. ②: 자신 스탠바이 페이즈에 발동한다. 장착 몬스터의 컨트롤러에게 500 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    ①：装备怪兽的攻击力上升１０００，效果无效化。②：在自己的准备阶段发动。给予装备怪兽的控制者５００伤害。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: AxeofFools-OP08-EN-C-UE.png
+sets:
+  en:
+  - set_number: STBL-EN058
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: BP02-EN161
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: OP08-EN022
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  de:
+  - set_number: STBL-DE058
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: BP02-DE161
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: OP08-DE022
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  es:
+  - set_number: STBL-SP058
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: BP02-SP161
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: OP08-SP022
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  fr:
+  - set_number: STBL-FR058
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: BP02-FR161
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: OP08-FR022
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  it:
+  - set_number: STBL-IT058
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: BP02-IT161
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: OP08-IT022
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  pt:
+  - set_number: BP02-PT161
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: OP08-PT022
+    set_name: OTS Tournament Pack 8
+    rarities:
+    - Common
+  ja:
+  - set_number: STBL-JP058
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: VS15-JPS19
+    set_name: Duelist Entry Deck VS
+    rarities:
+    - Common
+  ko:
+  - set_number: STBL-KR058
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: VS15-KRS19
+    set_name: 'Duelist Entry Deck VS: Saber Force'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DBAD-SC055
+    set_name: 'Deck-Build Pack: Amazing Defenders'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 131278
+master_duel_rarity: R

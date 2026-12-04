@@ -1,0 +1,173 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4893
+password: 16762927
+name:
+  en: Gravekeeper's Servant
+  de: Grabwächters Diener
+  es: Servidor del Cuidador de Tumbas
+  fr: Serviteur des Protecteurs du Tombeau
+  it: Servo del Custode di Tombe
+  pt: Servo do Coveiro
+  ja: <ruby>墓<rt>はか</rt></ruby><ruby>守<rt>もり</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>魔<rt>ま</rt></ruby>
+  ja_romaji: Hakamori no Tsukaima
+  ko: 묘지기의 마법
+  ko_rr:
+  zh-TW: 守墓的使魔
+  zh-CN: 守墓的使魔
+text:
+  en: |-
+    Unless your opponent sends 1 card from the top of his/her Deck to the Graveyard, he/she cannot declare an attack.
+  de: |-
+    Dein Gegner muss die oberste Karte von seinem Deck auf den Friedhof legen, um mit einem Monster angreifen zu können.
+  es: |-
+    A menos que tu adversario mande 1 carta de la parte superior de su Deck al Cementerio, no puede declarar un ataque.
+  fr: |-
+    Votre adversaire doit envoyer au Cimetière 1 carte du dessus de son Deck pour déclarer une attaque.
+  it: |-
+    Il tuo avversario deve mandare 1 carta dalla cima del suo Deck al Cimitero per dichiarare un attacco.
+  pt: |-
+    A não ser que seu oponente envie 1 card do topo do Deck dele para o Cemitério, ele não pode declarar um ataque.
+  ja: |-
+    相手はデッキの一番上のカード１枚を墓地へ送らなければ、攻撃宣言をする事ができない。
+  ko: |-
+    상대는 덱의 맨 위의 카드를 1장 묘지로 보내지 않으면, 공격 선언을 실행할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    对方若不把卡组最上面1张卡送去墓地，不能攻击宣言。
+card_type: Spell
+property: Continuous
+series:
+- Gravekeeper's
+images:
+- index: 1
+  image: GravekeepersServant-DB1-EN-C-UE.jpg
+  illustration: GravekeepersServant-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: GravekeepersServant-SRL-EN-C-UE-25thAnniversaryEdition.png
+  illustration: GravekeepersServant-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DB1-EN017
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-EN031
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: SRL-EN031
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRL-031
+    set_name: Magic Ruler
+    rarities:
+    - Short Print
+  - set_number: SRL-031
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: DLG1-EN056
+    set_name: Dark Legends
+    rarities:
+    - Common
+  - set_number: MRL-E031
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: RP01-EN055
+    set_name: Retro Pack
+    rarities:
+    - Common
+  de:
+  - set_number: SRL-G031
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: DB1-DE017
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: RP01-DE055
+    set_name: Retro Pack
+    rarities:
+    - Common
+  - set_number: SRL-DE031
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: SDH-S031
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: DB1-SP017
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-SP031
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F031
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: RP01-FR055
+    set_name: Retro Pack
+    rarities:
+    - Common
+  - set_number: SRL-FR031
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I031
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: RP01-IT055
+    set_name: Retro Pack
+    rarities:
+    - Common
+  - set_number: SRL-IT031
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: SRL-PT031
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: MR-31
+    set_name: Magic Ruler (Japanese)
+    rarities:
+    - Common
+  - set_number: DL1-020
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: BE1-JP017
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP014
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: SRL-K031
+    set_name: Spell Ruler
+    rarities:
+    - Short Print
+  - set_number: BP1-KR017
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 21
+master_duel_rarity: R

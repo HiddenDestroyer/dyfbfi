@@ -1,0 +1,134 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5677
+password: 32062913
+name:
+  en: Mega Ton Magical Cannon
+  de: Magische Megatonnenkanone
+  es: Cañón Magico Mega Ton
+  fr: Canon Magique Mégatonne
+  it: Cannone Magico a Megatoni
+  pt: Canhão Mágico Mega Ton
+  ja: メガトン<ruby>魔<rt>ま</rt></ruby><ruby>導<rt>どう</rt></ruby>キャノン
+  ja_romaji: Megaton Madō Kyanon
+  ko: 메가톤 마도 캐논
+  ko_rr:
+  zh-TW: 百萬噸魔導大砲
+  zh-CN: 百万吨魔法大炮
+text:
+  en: |-
+    Remove 10 Spell Counters from your field; destroy all cards your opponent controls.
+  de: |-
+    Entferne 10 Zauberzählmarken von deiner Spielfeldseite; zerstöre alle Karten, die dein Gegner kontrolliert.
+  es: |-
+    Retira 10 Contadores Mágicos de tu Campo; destruye todas las cartas que controle tu adversario.
+  fr: |-
+    Retirez 10 Compteurs Magie depuis votre Terrain ; détruisez toutes les cartes contrôlées par votre adversaire.
+  it: |-
+    Rimuovi 10 Segnalini Magia dal tuo Terreno; distruggi tutte le carte controllate dal tuo avversario.
+  pt: |-
+    Remova 10 Marcadores de Magia do seu campo; destrua todos os cards que seu oponente controla.
+  ja: |-
+    自分フィールド上に存在する魔力カウンターを１０個取り除いて発動する。相手フィールド上に存在するカードを全て破壊する。
+  ko: |-
+    자신 필드 위의 마력 카운터를 10개 제거한다. 상대 필드 위의 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上存在的10个魔力指示物取除发动。对方场上存在的卡全部破坏。
+card_type: Spell
+property: Normal
+series:
+- Prophecy
+images:
+- index: 1
+  image: MegaTonMagicalCannon-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR1-EN149
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-ENI18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: MFC-094
+    set_name: Magician's Force
+    rarities:
+    - Rare
+  de:
+  - set_number: DR1-DE149
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-DEI18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP149
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-SPI18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR149
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-FRI18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT149
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-ITI18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT149
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-PTI18
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: 303-040
+    set_name: Champion of Black Magic
+    rarities:
+    - Rare
+  - set_number: EE1-JP149
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: SD16-JP029
+    set_name: 'Structure Deck: Lord of Magician'
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR094
+    set_name: Magician's Force
+    rarities:
+    - Rare
+  - set_number: HGP1-KR149
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: SD16-KR029
+    set_name: 'Structure Deck: Lord of Magician'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 13156
+master_duel_rarity: R

@@ -1,0 +1,87 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7011
+password: 72150572
+name:
+  en: Anti-Fusion Device
+  de: Antifusionsgerät
+  es: Mecanismo Anti-Fusión
+  fr: Dispositif d'Anti Fusion
+  it: Dispositivo Anti-Fusione
+  pt: Dispositivo Anti-Fusão
+  ja: <ruby>融<rt>ゆう</rt></ruby><ruby>合<rt>ごう</rt></ruby><ruby>体<rt>たい</rt></ruby><ruby>駆<rt>く</rt></ruby><ruby>除<rt>じょ</rt></ruby><ruby>装<rt>そう</rt></ruby><ruby>置<rt>ち</rt></ruby>
+  ja_romaji: Yūgō Taikujo Sōchi
+  ko: 융합체 구제장치
+  ko_rr:
+  zh-TW: 融合體驅除裝置
+  zh-CN: 融合体驱除装置
+text:
+  en: |-
+    Destroy 1 face-up Fusion Monster on the field.
+  de: |-
+    Zerstöre 1 offenes Fusionsmonster auf dem Spielfeld.
+  es: |-
+    Destruye 1 Monstruo de Fusión boca arriba en el Campo.
+  fr: |-
+    Détruisez 1 Monstre de Fusion face recto sur le Terrain.
+  it: |-
+    Distruggi 1 Mostro Fusione scoperto sul Terreno.
+  pt:
+  ja: |-
+    フィールド上に表側表示で存在する融合モンスター１体を破壊する。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 융합 몬스터 1장을 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的1只融合怪兽破坏。
+card_type: Trap
+property: Normal
+series:
+- Polymerization
+images:
+- index: 1
+  image: AntiFusionDevice-STON-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: STON-EN055
+    set_name: Strike of Neos
+    rarities:
+    - Common
+  de:
+  - set_number: STON-DE055
+    set_name: Strike of Neos
+    rarities:
+    - Common
+  es:
+  - set_number: STON-SP055
+    set_name: Strike of Neos
+    rarities:
+    - Common
+  fr:
+  - set_number: STON-FR055
+    set_name: Strike of Neos
+    rarities:
+    - Common
+  it:
+  - set_number: STON-IT055
+    set_name: Strike of Neos
+    rarities:
+    - Common
+  ja:
+  - set_number: STON-JP055
+    set_name: Strike of Neos
+    rarities:
+    - Common
+  - set_number: STON-JP055
+    set_name: 'Strike of Neos: Vendor Edition'
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: STON-KR055
+    set_name: Strike of Neos
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 22044
+master_duel_rarity: N

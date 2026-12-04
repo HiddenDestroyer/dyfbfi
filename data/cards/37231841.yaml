@@ -1,0 +1,123 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6215
+password: 37231841
+name:
+  en: Lighten the Load
+  de: Bürde verringern
+  es: Aligerar la Carta
+  fr: Allègement
+  it: Alleggerire il Carico
+  pt: Aliviar a Carga
+  ja: <ruby>軽<rt>けい</rt></ruby><ruby>量<rt>りょう</rt></ruby><ruby>化<rt>か</rt></ruby>
+  ja_romaji: Keiryōka
+  ko: 경량화
+  ko_rr:
+  zh-TW: 輕量化
+  zh-CN: 轻量化
+text:
+  en: |-
+    Once per turn, you can add 1 Level 7 or higher monster from your hand to your Deck and shuffle it, then draw 1 card.
+  de: |-
+    Füge 1 Monster der Stufe 7 oder höher aus deiner Hand deinem Deck hinzu, mische das Deck und ziehe dann 1 Karte. Du kannst diesen Effekt nur einmal pro Spielzug benutzen.
+  es: |-
+    Añade 1 monstruo de Nivel 7 o superior de tu mano a tu Deck y barájalo, y roba 1 carta. Puedes usar este efecto una vez por turno.
+  fr: |-
+    Ajoutez 1 monstre de Niveau 7 ou plus de votre main dans votre Deck et mélangez-le, puis piochez 1 carte. Vous ne pouvez utiliser cet effet qu'une fois par tour.
+  it: |-
+    Aggiungi 1 mostro di Livello 7 o superiore dalla tua mano al tuo Deck e mischialo, quindi pesca 1 carta. Puoi usare quest'effetto solo una volta per turno.
+  pt: |-
+    Adicione 1 monstro de Nível 7 ou mais da sua mão ao seu Deck, embaralhe-o, e compre 1 card. Você pode usar este efeito apenas uma vez por turno.
+  ja: |-
+    手札からレベル７以上のモンスター１体をデッキに加えてシャッフルした後、カードを１枚ドローする。この効果は１ターンに１度しか使用できない。
+  ko: |-
+    패에서 레벨 7 이상의 몬스터 1장을 덱에 넣고 셔플한 후, 카드를 1장 드로우한다. 이 효과는 1턴에 1번밖에 사용할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    从手卡把1只7星以上的怪兽加入卡组洗切后，抽1张卡。这个效果1回合只能使用1次。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: LightentheLoad-DR3-EN-C-UE.png
+sets:
+  en:
+  - set_number: RDS-EN047
+    set_name: Rise of Destiny
+    rarities:
+    - Short Print
+  - set_number: DR3-EN107
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  de:
+  - set_number: RDS-DE047
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-DE107
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  es:
+  - set_number: RDS-SP047
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-SP107
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  fr:
+  - set_number: RDS-FR047
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-FR107
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  it:
+  - set_number: RDS-IT047
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: DR3-IT107
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  pt:
+  - set_number: RDS-PT047
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  ja:
+  - set_number: RDS-JP047
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: EE3-JP107
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  - set_number: SD13-JP026
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  ko:
+  - set_number: RDS-KR047
+    set_name: Rise of Destiny
+    rarities:
+    - Common
+  - set_number: HGP3-KR107
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  - set_number: SD13-KR026
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12052
+master_duel_rarity: N

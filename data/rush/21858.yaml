@@ -1,0 +1,69 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 21858
+name:
+  en: Zera's Research
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ゼラの<ruby>探<rt>たん</rt></ruby><ruby>索<rt>さく</rt></ruby>
+  ja_romaji: Zera no Tansaku
+  ko: 제라의 탐색
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Send the top 2 cards of your Deck to the Graveyard. Then, you can add 1 Level 4 EARTH or DARK Attribute Normal Monster with 1600 ATK or 1 "Zera Ritual" from your Graveyard to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分のデッキの上からカード２枚を墓地へ送る。その後、自分の墓地の通常モンスター（レベル４／地属性・闇属性／攻撃力１６００）１体または「ゼラの儀式」１枚を選んで手札に加える事ができる。
+  ko: |-
+    자신의 덱 위에서 카드 2장을 묘지로 보낸다. 그 후, 자신 묘지의 일반 몬스터(레벨 4 / 땅 속성・어둠 속성 / 공격력 1600) 1장 또는 "제라의 의식" 1장을 고르고 패에 넣을 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Zera
+images:
+- index: 1
+  image: ZerasResearch-RDAP01-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/AP01-JP011
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/AP01-KR011
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Super Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1133454

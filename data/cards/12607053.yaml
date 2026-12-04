@@ -1,0 +1,477 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4886
+password: 12607053
+name:
+  en: Waboku
+  de: Waboku
+  es: Waboku
+  fr: Waboku
+  it: Waboku
+  pt: Waboku
+  ja: <ruby>和<rt>わ</rt></ruby><ruby>睦<rt>ぼく</rt></ruby>の<ruby>使<rt>し</rt></ruby><ruby>者<rt>しゃ</rt></ruby>
+  ja_romaji: Waboku no Shisha
+  ko: 화목의 사자
+  ko_rr: Hwamok-ui Saja
+  zh-TW: 和睦使者
+  zh-CN: 和睦使者
+text:
+  en: |-
+    You take no battle damage this turn. Your monsters cannot be destroyed by battle this turn.
+  de: |-
+    Du erhältst in diesem Spielzug keinen Kampfschaden. Deine Monster können in diesem Spielzug nicht durch Kampf zerstört werden.
+  es: |-
+    No recibes daño de batalla este turno. Tus monstruos no pueden ser destruidos en batalla este turno.
+  fr: |-
+    Ce tour, vous ne recevez aucun dommage de combat. Ce tour, vos monstres ne peuvent pas être détruits au combat.
+  it: |-
+    Non subisci danno da combattimento in questo turno. I tuoi mostri non possono essere distrutti in battaglia in questo turno.
+  pt: |-
+    Você não sofre dano de batalha neste turno. Seus monstros não podem ser destruídos em batalha neste turno.
+  ja: |-
+    ①：このターン、自分のモンスターは戦闘では破壊されず、自分が受ける戦闘ダメージは０になる。
+  ko: |-
+    ①: 이 턴에, 자신 몬스터는 전투로는 파괴되지 않으며, 자신이 받는 전투 데미지는 0 이 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：此回合，自己的怪兽不会因战斗被破坏，自己受到的战斗伤害变为0。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: Waboku-MAMO-EN-UR-1E.png
+sets:
+  en:
+  - set_number: SYE-042
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SD7-EN026
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: SDZW-EN036
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-EN170
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-EN039
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SDCR-EN035
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: SBCB-EN143
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: HAC1-EN026
+    set_name: 'Hidden Arsenal: Chapter 1'
+    rarities:
+    - Common
+    - Duel Terminal Normal Parallel Rare
+  - set_number: STP6-EN028
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: MAMO-EN112
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  - set_number: SDY-040
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDJ-046
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-044
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: DT03-EN100
+    set_name: Duel Terminal 3
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: SBC2-ENG18
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  - set_number: SDY-E036
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: 26DE-ENA16
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  - set_number: SDY-A040
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  de:
+  - set_number: SDY-G036
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDJ-G046
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-G044
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-DE042
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SD7-DE026
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: SDZW-DE036
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-DE170
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-DE039
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SDCR-DE035
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: SBCB-DE143
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: HAC1-DE026
+    set_name: 'Hidden Arsenal: Chapter 1'
+    rarities:
+    - Common
+    - Duel Terminal Normal Parallel Rare
+  - set_number: STP6-DE028
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: MAMO-DE112
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  - set_number: 26DE-DEA16
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: BIY-S040
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: BIJ-S046
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: BIP-S044
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-SP042
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SDZW-SP036
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-SP170
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-SP039
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SDCR-SP035
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: SBCB-SP143
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: HAC1-SP026
+    set_name: 'Hidden Arsenal: Chapter 1'
+    rarities:
+    - Common
+    - Duel Terminal Normal Parallel Rare
+  - set_number: STP6-SP028
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: MAMO-SP112
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  - set_number: 26DE-SPA16
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: DDY-F036
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DDJ-F046
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DDP-F044
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-FR042
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SD7-FR026
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: SDZW-FR036
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-FR170
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-FR039
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SDCR-FR035
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: SBCB-FR143
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: HAC1-FR026
+    set_name: 'Hidden Arsenal: Chapter 1'
+    rarities:
+    - Common
+    - Duel Terminal Normal Parallel Rare
+  - set_number: STP6-FR028
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: MAMO-FR112
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  - set_number: 26DE-FRA16
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  - set_number: DDY-C040
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  it:
+  - set_number: MIY-I036
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: MIJ-I046
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: MIP-I044
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-IT042
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SD7-IT026
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: SDZW-IT036
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-IT170
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-IT039
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SDCR-IT035
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: SBCB-IT143
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: HAC1-IT026
+    set_name: 'Hidden Arsenal: Chapter 1'
+    rarities:
+    - Common
+    - Duel Terminal Normal Parallel Rare
+  - set_number: STP6-IT028
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: MAMO-IT112
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  - set_number: 26DE-ITA16
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: DIY-P040
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DIJ-P046
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DIP-P044
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-PT042
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: BP02-PT170
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-PT039
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: SDCR-PT035
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: HAC1-PT026
+    set_name: 'Hidden Arsenal: Chapter 1'
+    rarities:
+    - Common
+    - Duel Terminal Normal Parallel Rare
+  - set_number: STP6-PT028
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: MAMO-PT112
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: ''
+    set_name: EX Starter Box
+    rarities:
+    - Common
+  - set_number: EX-40
+    set_name: EX-R Starter Box
+    rarities:
+    - Common
+  - set_number: SD7-JP026
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: SD15-JP036
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: DT06-JP050
+    set_name: Duel Terminal - Dragunity of the Hurricane!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: SD26-JP035
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: SD34-JP038
+    set_name: 'Structure Deck: Master Link'
+    rarities:
+    - Common
+  ko:
+  - set_number: SDY-K040
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDJ-KR046
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-KR044
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-KR042
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SD7-KR026
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: SD15-KR036
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: AE02-KR016
+    set_name: Advanced Event Pack 2013 Vol.2
+    rarities:
+    - Common
+  - set_number: SD26-KR035
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: SD34-KR038
+    set_name: 'Structure Deck: Master Link'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD26-SC035
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: ST21-SC038
+    set_name: Starter Deck 2021
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Limited 2
+yugipedia_page_id: 7458
+master_duel_rarity: N

@@ -1,0 +1,126 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4666
+password: 21323861
+name:
+  en: Acid Rain
+  de: Säureregen
+  es: Lluvia Ácida
+  fr: Pluie Acide
+  it: Pioggia Acida
+  pt: Chuva Ácida
+  ja: <ruby>酸<rt>さん</rt></ruby>の<ruby>嵐<rt>あらし</rt></ruby>
+  ja_romaji: San no Arashi
+  ko: 산성 폭풍
+  ko_rr:
+  zh-TW: 酸性風暴
+  zh-CN: 酸性风暴
+text:
+  en: |-
+    Destroy all Machine monsters on the field.
+  de: |-
+    Zerstöre alle Maschine-Monster auf dem Spielfeld.
+  es: |-
+    Destruye todos los monstruos Máquina en el Campo.
+  fr: |-
+    Détruisez tous les monstres Machine sur le Terrain.
+  it: |-
+    Distruggi tutti i mostri Macchina sul Terreno.
+  pt: |-
+    Destrua todos os monstros Máquina no campo.
+  ja: |-
+    フィールド上に表側表示で存在する機械族モンスターを全て破壊する。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 기계족 몬스터는 전부 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的机械族怪兽全部破坏。
+card_type: Spell
+property: Normal
+series:
+- Type Destroyer
+images:
+- index: 1
+  image: AcidRain-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: DL8-EN001
+    set_name: Duelist League Series 8 participation card
+    rarities:
+    - Super Rare
+  - set_number: SBC1-ENI14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: DT02-EN037
+    set_name: Duel Terminal 2
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: DL8-DE001
+    set_name: Duelist League Series 8 participation card
+    rarities:
+    - Super Rare
+  - set_number: SBC1-DEI14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: DL8-SP001
+    set_name: Duelist League Series 8 participation card
+    rarities:
+    - Super Rare
+  - set_number: SBC1-SPI14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: DL8-FR001
+    set_name: Duelist League Series 8 participation card
+    rarities:
+    - Super Rare
+  - set_number: SBC1-FRI14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: DL8-IT001
+    set_name: Duelist League Series 8 participation card
+    rarities:
+    - Super Rare
+  - set_number: SBC1-ITI14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SBC1-PTI14
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.4
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Booster 4
+    rarities:
+    - Rare
+  - set_number: TP01-JP009
+    set_name: Tournament Pack 2007 Vol.1
+    rarities:
+    - Common
+  - set_number: DT03-JP037
+    set_name: Duel Terminal - Justice Strikes Back!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  ko:
+  - set_number: TP01-KR009
+    set_name: Tournament Pack 2008 Vol.1 (Korean)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 8960
+master_duel_rarity: R

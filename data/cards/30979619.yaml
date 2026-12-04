@@ -1,0 +1,119 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12691
+password: 30979619
+name:
+  en: SPYRAL GEAR - Big Red
+  de: SPIORAL-AUSRÜSTUNG - Der große Rote
+  es: MECANISMO E.S.P.I.R.A.L. - Gran Rojo
+  fr: MATOS ESPIRALE - Grand Rouge
+  it: EQUIPAGGIAMENTO SPIARALE - Grande Rosso
+  pt: APARATO ESPIRÃO - Grande Vermelho
+  ja: <ruby>ＳＰＹＲＡＬ<rt>スパイラル</rt></ruby> <ruby>ＧＥＡＲ<rt>ギア</rt></ruby>－ビッグ・レッド
+  ja_romaji: Supairaru Gia - Biggu Reddo
+  ko: <ruby>SPYRAL GEAR<rt>스파이랄 기어</rt></ruby>－빅 레드
+  ko_rr:
+  zh-TW: 秘旋諜裝備－紅色大跑車
+  zh-CN: 秘旋谍装备－大红
+text:
+  en: |-
+    Activate this card by targeting 1 "SPYRAL" monster in your Graveyard; Special Summon it, and if you do, equip this card to it. It cannot be destroyed by battle. You can only activate 1 "SPYRAL GEAR - Big Red" per turn.
+  de: |-
+    Aktiviere diese Karte, indem du 1 „SPIORAL“-Monster in deinem Friedhof wählst; beschwöre es als Spezialbeschwörung und falls du dies tust, rüste es mit dieser Karte aus. Es kann nicht durch Kampf zerstört werden. Du kannst nur 1 „SPIORAL-AUSRÜSTUNG - Der große Rote“ pro Spielzug aktivieren.
+  es: |-
+    Activa esta carta seleccionando 1 monstruo "E.S.P.I.R.A.L." en tu Cementerio; Invócalo de Modo Especial y, si lo haces, equípale esta carta. Éste no puede ser destruido en batalla. Sólo puedes activar 1 "MECANISMO E.S.P.I.R.A.L. - Gran Rojo" por turno.
+  fr: |-
+    Activez cette carte en ciblant 1 monstre "ESPIRALE" dans votre Cimetière ; Invoquez-le Spécialement, et si vous le faites, équipez-lui cette carte. Il ne peut pas être détruit au combat. Vous ne pouvez activer qu'1 "MATOS ESPIRALE - Grand Rouge" par tour.
+  it: |-
+    Attiva questa carta scegliendo come bersaglio 1 mostro "SPIARALE" nel tuo Cimitero; Evocalo Specialmente e, se lo fai, equipaggia questa carta ad esso. Esso non può essere distrutto in battaglia. Puoi attivare solo 1 "EQUIPAGGIAMENTO SPIARALE - Grande Rosso" per turno.
+  pt: |-
+    Ative este card ao escolher 1 monstro "ESPIRÃO" no seu Cemitério; Invoque-o por Invocação-Especial e, se isso acontecer, equipe este card a ele. Ele não pode ser destruído em batalha. Você só pode ativar 1 "APARATO ESPIRÃO - Grande Vermelho" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分の墓地の「ＳＰＹＲＡＬ」モンスター１体を対象としてこのカードを発動できる。そのモンスターを特殊召喚し、このカードを装備する。②：装備モンスターは戦闘では破壊されない。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 묘지의 "SPYRAL(스파이랄)" 몬스터 1장을 대상으로 하고 이 카드를 발동할 수 있다. 그 몬스터를 특수 소환하고, 이 카드를 장착한다. ②: 장착 몬스터는 전투로는 파괴되지 않는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。①：以自己墓地的１只“秘旋谍”怪兽为对象可以发动此卡。将该怪兽特殊召唤，装备此卡。②：装备怪兽不会因战斗被破坏。
+card_type: Spell
+property: Equip
+series:
+- SPYRAL
+- SPYRAL GEAR
+images:
+- index: 1
+  image: SPYRALGEARBigRed-TDIL-EU-SR-LE.png
+sets:
+  en:
+  - set_number: TDIL-EN089
+    set_name: The Dark Illusion
+    rarities:
+    - Rare
+  - set_number: TDIL-ENSE4
+    set_name: 'The Dark Illusion: Special Edition'
+    rarities:
+    - Super Rare
+  de:
+  - set_number: TDIL-DE089
+    set_name: The Dark Illusion
+    rarities:
+    - Rare
+  - set_number: TDIL-DESE4
+    set_name: 'The Dark Illusion: Special Edition'
+    rarities:
+    - Super Rare
+  es:
+  - set_number: TDIL-SP089
+    set_name: The Dark Illusion
+    rarities:
+    - Rare
+  - set_number: TDIL-SPSE4
+    set_name: 'The Dark Illusion: Special Edition'
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: TDIL-FR089
+    set_name: The Dark Illusion
+    rarities:
+    - Rare
+  - set_number: TDIL-FRSE4
+    set_name: 'The Dark Illusion: Special Edition'
+    rarities:
+    - Super Rare
+  it:
+  - set_number: TDIL-IT089
+    set_name: The Dark Illusion
+    rarities:
+    - Rare
+  - set_number: TDIL-ITSE4
+    set_name: 'The Dark Illusion: Special Edition'
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: TDIL-PT089
+    set_name: The Dark Illusion
+    rarities:
+    - Rare
+  - set_number: TDIL-PTSE4
+    set_name: 'The Dark Illusion: Special Edition'
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: EP17-JP028
+    set_name: Extra Pack 2017
+    rarities:
+    - Common
+  ko:
+  - set_number: EP17-KR028
+    set_name: Extra Pack 2017
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: WPS1-SC055
+    set_name: World Premiere Pack 2024
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 470349
+master_duel_rarity: N

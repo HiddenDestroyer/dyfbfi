@@ -1,0 +1,145 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 17378
+password: 93229151
+name:
+  en: Runick Smiting Storm
+  de: Runischer peinigender Sturm
+  es: Tormenta Destructora Rúnica
+  fr: Tempête Cinglante Runick
+  it: Tempesta Punitrice Runick
+  pt: Tempestade Punitiva Rúnika
+  ja: <ruby>怒<rt>いか</rt></ruby>れる<ruby>嵐<rt>あらし</rt></ruby>の<ruby>神碑<rt>ルーン</rt></ruby>
+  ja_romaji: Ikareru Arashi no Rūn
+  ko: 성난 폭풍의 루닉
+  ko_rr: Seongnan Pokpung-ui Runik
+  zh-TW: 怒嵐之神碑
+  zh-CN: 愤怒风暴之神碑
+text:
+  en: |-
+    Activate 1 of these effects, but skip your next Battle Phase after activation;
+    ● Banish cards from the top of your opponent's Deck, up to the number of cards they control.
+    ● Special Summon 1 "Runick" monster from your Extra Deck to the Extra Monster Zone.
+    You can only activate 1 "Runick Smiting Storm" per turn.
+  de: |-
+    Aktiviere 1 dieser Effekte, aber überspringe deine nächste Battle Phase nach der Aktivierung;
+    ● Verbanne die obersten Karten des Decks deines Gegners bis zur Höhe der Anzahl der Karten, die er kontrolliert.
+    ● Beschwöre 1 „Runisch“-Monster als Spezialbeschwörung von deinem Extra Deck in die Extra-Monsterzone.
+    Du kannst nur 1 „Runischer peinigender Sturm“ pro Spielzug aktivieren.
+  es: |-
+    Activa 1 de estos efectos, pero sáltate tu próxima Battle Phase después de la activación;
+    ● Destierra cartas de la parte superior del Deck de tu adversario hasta el número de cartas que controle.
+    ● Invoca de Modo Especial, desde tu Deck Extra, 1 monstruo "Rúnico/a" a la Zona de Monstruos Extra.
+    Sólo puedes activar 1 "Tormenta Destructora Rúnica" por turno.
+  fr: |-
+    Activez 1 de ces effets, mais sautez votre prochaine Battle Phase après activation ;
+    ● Bannissez un nombre de cartes du dessus du Deck de votre adversaire, inférieur ou égal au nombre de cartes qu'il contrôle.
+    ● Invoquez Spécialement 1 monstre "Runick" depuis votre Extra Deck dans la Zone Monstre Extra.
+    Vous ne pouvez activer qu'1 "Tempête Cinglante Runick" par tour.
+  it: |-
+    Attiva 1 di questi effetti, ma salta la tua prossima Battle Phase dopo l'attivazione;
+    ● Bandisci carte dalla cima del Deck del tuo avversario, fino al numero di carte che controlla.
+    ● Evoca Specialmente 1 mostro "Runick" dal tuo Extra Deck nella Zona Mostri Extra.
+    Puoi attivare solo 1 "Tempesta Punitrice Runick" per turno.
+  pt: |-
+    Ative 1 desses efeitos, mas pule sua próxima Fase de Batalha depois da ativação;
+    ● Bana cards do topo do Deck do seu oponente até o número de cards que ele controla.
+    ● Invoque por Invocação-Especial 1 monstro "Rúnika(o)" do seu Deck Adicional na Zona de Monstros Adicional.
+    Você só pode ativar 1 "Tempestade Punitiva Rúnika" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：以下の効果から１つを選択して発動できる。このカードの発動後、次の自分バトルフェイズをスキップする。
+    ●相手フィールドのカードの数まで相手のデッキの上からカードを除外する。
+    ●ＥＸデッキから「神碑」モンスター１体をＥＸモンスターゾーンに特殊召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 이하의 효과에서 1개를 선택하고 발동할 수 있다. 이 카드의 발동 후, 다음 자신 배틀 페이즈를 스킵한다.
+    ●상대 필드의 카드의 수까지 상대의 덱 위에서 카드를 제외한다.
+    ●엑스트라 덱에서 "루닉" 몬스터 1장을 엑스트라 몬스터 존에 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。①：可从以下效果中选择１个发动。此卡发动后，跳过下一个自己的战斗阶段。
+    ●从对手的牌组上面将卡除外，数量最多为对手场上卡的数量。
+    ●从额外牌组将１只“神碑”怪兽特殊召唤至额外怪兽区域。
+card_type: Spell
+property: Quick-Play
+series:
+- Runick
+images:
+- index: 1
+  image: RunickSmitingStorm-MP23-EN-C-1E.png
+sets:
+  en:
+  - set_number: TAMA-EN036
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+  - set_number: MP23-EN248
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  de:
+  - set_number: TAMA-DE036
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+  - set_number: MP23-DE248
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  es:
+  - set_number: TAMA-SP036
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+  - set_number: MP23-SP248
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  fr:
+  - set_number: TAMA-FR036
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+  - set_number: MP23-FR248
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  it:
+  - set_number: TAMA-IT036
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+  - set_number: MP23-IT248
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  pt:
+  - set_number: TAMA-PT036
+    set_name: Tactical Masters
+    rarities:
+    - Rare
+  - set_number: MP23-PT248
+    set_name: '25th Anniversary Tin: Dueling Heroes Mega Pack'
+    rarities:
+    - Common
+  ja:
+  - set_number: DBTM-JP036
+    set_name: 'Deck-Build Pack: Tactical Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: DBTM-KR036
+    set_name: 'Deck-Build Pack: Tactical Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DBTM-SC036
+    set_name: 'Deck-Build Pack: Tactical Masters'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 716542
+master_duel_rarity: R

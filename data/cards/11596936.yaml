@@ -1,0 +1,81 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8225
+password: 11596936
+name:
+  en: Reckoned Power
+  de: Vertraute Kraft
+  es: Poder Reconocido
+  fr: Pouvoir Redoutable
+  it: Potere Calcolato
+  pt: Poder Avassalador
+  ja: レクリスパワー
+  ja_romaji: Rekurisu Pawā
+  ko: 렉크리스 파워
+  ko_rr:
+  zh-TW: 失控能量
+  zh-CN: 失控能量
+text:
+  en: |-
+    Reveal 1 "Iron Core of Koa'ki Meiru" in your hand. Destroy all face-down Spell and Trap Cards your opponent controls.
+  de: |-
+    Zeige 1 „Eisenkern von Koa'ki Meiru“ in deiner Hand vor. Zerstöre alle verdeckten Zauber- und Fallenkarten, die dein Gegner kontrolliert.
+  es: |-
+    Muestra 1 "Núcleo de Hierro de Koa'ki Meiru" en tu mano. Destruye todas las Cartas Mágicas y de Trampa boca abajo que controle tu adversario.
+  fr: |-
+    Révélez 1 "Noyau d'Énergie Koa'ki Meiru" dans votre main. Détruisez toutes les Cartes Magie et Piège face verso contrôlées par votre adversaire.
+  it: |-
+    Rivela 1 "Nucleo di Ferro di Koa'ki Meiru" nella tua mano. Distruggi tutte le Carte Magia e Trappola coperte controllate dal tuo avversario.
+  pt:
+  ja: |-
+    手札にある「コアキメイルの鋼核」１枚を相手に見せて発動する。相手フィールド上にセットされた魔法・罠カードを全て破壊する。
+  ko: |-
+    패에 있는 "코아키메일의 강철핵" 1장을 상대에게 보여주고 발동한다. 상대 필드 위에 세트된 마법/함정 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    把手卡中的1张「核成兽的钢核」给对方观看发动。对方场上盖放的魔法·陷阱卡全部破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ReckonedPower-RGBT-EN-C-1E.png
+sets:
+  en:
+  - set_number: RGBT-EN073
+    set_name: Raging Battle
+    rarities:
+    - Common
+  de:
+  - set_number: RGBT-DE073
+    set_name: Raging Battle
+    rarities:
+    - Common
+  es:
+  - set_number: RGBT-SP073
+    set_name: Raging Battle
+    rarities:
+    - Common
+  fr:
+  - set_number: RGBT-FR073
+    set_name: Raging Battle
+    rarities:
+    - Common
+  it:
+  - set_number: RGBT-IT073
+    set_name: Raging Battle
+    rarities:
+    - Common
+  ja:
+  - set_number: RGBT-JP073
+    set_name: Raging Battle
+    rarities:
+    - Common
+  ko:
+  - set_number: RGBT-KR073
+    set_name: Raging Battle
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 50997
+master_duel_rarity: N

@@ -1,0 +1,135 @@
+konami_id: 13613
+password: 25163979
+name:
+  en: World Legacy's Nightmare
+  de: Albtraum des Weltvermächtnisses
+  es: Pesadilla del Legado Mundial
+  fr: Cauchemar de l'Héritage du Monde
+  it: Incubo dell'Eredità del Mondo
+  pt: Pesadelo do Legado Mundial
+  ja: <ruby>星<rt>せい</rt></ruby><ruby>遺<rt>い</rt></ruby><ruby>物<rt>ぶつ</rt></ruby>へ<ruby>誘<rt>いざな</rt></ruby>う<ruby>悪<rt>あく</rt></ruby><ruby>夢<rt>む</rt></ruby>
+  ja_romaji: Seiibutsu e Izanau Akumu
+  ko: 성유물로 유혹하는 악몽
+  ko_rr:
+  zh-TW: 誘向星遺物的惡夢
+  zh-CN: 诱导向星遗物之噩梦
+text:
+  en: |-
+    You take no battle damage from attacks involving your co-linked monsters. Once per turn: You can activate 1 of these effects;
+    ● Move 1 "Knightmare" monster you control to another of your Main Monster Zones.
+    ● Switch the locations of 2 "Knightmare" monsters in your Main Monster Zones.
+  de: |-
+    Du erhältst keinen Kampfschaden aus Angriffen, an denen deine kreuzgelinkten Monster beteiligt sind. Einmal pro Spielzug: Du kannst 1 dieser Effekte aktivieren;
+    ● Bewege 1 „Albtraumritter“-Monster, das du kontrollierst, in eine andere deiner Main-Monsterzonen.
+    ● Vertausche die Orte von 2 „Albtraumritter“-Monstern in deinen Main-Monsterzonen.
+  es: |-
+    No recibes daño de batalla de ataques que involucren a tus monstruos co-enlazados. Una vez por turno: puedes activar 1 de estos efectos;
+    ● Mueve 1 monstruo "Caballero de Pesadilla" que controles a otra de tus Zonas de Monstruos Principales.
+    ● Intercambia las ubicaciones de 2 monstruos "Caballero de Pesadilla" en tus Zonas de Monstruos Principales.
+  fr: |-
+    Vous ne recevez aucun dommage de combat d'attaques impliquant vos monstres co-liés. Une fois par tour : vous pouvez activer 1 de ces effets ;
+    ● Déplacez 1 monstre "Chevalier du Cauchemar" que vous contrôlez dans une autre de vos Zones Monstre Main.
+    ● Échangez les emplacements de 2 monstres "Chevalier du Cauchemar" dans vos Zones Monstre Main.
+  it: |-
+    Non subisci danno da combattimento da attacchi che coinvolgono i tuoi mostri co-linkati. Una volta per turno: puoi attivare 1 di questi effetti;
+    ● Sposta 1 mostro "Cavaliere dell'Incubo" che controlli in un'altra delle tue Zone Mostri Main.
+    ● Scambia di posto 2 mostri "Cavaliere dell'Incubo" nelle tue Zone Mostri Main.
+  pt: |-
+    Você não sofre dano de batalha de ataques envolvendo seus monstros co-linkados. Uma vez por turno: você pode ativar 1 desses efeitos;
+    ● Mova 1 monstro "Cavaleiro(a) do Pesadelo" que você controla para outra das suas Zonas de Monstros Principais.
+    ● Troque o local de 2 monstros "Cavaleiro(a) do Pesadelo" nas suas Zonas de Monstros Principais.
+  ja: |-
+    ①：このカードがフィールドゾーンに存在する限り、自分の相互リンク状態のモンスターの戦闘で発生する自分への戦闘ダメージは０になる。②：１ターンに１度、自分メインフェイズに以下の効果から１つを選択して発動できる。
+    ●自分フィールドの「トロイメア」モンスター１体を選び、その位置を他の自分のメインモンスターゾーンに移動する。
+    ●自分のメインモンスターゾーンの「トロイメア」モンスター２体を選び、その位置を入れ替える。
+  ko: |-
+    ①: 이 카드가 필드 존에 존재하는 한, 자신의 상호 링크 상태의 몬스터의 전투로 발생하는 자신에게로의 전투 데미지는 0 이 된다. ②: 1턴에 1번, 자신 메인 페이즈에 이하의 효과에서 1개를 선택하고 발동할 수 있다.
+    ●자신 필드의 "트로이메어" 몬스터 1장을 고르고, 그 위치를 다른 자신 메인 몬스터 존으로 이동한다.
+    ●자신 메인 몬스터 존의 "트로이메어" 몬스터 2장을 고르고, 그 위치를 맞바꾼다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要此卡存在于场地区域，自己相互连接状态的怪兽因战斗发生的对自己的战斗伤害变为0。②：1回合1次，在自己的主要阶段可从以下效果中选择1个发动。
+    ●挑选自己场上的1只“梦魇曲”怪兽，将其位置移动至自己的其他主要怪兽区域。
+    ●挑选自己主要怪兽区域的2只“梦魇曲”怪兽，交换其位置。
+card_type: Spell
+property: Field
+series:
+- World Legacy
+images:
+- index: 1
+  image: WorldLegacysNightmare-MP19-EN-C-1E.png
+sets:
+  en:
+  - set_number: FLOD-EN059
+    set_name: Flames of Destruction
+    rarities:
+    - Common
+  - set_number: MP19-EN039
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: FLOD-DE059
+    set_name: Flames of Destruction
+    rarities:
+    - Common
+  - set_number: MP19-DE039
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: FLOD-SP059
+    set_name: Flames of Destruction
+    rarities:
+    - Common
+  - set_number: MP19-SP039
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: FLOD-FR059
+    set_name: Flames of Destruction
+    rarities:
+    - Common
+  - set_number: MP19-FR039
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: FLOD-IT059
+    set_name: Flames of Destruction
+    rarities:
+    - Common
+  - set_number: MP19-IT039
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: FLOD-PT059
+    set_name: Flames of Destruction
+    rarities:
+    - Common
+  - set_number: MP19-PT039
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: FLOD-JP059
+    set_name: Flames of Destruction
+    rarities:
+    - Common
+  ko:
+  - set_number: FLOD-KR059
+    set_name: Flames of Destruction
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP2-SC039
+    set_name: Mega Pack 02
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 548671
+master_duel_rarity: N

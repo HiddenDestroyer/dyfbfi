@@ -1,0 +1,116 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7459
+password: 8730435
+name:
+  en: Gladiator Beast's Battle Archfiend Shield
+  de: Schlachterzunterweltlerschild des Gladiatorungeheuers
+  es: Escudo de Batalla Archidemonio de las Bestias Gladiador
+  fr: Bouclier de Combat Archdémon des Bêtes Gladiateurs
+  it: Scudo da Battaglia Arcidemone del Gladiatore Bestia
+  pt: Escudo de Batalha Arquidemônio da Besta Gladiadora
+  ja: <ruby>剣闘獣<rt>グラディアルビースト</rt></ruby>の<ruby>闘<rt>とう</rt></ruby><ruby>器<rt>き</rt></ruby>デーモンズシールド
+  ja_romaji: Guradiaru Bīsuto no Tōki Dēmonzu Shīrudo
+  ko: 검투수의 투기 데몬즈 실드
+  ko_rr:
+  zh-TW: 劍鬥獸的鬥器 惡魔之盾
+  zh-CN: 剑斗兽的斗器恶魔之盾
+text:
+  en: |-
+    Equip only to a "Gladiator Beast" monster. If the equipped monster would be destroyed, destroy this card instead. When this card is sent to your Graveyard because the equipped monster you controlled was shuffled into your Deck: Return this card to your hand.
+  de: |-
+    Rüste nur ein „Gladiatorungeheuer“-Monster mit dieser Karte aus. Falls das ausgerüstete Monster zerstört würde, zerstöre stattdessen diese Karte. Wenn diese Karte auf deinen Friedhof gelegt wird, weil das ausgerüstete Monster, das du kontrolliert hast, in dein Deck gemischt wurde: Gib diese Karte auf deine Hand zurück.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo "Bestia Gladiador". Si el monstruo equipado fuera a ser destruido, destruye esta carta en su lugar. Cuando esta carta es mandada a tu Cementerio porque el monstruo equipado que controlabas fue barajado a tu Deck: devuelve esta carta a tu mano.
+  fr: |-
+    Équipable uniquement à un monstre "Bête Gladiateur". Si le monstre équipé va être détruit, détruisez cette carte à la place. Lorsque cette carte est envoyée à votre Cimetière parce que le monstre équipé que vous contrôliez a été mélangé dans votre Deck : renvoyez cette carte à votre main.
+  it: |-
+    Equipaggia solo a un mostro "Gladiatore Bestia". Se il mostro equipaggiato sta per essere distrutto, distruggi invece questa carta. Quando questa carta viene mandata al tuo Cimitero perché il mostro equipaggiato che controllavi è stato mischiato nel tuo Deck: fai ritornare questa carta nella tua mano.
+  pt: |-
+    Só pode ser equipado a um monstro "Besta Gladiadora". Se o monstro equipado seria destruído, em vez disso, destrua este card. Quando este card for enviado para o seu Cemitério porque o monstro equipado que você controla foi embaralhado no seu Deck: devolva este card para a sua mão.
+  ja: |-
+    「<ruby>剣闘獣<rt>グラディアルビースト</rt></ruby>」と名のついたモンスターにのみ装備可能。装備モンスターが破壊される場合、代わりにこのカードを破壊する。装備モンスターが自分フィールド上からデッキに戻る事によってこのカードが墓地へ送られた時、このカードを手札に戻す。
+  ko: |-
+    "검투수"라는 이름이 붙은 몬스터에만 장착 가능. 장착 몬스터가 파괴될 경우는, 대신에 이 카드를 파괴한다. 장착 몬스터가 자신 필드 위에서 덱으로 되돌아가는 것에 의해서 이 카드가 묘지로 보내질 때, 이 카드를 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    名字带有「剑斗兽」的怪兽才能装备。装备怪兽被破坏的场合，作为代替把这张卡破坏。装备怪兽从自己场上回到卡组让这张卡被送去墓地时，这张卡回到手卡。
+card_type: Spell
+property: Equip
+series:
+- Gladiator
+- Gladiator Beast
+- Dueling Equipment
+- Archfiend
+images:
+- index: 1
+  image: GladiatorBeastsBattleArchfiendShield-AP03-EN-C-UE.png
+sets:
+  en:
+  - set_number: PTDN-EN060
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: AP03-EN022
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  de:
+  - set_number: PTDN-DE060
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: AP03-DE022
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  es:
+  - set_number: PTDN-SP060
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: AP03-SP022
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  fr:
+  - set_number: PTDN-FR060
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: AP03-FR022
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  it:
+  - set_number: PTDN-IT060
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: AP03-IT022
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  pt:
+  - set_number: AP03-PT022
+    set_name: Astral Pack Three
+    rarities:
+    - Common
+  ja:
+  - set_number: PTDN-JP060
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+  - set_number: DE02-JP097
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: PTDN-KR060
+    set_name: Phantom Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 66979
+master_duel_rarity: N

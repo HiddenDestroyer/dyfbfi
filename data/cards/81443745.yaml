@@ -1,0 +1,110 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9798
+password: 81443745
+name:
+  en: Sealing Ceremony of Suiton
+  de: Versiegelungszeremonie von Suiton
+  es: Ceremonia de Sellado de Suiton
+  fr: Cérémonie de Sceau du Suiton
+  it: Cerimonia Sigillante di Suiton
+  pt: Cerimônia de Selamento de Suiton
+  ja: <ruby>水<rt>すい</rt></ruby><ruby>遁<rt>とん</rt></ruby><ruby>封<rt>ふう</rt></ruby><ruby>印<rt>いん</rt></ruby><ruby>式<rt>しき</rt></ruby>
+  ja_romaji: Suiton Fūinshiki
+  ko: 수둔봉인식
+  ko_rr:
+  zh-TW: 水遁封印式
+  zh-CN: 水遁封印式
+text:
+  en: |-
+    Once per turn: You can send 1 WATER monster from your hand to the GY, then target 1 card in your opponent's GY; banish that target.
+  de: |-
+    Einmal pro Spielzug: Du kannst 1 WASSER Monster von deiner Hand auf den Friedhof legen und dann 1 Karte im Friedhof deines Gegners wählen; verbanne das gewählte Ziel.
+  es: |-
+    Una vez por turno: puedes mandar al Cementerio 1 monstruo de AGUA en tu mano, y después seleccionar 1 carta en el Cementerio de tu adversario; destierra ese objetivo.
+  fr: |-
+    Une fois par tour : vous pouvez envoyer 1 monstre EAU depuis votre main au Cimetière, puis ciblez 1 carte dans le Cimetière de votre adversaire ; bannissez la cible.
+  it: |-
+    Una volta per turno: puoi mandare 1 mostro ACQUA dalla tua mano al Cimitero, poi scegliere come bersaglio 1 carta nel Cimitero del tuo avversario; bandisci quel bersaglio.
+  pt: |-
+    Uma vez por turno: você pode enviar 1 monstro de ÁGUA da sua mão para o Cemitério e, depois, escolha 1 card no Cemitério do seu oponente; bana o alvo.
+  ja: |-
+    １ターンに１度、手札の水属性モンスター１体を墓地へ送る事で、相手の墓地に存在するカード１枚を選択してゲームから除外する。
+  ko: |-
+    1턴에 1번, 패의 물 속성 몬스터 1장을 묘지로 보내는 것으로, 상대의 묘지에 존재하는 카드 1장을 선택하고 게임에서 제외한다.
+  zh-TW:
+  zh-CN: |-
+    1回合1次，可以通过把手卡1只水属性怪兽送去墓地，选择对方墓地存在的1张卡从游戏中除外。
+card_type: Trap
+property: Continuous
+series:
+- Sealing Ceremony
+images:
+- index: 1
+  image: SealingCeremonyofSuiton-SBTK-EN-C-1E.png
+sets:
+  en:
+  - set_number: PHSW-EN080
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: SBTK-EN044
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  de:
+  - set_number: PHSW-DE080
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: SBTK-DE044
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  es:
+  - set_number: PHSW-SP080
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: SBTK-SP044
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  fr:
+  - set_number: PHSW-FR080
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: SBTK-FR044
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  it:
+  - set_number: PHSW-IT080
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: SBTK-IT044
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  pt:
+  - set_number: SBTK-PT044
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Common
+  ja:
+  - set_number: PHSW-JP080
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  ko:
+  - set_number: PHSW-KR080
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 162294
+master_duel_rarity: N

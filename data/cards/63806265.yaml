@@ -1,0 +1,164 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7638
+password: 63806265
+name:
+  en: Rainbow Gravity
+  de: Regenbogen-Schwerkraft
+  es: Gravedad del Arco Iris
+  fr: Gravité Arc-en-Ciel
+  it: Arcobaleno Gravitazionale
+  pt: Gravidade Arco-Íris
+  ja: <ruby>虹<rt>にじ</rt></ruby>の<ruby>引<rt>いん</rt></ruby><ruby>力<rt>りょく</rt></ruby>
+  ja_romaji: Niji no Inryoku
+  ko: 무지개의 인력
+  ko_rr:
+  zh-TW: 虹之引力
+  zh-CN: 虹之引力
+text:
+  en: |-
+    If you have 7 "Crystal Beast" cards with different names on your field and/or in your GY: Special Summon 1 "Ultimate Crystal" monster from your Deck or GY, ignoring its Summoning conditions.
+  de: |-
+    Falls du 7 „Kristallungeheuer“-Karten mit unterschiedlichen Namen auf deiner Spielfeldseite und/oder in deinem Friedhof hast: Beschwöre 1 „Ultimativer Kristall“-Monster als Spezialbeschwörung von deinem Deck oder Friedhof, ungeachtet seiner Beschwörungsbedingungen.
+  es: |-
+    Si tienes 7 cartas "Bestia de Cristal" con nombres diferentes en tu Campo y/o tu Cementerio: Invoca de Modo Especial, desde tu Deck o Cementerio, 1 monstruo "Cristal Definitivo/a", ignorando sus condiciones de Invocación.
+  fr: |-
+    Si vous avez 7 cartes "Bête Cristalline" de noms différents sur votre Terrain et/ou dans votre Cimetière : Invoquez Spécialement 1 monstre "Cristal Ultime" depuis votre Deck ou Cimetière, en ignorant ses conditions d'Invocation.
+  it: |-
+    Se hai 7 carte "Bestia Cristallo" con nomi diversi sul tuo Terreno e/o nel tuo Cimitero: Evoca Specialmente 1 mostro "Cristallo Finale" dal tuo Deck o Cimitero, ignorando le sue condizioni di Evocazione.
+  pt: |-
+    Se você tiver 7 cards "Fera Cristalina" com nomes diferentes no seu campo e/ou no seu Cemitério: Invoque por Invocação-Especial 1 monstro "Cristalino(a) Definitivo(a)" do seu Deck ou Cemitério, ignorando suas condições de Invocação.
+  ja: |-
+    自分のフィールド上及び墓地に「宝玉獣」と名のついたカードが合計７種類存在する場合のみ発動する事ができる。自分のデッキまたは墓地に存在する「究極宝玉神」と名のついたモンスター１体を召喚条件を無視して特殊召喚する。
+  ko: |-
+    자신의 필드 위 및 묘지에 "보옥수"라는 이름이 붙은 카드의 합계가 7종류 존재할 경우에만 발동할 수 있다. 자신의 덱 또는 묘지에 존재하는 "궁극보옥신"이라는 이름이 붙은 몬스터 1장을 소환 조건을 무시하고 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    自己的场上以及墓地有名字带有「宝玉兽」的卡合计7种类存在的场合才能发动。自己的卡组或者墓地存在的1只名字带有「究极宝玉神」的怪兽无视召唤条件特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: RainbowGravity-SGX1-EN-C-1E.png
+sets:
+  en:
+  - set_number: LODT-EN065
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: LCGX-EN174
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-EN057
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: LDS1-EN115
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-ENF18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  de:
+  - set_number: LODT-DE065
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: LCGX-DE174
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-DE057
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: LDS1-DE115
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-DEF18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  es:
+  - set_number: LODT-SP065
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: RYMP-SP057
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: LDS1-SP115
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-SPF18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: LODT-FR065
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: RYMP-FR057
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: LDS1-FR115
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-FRF18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  it:
+  - set_number: LODT-IT065
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  - set_number: LCGX-IT174
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-IT057
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: LDS1-IT115
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-ITF18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: LDS1-PT115
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-PTF18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: LODT-JP065
+    set_name: Light of Destruction
+    rarities:
+    - Common
+  ko:
+  - set_number: LODT-KR065
+    set_name: Light of Destruction
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 82295
+master_duel_rarity: N

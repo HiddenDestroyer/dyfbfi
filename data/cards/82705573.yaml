@@ -1,0 +1,222 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5986
+password: 82705573
+name:
+  en: Backfire
+  de: Gegenfeuer
+  es: Backfire
+  fr: Retour de Flamme
+  it: Fuoco di Ritorno
+  pt: Contra-explosão
+  ja: バックファイア
+  ja_romaji: Bakkufaia
+  ko: 백파이어
+  ko_rr: Baekpai-eo
+  zh-TW: 逆火
+  zh-CN: 逆火
+text:
+  en: |-
+    If a face-up FIRE monster(s) you control is destroyed and sent to the GY: Inflict 500 damage to your opponent.
+  de: |-
+    Falls ein oder mehr offene FEUER Monster, die du kontrollierst, zerstört und auf den Friedhof gelegt werden: Füge deinem Gegner 500 Schaden zu.
+  es: |-
+    Si uno o más monstruos de FUEGO boca arriba que controles son destruidos y mandados al Cementerio: inflige 500 puntos de daño a tu adversario.
+  fr: |-
+    Si un ou plusieurs monstres FEU face recto que vous contrôlez sont détruits et envoyés au Cimetière : infligez 500 points de dommages à votre adversaire.
+  it: |-
+    Se uno o più mostri FUOCO scoperti che controlli vengono distrutti e mandati al Cimitero: infliggi 500 danni al tuo avversario.
+  pt: |-
+    Se um ou mais monstros de FOGO com a face para cima que você controla forem destruídos e enviados para o Cemitério: cause 500 de dano ao seu oponente.
+  ja: |-
+    ①：自分フィールドの表側表示の炎属性モンスターが破壊され墓地へ送られる度に発動する。相手に５００ダメージを与える。
+  ko: |-
+    ①: 자신 필드의 앞면 표시의 화염 속성 몬스터가 파괴되어 묘지로 보내질 때마다 발동한다. 상대에게 500 데미지를 준다.
+  zh-TW: |-
+    我方场上的炎属性怪兽被破坏并送入墓地时，给予对手生命500点的伤害。
+  zh-CN: |-
+    ①：每次自己场上的表侧表示的炎属性怪兽被破坏并被送至墓地都要发动。给对手500伤害。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: Backfire-SDSB-EN-C-1E.png
+sets:
+  en:
+  - set_number: SD3-EN031
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR2-EN158
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SDOK-EN031
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSB-EN038
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: AST-046
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  de:
+  - set_number: AST-DE046
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: SD3-DE031
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR2-DE158
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SDOK-DE031
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSB-DE038
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP046
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: SD3-SP031
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR2-SP158
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SDOK-SP031
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSB-SP038
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR046
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: SD3-FR031
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR2-FR158
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SDOK-FR031
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSB-FR038
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT046
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: SD3-IT031
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR2-IT158
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SDOK-IT031
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSB-IT038
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT046
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: SD3-PT031
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: SDOK-PT031
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSB-PT038
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  ja:
+  - set_number: 308-046
+    set_name: The Sanctuary in the Sky (set)
+    rarities:
+    - Common
+  - set_number: SD3-JP031
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: EE2-JP158
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD24-JP031
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  - set_number: SD35-JP038
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR046
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: SD3-KR031
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: HGP2-KR158
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD24-KR031
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  - set_number: SD35-KR038
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD24-TC032
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD35-SC038
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 4725
+master_duel_rarity: R

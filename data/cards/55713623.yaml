@@ -1,0 +1,435 @@
+konami_id: 5355
+password: 55713623
+name:
+  en: Shrink
+  de: Schrumpfen
+  es: Colapso
+  fr: Rétrécissement
+  it: Rimpicciolire
+  pt: Encolher
+  ja: <ruby>収<rt>しゅう</rt></ruby><ruby>縮<rt>しゅく</rt></ruby>
+  ja_romaji: Shūshuku
+  ko: 수축
+  ko_rr:
+  zh-TW: 收縮
+  zh-CN: 收缩
+text:
+  en: |-
+    Target 1 face-up monster on the field; its original ATK becomes halved until the end of this turn.
+  de: |-
+    Wähle 1 offenes Monster auf dem Spielfeld; seine Grund-ATK werden bis zum Ende dieses Spielzugs halbiert.
+  es: |-
+    Selecciona 1 monstruo boca arriba en el Campo; hasta el final de este turno su ATK original se divide a la mitad.
+  fr: |-
+    Ciblez 1 monstre face recto sur le Terrain ; jusqu'à la fin de ce tour, son ATK d'origine sera divisée par deux.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto sul Terreno; il suo ATK originale diventa la metà fino alla fine di questo turno.
+  pt: |-
+    Escolha 1 monstro com a face para cima no campo; o ATK original dele é diminuído pela metade até o final deste turno.
+  ja: |-
+    ①：フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターの元々の攻撃力はターン終了時まで半分になる。
+  ko: |-
+    ①: 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터의 원래 공격력은 턴 종료시까지 절반이 된다.
+  zh-TW: |-
+    可选择１只以表侧表示存在于场上的怪兽发动。被选择怪兽其原本的攻击力至结束阶段时将降为一半。
+  zh-CN: |-
+    ①：以场上的1只表侧表示怪兽为对象可以发动。该怪兽的原本攻击力直至回合结束时为止变为一半。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: Shrink-SBC2-NA-C-1E.png
+sets:
+  en:
+  - set_number: STON-ENSE2
+    set_name: 'Strike of Neos: Special Edition'
+    rarities:
+    - Super Rare
+  - set_number: SDZW-EN027
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: SDMM-EN024
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-EN146
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSKR-EN037
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: MIL1-EN018
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-ENK24
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-EN025
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-EN043
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBCB-EN099
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: KC01-EN048
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  - set_number: RA03-EN162
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: SJC-EN003
+    set_name: Shonen Jump Championship 2006 Prize Card
+    rarities:
+    - Ultra Rare
+  - set_number: STP7-EN027
+    set_name: Speed Duel Tournament Pack 7
+    rarities:
+    - Common
+  - set_number: SBC2-ENB11
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+    - Prismatic Secret Rare
+  - set_number: PT02-EN001
+    set_name: Pharaoh Tour 2006 Final prize card
+    rarities:
+    - Ultra Rare
+  - set_number: 26DE-ENH02
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  de:
+  - set_number: PT02-DE001
+    set_name: Pharaoh Tour 2006 Final prize card
+    rarities:
+    - Ultra Rare
+  - set_number: STON-DESE2
+    set_name: 'Strike of Neos: Special Edition'
+    rarities:
+    - Super Rare
+  - set_number: SDZW-DE027
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: SDMM-DE024
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-DE146
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSKR-DE037
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: MIL1-DE018
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-DEK24
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-DE025
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-DE043
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBCB-DE099
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: RA03-DE162
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-DEH02
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  es:
+  - set_number: STON-SPSE2
+    set_name: 'Strike of Neos: Special Edition'
+    rarities:
+    - Super Rare
+  - set_number: SDZW-SP027
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: SDMM-SP024
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-SP146
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSKR-SP037
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: MIL1-SP018
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-SPK24
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-SP025
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-SP043
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBCB-SP099
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: RA03-SP162
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-SPH02
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: PT02-FR001
+    set_name: Pharaoh Tour 2006 Final prize card
+    rarities:
+    - Ultra Rare
+  - set_number: STON-FRSE2
+    set_name: 'Strike of Neos: Special Edition'
+    rarities:
+    - Super Rare
+  - set_number: SDZW-FR027
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: SDMM-FR024
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-FR146
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSKR-FR037
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: MIL1-FR018
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-FRK24
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-FR025
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-FR043
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBCB-FR099
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: RA03-FR162
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-FRH02
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  it:
+  - set_number: PT02-IT001
+    set_name: Pharaoh Tour 2006 Final prize card
+    rarities:
+    - Ultra Rare
+  - set_number: STON-ITSE2
+    set_name: 'Strike of Neos: Special Edition'
+    rarities:
+    - Super Rare
+  - set_number: SDZW-IT027
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: SDMM-IT024
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: BP02-IT146
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSKR-IT037
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: MIL1-IT018
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-ITK24
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-IT025
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-IT043
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SBCB-IT099
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: RA03-IT162
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-ITH02
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: BP02-PT146
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSKR-PT037
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: MIL1-PT018
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: LDK2-PTK24
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-PT025
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-PT043
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: RA03-PT162
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: SK2-020
+    set_name: 'Structure Deck: Kaiba Volume 2'
+    rarities:
+    - Ultra Rare
+  - set_number: SD14-JP018
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+  - set_number: SD18-JP023
+    set_name: 'Structure Deck: Machiners Command'
+    rarities:
+    - Common
+  - set_number: MP01-JP021
+    set_name: Millennium Pack (OCG)
+    rarities:
+    - Millennium Super Rare
+  - set_number: SDKS-JP027
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: DR01-JPB19
+    set_name: Duel Royale Deck Set EX
+    rarities:
+    - Common
+  - set_number: KC01-JP048
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  - set_number: DR02-JPC20
+    set_name: Duel Royale Deck Set EX Round 2
+    rarities:
+    - Common
+  - set_number: TH02-JP014
+    set_name: 'Half Deck: Spellcaster-Type x Synchro Summon'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD14-KR018
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+  - set_number: SD18-KR023
+    set_name: 'Structure Deck: Machiners Command'
+    rarities:
+    - Common
+  - set_number: AE03-KR021
+    set_name: Advanced Event Pack 2014 Vol.1
+    rarities:
+    - Common
+  - set_number: MP01-KR021
+    set_name: Millennium Pack (OCG)
+    rarities:
+    - Millennium Super Rare
+  - set_number: SDKS-KR027
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD18-TC023
+    set_name: 'Structure Deck: Machiners Command'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: TH02-SC014
+    set_name: Teaching Deck Spellcaster x Synchro Summon
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 510553
+master_duel_rarity: R

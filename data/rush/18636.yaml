@@ -1,0 +1,74 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 18636
+name:
+  en: Skysavior Symbol
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>蒼<rt>そう</rt></ruby><ruby>救<rt>きゅう</rt></ruby>の<ruby>証<rt>あかし</rt></ruby>
+  ja_romaji: Sōkyū no Akashi
+  ko: 창구의 증표
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    If your opponent has a face-up monster on their field, equip to 1 face-up Celestial Warrior, Warrior, or Fairy Type monster on your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手フィールドに表側表示モンスターがいる場合、自分フィールドの表側表示モンスター（天界戦士族・戦士族・天使族）１体に装備できる。
+  ko: |-
+    상대 필드에 앞면 표시 몬스터가 있을 경우, 자신 필드의 앞면 표시 몬스터(천계전사족 / 전사족 / 천사족) 1장에 장착할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    The equipped monster gains ATK equal to [its Level] x 100.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    装備モンスターの攻撃力は、［そのレベル］×１００アップする。
+  ko: |-
+    장착 몬스터의 공격력은 [그 몬스터의 레벨] × 100 올린다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Equip
+series:
+- Skysavior
+images:
+- index: 1
+  image: SkysaviorSymbol-RDB261-JP-NPR.png
+sets:
+  ja:
+  - set_number: RD/KP12-JP054
+    set_name: 'Deck Mod Pack: Double Star of the Assault!!'
+    rarities:
+    - Common
+  - set_number: RD/B261-JP012
+    set_name: Battle Bonus Pack 2026 Vol.1
+    rarities:
+    - Normal Parallel Rare
+    - Super Parallel Rare
+  - set_number: RD/TH01-JP017
+    set_name: 'Half Deck: Warrior Type'
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP12-KR054
+    set_name: 'Deck Mod Pack: Double Star of the Assault!!'
+    rarities:
+    - Common
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 716728

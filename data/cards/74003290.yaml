@@ -1,0 +1,303 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12803
+password: 74003290
+name:
+  en: Lost Wind
+  de: Verschwundener Wind
+  es: Viento Perdido
+  fr: Vent Perdu
+  it: Vento Perso
+  pt: Vento Perdido
+  ja: <ruby>迷<rt>まよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>
+  ja_romaji: Mayoikaze
+  ko: 방황의 바람
+  ko_rr: Banghwang-ui Baram
+  zh-TW: 迷途之風
+  zh-CN: 迷途之风
+text:
+  en: |-
+    Target 1 face-up Special Summoned monster on the field; negate its effects, also its original ATK is halved. If a monster is Special Summoned from your opponent's Extra Deck, while this card is in your GY (except during the Damage Step): You can Set this card, but banish it when it leaves the field.
+  de: |-
+    Wähle 1 offenes als Spezialbeschwörung beschworenes Monster auf dem Spielfeld; annulliere seine Effekte, zusätzlich werden seine Grund-ATK halbiert. Falls ein Monster als Spezialbeschwörung vom Extra Deck deines Gegners beschworen wird, solange diese Karte in deinem Friedhof liegt (außer während des Damage Steps): Du kannst diese Karte setzen, aber verbanne sie, wenn sie das Spielfeld verlässt.
+  es: |-
+    Selecciona 1 monstruo boca arriba en el Campo que haya sido Invocado de Modo Especial; niega sus efectos, y además su ATK original se divide a la mitad. Si un monstruo es Invocado de Modo Especial desde el Deck Extra de tu adversario, mientras esta carta esté en tu Cementerio (excepto durante el Damage Step): puedes Colocar esta carta, pero destiérrala cuando deje el Campo.
+  fr: |-
+    Ciblez 1 monstre face recto Invoqué Spécialement sur le Terrain ; annulez ses effets, et aussi, son ATK d'origine est divisée par deux. Si un monstre est Invoqué Spécialement depuis l'Extra Deck de votre adversaire, tant que cette carte est dans votre Cimetière (sauf durant la Damage Step) : vous pouvez Poser cette carte, mais bannissez-la lorsqu'elle quitte le Terrain.
+  it: |-
+    Scegli come bersaglio 1 mostro Evocato Specialmente scoperto sul Terreno; annulla i suoi effetti, inoltre il suo ATK originale viene dimezzato. Se un mostro viene Evocato Specialmente dall'Extra Deck del tuo avversario mentre questa carta è nel tuo Cimitero (eccetto durante il Damage Step): puoi Posizionare questa carta, ma bandiscila quando lascia il Terreno.
+  pt: |-
+    Escolha 1 monstro com a face para cima Invocado por Invocação-Especial no campo; negue seus efeitos e, além disso, seu ATK original é diminuído pela metade. Se um monstro for Invocado por Invocação-Especial do Deck Adicional do seu oponente, enquanto este card estiver no seu Cemitério (exceto durante a Etapa de Dano): você pode Baixar este card, mas bana-o quando ele deixar o campo.
+  ja: |-
+    ①：フィールドの特殊召喚された表側表示モンスター１体を対象として発動できる。そのモンスターの効果は無効化され、元々の攻撃力は半分になる。②：このカードが墓地に存在する状態で、相手のＥＸデッキからモンスターが特殊召喚された場合に発動できる。このカードを自分フィールドにセットする。この効果でセットしたこのカードはフィールドから離れた場合に除外される。
+  ko: |-
+    ①: 특수 소환된 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터의 효과는 무효화되고, 원래 공격력은 절반이 된다. ②: 이 카드가 묘지에 존재하고, 상대의 엑스트라 덱에서 몬스터가 특수 소환되었을 경우에 발동할 수 있다. 이 카드를 자신 필드에 세트한다. 이 효과로 세트한 이 카드는 필드에서 벗어났을 경우에 제외된다.
+  zh-TW:
+  zh-CN: |-
+    ①：以场上1只被特殊召唤的表侧表示的怪兽为对象可以发动。将该怪兽的效果无效化，原本的攻击力变为一半。②：此卡存在于墓地的状态下，有怪兽从对手额外牌组被特殊召唤的情况下可以发动。将此卡放置在自己场上。以此效果放置的此卡从场上离开的情况下将被除外。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: LostWind-UP01-EN-C-LE.png
+sets:
+  en:
+  - set_number: RATE-EN068
+    set_name: Raging Tempest
+    rarities:
+    - Rare
+  - set_number: OP05-EN012
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: MP17-EN220
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: DUDE-EN049
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-EN037
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SBCB-EN146
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: SBC1-ENI31
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: STP6-EN030
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: UP01-EN049
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  de:
+  - set_number: RATE-DE068
+    set_name: Raging Tempest
+    rarities:
+    - Rare
+  - set_number: OP05-DE012
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: MP17-DE220
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: DUDE-DE049
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-DE037
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SBCB-DE146
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: SBC1-DEI31
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: STP6-DE030
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: UP01-DE049
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  es:
+  - set_number: RATE-SP068
+    set_name: Raging Tempest
+    rarities:
+    - Rare
+  - set_number: OP05-SP012
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: MP17-SP220
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: DUDE-SP049
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-SP037
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SBCB-SP146
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: SBC1-SPI31
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: STP6-SP030
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: UP01-SP049
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  fr:
+  - set_number: RATE-FR068
+    set_name: Raging Tempest
+    rarities:
+    - Rare
+  - set_number: OP05-FR012
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: MP17-FR220
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: DUDE-FR049
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-FR037
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SBCB-FR146
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: SBC1-FRI31
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: STP6-FR030
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: UP01-FR049
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  it:
+  - set_number: RATE-IT068
+    set_name: Raging Tempest
+    rarities:
+    - Rare
+  - set_number: OP05-IT012
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: MP17-IT220
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: DUDE-IT049
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-IT037
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SBCB-IT146
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: SBC1-ITI31
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: STP6-IT030
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: UP01-IT049
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  pt:
+  - set_number: RATE-PT068
+    set_name: Raging Tempest
+    rarities:
+    - Rare
+  - set_number: OP05-PT012
+    set_name: OTS Tournament Pack 5
+    rarities:
+    - Super Rare
+  - set_number: MP17-PT220
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Rare
+  - set_number: DUDE-PT049
+    set_name: Duel Devastator
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-PT037
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: SBC1-PTI31
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: STP6-PT030
+    set_name: Speed Duel Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: UP01-PT049
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  ja:
+  - set_number: RATE-JP068
+    set_name: Raging Tempest
+    rarities:
+    - Common
+  - set_number: SD37-JP037
+    set_name: 'Structure Deck: Rebirth of Shaddoll'
+    rarities:
+    - Common
+  - set_number: 24EP-JP416
+    set_name: Event Pack 2024 Vol.4
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: RATE-KR068
+    set_name: Raging Tempest
+    rarities:
+    - Common
+  - set_number: SD37-KR037
+    set_name: 'Structure Deck: Rebirth of Shaddoll'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD37-SC037
+    set_name: 'Structure Deck: Rebirth of Shaddoll'
+    rarities:
+    - Common
+  - set_number: SGP1-SC073
+    set_name: Time Leap Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 464366
+master_duel_rarity: R

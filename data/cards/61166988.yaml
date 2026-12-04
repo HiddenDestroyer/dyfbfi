@@ -1,0 +1,214 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5838
+password: 61166988
+name:
+  en: Wild Nature's Release
+  de: Erscheinung der Wilden Natur
+  es: Liberación de la Naturaleza Salvaje
+  fr: Libération de la Nature Sauvage
+  it: Natura Selvaggia
+  pt: Libertação da Natureza Selvagem
+  ja: <ruby>野<rt>や</rt></ruby><ruby>性<rt>せい</rt></ruby><ruby>解<rt>かい</rt></ruby><ruby>放<rt>ほう</rt></ruby>
+  ja_romaji: Yasei Kaihō
+  ko: 야성 해방
+  ko_rr:
+  zh-TW: 野性解放
+  zh-CN: 野性解放
+text:
+  en: |-
+    Target 1 Beast or Beast-Warrior monster; it gains ATK equal to its current DEF (until the End Phase), and if it does, it is destroyed during the End Phase.
+  de: |-
+    Wähle 1 Ungeheuer- oder Ungeheuer-Krieger-Monster; es erhält (bis zur End Phase) ATK in Höhe seiner derzeitigen DEF und falls es dies tut, wird es während der End Phase zerstört.
+  es: |-
+    Selecciona 1 monstruo Bestia o Guerrero-Bestia; éste gana ATK igual a su DEF en este momento (hasta la End Phase) y, si lo hace, es destruido durante la End Phase.
+  fr: |-
+    Ciblez 1 monstre Bête ou Bête-Guerrier ; il gagne une ATK égale à sa DEF actuelle (jusqu'à la End Phase), et s'il le fait, il est détruit durant la End Phase.
+  it: |-
+    Scegli come bersaglio 1 mostro Bestia o Guerriero-Bestia; esso guadagna ATK pari al suo DEF attuale (fino alla End Phase) e, se lo fa, viene distrutto durante la End Phase.
+  pt: |-
+    Escolha 1 monstro Besta ou Besta-Guerreira; ele ganha ATK igual à sua DEF atual (até a Fase Final) e, se isso acontecer, ele é destruído durante a Fase Final.
+  ja: |-
+    フィールド上の獣族・獣戦士族モンスター１体を選択して発動できる。選択した獣族・獣戦士族モンスターの攻撃力は、そのモンスターの守備力分アップする。この効果を受けたモンスターはエンドフェイズ時に破壊される。
+  ko: |-
+    필드 위의 야수족 / 야수전사족 몬스터 1장을 선택하고 발동할 수 있다. 선택한 야수족 / 야수전사족 몬스터의 공격력은, 그 몬스터의 수비력만큼 올린다. 이 효과를 받은 몬스터는 엔드 페이즈시에 파괴된다.
+  zh-TW: |-
+    可选择场上的1只兽族、兽战士族怪兽并发动。被选择的兽族、兽战士族怪兽的攻击力上升相当于该怪兽守备力的数值。受到此效果的怪兽于结束阶段时被破坏。
+  zh-CN: |-
+    选择场上1只兽族·兽战士族怪兽才能发动。选择的兽族·兽战士族怪兽的攻击力上升那只怪兽的守备力数值。受到这个效果影响的怪兽在结束阶段时破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: WildNaturesRelease-IOC-EN-SR-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: IOC-EN033
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: DR2-EN033
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: CP03-EN017
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Common
+  - set_number: SDOK-EN026
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: SBCB-EN054
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: IOC-EN033
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: IOC-033
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  de:
+  - set_number: DR2-DE033
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: CP03-DE017
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Common
+  - set_number: IOC-DE033
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: SDOK-DE026
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: SBCB-DE054
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: IOC-DE033
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  es:
+  - set_number: DR2-SP033
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: IOC-SP033
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: SDOK-SP026
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: SBCB-SP054
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: IOC-SP033
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: DR2-FR033
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: CP03-FR017
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Common
+  - set_number: IOC-FR033
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: SDOK-FR026
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: SBCB-FR054
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: IOC-FR033
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  it:
+  - set_number: DR2-IT033
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: CP03-IT017
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Common
+  - set_number: IOC-IT033
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: SDOK-IT026
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: SBCB-IT054
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: IOC-IT033
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: SDOK-PT026
+    set_name: Onslaught of the Fire Kings Structure Deck
+    rarities:
+    - Common
+  - set_number: IOC-PT033
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: 306-033
+    set_name: Controller of Chaos
+    rarities:
+    - Rare
+  - set_number: EE2-JP033
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Rare
+  - set_number: SD24-JP026
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR033
+    set_name: Invasion of Chaos
+    rarities:
+    - Super Rare
+  - set_number: HGP2-KR033
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Rare
+  - set_number: SD24-KR026
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD24-TC027
+    set_name: 'Structure Deck: Onslaught of the Fire Kings'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 8659
+master_duel_rarity: R

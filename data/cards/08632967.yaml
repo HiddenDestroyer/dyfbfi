@@ -1,0 +1,83 @@
+konami_id: 9771
+password: 8632967
+name:
+  en: Evo-Karma
+  de: Evo-Karma
+  es: Evo-Karma
+  fr: Évokarma
+  it: Evo-Karma
+  pt: Evo-Carma
+  ja: <ruby>進<rt>しん</rt></ruby><ruby>化<rt>か</rt></ruby>の<ruby>宿<rt>しゅく</rt></ruby><ruby>命<rt>めい</rt></ruby>
+  ja_romaji: Shinka no Shukumei
+  ko: 진화의 숙명
+  ko_rr:
+  zh-TW: 進化的宿命
+  zh-CN: 进化的宿命
+text:
+  en: |-
+    When a monster(s) is Special Summoned by the effect of an "Evoltile" monster you control, your opponent cannot activate cards or effects.
+  de: |-
+    Wenn Monster durch den Effekt eines „Evoltil“-Monsters, das du kontrollierst, als Spezialbeschwörung beschworen werden, kann dein Gegner weder Karten noch Effekte aktivieren.
+  es: |-
+    Cuando uno o más monstruos son Invocados de Modo Especial por el efecto de un monstruo "Evolutil" que controles, tu adversario no puede activar cartas o efectos.
+  fr: |-
+    Lorsqu'un ou plusieurs monstres sont Invoqués Spécialement par l'effet d'un monstre "Évoltile" que vous contrôlez, votre adversaire ne peut ni activer de cartes ni d'effets.
+  it: |-
+    Quando vengono Evocati Specialmente uno o più mostri dall'effetto di un mostro "Evoltile" che controlli, il tuo avversario non può attivare carte o effetti.
+  pt:
+  ja: |-
+    自分の「エヴォルド」と名のついたモンスターの効果によってモンスターが特殊召喚に成功した時、相手は魔法・罠・効果モンスターの効果を発動する事ができない。
+  ko: |-
+    자신의 "에볼드"라는 이름이 붙은 몬스터의 효과에 의해서 몬스터가 특수 소환에 성공했을 때, 상대는 마법 / 함정 / 효과 몬스터의 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    自己的名字带有「进化虫」的怪兽的效果把怪兽特殊召唤成功时，对方不能把魔法·陷阱·效果怪兽的效果发动。
+card_type: Spell
+property: Continuous
+series:
+- Evo-
+- Evol
+images:
+- index: 1
+  image: EvoKarma-PHSW-EN-C-1E.png
+sets:
+  en:
+  - set_number: PHSW-EN053
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  de:
+  - set_number: PHSW-DE053
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  es:
+  - set_number: PHSW-SP053
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  fr:
+  - set_number: PHSW-FR053
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  it:
+  - set_number: PHSW-IT053
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  ja:
+  - set_number: PHSW-JP053
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  ko:
+  - set_number: PHSW-KR053
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 162014
+master_duel_rarity: N

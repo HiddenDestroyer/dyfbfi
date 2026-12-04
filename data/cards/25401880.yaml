@@ -1,0 +1,90 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8210
+password: 25401880
+name:
+  en: Psychic Path
+  de: Psipfad
+  es: Sendero Psíquico
+  fr: Espace Psychique
+  it: Percorso Psichico
+  pt: Trajeto Psíquico
+  ja: サイコパス
+  ja_romaji: Saikopasu
+  ko: 사이코패스
+  ko_rr:
+  zh-TW: 念力通道
+  zh-CN: 念力通道
+text:
+  en: |-
+    Pay 800 Life Points and select up to 2 of your removed from play Psychic-Type monsters. Add them to your hand.
+  de: |-
+    Zahle 800 Life Points und wähle bis zu 2 deiner aus dem Spiel entfernten Monster vom Typ Psi. Füge sie deiner Hand hinzu.
+  es: |-
+    Paga 800 Life Points y selecciona hasta 2 de tus monstruos de Tipo Psíquico que hayan sido retirados del juego. Añádelos a tu mano.
+  fr: |-
+    Payez 800 Life Points et sélectionnez jusqu'à 2 de vos monstres de Type Psychique retirés du jeu. Ajoutez-les à votre main.
+  it: |-
+    Paga 800 Life Points e scegli fino a 2 dei tuoi mostri di Tipo Psichico rimossi dal gioco. Aggiungili alla tua mano.
+  pt:
+  ja: |-
+    ①：８００ＬＰを払い、除外されている自分のサイキック族モンスターを２体まで対象として発動できる。そのモンスターを手札に加える。
+  ko: |-
+    800 라이프 포인트를 지불하고, 게임에서 제외되어 있는 자신의 사이킥족 몬스터를 2장까지 선택하여 발동한다. 선택한 몬스터를 자신의 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    ①：支付８００LP，以最多２只被除外的自己的念动力族怪兽为对象可以发动。将该怪兽加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: PsychicPath-RGBT-EN-C-1E.png
+sets:
+  en:
+  - set_number: RGBT-EN058
+    set_name: Raging Battle
+    rarities:
+    - Common
+  de:
+  - set_number: RGBT-DE058
+    set_name: Raging Battle
+    rarities:
+    - Common
+  es:
+  - set_number: RGBT-SP058
+    set_name: Raging Battle
+    rarities:
+    - Common
+  fr:
+  - set_number: RGBT-FR058
+    set_name: Raging Battle
+    rarities:
+    - Common
+  it:
+  - set_number: RGBT-IT058
+    set_name: Raging Battle
+    rarities:
+    - Common
+  ja:
+  - set_number: RGBT-JP058
+    set_name: Raging Battle
+    rarities:
+    - Common
+  - set_number: AT11-JP005
+    set_name: Advanced Tournament Pack 2015 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: RGBT-KR058
+    set_name: Raging Battle
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL02-SC130
+    set_name: Classic Pack 02
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 59111
+master_duel_rarity: N

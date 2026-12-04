@@ -1,0 +1,132 @@
+konami_id: 21075
+password: 59080
+name:
+  en: Magia Magic - Thunder of Judgment
+  de: Magia-Magie - Donner des Urteils
+  es: Magia Hechizo - Trueno del Juicio
+  fr: Magia Magique - Tonnerre du Jugement
+  it: Magia Magica - Tuono del Giudizio
+  pt: Magia Mágica - Trovão do Julgamento
+  ja: <ruby>聖魔<rt>マギア・マジック</rt></ruby> <ruby>裁きの雷<rt>トールハンマー</rt></ruby>
+  ja_romaji: Magia Majikku Tōru Hanmā
+  ko: 마기아 매직 토르해머
+  ko_rr:
+  zh-TW: 聖魔 審判之雷
+  zh-CN: 圣魔 审判之雷
+text:
+  en: |-
+    (This card is always treated as a "Magistus" and "Endymion" card.)
+    Send 1 other face-up "Magistus" card you control to the GY, or remove 2 Spell Counters from your field, then activate 1 of these effects (but you can only use each effect of "Magia Magic - Thunder of Judgment" once per turn);
+    ● Special Summon 1 Spellcaster monster from your hand, face-up Extra Deck, or GY.
+    ● Banish 1 other card on the field.
+  de: |-
+    (Diese Karte wird immer als „Magistus“- und „Endymion“-Karte behandelt.)
+    Lege 1 andere offene „Magistus“-Karte, die du kontrollierst, auf den Friedhof oder entferne 2 Zauberzählmarken von deiner Spielfeldseite und aktiviere dann 1 dieser Effekte (aber du kannst jeden Effekt von „Magia-Magie - Donner des Urteils“ nur einmal pro Spielzug verwenden);
+    ● Beschwöre 1 Hexer-Monster als Spezialbeschwörung von deiner Hand, offen von deinem Extra Deck oder von deinem Friedhof.
+    ● Verbanne 1 andere Karte vom Spielfeld.
+  es: |-
+    (Esta carta se trata siempre como una carta "Magistus" y "Endimión").
+    Manda al Cementerio otra carta "Magistus" boca arriba que controles, o retira 2 Contadores Mágicos en tu Campo, y después activa 1 de estos efectos (pero sólo puedes usar cada efecto de "Magia Hechizo - Trueno del Juicio" una vez por turno);
+    ● Invoca de Modo Especial, desde tu mano, Deck Extra boca arriba o Cementerio, 1 monstruo Lanzador de Conjuros.
+    ● Destierra otra carta en el Campo.
+  fr: |-
+    (Cette carte est toujours traitée comme carte "Magistus" et "Endymion".)
+    Envoyez 1 autre carte "Magistus" face recto que vous contrôlez au Cimetière, ou retirez 2 Compteurs Magie depuis votre Terrain, puis activez 1 de ces effets (mais vous ne pouvez utiliser chaque effet de "Magia Magique - Tonnerre du Jugement" qu'une fois par tour) ;
+    ● Invoquez Spécialement 1 monstre Magicien depuis votre main, Extra Deck face recto ou Cimetière.
+    ● Bannissez 1 autre carte sur le Terrain.
+  it: |-
+    (Questa carta viene sempre considerata come una carta "Magistus" e "Endymion".)
+    Manda 1 altra carta "Magistus" scoperta che controlli al Cimitero, o rimuovi 2 Segnalini Magia dal tuo Terreno, poi attiva 1 di questi effetti (ma puoi utilizzare ogni effetto di "Magia Magica - Tuono del Giudizio" una sola volta per turno);
+    ● Evoca Specialmente 1 mostro Incantatore dalla tua mano, Extra Deck scoperto o Cimitero.
+    ● Bandisci 1 altra carta sul Terreno.
+  pt: |-
+    (Este card deve ser sempre considerado como um card "Magistus" e "Endymion".)
+    Envie para o Cemitério 1 outro card "Magistus" com a face para cima que você controla, ou remova 2 Marcadores de Magia do seu campo e, depois, ative 1 desses efeitos (mas você só pode usar cada efeito de "Magia Mágica - Trovão do Julgamento" uma vez por turno);
+    ● Invoque por Invocação-Especial 1 monstro Mago da sua mão, do Deck Adicional com a face para cima ou do Cemitério.
+    ● Bana 1 outro card no campo.
+  ja: |-
+    このカード名はルール上「マギストス」カード、「エンディミオン」カードとしても扱う。①：自分フィールドの他の表側表示の「マギストス」カード１枚を墓地へ送るか、自分フィールドの魔力カウンターを２つ取り除き、以下の効果から１つを選択して発動できる（このカード名の以下の効果はそれぞれ１ターンに１度しか選択できない）。
+    ●自分の手札・ＥＸデッキ（表側）・墓地から魔法使い族モンスター１体を特殊召喚する。
+    ●フィールドの他のカード１枚を除外する。
+  ko: |-
+    이 카드명은 룰상 "마기스토스" 카드, "엔디미온" 카드로도 취급한다. ①: 자신 필드의, 다른 앞면 표시의 "마기스토스" 카드 1장을 묘지로 보내거나, 마력 카운터를 2개 제거하고, 이하의 효과에서 1개를 선택하여 발동할 수 있다(이 카드명의 이하의 효과는 각각 1턴에 1번밖에 선택할 수 없다).
+    ●자신의 패 / 엑스트라 덱(앞면) / 묘지에서 마법사족 몬스터 1장을 특수 소환한다.
+    ●필드의 다른 카드 1장을 제외한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名在规则上也视为“伟魔”卡、“恩底弥翁”卡。①：将自己场上的1张其他的表侧表示的“伟魔”卡送至墓地，或去除自己场上的2个魔力计数物，可从以下效果中选择1个发动（此卡名的以下效果1回合仅可各选择1次）。
+    ●从自己手牌・额外牌组（表侧）・墓地将1只魔法师族怪兽特殊召唤。
+    ●将场上的1张其他卡除外。
+card_type: Spell
+property: Normal
+series:
+- Magistus
+- Endymion
+images:
+- index: 1
+  image: MagiaMagicThunderofJudgment-BLMM-EN-UR-1E.png
+sets:
+  en:
+  - set_number: BLMM-EN047
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: BLMM-DE047
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: BLMM-SP047
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: BLMM-FR047
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: BLMM-IT047
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: BLMM-PT047
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: 25PP-JP020
+    set_name: Premium Pack 2025
+    rarities:
+    - Common
+    - Normal Parallel Rare
+    - Super Rare
+    - Secret Rare
+    - Secret Rare (Special Red Version)
+  - set_number: CH03-JP039
+    set_name: 'THE CHRONICLES DECK DX: Magistus'
+    rarities:
+    - Common
+  ko:
+  - set_number: 25PP-KRA20
+    set_name: Premium Pack 2025 1st Wave
+    rarities:
+    - Common
+    - Normal Parallel Rare
+    - Super Rare
+    - Secret Rare
+    - Secret Rare (Special Red Version)
+  zh-CN:
+  - set_number: NE02-SC026
+    set_name: 'Nature Pack: Courageous Zoodiacs'
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Secret Rare (Special Red Version)
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1100035
+master_duel_rarity: SR

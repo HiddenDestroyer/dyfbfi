@@ -1,0 +1,167 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5854
+password: 94256039
+name:
+  en: Tower of Babel
+  de: Turm von Babel
+  es: Torre de Babel
+  fr: Tour de Babel
+  it: Torre di Babele
+  pt: Torre de Babel
+  ja: バベル・タワー
+  ja_romaji: Baberu Tawā
+  ko: 바벨탑
+  ko_rr:
+  zh-TW: 通天塔
+  zh-CN: 通天塔
+text:
+  en: |-
+    Each time a Spell Card is activated, place 1 Spell Counter on this card when that Spell Card resolves. If the 4th Spell Counter is placed on this card: Destroy this card, and if you do, the player who activated the Spell Card at that time takes 3000 damage.
+  de: |-
+    Jedes Mal, wenn eine Zauberkarte aktiviert wird, lege eine Zauberzählmarke auf diese Karte. Wenn die 4. Zauberzählmarke auf diese Karte gelegt wird, zerstöre diese Karte und füge dem Spieler, der die Zauberkarte zu der Zeit aktiviert hat, 3000 Punkte Schaden zu.
+  es: |-
+    Cada vez que tú o tu adversario activen una Carta Mágica, pon 1 Contador Mágico en esta carta. Cuando se pone el 4º Contador Mágico en esta carta, destruye esta carta e inflige 3000 puntos de daño al jugador que activó la Carta Mágica en ese momento.
+  fr: |-
+    Chaque fois qu'une Carte Magie est activée, placez 1 Compteur Magie sur cette carte. Lorsque le 4ème Compteur Magie est placé sur cette carte, détruisez cette carte et infligez 3000 points de dommages au joueur qui a activé la Carte Magie à ce moment.
+  it: |-
+    Ogni volta che una Carta Magia viene attivata, metti 1 Segnalino Magia su questa carta. Quando viene messo il quarto Segnalino Magia su questa carta, distruggi questa carta e infliggi 3000 danni al giocatore che ha attivato quella Carta Magia.
+  pt: |-
+    Sempre que um Card de Magia for ativado, coloque 1 Marcador de Magia neste card quando esse Card de Magia resolver. Se o 4º Marcador de Magia for colocado neste card: destrua este card e, se isso acontecer, o duelista que ativou o Card de Magia nesse momento sofre 3000 de dano.
+  ja: |-
+    このカードがフィールド上に存在する限り、自分または相手が魔法カードを発動する度に、このカードに魔力カウンターを１つ置く。このカードに４つ目の魔力カウンターが乗った時にこのカードを破壊し、その時に魔法カードを発動したプレイヤーは３０００ポイントダメージを受ける。
+  ko: |-
+    자신 또는 상대가 마법 카드를 발동할 때마다, 이 카드에 마력 카운터를 1개 얹는다. 4개째 마력 카운터가 얹혔을 때 이 카드를 파괴하고, 그 때 마법 카드를 발동한 플레이어는 3000 포인트 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    只要这张卡在场上存在，每次自己或者对方把魔法卡发动，给这张卡放置1个魔力指示物。给这张卡放置第4个魔力指示物时这张卡破坏，那个时候把魔法卡发动的玩家受到3000分伤害。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: TowerofBabel-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN050
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN050
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SDSC-EN037
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: IOC-EN050
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-050
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE050
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE050
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SDSC-DE037
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: IOC-DE050
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP050
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP050
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SDSC-SP037
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: IOC-SP050
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR050
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR050
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SDSC-FR037
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: IOC-FR050
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT050
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT050
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SDSC-IT037
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: IOC-IT050
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: IOC-PT050
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 306-050
+    set_name: Controller of Chaos
+    rarities:
+    - Common
+  - set_number: EE2-JP050
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD16-JP037
+    set_name: 'Structure Deck: Lord of Magician'
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR050
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR050
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD16-KR037
+    set_name: 'Structure Deck: Lord of Magician'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12044
+master_duel_rarity: R

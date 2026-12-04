@@ -1,0 +1,83 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6842
+password: 37457534
+name:
+  en: Ancient Gear Tank
+  de: Antiker Antriebspanzer
+  es: Tanque de Mecanismo Antiguo
+  fr: Tank Rouages Ancients
+  it: Carro Armato-Ingranaggio Antico
+  pt: Tanque do Mecanismo Antigo
+  ja: <ruby>古代の機械戦車<rt>アンティーク・ギアタンク</rt></ruby>
+  ja_romaji: Antīku Gia Tanku
+  ko: 앤틱 기어 탱크
+  ko_rr:
+  zh-TW: 古代機械齒輪戰車
+  zh-CN: 古代机械齿轮战车
+text:
+  en: |-
+    Equip only to an "Ancient Gear" monster. It gains 600 ATK. When this card is destroyed and sent to the Graveyard: Inflict 600 damage to your opponent.
+  de: |-
+    Rüste nur 1 „Antiker Antrieb“-Monster mit dieser Karte aus. Es erhält 600 ATK. Wenn diese Karte zerstört und auf den Friedhof gelegt wird, füge deinem Gegner 600 Schaden zu.
+  es: |-
+    Equípala sólo a un monstruo "Mecanismo Antiguo", que gana 600 puntos de ATK. Cuando esta carta es destruida y mandada al Cementerio, inflige 600 puntos de daño a tu adversario.
+  fr: |-
+    Équipable uniquement à un monstre "Rouages Ancients". Celui-ci gagne 600 points d'ATK. Lorsque cette carte est détruite et envoyée au Cimetière, infligez 600 points de dommages à votre adversaire.
+  it: |-
+    Equipaggia solo ad un mostro "Ingranaggio Antico". Esso guadagna 600 ATK. Quando questa carta viene distrutta e mandata al Cimitero, infliggi 600 danni al tuo avversario.
+  pt:
+  ja: |-
+    「アンティーク・ギア」と名のついたモンスターにのみ装備可能。装備モンスターの攻撃力は６００ポイントアップする。このカードが破壊され墓地へ送られた時、相手ライフに６００ポイントダメージを与える。
+  ko: |-
+    "앤틱 기어"라는 이름이 붙은 몬스터에만 장착 가능. 장착 몬스터의 공격력은 600 포인트 올린다. 이 카드가 파괴되어 묘지로 보내졌을 때, 상대 라이프에 600 포인트 데미지를 준다.
+  zh-TW:
+  zh-CN: |-
+    名字带有「古代的机械」的怪兽才能装备。装备怪兽的攻击力上升600。这张卡被破坏送去墓地时，给与对方基本分600分伤害。
+card_type: Spell
+property: Equip
+series:
+- Ancient Gear
+images:
+- index: 1
+  image: AncientGearTank-SD10-EN-C-UE.png
+sets:
+  en:
+  - set_number: SD10-EN018
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  de:
+  - set_number: SD10-DE018
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  es:
+  - set_number: SD10-SP018
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  fr:
+  - set_number: SD10-FR018
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  it:
+  - set_number: SD10-IT018
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  ja:
+  - set_number: SD10-JP018
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD10-KR018
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 22066
+master_duel_rarity: N

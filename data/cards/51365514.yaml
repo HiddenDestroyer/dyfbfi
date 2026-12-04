@@ -1,0 +1,114 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10080
+password: 51365514
+name:
+  en: Hieratic Seal of Supremacy
+  de: Priesterliches Siegel der Überlegenheit
+  es: Sello Hierático de la Supremacía
+  fr: Sceau Hiératique de la Suprématie
+  it: Sigillo Ieratico della Supremazia
+  pt: Selo Hierático da Supremacia
+  ja: <ruby>超<rt>ちょう</rt></ruby><ruby>力<rt>りょく</rt></ruby>の<ruby>聖<rt>せい</rt></ruby><ruby>刻<rt>こく</rt></ruby><ruby>印<rt>いん</rt></ruby>
+  ja_romaji: Chōryoku no Seikokuin
+  ko: 초력의 성각인
+  ko_rr:
+  zh-TW: 超力的聖刻印
+  zh-CN: 超力之圣刻印
+text:
+  en: |-
+    Special Summon 1 "Hieratic" monster from your hand.
+  de: |-
+    Beschwöre 1 „Priesterlich“-Monster als Spezialbeschwörung von deiner Hand.
+  es: |-
+    Invoca de Modo Especial, desde tu mano, 1 monstruo "Hierático".
+  fr: |-
+    Invoquez Spécialement 1 monstre "Hiératique" depuis votre main.
+  it: |-
+    Evoca Specialmente 1 mostro "Ieratico" dalla tua mano.
+  pt: |-
+    Invoque por Invocação-Especial 1 monstro "Hierático" da sua mão.
+  ja: |-
+    手札から「聖刻」と名のついたモンスター１体を特殊召喚する。
+  ko: |-
+    패에서 "성각"이라는 이름이 붙은 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：从手牌将１只“圣刻”怪兽特殊召唤。
+card_type: Spell
+property: Normal
+series:
+- Hieratic
+images:
+- index: 1
+  image: HieraticSealofSupremacy-GFTP-EN-UR-1E.png
+sets:
+  en:
+  - set_number: GAOV-EN057
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  - set_number: GFTP-EN055
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: GAOV-DE057
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  - set_number: GFTP-DE055
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: GAOV-SP057
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  - set_number: GFTP-SP055
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: GAOV-FR057
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  - set_number: GFTP-FR055
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: GAOV-IT057
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  - set_number: GFTP-IT055
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: GFTP-PT055
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: GAOV-JP057
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  ko:
+  - set_number: GAOV-KR057
+    set_name: Galactic Overlord
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL02-SC146
+    set_name: Classic Pack 02
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 216065
+master_duel_rarity: N

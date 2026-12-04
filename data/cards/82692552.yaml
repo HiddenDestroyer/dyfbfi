@@ -1,0 +1,95 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23351
+password: 82692552
+name:
+  en: Coralianectes, the Luminous Cradle Dragon
+  de: Coralianectes, der leuchtende Wiegendrache
+  es: Coralianectes, el Dragón Original Brillante
+  fr: Coralianectes, le Dragon du Berceau Lumineux
+  it: Coralianectes, il Drago Culla Luminosa
+  pt: Coralianectes, o Dragão do Berço Reluzente
+  ja: <ruby>耀<rt>よう</rt></ruby><ruby>爛<rt>らん</rt></ruby><ruby>竜<rt>りゅう</rt></ruby>コラリアネクテス
+  ja_romaji: Yōranryū Korarianekutesu
+  ko: 요란룡 코랄리아넥테스
+  ko_rr:
+  zh-TW:
+  zh-CN: 耀烂龙 珊栖泳龙
+text:
+  en: |-
+    While you control "Umi", your opponent cannot target WATER Link Monsters you control with card effects. If this card is added to your hand, except by drawing it: You can reveal this card and 1 WATER monster in your hand; Special Summon both, also you cannot Special Summon for the rest of this turn, except WATER monsters. You can only use this effect of "Coralianectes, the Luminous Cradle Dragon" once per turn.
+  de: |-
+    Solange du „Umi“ kontrollierst, kann dein Gegner WASSER Linkmonster, die du kontrollierst, nicht als Ziel für Karteneffekte wählen. Falls diese Karte deiner Hand hinzugefügt wird, außer durch Ziehen: Du kannst diese Karte und 1 WASSER Monster in deiner Hand vorzeigen; beschwöre beide als Spezialbeschwörung, zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen durchführen, außer von WASSER Monstern. Du kannst diesen Effekt von „Coralianectes, der leuchtende Wiegendrache“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Mientras controlas "Umi", tu adversario no puede seleccionar con efectos de cartas Monstruos de Enlace de AGUA que controles. Si esta carta es añadida a tu mano, excepto robándola: puedes mostrar esta carta y 1 monstruo de AGUA en tu mano; Invoca ambos de Modo Especial, y además no puedes Invocar de Modo Especial por el resto de este turno, excepto monstruos de AGUA. Sólo puedes usar este efecto de "Coralianectes, el Dragón Original Brillante" una vez por turno.
+  fr: |-
+    Tant que vous contrôlez "Umi", votre adversaire ne peut pas cibler de Monstres Lien EAU que vous contrôlez avec des effets de carte. Si cette carte est ajoutée à votre main, sauf en la piochant : vous pouvez révéler cette carte et 1 monstre EAU dans votre main ; Invoquez-les Spécialement tous les deux, et aussi, vous ne pouvez pas Invoquer Spécialement (monstres EAU exclus) le reste de ce tour. Vous ne pouvez utiliser cet effet de "Coralianectes, le Dragon du Berceau Lumineux" qu'une fois par tour.
+  it: |-
+    Mentre controlli "Umi", il tuo avversario non può scegliere come bersaglio i Mostri Link ACQUA che controlli con gli effetti delle carte. Se questa carta viene aggiunta alla tua mano, eccetto pescandola: puoi rivelare questa carta e 1 mostro ACQUA nella tua mano; Evoca Specialmente entrambi, inoltre non puoi Evocare Specialmente per il resto di questo turno, eccetto mostri ACQUA. Puoi utilizzare questo effetto di "Coralianectes, il Drago Culla Luminosa" una sola volta per turno.
+  pt: |-
+    Enquanto você controlar "Umi", seu oponente não pode escolher Monstros Link de ÁGUA que você controla como alvo de efeitos de card. Se este card for adicionado à sua mão, exceto ao comprá-lo: você pode revelar este card e 1 monstro de ÁGUA na sua mão; Invoque os dois por Invocação-Especial e, além disso, você não pode Invocar por Invocação-Especial pelo resto deste turno, exceto monstros de ÁGUA. Você só pode usar este efeito de "Coralianectes, o Dragão do Berço Reluzente" uma vez por turno.
+  ja: |-
+    このカード名の①の効果は１ターンに１度しか使用できない。①：このカードがドロー以外の方法で手札に加わった場合、このカードと手札の水属性モンスター１体を相手に見せて発動できる。その２体を特殊召喚する。この効果の発動後、ターン終了時まで自分は水属性モンスターしか特殊召喚できない。②：自分フィールドに「海」が存在する限り、自分フィールドの水属性Ｌモンスターを相手は効果の対象にできない。
+  ko: |-
+    이 카드명의 ①의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 이 카드가 드로우 이외의 방법으로 패에 넣어졌을 경우, 이 카드와 패의 물 속성 몬스터 1장을 상대에게 보여주고 발동할 수 있다. 그 2장을 특수 소환한다. 이 효과의 발동 후, 턴 종료시까지 자신은 물 속성 몬스터밖에 특수 소환할 수 없다. ②: 자신 필드에 "바다"가 존재하는 한, 자신 필드의 물 속성 링크 몬스터를 상대는 효과의 대상으로 할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的①效果1回合仅可使用1次。①：此卡以抽牌以外的方法加入手牌的情况下，将此卡和手牌的1只水属性怪兽出示给对手可以发动。将该2只特殊召唤。此效果发动后，直至回合结束时为止自己仅可特殊召唤水属性怪兽。②：只要自己场上存在“海”，对手不可将自己场上的水属性连接怪兽作为效果的对象。
+card_type: Monster
+monster_type_line: Sea Serpent / Effect
+attribute: WATER
+level: 7
+atk: 1300
+def: 2700
+images:
+- index: 1
+  image: CoralianectestheLuminousCradleDragon-BETB-EN-C-1E.png
+sets:
+  en:
+  - set_number: BETB-EN029
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  de:
+  - set_number: BETB-DE029
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  es:
+  - set_number: BETB-SP029
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  fr:
+  - set_number: BETB-FR029
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  it:
+  - set_number: BETB-IT029
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  pt:
+  - set_number: BETB-PT029
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  ja:
+  - set_number: BETB-JP029
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  ko:
+  - set_number: BETB-KR029
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: BETB-SC029
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1204417

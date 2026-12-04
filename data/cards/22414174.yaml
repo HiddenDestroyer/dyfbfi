@@ -1,0 +1,95 @@
+konami_id: 19743
+password: 22414174
+name:
+  en: Synchro Creed
+  de: Synchrocredo
+  es: Creencia Sincro
+  fr: Credo Synchro
+  it: Credo Synchro
+  pt: Credo Sincro
+  ja: シンクロ・クリード
+  ja_romaji: Shinkuro Kurīdo
+  ko: 싱크로 크리드
+  ko_rr:
+  zh-TW: 同步貪婪
+  zh-CN: 同步贪婪
+text:
+  en: |-
+    If a Synchro Monster is on the field: Draw 1 card, then, if 3 or more Synchro Monsters are on the field, you can draw 1 more card. You can only activate 1 "Synchro Creed" per turn.
+  de: |-
+    Falls sich ein Synchromonster auf dem Spielfeld befindet: Ziehe 1 Karte, dann, falls sich 3 oder mehr Synchromonster auf dem Spielfeld befinden, kannst du 1 weitere Karte ziehen. Du kannst nur 1 „Synchrocredo“ pro Spielzug aktivieren.
+  es: |-
+    Si un Monstruo Sincronía está en el Campo: roba 1 carta y después, si 3 o más Monstruos de Sincronía están en el Campo, puedes robar 1 carta más. Sólo puedes activar 1 "Creencia Sincro" por turno.
+  fr: |-
+    Si un Monstre Synchro est sur le Terrain : piochez 1 carte, puis, si min. 3 Monstres Synchro sont sur le Terrain, vous pouvez piocher 1 carte supplémentaire. Vous ne pouvez activer qu'1 "Credo Synchro" par tour.
+  it: |-
+    Se c'è un Mostro Synchro sul Terreno: pesca 1 carta, poi, se sul Terreno ci sono 3 o più Mostri Synchro, puoi pescare 1 altra carta. Puoi attivare solo 1 "Credo Synchro" per turno.
+  pt: |-
+    Se um Monstro Sincro estiver no campo: compre 1 card e, depois, se 3 ou mais Monstros Sincro estiverem no campo, você pode comprar mais 1 card. Você só pode ativar 1 "Credo Sincro" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：フィールドにＳモンスターが存在する場合に発動できる。自分は１枚ドローする。フィールドにＳモンスターが３体以上存在する場合、さらに自分は１枚ドローできる。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 필드에 싱크로 몬스터가 존재할 경우에 발동할 수 있다. 자신은 1장 드로우한다. 필드에 싱크로 몬스터가 3장 이상 존재할 경우, 추가로 자신은 1장 드로우할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Synchro
+images:
+- index: 1
+  image: SynchroCreed-BLTR-EN-ScR-1E.png
+sets:
+  en:
+  - set_number: BLTR-EN029
+    set_name: 'Battles of Legend: Terminal Revenge'
+    rarities:
+    - Secret Rare
+  de:
+  - set_number: BLTR-DE029
+    set_name: 'Battles of Legend: Terminal Revenge'
+    rarities:
+    - Secret Rare
+  es:
+  - set_number: BLTR-SP029
+    set_name: 'Battles of Legend: Terminal Revenge'
+    rarities:
+    - Secret Rare
+  fr:
+  - set_number: BLTR-FR029
+    set_name: 'Battles of Legend: Terminal Revenge'
+    rarities:
+    - Secret Rare
+  it:
+  - set_number: BLTR-IT029
+    set_name: 'Battles of Legend: Terminal Revenge'
+    rarities:
+    - Secret Rare
+  pt:
+  - set_number: BLTR-PT029
+    set_name: 'Battles of Legend: Terminal Revenge'
+    rarities:
+    - Secret Rare
+  ja:
+  - set_number: 24PP-JP009
+    set_name: Premium Pack 2024
+    rarities:
+    - Common
+    - Normal Parallel Rare
+    - Super Rare
+    - Secret Rare
+    - Secret Rare (Special Red Version)
+  ko:
+  - set_number: 24PP-KRA09
+    set_name: Premium Pack 2024 1st Wave
+    rarities:
+    - Common
+    - Normal Parallel Rare
+    - Super Rare
+    - Secret Rare
+    - Secret Rare (Special Red Version)
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1032385
+master_duel_rarity: SR

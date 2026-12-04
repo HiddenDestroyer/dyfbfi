@@ -1,0 +1,135 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10436
+password: 32086564
+name:
+  en: Xyz Tribalrivals
+  de: Xyz-Stammesrivale
+  es: Xyz Rivaltribal
+  fr: Rivaltribal Xyz
+  it: Tribarivalità Xyz
+  pt: Rivalidade Tribal Xyz
+  ja: エクシーズ・トライバル
+  ja_romaji: Ekushīzu Toraibaru
+  ko: 엑시즈 트라이벌
+  ko_rr: Eksijeu Teuraibeol
+  zh-TW: 超量民族風
+  zh-CN: 超量同门对手
+text:
+  en: |-
+    Face-up Xyz Monsters on the field with 2 or more materials cannot be destroyed by card effects. After damage calculation, if your Xyz Monster battled an opponent's monster while this card is already face-up in your Spell & Trap Zone: Destroy that opponent's monster. That Xyz Monster must have 2 or more materials attached to activate and to resolve this effect.
+  de: |-
+    Offene Xyz-Monster mit 2 oder mehr Material auf dem Spielfeld können nicht durch Karteneffekte zerstört werden. Nach der Schadensberechnung, falls dein Xyz-Monster gegen ein Monster eines Gegners gekämpft hat, solange diese Karte bereits offen in deiner Zauber- & Fallenzone lag: Zerstöre jenes Monster des Gegners. An jenes Xyz-Monster müssen 2 oder mehr Material angehängt sein, um diesen Effekt zu aktivieren und aufzulösen.
+  es: |-
+    Los Monstruos Xyz boca arriba en el Campo con 2 o más materiales no pueden ser destruidos por efectos de cartas. Después del cálculo de daño, si tu Monstruo Xyz batalló con un monstruo del adversario mientras esta carta ya está boca arriba en tu Zona de Magia y Trampas: destruye ese monstruo del adversario. Ese Monstruo Xyz debe tener acoplados 2 o más materiales para activar y resolver este efecto.
+  fr: |-
+    Les Monstres Xyz face recto sur le Terrain avec min. 2 Matériels ne peuvent pas être détruits par des effets de carte. Après le calcul des dommages, si votre Monstre Xyz a combattu un monstre de l'adversaire tant que cette carte est déjà face recto dans votre Zone Magie & Piège : détruisez le monstre de l'adversaire. Le Monstre Xyz doit avoir min. 2 Matériels attachés pour activer et résoudre cet effet.
+  it: |-
+    I Mostri Xyz scoperti sul Terreno con 2 o più materiali non possono essere distrutti dagli effetti delle carte. Dopo il calcolo dei danni, se un tuo Mostro Xyz ha combattuto con un mostro dell'avversario mentre questa carta è già scoperta nella tua Zona Magie & Trappole: distruggi quel mostro dell'avversario. Quel Mostro Xyz deve avere 2 o più materiali attaccati per attivare e risolvere questo effetto.
+  pt: |-
+    Os Monstros Xyz com a face para cima no campo com 2 ou mais matérias não podem ser destruídos por efeitos de card. Depois do cálculo de dano, se um Monstro Xyz seu batalhou um monstro do oponente enquanto este card já estava com a face para cima na sua Zona de Magias & Armadilhas: destrua o monstro do oponente. Esse Monstro Xyz deve ter 2 ou mais matérias associadas a ele para ativar e resolver este efeito.
+  ja: |-
+    ①：このカードが魔法＆罠ゾーンに存在する限り、Ｘ素材を２つ以上持っているＸモンスターは効果では破壊されない。②：このカードが魔法＆罠ゾーンに存在し、自分のＸモンスターが相手モンスターと戦闘を行ったダメージ計算後に発動する。その相手モンスターを破壊する。この効果はその自分のモンスターがＸ素材を２つ以上持っている場合に発動と処理ができる。
+  ko: |-
+    ①: 이 카드가 마법 & 함정 존에 존재하는 한, 엑시즈 소재를 2개 이상 가지고 있는 엑시즈 몬스터는 효과로는 파괴되지 않는다. ②: 이 카드가 마법 & 함정 존에 존재하고, 자신의 엑시즈 몬스터가 상대 몬스터와 전투를 실행한 데미지 계산 후에 발동한다. 그 상대 몬스터를 파괴한다. 이 효과는 그 자신 몬스터가 엑시즈 소재를 2개 이상 가지고 있을 경우에 발동과 처리를 할 수 있다.
+  zh-TW: |-
+    只要此卡存在于场上，场上拥有2个或以上超量素材的超量怪兽不会因卡牌效果而破坏。此外，与我方场上拥有2个或以上超量素材的超量怪兽进行战斗的对手怪兽于伤害计算之后破坏。
+  zh-CN: |-
+    ①：只要此卡存在于魔法与陷阱区域，拥有２个以上超量素材的超量怪兽不会因效果被破坏。②：此卡存在于魔法与陷阱区域，自己的超量怪兽与对手怪兽进行战斗的伤害计算后发动。将该对手的怪兽破坏。此效果在该自己的怪兽拥有２个以上超量素材的情况下才能发动和处理。
+card_type: Trap
+property: Continuous
+series:
+- Xyz
+images:
+- index: 1
+  image: XyzTribalrivals-AMDE-EN-R-1E.png
+sets:
+  en:
+  - set_number: CBLZ-EN077
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  - set_number: AMDE-EN045
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  de:
+  - set_number: CBLZ-DE077
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  - set_number: AMDE-DE045
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  es:
+  - set_number: CBLZ-SP077
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  - set_number: AMDE-SP045
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  fr:
+  - set_number: CBLZ-FR077
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  - set_number: AMDE-FR045
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  it:
+  - set_number: CBLZ-IT077
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  - set_number: AMDE-IT045
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  pt:
+  - set_number: CBLZ-PT077
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  - set_number: AMDE-PT045
+    set_name: Amazing Defenders
+    rarities:
+    - Rare
+  ja:
+  - set_number: CBLZ-JP077
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  - set_number: DBAD-JP045
+    set_name: 'Deck-Build Pack: Amazing Defenders'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: CBLZ-KR077
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  - set_number: DBAD-KR045
+    set_name: 'Deck-Build Pack: Amazing Defenders'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-TW:
+  - set_number: CBLZ-TC077
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DBAD-SC045
+    set_name: 'Deck-Build Pack: Amazing Defenders'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 229837
+master_duel_rarity: N

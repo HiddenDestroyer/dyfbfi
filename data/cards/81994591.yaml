@@ -1,0 +1,89 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 11094
+password: 81994591
+name:
+  en: Diamond Core of Koa'ki Meiru
+  de: Diamantkern von Koa'ki Meiru
+  es: Núcleo de Diamante de Koa'ki Meiru
+  fr: Noyau de Diamant Koa'ki Meiru
+  it: Nucleo di Diamante di Koa'ki Meiru
+  pt: Núcleo de Diamantes de Koa'ki Meiru
+  ja: コアキメイルの<ruby>金<rt>こん</rt></ruby><ruby>剛<rt>ごう</rt></ruby><ruby>核<rt>かく</rt></ruby>
+  ja_romaji: Koakimeiru no Kongōkaku
+  ko: 코아키메일의 금강핵
+  ko_rr:
+  zh-TW: 核成的金剛核
+  zh-CN: 核成的金刚核
+text:
+  en: |-
+    Add 1 "Koa'ki Meiru" card from your Deck to your hand, except "Diamond Core of Koa'ki Meiru". You can banish this card from your Graveyard; for the rest of this turn, "Koa'ki Meiru" monsters you control cannot be destroyed.
+  de: |-
+    Füge deiner Hand 1 „Koa'ki Meiru“-Karte von deinem Deck hinzu, außer „Diamantkern von Koa'ki Meiru“. Du kannst diese Karte von deinem Friedhof verbannen; für den Rest dieses Spielzugs können „Koa'ki Meiru“-Monster, die du kontrollierst, nicht zerstört werden.
+  es: |-
+    Añade a tu mano 1 carta "Koa'ki Meiru" en tu Deck, excepto "Núcleo de Diamante de Koa'ki Meiru". Puedes desterrar esta carta en tu Cementerio; por el resto de este turno, los monstruos "Koa'ki Meiru" que controles no pueden ser destruidos.
+  fr: |-
+    Ajoutez 1 carte "Koa'ki Meiru" ("Noyau de Diamant Koa'ki Meiru" exclu") depuis votre Deck à votre main. Vous pouvez bannir cette carte depuis votre Cimetière ; le reste de ce tour, les monstres"Koa'ki Meiru"que vous contrôlez ne peuvent pas être détruits.
+  it: |-
+    Aggiungi 1 carta "Koa'ki Meiru" dal tuo Deck alla tua mano, eccetto "Nucleo di Diamante di Koa'ki Meiru". Puoi bandire questa carta dal tuo Cimitero; per il resto di questo turno, i mostri "Koa'ki Meiru" che controlli non possono essere distrutti.
+  pt: |-
+    Adicione 1 card "Koa'ki Meiru" do seu Deck à sua mão, exceto "Núcleo de Diamantes de Koa'ki Meiru". Você pode banir este card do seu Cemitério; pelo restante deste turno, monstros "Koa'ki Meiru" que você controla não podem ser destruídos.
+  ja: |-
+    デッキから「コアキメイルの金剛核」以外の「コアキメイル」と名のついたカード１枚を手札に加える。また、自分のメインフェイズ時に墓地のこのカードをゲームから除外して発動できる。このターン、自分フィールド上の「コアキメイル」と名のついたモンスターは破壊されない。
+  ko: |-
+    덱에서 "코아키메일의 금강핵" 이외의 "코아키메일"이라는 이름이 붙은 카드 1장을 패에 넣는다. 또한, 자신의 메인 페이즈시에 묘지의 이 카드를 게임에서 제외하고 발동할 수 있다. 이 턴에, 자신 필드 위의 "코아키메일"이라는 이름이 붙은 몬스터는 파괴되지 않는다.
+  zh-TW:
+  zh-CN: |-
+    从卡组把「核成兽的金刚核」以外的1张名字带有「核成」的卡加入手卡。此外，自己的主要阶段时把墓地的这张卡从游戏中除外才能发动。这个回合，自己场上的名字带有「核成」的怪兽不会被破坏。
+card_type: Spell
+property: Normal
+series:
+- Koa'ki Meiru
+images:
+- index: 1
+  image: DiamondCoreofKoakiMeiru-PRIO-EN-C-1E.png
+sets:
+  en:
+  - set_number: PRIO-EN065
+    set_name: Primal Origin
+    rarities:
+    - Common
+  de:
+  - set_number: PRIO-DE065
+    set_name: Primal Origin
+    rarities:
+    - Common
+  es:
+  - set_number: PRIO-SP065
+    set_name: Primal Origin
+    rarities:
+    - Common
+  fr:
+  - set_number: PRIO-FR065
+    set_name: Primal Origin
+    rarities:
+    - Common
+  it:
+  - set_number: PRIO-IT065
+    set_name: Primal Origin
+    rarities:
+    - Common
+  pt:
+  - set_number: PRIO-PT065
+    set_name: Primal Origin
+    rarities:
+    - Common
+  ja:
+  - set_number: PRIO-JP065
+    set_name: Primal Origin
+    rarities:
+    - Common
+  ko:
+  - set_number: PRIO-KR065
+    set_name: Primal Origin
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 282063
+master_duel_rarity: UR

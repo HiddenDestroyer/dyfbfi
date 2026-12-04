@@ -1,0 +1,62 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 18274
+name:
+  en: Qwerty Keyblade
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: クウェルティ・キーブレード
+  ja_romaji: Kuweruti Kīburēdo
+  ko: 쿠웰티 키블레이드
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Equip this card to 1 face-up Dragon Type monster on your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドの表側表示モンスター（ドラゴン族）１体に装備できる。
+  ko: |-
+    자신 필드의 앞면 표시 몬스터(드래곤족) 1장에 장착할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    The equipped monster gains ATK equal to [the number of face-up Spell Cards on your field] x 200. If the equipped monster is DARK Attribute, it inflicts piercing battle damage.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    装備モンスターの攻撃力は［自分フィールドの表側表示の魔法カードの数］×２００アップする。装備モンスターが闇属性の場合、その攻撃は貫通する。
+  ko: |-
+    장착 몬스터의 공격력은 [자신 필드의 앞면 표시 마법 카드의 수] × 200 올린다. 장착 몬스터가 어둠 속성일 경우, 그 공격은 관통한다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Equip
+series:
+- High Tech Dragon
+images:
+- index: 1
+  image: QwertyKeyblade-RDKP11-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP11-JP042
+    set_name: 'Deck Mod Pack: Fortissimo of the Whirlwinds!!'
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP11-KR042
+    set_name: 'Deck Mod Pack: Fortissimo of the Whirlwinds!!'
+    rarities:
+    - Common
+yugipedia_page_id: 716338

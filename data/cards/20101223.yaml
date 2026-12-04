@@ -1,0 +1,74 @@
+konami_id: 4669
+password: 20101223
+name:
+  en: Breath of Light
+  de: Breath of Life
+  es: Respiración de la luz
+  fr: Souffle de lumière
+  it: Breath of Light
+  pt: Fôlego da Luz
+  ja: <ruby>神<rt>かみ</rt></ruby>の<ruby>息<rt>い</rt></ruby><ruby>吹<rt>ぶき</rt></ruby>
+  ja_romaji: Kami no Ibuki
+  ko: 신의 입김
+  ko_rr:
+  zh-TW: 神之氣息
+  zh-CN: 神之气息
+text:
+  en: |-
+    Destroy all face-up Rock-Type monsters on the field.
+  de: |-
+    Zerstöre alle offenen Monster vom Typ Fels auf dem Spielfeld.
+  es: |-
+    Destruye todos los monstruos de Tipo Roca boca arriba en el Campo.
+  fr: |-
+    Détruisez tous les monstres face recto de Type Rocher sur le Terrain.
+  it: |-
+    Distruggi tutti i mostri scoperti di Tipo Roccia sul Terreno.
+  pt:
+  ja: |-
+    フィールド<ruby>上<rt>じょう</rt></ruby>に<ruby>表<rt>おもて</rt></ruby><ruby>側<rt>がわ</rt></ruby><ruby>表<rt>ひょう</rt></ruby><ruby>示<rt>じ</rt></ruby>で<ruby>存<rt>そん</rt></ruby><ruby>在<rt>ざい</rt></ruby>する<ruby>岩<rt>がん</rt></ruby><ruby>石<rt>せき</rt></ruby><ruby>族<rt>ぞく</rt></ruby>モンスターを<ruby>全<rt>すべ</rt></ruby>て<ruby>破<rt>は</rt></ruby><ruby>壊<rt>かい</rt></ruby>する。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 암석족 몬스터는 전부 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的岩石族怪兽全部破坏。
+card_type: Spell
+property: Normal
+series:
+- Type Destroyer
+images:
+- index: 1
+  image: BreathofLight-WP11-EN-SR-LE.jpg
+sets:
+  en:
+  - set_number: DL10-EN001
+    set_name: Duelist League Series 10 participation card
+    rarities:
+    - Super Rare
+  - set_number: WP11-EN017
+    set_name: World Championship 2011 Card Pack
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: ''
+    set_name: Vol.4
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Booster 4
+    rarities:
+    - Rare
+  - set_number: TP03-JP010
+    set_name: Tournament Pack 2007 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: TP03-KR010
+    set_name: Tournament Pack 2009 Vol.3 (Korean)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 8482
+master_duel_rarity: R

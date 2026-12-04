@@ -1,0 +1,172 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8992
+password: 61650133
+name:
+  en: Summoning Curse
+  de: Beschwörungsfluch
+  es: Maldición de la Invocación
+  fr: Malédiction d'Invocation
+  it: Maledizione dell'Evocazione
+  pt: Maldição da Invocação
+  ja: <ruby>召<rt>しょう</rt></ruby><ruby>喚<rt>かん</rt></ruby>の<ruby>呪<rt>じゅ</rt></ruby><ruby>詛<rt>そ</rt></ruby>
+  ja_romaji: Shōkan no Juso
+  ko: 소환의 주술
+  ko_rr:
+  zh-TW: 召喚的詛咒
+  zh-CN: 召唤的诅咒
+text:
+  en: |-
+    If a monster(s) is Special Summoned: The current controller of that monster(s) banishes 1 card from their hand. Once per turn, during your End Phase, pay 500 LP or destroy this card.
+  de: |-
+    Falls ein oder mehr Monster als Spezialbeschwörung beschworen werden: Der derzeitige Beherrscher jener Monster verbannt 1 Karte von seiner Hand. Einmal pro Spielzug, während deiner End Phase, zahle 500 LP oder zerstöre diese Karte.
+  es: |-
+    Si uno o más monstruos son Invocados de Modo Especial: el controlador actual de ese o esos monstruos destierra 1 carta en su mano. Una vez por turno, durante tu End Phase, paga 500 LP o destruye esta carta.
+  fr: |-
+    Si un ou plusieurs monstres sont Invoqués Spécialement : le contrôleur actuel de ces monstres bannit 1 carte depuis sa main. Une fois par tour, durant votre End Phase, payez 500 LP ou détruisez cette carte.
+  it: |-
+    Se uno o più mostri vengono Evocati Specialmente: il controllore attuale di quei mostri bandisce 1 carta dalla sua mano. Una volta per turno, durante la tua End Phase, paga 500 LP o distruggi questa carta.
+  pt: |-
+    Se um ou mais monstros forem Invocados por Invocação-Especial: o controlador atual desse(s) monstro(s) bane 1 card da mão dele. Uma vez por turno, durante sua Fase Final, pague 500 PV ou destrua este card.
+  ja: |-
+    このカードのコントローラーは自分のエンドフェイズ毎に５００ライフポイントを払う。または、５００ライフポイント払わずにこのカードを破壊する。このカードがフィールド上に存在する場合にモンスターが特殊召喚に成功した時、そのモンスターのコントローラーは手札を１枚選択してゲームから除外する。
+  ko: |-
+    이 카드의 컨트롤러는 자신의 엔드 페이즈마다 500 라이프 포인트를 지불한다. 또한, 500 라이프 포인트를 지불하지 않고 이 카드를 파괴한다. 이 카드가 필드 위에 존재할 경우에 몬스터가 특수 소환에 성공했을 때, 그 몬스터의 컨트롤러는 패를 1장 선택하고 게임에서 제외한다.
+  zh-TW:
+  zh-CN: |-
+    此卡的控制者每当到自己的结束阶段，支付500LP或将此卡破坏。①：每当有怪兽被特殊召唤则发动。拥有该被特殊召唤的怪兽的控制权的玩家挑选自身的1张手牌除外。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: SummoningCurse-RA03-EN-SR-1E.png
+sets:
+  en:
+  - set_number: DREV-EN061
+    set_name: Duelist Revolution
+    rarities:
+    - Short Print
+  - set_number: OP01-EN026
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Common
+  - set_number: RA03-EN057
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  de:
+  - set_number: DREV-DE061
+    set_name: Duelist Revolution
+    rarities:
+    - Short Print
+  - set_number: OP01-DE026
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Common
+  - set_number: RA03-DE057
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  es:
+  - set_number: DREV-SP061
+    set_name: Duelist Revolution
+    rarities:
+    - Short Print
+  - set_number: OP01-SP026
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Common
+  - set_number: RA03-SP057
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  fr:
+  - set_number: DREV-FR061
+    set_name: Duelist Revolution
+    rarities:
+    - Short Print
+  - set_number: OP01-FR026
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Common
+  - set_number: RA03-FR057
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  it:
+  - set_number: DREV-IT061
+    set_name: Duelist Revolution
+    rarities:
+    - Short Print
+  - set_number: OP01-IT026
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Common
+  - set_number: RA03-IT057
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  pt:
+  - set_number: OP01-PT026
+    set_name: OTS Tournament Pack 1
+    rarities:
+    - Common
+  - set_number: RA03-PT057
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  ja:
+  - set_number: DREV-JP061
+    set_name: Duelist Revolution
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: DREV-KR061
+    set_name: Duelist Revolution
+    rarities:
+    - Normal Rare
+  zh-CN:
+  - set_number: 25SP-SC303
+    set_name: Entry Pack 2025 Vol.3
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 127837
+master_duel_rarity: R

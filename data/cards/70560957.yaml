@@ -1,0 +1,167 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11902
+password: 70560957
+name:
+  en: Toon Rollback
+  de: Toon-Wiederholung
+  es: Repetición Toon
+  fr: Rembobinage Toon
+  it: Ritorno Toon
+  pt: Reversão Toon
+  ja: トゥーン・ロールバック
+  ja_romaji: Tūn Rōrubakku
+  ko: 툰 롤백
+  ko_rr:
+  zh-TW: 卡通倒帶
+  zh-CN: 卡通倒带
+text:
+  en: |-
+    Target 1 Toon monster you control; it can make a second attack during each Battle Phase this turn.
+  de: |-
+    Wähle 1 Toon-Monster, das du kontrollierst; es kann während jeder Battle Phase in diesem Spielzug einen zweiten Angriff durchführen.
+  es: |-
+    Selecciona 1 monstruo Toon que controles; este turno, éste puede hacer un segundo ataque durante cada Battle Phase.
+  fr: |-
+    Ciblez 1 monstre Toon que vous contrôlez ; durant chaque Battle Phase ce tour, il peut faire une seconde attaque.
+  it: |-
+    Scegli come bersaglio 1 mostro Toon che controlli; esso può effettuare un secondo attacco durante ogni Battle Phase in questo turno.
+  pt: |-
+    Escolha 1 monstro Toon que você controla; ele pode realizar um segundo ataque durante cada Fase de Batalha neste turno.
+  ja: |-
+    ①：自分フィールドのトゥーンモンスター１体を対象として発動できる。このターン、そのモンスターは１度のバトルフェイズ中に２回攻撃できる。
+  ko: |-
+    ①: 자신 필드의 툰 몬스터 1장을 대상으로 하고 발동할 수 있다. 이 턴에, 그 몬스터는 1번의 배틀 페이즈 중에 2회 공격할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己场上的1只卡通怪兽为对象可以发动。此回合，该怪兽在1次战斗阶段中可攻击2次。
+card_type: Spell
+property: Normal
+series:
+- Toon
+images:
+- index: 1
+  image: ToonRollback-DLCS-EN-C-1E.png
+sets:
+  en:
+  - set_number: DRL2-EN024
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: SS01-ENC11
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: SS04-ENB21
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: DLCS-EN075
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  de:
+  - set_number: DRL2-DE024
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: SS01-DEC11
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: SS04-DEB21
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: DLCS-DE075
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  es:
+  - set_number: DRL2-SP024
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: SS01-SPC11
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: SS04-SPB21
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: DLCS-SP075
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  fr:
+  - set_number: DRL2-FR024
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: SS01-FRC11
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: SS04-FRB21
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: DLCS-FR075
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  it:
+  - set_number: DRL2-IT024
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: SS01-ITC11
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: SS04-ITB21
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: DLCS-IT075
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  pt:
+  - set_number: DRL2-PT024
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: SS01-PTC11
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: SS04-PTB21
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: DLCS-PT075
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  ja:
+  - set_number: CPD1-JP024
+    set_name: 'Collectors Pack: Duelist of Destiny Version'
+    rarities:
+    - Common
+  ko:
+  - set_number: CPD1-KR024
+    set_name: 'Collectors Pack: Duelist of Destiny Version'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26BZ-SC242
+    set_name: Beyond the Brave Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 334382
+master_duel_rarity: R

@@ -1,0 +1,170 @@
+konami_id: 4328
+password: 15052462
+name:
+  en: Violet Crystal
+  de: Lila Kristall
+  es: Cristal Violeta
+  fr: Cristal Violet
+  it: Cristallo Viola
+  pt: Cristal Violeta
+  ja: <ruby>紫<rt>むらさき</rt></ruby><ruby>水<rt>すい</rt></ruby><ruby>晶<rt>しょう</rt></ruby>
+  ja_romaji: Murasakisuishō
+  ko: 자수정
+  ko_rr:
+  zh-TW: 紫水晶
+  zh-CN: 紫水晶
+text:
+  en: |-
+    (This card is not treated as a "Crystal" card.)
+    Equip only to a Zombie monster. It gains 300 ATK/DEF.
+  de: |-
+    (Diese Karte wird nicht als „Kristall“-Karte behandelt.)
+    Rüste nur ein Zombie-Monster mit dieser Karte aus. Es erhält 300 ATK/DEF.
+  es: |-
+    (Esta carta no se trata como una carta "Cristal").
+    Sólo puedes equipar esta carta a un monstruo Zombi. Éste gana 300 ATK/DEF.
+  fr: |-
+    (Cette carte n'est pas traitée comme une carte "Cristal".)
+    Équipable uniquement à un monstre Zombie. Il gagne 300 ATK/DEF.
+  it: |-
+    (Questa carta non viene considerata come una carta "Cristallo".)
+    Equipaggia solo a un mostro Zombie. Esso guadagna 300 ATK/DEF.
+  pt: |-
+    Só pode ser equipado a um monstro Zumbi. Ele ganha 300 de ATK/DEF.
+  ja: |-
+    アンデット族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。
+  ko: |-
+    언데드족만 장착 가능. 장착 몬스터 1장의 공격력과 수비력은 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    不死族才能装备。1只装备怪兽的攻击力和守备力上升300。
+card_type: Spell
+property: Equip
+series:
+- Type Booster
+images:
+- index: 1
+  image: VioletCrystal-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: LOB-EN042
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBLS-EN035
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: LOB-EN042
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-042
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-E033
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-A042
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  de:
+  - set_number: LOB-G033
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBLS-DE035
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: LOB-DE042
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LOB-S042
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBLS-SP035
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: LOB-SP042
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F033
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBLS-FR035
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: LOB-FR042
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C042
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  it:
+  - set_number: LDD-I033
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBLS-IT035
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: LOB-IT042
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P042
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBLS-PT035
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: LOB-PT042
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.1
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Booster 1
+    rarities:
+    - Rare
+  - set_number: LB-41
+    set_name: Legend of Blue Eyes White Dragon (Japanese)
+    rarities:
+    - Common
+  - set_number: DL2-023
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K042
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 506115
+master_duel_rarity: N

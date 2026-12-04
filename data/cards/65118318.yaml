@@ -1,0 +1,119 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 23392
+password: 65118318
+name:
+  en: Foolish Graverobber
+  de: Törichter Grabräuber
+  es: Ladrón de Tumbas Insensato
+  fr: Profanateur de Tombes Inutile
+  it: Predatore delle Tombe Sciocco
+  pt: Ladrão de Túmulos Tolo
+  ja: おろかな<ruby>墓<rt>はか</rt></ruby><ruby>荒<rt>あ</rt></ruby>らし
+  ja_romaji: Orokana Hakaarashi
+  ko: 어리석은 도굴꾼
+  ko_rr:
+  zh-TW:
+  zh-CN: 愚蠢的盗墓者
+text:
+  en: |-
+    Send 1 card that mentions "Dark Time Wizard" from your Deck to the GY, except "Foolish Graverobber", then you can Special Summon 1 monster from either GY to your field. You can banish this card from your GY; Set 1 of the following cards to your field.
+    ● Spell/Trap that mentions "Dark Time Wizard" in your GY, except "Foolish Graverobber"
+    ● Spell/Trap in your opponent's GY
+    You can only use each effect of "Foolish Graverobber" once per turn.
+  de: |-
+    Lege 1 Karte, die „Dunkler Zeitzauberer“ erwähnt, von deinem Deck auf den Friedhof, außer „Törichter Grabräuber“, dann kannst du 1 Monster als Spezialbeschwörung von einem beliebigen Friedhof auf deine Spielfeldseite beschwören. Du kannst diese Karte von deinem Friedhof verbannen; setze 1 der folgenden Karten auf deine Spielfeldseite.
+    ● Zauber/Falle, der oder die „Dunkler Zeitzauberer“ erwähnt, in deinem Friedhof, außer „Törichter Grabräuber“
+    ● Zauber/Falle im Friedhof deines Gegners
+    Du kannst jeden Effekt von „Törichter Grabräuber“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Manda al Cementerio 1 carta que mencione "Mago del Tiempo Oscuro" en tu Deck, excepto "Ladrón de Tumbas Insensato", y después puedes Invocar de Modo Especial 1 monstruo desde cualquier Cementerio a tu Campo. Puedes desterrar esta carta en tu Cementerio; Coloca 1 de las siguientes cartas a tu Campo.
+    ● Mágica/Trampa en tu Cementerio que mencione "Mago del Tiempo Oscuro", excepto "Ladrón de Tumbas Insensato"
+    ● Mágica/Trampa en el Cementerio de tu adversario
+    Sólo puedes usar cada efecto de "Ladrón de Tumbas Insensato" una vez por turno.
+  fr: |-
+    Envoyez 1 carte qui mentionne "Magicien du Temps des Ténèbres" ("Profanateur de Tombes Inutile" exclu) depuis votre Deck au Cimetière, puis vous pouvez Invoquer Spécialement 1 monstre depuis l'un des Cimetières sur votre Terrain. Vous pouvez bannir cette carte depuis votre Cimetière ; Posez 1 des cartes suivantes sur votre Terrain.
+    ● Magie/Piège qui mentionne "Magicien du Temps des Ténèbres" ("Profanateur de Tombes Inutile" exclu) dans votre Cimetière
+    ● Magie/Piège dans le Cimetière de votre adversaire
+    Vous ne pouvez utiliser chaque effet de "Profanateur de Tombes Inutile" qu'une fois par tour.
+  it: |-
+    Manda 1 carta che menziona "Stregone del Tempo Oscuro" dal tuo Deck al Cimitero, eccetto "Predatore delle Tombe Sciocco", poi puoi Evocare Specialmente 1 mostro da qualsiasi Cimitero sul tuo Terreno. Puoi bandire questa carta dal tuo Cimitero; Posiziona 1 delle seguenti carte sul tuo Terreno.
+    ● Magia/Trappola che menziona "Stregone del Tempo Oscuro" nel tuo Cimitero, eccetto "Predatore delle Tombe Sciocco"
+    ● Magia/Trappola nel Cimitero del tuo avversario
+    Puoi utilizzare ogni effetto di "Predatore delle Tombe Sciocco" una sola volta per turno.
+  pt: |-
+    Envie 1 card que mencione "Mago do Tempo Negro" do seu Deck para o Cemitério, exceto "Ladrão de Túmulos Tolo" e, depois, você pode Invocar por Invocação-Especial 1 monstro de qualquer Cemitério no seu campo. Você pode banir este card do seu Cemitério; Baixe 1 dos seguintes cards no seu campo.
+    ● Magia/Armadilha que mencione "Mago do Tempo Negro" no seu Cemitério, exceto "Ladrão de Túmulos Tolo"
+    ● Magia/Armadilha no Cemitério do seu oponente
+    Você só pode usar cada efeito de "Ladrão de Túmulos Tolo" uma vez por turno.
+  ja: |-
+    このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：「おろかな墓荒らし」を除く、「時の黒魔術師」のカード名が記されたカード１枚をデッキから墓地へ送る。その後、自分か相手の墓地のモンスター１体を自分フィールドに特殊召喚できる。②：墓地のこのカードを除外して発動できる。以下のいずれかのカード１枚を自分フィールドにセットする。
+    ●「おろかな墓荒らし」を除く、「時の黒魔術師」のカード名が記された自分の墓地の魔法・罠カード
+    ●相手の墓地の魔法・罠カード
+  ko: |-
+    이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. ①: "어리석은 도굴꾼"이 아닌, "시간의 흑마술사"의 카드명이 쓰여진 카드 1장을 덱에서 묘지로 보낸다. 그 후, 자신이나 상대의 묘지의 몬스터 1장을 자신 필드에 특수 소환할 수 있다. ②: 묘지의 이 카드를 제외하고 발동할 수 있다. 이하의 어느 카드 1장을 자신 필드에 세트한다.
+    ●"어리석은 도굴꾼"이 아닌, "시간의 흑마술사"의 카드명이 쓰여진 자신 묘지의 마법 / 함정 카드
+    ●상대 묘지의 마법 / 함정 카드
+  zh-TW:
+  zh-CN: |-
+    此卡名的①②效果1回合仅可各使用1次。①：从牌组将除“愚蠢的盗墓者”以外的、1张记载有“时间黑魔术师”卡名的卡送至墓地。然后，可将自己或对手墓地的1只怪兽特殊召唤至自己场上。②：将墓地的此卡除外可以发动。将以下的任意1张卡放置在自己场上。
+    ●除“愚蠢的盗墓者”以外的、记载有“时间黑魔术师”卡名的自己墓地的魔法・陷阱卡
+    ●对手墓地的魔法・陷阱卡
+card_type: Trap
+property: Normal
+series:
+- Dark Time Wizard
+images:
+- index: 1
+  image: FoolishGraverobber-BETB-JP-C.png
+- index: '1.1'
+  image: FoolishGraverobber-BETB-EN-C-1E.png
+sets:
+  en:
+  - set_number: BETB-EN070
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  de:
+  - set_number: BETB-DE070
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  es:
+  - set_number: BETB-SP070
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  fr:
+  - set_number: BETB-FR070
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  it:
+  - set_number: BETB-IT070
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  pt:
+  - set_number: BETB-PT070
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  ja:
+  - set_number: BETB-JP070
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  ko:
+  - set_number: BETB-KR070
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: BETB-SC070
+    set_name: Beyond the Brave
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1191068

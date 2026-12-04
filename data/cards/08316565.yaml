@@ -1,0 +1,118 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 11119
+password: 8316565
+name:
+  en: Jolt Counter
+  de: Erschütternder Konter
+  es: Impactos Contragolpe
+  fr: Choc du Contre
+  it: Colpo Contrattacco
+  pt: Contragolpe Jolt
+  ja: ジョルト・カウンター
+  ja_romaji: Joruto Kauntā
+  ko: 졸트 카운터
+  ko_rr:
+  zh-TW: 猛力反擊
+  zh-CN: 猛力反击
+text:
+  en: |-
+    During the Battle Phase, when a Spell/Trap Card, or monster effect, is activated while you control a "Battlin' Boxer" monster: Negate the activation, and if you do, destroy that card.
+  de: |-
+    Während der Battle Phase, wenn eine Zauber-/Fallenkarte oder ein Monstereffekt aktiviert wird, solange du ein „Unermüdlicher Boxer“-Monster kontrollierst: Annulliere die Aktivierung und falls du dies tust, zerstöre jene Karte.
+  es: |-
+    Durante la Battle Phase, cuando es activada una Carta Mágica/de Trampa o efecto de monstruo, mientras controles un monstruo "Boxeador Indómito": niega la activación y, si lo haces, destruye esa carta.
+  fr: |-
+    Durant la Battle Phase, lorsqu'une Carte Magie/Piège ou un effet de monstre est activé tant que vous contrôlez un monstre "Boxeur Indomptable" : annulez l'activation, et si vous le faites, détruisez la carte.
+  it: |-
+    Durante la Battle Phase, quando una Carta Magia/Trappola, o l'effetto di un mostro, viene attivata mentre controlli un mostro "Pugile Indomito": annulla l'attivazione e, se lo fai, distruggi quella carta.
+  pt: |-
+    Durante a Fase de Batalha, quando um Card de Magia/Armadilha ou efeito de monstro for ativado enquanto você controlar um monstro "Boxeador Obstinado": negue a ativação e, se isso acontecer, destrua esse card.
+  ja: |-
+    自分フィールド上に「ＢＫ」と名のついたモンスターが存在する場合に発動できる。バトルフェイズ中に発動した効果モンスターの効果・魔法・罠カードの発動を無効にして破壊する。
+  ko: |-
+    ①: 자신 필드에 "BK(버닝나쿠라)" 몬스터가 존재하고, 배틀 페이즈 중에 몬스터의 효과 / 마법 / 함정 카드가 발동했을 때에 발동할 수 있다. 그 발동을 무효로 하고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上存在“燃烧拳斗士”怪兽，且在战斗阶段中怪兽的效果・魔法・陷阱卡发动时可以发动。将该发动无效并破坏。
+card_type: Trap
+property: Counter
+series:
+- Counter
+images:
+- index: 1
+  image: JoltCounter-LD10-EN-C-1E.png
+sets:
+  en:
+  - set_number: WSUP-EN015
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  - set_number: LD10-EN060
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  de:
+  - set_number: WSUP-DE015
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  - set_number: LD10-DE060
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  es:
+  - set_number: WSUP-SP015
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  - set_number: LD10-SP060
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  fr:
+  - set_number: WSUP-FR015
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  - set_number: LD10-FR060
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  it:
+  - set_number: WSUP-IT015
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  - set_number: LD10-IT060
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  pt:
+  - set_number: WSUP-PT015
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  - set_number: LD10-PT060
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  ja:
+  - set_number: PRIO-JP090
+    set_name: Primal Origin
+    rarities:
+    - Common
+  ko:
+  - set_number: EP14-KR055
+    set_name: 'Extra Pack: Knights of Order'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DP29-SC079
+    set_name: 'Duelist Pack: Duelists of Brilliance'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 299289
+master_duel_rarity: R

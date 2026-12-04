@@ -1,0 +1,89 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8511
+password: 18096222
+name:
+  en: Gemini Booster
+  de: Zwillingsbooster
+  es: Mejorador Géminis
+  fr: Générateur Gémeau
+  it: Potenziatore di Gemelli
+  pt: Amplificador de Gêmeos
+  ja: デュアル・ブースター
+  ja_romaji: Dyuaru Būsutā
+  ko: 듀얼 부스터
+  ko_rr: Dyueol Buseuteo
+  zh-TW: 二重推進器
+  zh-CN: 二重推进器
+text:
+  en: |-
+    Equip this card to a Gemini monster you control as an Equip Card. It gains 700 ATK. When this card is destroyed while equipped and sent to the Graveyard, select 1 face-up Gemini monster and treat it as an Effect Monster.
+  de: |-
+    Rüste ein Zwillingsmonster, das du kontrollierst, mit dieser Karte als Ausrüstungskarte aus. Es erhält 700 ATK. Wenn diese Karte zerstört und auf den Friedhof gelegt wird, während sie ausrüstet, wähle 1 offenes Zwillingsmonster und behandle es als Effektmonster.
+  es: |-
+    Equipa esta carta a un monstruo Géminis que controles como si fuera una Carta de Equipo. El monstruo gana 700 ATK. Cuando esta carta es destruida estando equipada y mandada al Cementerio, selecciona 1 monstruo Géminis boca arriba y trátalo como un Monstruo de Efecto.
+  fr: |-
+    Équipable à un monstre Gémeau que vous contrôlez en tant que Carte d'Équipement. Il gagne 700 points d'ATK. Si cette carte est détruite lorsqu'elle est équipée et envoyée au Cimetière, sélectionnez 1 monstre Gémeau face recto et traitez-le comme un Monstre à Effet.
+  it: |-
+    Equipaggia questa carta ad un mostro Gemelli che controlli come una Carta Equipaggiamento. Esso guadagna 700 ATK. Quando questa carta viene distrutta e mandata al Cimitero mentre è equipaggiata, scegli 1 mostro Gemello scoperto e consideralo come un Mostro con Effetto.
+  pt:
+  ja: |-
+    ①：自分フィールドのデュアルモンスター１体を対象としてこのカードを発動できる。このカードを攻撃力７００アップの装備カード扱いとしてその自分のモンスターに装備する。②：装備カード扱いのこのカードが破壊され墓地へ送られた場合、フィールドのデュアルモンスター１体を対象として発動する。そのデュアルモンスターはもう１度召喚された状態になる。
+  ko: |-
+    ①: 자신 필드의 듀얼 몬스터 1장을 대상으로 하고 이 카드를 발동할 수 있다. 이 카드를 공격력 700 올리는 장착 카드로 취급하여 그 자신 몬스터에 장착한다. ②: 장착 카드 취급의 이 카드가 파괴되어 묘지로 보내졌을 경우, 필드의 듀얼 몬스터 1장을 대상으로 하고 발동한다. 그 듀얼 몬스터는 1번 더 일반 소환된 상태가 된다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己场上1只二重怪兽为对象才能把这张卡发动。这张卡当作攻击力上升700的装备卡使用给那只自己的怪兽装备。②：当作装备卡使用的这张卡被破坏送去墓地的场合，以场上1只二重怪兽为对象发动。那只二重怪兽变成再1次召唤的状态。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: GeminiBooster-SOVR-EN-C-UE.png
+sets:
+  en:
+  - set_number: SOVR-EN076
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  de:
+  - set_number: SOVR-DE076
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  es:
+  - set_number: SOVR-SP076
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  fr:
+  - set_number: SOVR-FR076
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  it:
+  - set_number: SOVR-IT076
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  ja:
+  - set_number: SOVR-JP076
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SR09-JP037
+    set_name: "Structure Deck R: Warriors' Strike"
+    rarities:
+    - Common
+  ko:
+  - set_number: SOVR-KR076
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SR09-KR037
+    set_name: "Structure Deck R: Warriors' Strike"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 102088
+master_duel_rarity: N

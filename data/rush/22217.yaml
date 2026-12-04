@@ -1,0 +1,85 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 22217
+name:
+  en: OuTerverSe Direct Driver
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>ＯＴＳ<rt>アウターバース</rt></ruby>ダイレクトドライバー
+  ja_romaji: Autābāsu Dairekuto Doraibā
+  ko: OTS 다이렉트드라이버
+  ko_rr:
+  zh-TW:
+  zh-CN:
+summoning_condition:
+  en: |-
+    This card's name becomes "OuTerverSe" while in the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    墓地にいるこのカードのカード名は「ＯＴＳ」になる。
+  ko: |-
+    묘지에 있는 이 카드의 카드명은 "OTS(아우터버스)"가 된다.
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During the turn you Normal Summoned this card, send the top card of your Deck to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードを召喚したターンに、デッキの一番上のカードを墓地へ送って発動できる。
+  ko: |-
+    이 카드를 일반 소환한 턴에, 덱 맨 위의 카드를 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    This card becomes Galaxy Type until the end of this turn. Then, you can choose 2 face-up Level 4 Galaxy Type Effect Monsters on your field. This turn, those monsters can attack directly, but you can only declare up to 2 attacks.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードの種族をターン終了時までギャラクシー族にする。その後、自分フィールドの表側表示の効果モンスター（レベル４／ギャラクシー族）２体を選ぶ事ができる。選んだ場合、このターン、そのモンスターは直接攻撃でき、自分は２回までしか攻撃宣言できない。
+  ko: |-
+    이 카드의 종족을 턴 종료시까지 갤럭시족으로 한다. 그 후, 자신 필드의 앞면 표시인 효과 몬스터(레벨 4 / 갤럭시족) 2장을 고를 수 있다. 고른 경우, 이 턴에, 그 몬스터는 직접 공격할 수 있고, 자신은 2회까지밖에 공격 선언할 수 없다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Dragon / Effect
+attribute: WIND
+level: 4
+atk: 1200
+def: 800
+series:
+- OuTerverSe
+images:
+- index: 1
+  image: OuTerverSeDirectDriver-RDSJMP-JP-NPR.png
+sets:
+  ja:
+  - set_number: RD/SJMP-JP056
+    set_name: Saikyō Jump November 2025 promotional card
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: RD/EV09-KR010
+    set_name: Rush Duel Event Pack 2026 Vol.1
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1144186

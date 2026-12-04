@@ -1,0 +1,92 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 24018
+password: 30933452
+name:
+  en: Marincess Blue Crystal Heart
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>海晶乙女<rt>マリンセス</rt></ruby>ブルークリスタルハート
+  ja_romaji: Marinsesu Burū Kurisutaru Hāto
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN: 海晶少女 蓝水晶心
+text:
+  en: |-
+    2 "Marincess" monsters
+    (This card is always treated as "Marincess Crystal Heart".)
+    You can target 1 "Marincess" Link Monster in your GY; Special Summon it to your zone this card points to. If this card is sent to the GY as material for a Link-3 or higher "Marincess" Link Monster: You can send 1 "Marincess" card from your Deck to the GY. You can only use each effect of "Marincess Blue Crystal Heart" once per turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    「マリンセス」モンスター２体
+    このカード名はルール上「海晶乙女クリスタルハート」として扱う。このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分の墓地の「マリンセス」Ｌモンスター１体を対象として発動できる。そのモンスターをこのカードのリンク先となる自分フィールドに特殊召喚する。②：このカードがリンク３以上の「マリンセス」ＬモンスターのＬ素材として墓地へ送られた場合に発動できる。デッキから「マリンセス」カード１枚を墓地へ送る。
+  ko:
+  zh-TW:
+  zh-CN: |-
+    “海晶少女”怪兽2只
+    此卡名在规则上视为“海晶少女 水晶心”。此卡名的①②效果1回合仅可各使用1次。①：以自己墓地的1只“海晶少女”连接怪兽为对象可以发动。将该怪兽特殊召唤至此卡连接端的自己场上。②：此卡作为连接3以上的“海晶少女”连接怪兽的连接素材被送至墓地的情况下可以发动。从牌组将1张“海晶少女”卡送至墓地。
+card_type: Monster
+monster_type_line: Cyberse / Link / Effect
+attribute: WATER
+link_arrows:
+- ↙
+- ↘
+atk: 0
+materials: 2 "Marincess" monsters
+series:
+- Heart
+- Marincess
+images:
+- index: 1
+  image: MarincessBlueCrystalHeart-RV02-JP-SR.png
+sets:
+  en:
+  - set_number: MZMC-EN0??
+    set_name: Maze of Machines
+    rarities:
+  de:
+  - set_number: MZMC-DE0??
+    set_name: Maze of Machines
+    rarities:
+  es:
+  - set_number: MZMC-SP0??
+    set_name: Maze of Machines
+    rarities:
+  fr:
+  - set_number: MZMC-FR0??
+    set_name: Maze of Machines
+    rarities:
+  it:
+  - set_number: MZMC-IT0??
+    set_name: Maze of Machines
+    rarities:
+  pt:
+  - set_number: MZMC-PT0??
+    set_name: Maze of Machines
+    rarities:
+  ja:
+  - set_number: RV02-JP029
+    set_name: 'Revolution Booster: Cubic / Marincess / Ghostrick'
+    rarities:
+    - Super Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: RV02-SC029
+    set_name: 'Revolution Booster: Cubic / Marincess / Ghostrick'
+    rarities:
+limit_regulation:
+  tcg: Not yet released
+  ocg: Unlimited
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1240264

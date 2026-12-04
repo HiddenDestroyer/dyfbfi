@@ -1,0 +1,99 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5545
+password: 40172183
+name:
+  en: Narrow Pass
+  de: Enge Passage
+  es: Paso Estrecho
+  fr: Passage Étroit
+  it: Passaggio Stretto
+  pt: Passagem Estreita
+  ja: <ruby>狭<rt>せま</rt></ruby>き<ruby>通<rt>つう</rt></ruby><ruby>路<rt>ろ</rt></ruby>
+  ja_romaji: Semaki Tsūro
+  ko: 좁은 통로
+  ko_rr:
+  zh-TW: 狹窄的道路
+  zh-CN: 狭窄的道路
+text:
+  en: |-
+    This card can only be activated when both players have 2 monsters or less on their respective sides of the field. Both players can only Normal Summon up to 2 additional monsters on their sides of the field.
+  de: |-
+    Diese Karte kann nur aktiviert werden, wenn beide Spieler 2 oder weniger Monster auf ihrer Spielfeldseite haben. Solange diese Karte offen auf dem Spielfeld liegt, können beide Spieler nur 2 weitere Monster als Normalbeschwörung beschwören.
+  es: |-
+    Esta carta solo puede ser activada cuando ambos jugadores tienen 2 monstruos o menos en cada lado del Campo. Ambos jugadores solo pueden Invocar mediante una Invocación Normal hasta 2 monstruos adicionales.
+  fr: |-
+    Cette carte ne peut être activée que lorsque les deux joueurs ont 2 monstres ou moins sur le Terrain. Les deux joueurs ne peuvent que faire l'Invocation Normale de jusqu'à 2 monstres supplémentaires sur le Terrain.
+  it: |-
+    Questa carta può essere attivata solo quando entrambi i giocatori hanno 2 mostri o meno sul loro Terreno. Entrambi i giocatori possono Evocare tramite Evocazione Normale solo altri 2 mostri sul loro Terreno.
+  pt: |-
+    Este card pode ser activado apenas quando ambos os jogadores têm 2 ou menos monstros nos seus respectivos Campos. Ambos os jogadores podem apenas Invocar, por Invocação-Normal até 2 monstros adicionais.
+  ja: |-
+    お互いのフィールド上にそれぞれモンスターが２体以下の時に発動する事ができる。お互いのプレイヤーは自分フィールド上に召喚できるモンスターは２体までになる。
+  ko: |-
+    서로의 필드 위에 각각 몬스터가 2장 이하일 때 발동할 수 있다. 양쪽 플레이어가 각자의 필드 위에 일반 소환할 수 있는 몬스터는 2장까지가 된다.
+  zh-TW:
+  zh-CN: |-
+    双方场上各自怪兽是2只以下的时候才能发动。双方玩家在自己场上可以召唤的怪兽变成最多2只。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: NarrowPass-DR1-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR1-EN045
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: PGD-097
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE045
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP045
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR045
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT045
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT045
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  ja:
+  - set_number: 301-045
+    set_name: The New Ruler
+    rarities:
+    - Common
+  - set_number: EE1-JP045
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR097
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  - set_number: HGP1-KR045
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 14549
+master_duel_rarity: N

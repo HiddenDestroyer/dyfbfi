@@ -1,0 +1,99 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4847
+password: 55321970
+name:
+  en: Gust Fan
+  de: Windgebläse
+  es: Abanico de ráfaga
+  fr: Éventail des Rafales
+  it: Ventaglio Raffica
+  pt: Leque da Ventania
+  ja: <ruby>突<rt>とっ</rt></ruby><ruby>風<rt>ぷう</rt></ruby>の<ruby>扇<rt>おうぎ</rt></ruby>
+  ja_romaji: Toppū no Ōgi
+  ko: 돌풍의 부채
+  ko_rr:
+  zh-TW: 突風之扇
+  zh-CN: 突风之扇
+text:
+  en: |-
+    A WIND monster equipped with this card increases its ATK by 400 points and decreases its DEF by 200 points.
+  de: |-
+    Ein WIND Monster, das mit dieser Karte ausgerüstet wird, erhöht seine ATK um 400 Punkte und verringert seine DEF um 200 Punkte.
+  es: |-
+    Un monstruo de VIENTO equipado con esta carta aumenta su ATK en 400 puntos y disminuye su DEF en 200 puntos.
+  fr: |-
+    Un monstre VENT équipé de cette carte augmente son ATK de 400 points et diminue sa DEF de 200 points.
+  it: |-
+    Un mostro VENTO equipaggiato con questa carta aumenta il suo ATK di 400 punti e diminuisce il proprio DEF di 200 punti.
+  pt:
+  ja: |-
+    風属性モンスターのみ装備可能。装備モンスター１体の攻撃力は４００ポイントアップする。守備力は２００ポイントダウンする。
+  ko: |-
+    바람 속성 몬스터만 장착 가능, 장착 몬스터 1장의 공격력은 400 포인트 올리고, 수비력은 200 포인트 내린다.
+  zh-TW:
+  zh-CN: |-
+    风属性怪兽才能装备。1只装备怪兽的攻击力上升400。守备力下降200。
+card_type: Spell
+property: Equip
+series:
+- Attribute Booster
+images:
+- index: 1
+  image: GustFan-TP1-EU-R-UE.jpg
+sets:
+  en:
+  - set_number: TP1-011
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  - set_number: TP1-E011
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  de:
+  - set_number: TP1-G011
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  es:
+  - set_number: TP1-S011
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  fr:
+  - set_number: TP1-F011
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  it:
+  - set_number: TP1-I011
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+  ja:
+  - set_number: ''
+    set_name: Booster 2
+    rarities:
+    - Common
+  - set_number: B1-49
+    set_name: Booster R1
+    rarities:
+    - Common
+  - set_number: BC-17
+    set_name: Booster Chronicle
+    rarities:
+    - Common
+  - set_number: DL4-083
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+  ko:
+  - set_number: TP1-K011
+    set_name: 'Tournament Pack: 1st Season'
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 7889
+master_duel_rarity: N

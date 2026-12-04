@@ -1,0 +1,81 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 9573
+password: 11224934
+name:
+  en: Reinforced Space
+  de: Verstärkter Raum
+  es: Espacio Reforzado
+  fr: Espace Renforcé
+  it: Spazio Rinforzato
+  pt: Espaço Reforçado
+  ja: <ruby>強<rt>きょう</rt></ruby><ruby>化<rt>か</rt></ruby><ruby>空<rt>くう</rt></ruby><ruby>間<rt>かん</rt></ruby>
+  ja_romaji: Kyōka Kūkan
+  ko: 강화 공간
+  ko_rr:
+  zh-TW: 強化空間
+  zh-CN: 强化空间
+text:
+  en: |-
+    Each face-up Xyz Monster you control gains 300 ATK for each Xyz Material attached to it, until the End Phase.
+  de: |-
+    Jedes offene Xyz-Monster, das du kontrollierst, erhält bis zur End Phase 300 ATK für jedes Xyz-Material, das daran angelegt ist.
+  es: |-
+    Cada Monstruo Xyz boca arriba que controles gana 300 ATK por cada Material Xyz que tenga acoplado, hasta la End Phase.
+  fr: |-
+    Les Monstres Xyz face recto que vous contrôlez gagnent 300 ATK pour chaque Matériel Xyz qui leur est attaché, jusqu'à la End Phase.
+  it: |-
+    Ogni Mostro Xyz scoperto che controlli guadagna 300 ATK per ogni Materiale Xyz attaccato ad esso, fino alla End Phase.
+  pt:
+  ja: |-
+    自分フィールド上に表側表示で存在する全てのエクシーズモンスターの攻撃力は、エンドフェイズ時までそのモンスターのエクシーズ素材１つにつき３００ポイントアップする。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 모든 엑시즈 몬스터의 공격력은, 엔드 페이즈시까지 그 몬스터의 엑시즈 소재 1개당 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的全部XYZ怪兽的攻击力直到结束阶段时上升那怪兽的XYZ素材每1个300。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ReinforcedSpace-YS11-EN-C-1E.png
+sets:
+  en:
+  - set_number: YS11-EN031
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  de:
+  - set_number: YS11-DE031
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  es:
+  - set_number: YS11-SP031
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  fr:
+  - set_number: YS11-FR031
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  it:
+  - set_number: YS11-IT031
+    set_name: 'Starter Deck: Dawn of the Xyz'
+    rarities:
+    - Common
+  ja:
+  - set_number: YSD6-JP031
+    set_name: Starter Deck 2011
+    rarities:
+    - Common
+  ko:
+  - set_number: YSD6-KR031
+    set_name: Starter Deck 2011
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 169476
+master_duel_rarity: N

@@ -1,0 +1,215 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5539
+password: 46411259
+name:
+  en: Metamorphosis
+  de: Metamorphose
+  es: Metamorfosis
+  fr: Métamorphose
+  it: Metamorfosi
+  pt: Metamorfose
+  ja: <ruby>突然変異<rt>メタモルフォーゼ</rt></ruby>
+  ja_romaji: Metamorufōze
+  ko: 돌연변이
+  ko_rr:
+  zh-TW: 突然變異
+  zh-CN: 突然变异
+text:
+  en: |-
+    Tribute 1 monster; Special Summon 1 Fusion Monster from your Extra Deck with the same Level as the Tributed monster.
+  de: |-
+    Biete 1 Monster als Tribut an; beschwöre 1 Fusionsmonster mit derselben Stufe wie das als Tribut angebotene Monster als Spezialbeschwörung von deinem Extra Deck.
+  es: |-
+    Sacrifica 1 monstruo; Invoca de Modo Especial 1 Monstruo de Fusión desde tu Deck Extra con el mismo Nivel que el del monstruo Sacrificado.
+  fr: |-
+    Sacrifiez 1 monstre ; Invoquez Spécialement 1 Monstre Fusion depuis votre Extra Deck du même Niveau que le monstre Sacrifié.
+  it: |-
+    Offri come Tributo 1 mostro; Evoca Specialmente dal tuo Extra Deck 1 Mostro Fusione con lo stesso Livello del mostro offerto come Tributo.
+  pt: |-
+    Ofereça 1 monstro como Tributo; Invoque por Invocação-Especial 1 Monstro de Fusão do seu Deck Adicional com o mesmo Nível que o do monstro oferecido como Tributo.
+  ja: |-
+    ①：自分フィールドのモンスター１体をリリースして発動できる。レベルがそのモンスターと同じ融合モンスター１体をＥＸデッキから特殊召喚する。
+  ko: |-
+    ①: 자신 필드의 몬스터 1장을 릴리스하고 발동할 수 있다. 레벨이 그 몬스터와 같은 융합 몬스터 1장을 엑스트라 덱에서 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：解放自己场上的1只怪兽可以发动。从额外牌组将1只等级与该怪兽相同的融合怪兽特殊召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Metamorphosis-MP25-EN-UR-1E.png
+sets:
+  en:
+  - set_number: DR1-EN038
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: CP01-EN003
+    set_name: 'Champion Pack: Game One'
+    rarities:
+    - Super Rare
+  - set_number: RA04-EN123
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: MP25-EN299
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-EN040
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: PGD-090
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE038
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: CP01-DE003
+    set_name: 'Champion Pack: Game One'
+    rarities:
+    - Super Rare
+  - set_number: RA04-DE123
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: MP25-DE299
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-DE040
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP038
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: RA04-SP123
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: MP25-SP299
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-SP040
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR038
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: CP01-FR003
+    set_name: 'Champion Pack: Game One'
+    rarities:
+    - Super Rare
+  - set_number: RA04-FR123
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: MP25-FR299
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-FR040
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT038
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: CP01-IT003
+    set_name: 'Champion Pack: Game One'
+    rarities:
+    - Super Rare
+  - set_number: RA04-IT123
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: MP25-IT299
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-IT040
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT038
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: RA04-PT123
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: MP25-PT299
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Ultra Rare
+  - set_number: UP02-PT040
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  ja:
+  - set_number: 301-038
+    set_name: The New Ruler
+    rarities:
+    - Common
+  - set_number: EE1-JP038
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: LOCH-JP067
+    set_name: 'Limit Over Collection: The Heroes'
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Ultimate Rare
+  ko:
+  - set_number: PGD-KR090
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  - set_number: HGP1-KR038
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: LOCH-KR067
+    set_name: 'Limit Over Collection: The Heroes'
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Ultimate Rare
+  zh-CN:
+  - set_number: LOCH-SC071
+    set_name: 'Limit Over Collection: The Heroes'
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+    - Ultimate Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 697
+master_duel_rarity: SR

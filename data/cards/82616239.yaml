@@ -1,0 +1,102 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 21623
+password: 82616239
+name:
+  en: Light Water Dragon
+  de: Leichter Wasserdrache
+  es: Dragón de Agua Ligero
+  fr: Dragon de l'Eau Léger
+  it: Drago Acquatico Leggero
+  pt: Pequeno Dragão de Água
+  ja: ライトウォーター・ドラゴン
+  ja_romaji: Raito Wōtā Doragon
+  ko: 라이트워터 드래곤
+  ko_rr:
+  zh-TW: 超輕水合龍
+  zh-CN: 超轻水合龙
+text:
+  en: |-
+    (This card is always treated as "Water Dragon".)
+    You can banish this card you control; Special Summon 3 Level 5 or lower Dinosaur monsters (WATER or WIND) from your Deck in Defense Position (but their effects are negated), also you cannot Special Summon from the Extra Deck for the rest of this turn, except Dinosaur or Sea Serpent monsters. You can only use this effect of "Light Water Dragon" once per turn.
+  de: |-
+    (Diese Karte wird immer als „Wasserdrache“ behandelt.)
+    Du kannst diese Karte verbannen, die du kontrollierst; beschwöre 3 Dinosaurier-Monster der Stufe 5 oder niedriger (WASSER oder WIND) als Spezialbeschwörung von deinem Deck in die Verteidigungsposition (aber ihre Effekte werden annulliert), zusätzlich kannst du für den Rest dieses Spielzugs keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Dinosaurier- oder Seeschlange-Monstern. Du kannst diesen Effekt von „Leichter Wasserdrache“ nur einmal pro Spielzug verwenden.
+  es: |-
+    (Esta carta se trata siempre como "Dragón de Agua").
+    Puedes desterrar esta carta que controlas; Invoca de Modo Especial 3 monstruos Dinosaurio de Nivel 5 o menor (de AGUA o VIENTO) desde tu Deck en Posición de Defensa (pero sus efectos son negados), y además no puedes Invocar de Modo Especial desde el Deck Extra por el resto de este turno, excepto monstruos Dinosaurio o Serpiente Marina. Sólo puedes usar este efecto de "Dragón de Agua Ligero" una vez por turno.
+  fr: |-
+    (Cette carte est toujours traitée comme "Dragon de l'Eau".)
+    Vous pouvez bannir cette carte que vous contrôlez ; Invoquez Spécialement 3 monstres Dinosaure de max. Niveau 5 (EAU ou VENT) depuis votre Deck en Position de Défense (mais leurs effets sont annulés), et aussi, vous ne pouvez pas Invoquer Spécialement (monstres Dinosaure ou Serpent de Mer exclus) depuis l'Extra Deck le reste de ce tour. Vous ne pouvez utiliser cet effet de "Dragon de l'Eau Léger" qu'une fois par tour.
+  it: |-
+    (Questa carta viene sempre considerata come "Drago Acquatico".)
+    Puoi bandire questa carta che controlli; Evoca Specialmente 3 mostri Dinosauro (ACQUA o VENTO) di Livello 5 o inferiore dal tuo Deck in Posizione di Difesa (ma i loro effetti sono annullati), inoltre non puoi Evocare Specialmente dall'Extra Deck per il resto di questo turno, eccetto mostri Dinosauro o Serpente Marino. Puoi utilizzare questo effetto di "Drago Acquatico Leggero" una sola volta per turno.
+  pt: |-
+    (Este card deve ser sempre considerado como "Dragão de Água".)
+    Você pode banir este card que você controla; Invoque por Invocação-Especial 3 monstros Dinossauro de Nível 5 ou menos (de ÁGUA ou de VENTO) do seu Deck em Posição de Defesa (mas seus efeitos são negados) e, além disso, você não pode Invocar por Invocação-Especial do Deck Adicional pelo resto deste turno, exceto monstros Dinossauro ou Serpente Marinha. Você só pode usar este efeito de "Pequeno Dragão de Água" uma vez por turno.
+  ja: |-
+    このカード名はルール上「ウォーター・ドラゴン」として扱う。このカード名の効果は１ターンに１度しか使用できない。①：フィールドのこのカードを除外して発動できる。デッキからレベル５以下で水・風属性の恐竜族モンスター３体を守備表示で特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化される。この効果の発動後、ターン終了時まで自分は恐竜族・海竜族モンスターしかＥＸデッキから特殊召喚できない。
+  ko: |-
+    이 카드명은 룰상 "워터 드래곤"으로 취급한다. 이 카드명의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 필드의 이 카드를 제외하고 발동할 수 있다. 덱에서 레벨 5 이하이고 물 / 바람 속성인 공룡족 몬스터 3장을 수비 표시로 특수 소환한다. 이 효과로 특수 소환한 몬스터의 효과는 무효화된다. 이 효과의 발동 후, 턴 종료시까지 자신은 공룡족 / 해룡족 몬스터밖에 엑스트라 덱에서 특수 소환할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    此卡名在规则上视为“水合龙”。此卡名的效果1回合仅可使用1次。①：将场上的此卡除外可以发动。从牌组将3只等级5以下的水・风属性的恐龙族怪兽以守备表示特殊召唤。以此效果特殊召唤的怪兽的效果无效化。此效果发动后，直至回合结束时为止，自己从额外牌组仅可特殊召唤恐龙族・海龙族怪兽。
+card_type: Monster
+monster_type_line: Sea Serpent / Effect
+attribute: WATER
+level: 4
+atk: 1400
+def: 1300
+images:
+- index: 1
+  image: LightWaterDragon-MZMU-EN-R-1E.png
+sets:
+  en:
+  - set_number: MZMU-EN031
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  de:
+  - set_number: MZMU-DE031
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  es:
+  - set_number: MZMU-SP031
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  fr:
+  - set_number: MZMU-FR031
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  it:
+  - set_number: MZMU-IT031
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  pt:
+  - set_number: MZMU-PT031
+    set_name: Maze of Muertos
+    rarities:
+    - Rare
+  ja:
+  - set_number: VP25-JP003
+    set_name: Duel Academia Selection
+    rarities:
+    - Secret Rare
+  ko:
+  - set_number: SYP2-KR041
+    set_name: 'Synergy Pack 02: The Generation Next'
+    rarities:
+    - Secret Rare
+  zh-CN:
+  - set_number: NE03-SC042
+    set_name: 'Nature Pack: Righteous Warriors'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1123377
+master_duel_rarity: SR

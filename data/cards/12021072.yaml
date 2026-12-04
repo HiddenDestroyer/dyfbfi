@@ -1,0 +1,87 @@
+konami_id: 14146
+password: 12021072
+name:
+  en: Child's Play
+  de: Kinderspiel
+  es: Juego de Niños
+  fr: Jeu d'Enfant
+  it: Un Gioco da Ragazzi
+  pt: Brincadeira de Criança
+  ja: <ruby>大<rt>だい</rt></ruby><ruby>胆<rt>たん</rt></ruby><ruby>無<rt>む</rt></ruby><ruby>敵<rt>てき</rt></ruby>
+  ja_romaji: Daitan Muteki
+  ko: 대담무적
+  ko_rr: Daedammujeok
+  zh-TW: 大膽無敵
+  zh-CN: 大胆无敌
+text:
+  en: |-
+    Each time your opponent Summons a monster(s), gain 300 LP. Your monsters cannot be destroyed by battle while you have 10,000 or more LP.
+  de: |-
+    Jedes Mal, wenn dein Gegner ein oder mehr Monster beschwört, erhältst du 300 LP. Deine Monster können nicht durch Kampf zerstört werden, solange du 10.000 oder mehr LP hast.
+  es: |-
+    Cada vez que tu adversario Invoque uno o más monstruos, gana 300 LP. Tus monstruos no pueden ser destruidos en batalla mientras tengas 10,000 o más LP.
+  fr: |-
+    Chaque fois que votre adversaire Invoque un ou plusieurs monstres, gagnez 300 LP. Vos monstres ne peuvent pas être détruits au combat tant que vous avez min. 10 000 LP.
+  it: |-
+    Ogni volta che il tuo avversario Evoca uno o più mostri, guadagni 300 LP. I tuoi mostri non possono essere distrutti in battaglia mentre tu hai 10.000 o più LP.
+  pt: |-
+    Sempre que seu oponente Invocar um ou mais monstros, ganhe 300 PV. Seus monstros não podem ser destruídos em batalha enquanto você tiver 10.000 ou mais PV.
+  ja: |-
+    ①：相手がモンスターを召喚・反転召喚・特殊召喚する度に、自分は３００ＬＰ回復する。②：自分のＬＰが１００００以上の場合、自分のモンスターは戦闘では破壊されない。
+  ko: |-
+    ①: 상대가 몬스터를 일반 소환 / 반전 소환 / 특수 소환할 때마다, 자신은 300 LP 회복한다. ②: 자신의 LP가 10000 이상일 경우, 자신 몬스터는 전투로는 파괴되지 않는다.
+  zh-TW:
+  zh-CN: |-
+    ①：每次对方把怪兽召唤·反转召唤·特殊召唤，自己回复300基本分。
+    ②：自己基本分是10000以上的场合，自己怪兽不会被战斗破坏。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: ChildsPlay-SAST-EN-C-1E.png
+sets:
+  en:
+  - set_number: SAST-EN069
+    set_name: Savage Strike
+    rarities:
+    - Common
+  de:
+  - set_number: SAST-DE069
+    set_name: Savage Strike
+    rarities:
+    - Common
+  es:
+  - set_number: SAST-SP069
+    set_name: Savage Strike
+    rarities:
+    - Common
+  fr:
+  - set_number: SAST-FR069
+    set_name: Savage Strike
+    rarities:
+    - Common
+  it:
+  - set_number: SAST-IT069
+    set_name: Savage Strike
+    rarities:
+    - Common
+  pt:
+  - set_number: SAST-PT069
+    set_name: Savage Strike
+    rarities:
+    - Common
+  ja:
+  - set_number: SAST-JP069
+    set_name: Savage Strike
+    rarities:
+    - Common
+  ko:
+  - set_number: SAST-KR069
+    set_name: Savage Strike
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 577536
+master_duel_rarity: N

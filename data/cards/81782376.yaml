@@ -1,0 +1,143 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12505
+password: 81782376
+name:
+  en: Dig of Destiny
+  de: Schicksalsgrabung
+  es: Excavación del Destino
+  fr: Fouilles de la Destinée
+  it: Scavo del Destino
+  pt: Escavar o Destino
+  ja: <ruby>運<rt>うん</rt></ruby><ruby>命<rt>めい</rt></ruby>の<ruby>発<rt>はっ</rt></ruby><ruby>掘<rt>くつ</rt></ruby>
+  ja_romaji: Unmei no Hakkutsu
+  ko: 운명의 발굴
+  ko_rr:
+  zh-TW: 命運的發掘
+  zh-CN: 命运的发掘
+text:
+  en: |-
+    When you take battle damage: Draw 1 card. If this card in its owner's control is destroyed by an opponent's card effect: You can draw cards, equal to the number of "Dig of Destiny" in your Graveyard.
+  de: |-
+    Wenn du Kampfschaden erhältst: Ziehe 1 Karte. Falls diese Karte, die ihr Besitzer kontrolliert, durch einen Karteneffekt deines Gegners zerstört wird: Du kannst Karten in Höhe der Anzahl „Schicksalsgrabung“ in deinem Friedhof ziehen.
+  es: |-
+    Cuando recibas daño de batalla: roba 1 carta. Si esta carta bajo el control de su dueño es destruida por el efecto de una carta de tu adversario: puedes robar cartas, tantas como la cantidad de "Excavación del Destino" en tu Cementerio.
+  fr: |-
+    Lorsque vous recevez des dommages de combat : piochez 1 carte. Si cette carte contrôlée par son propriétaire est détruite par un effet de carte de votre adversaire : vous pouvez piocher un nombre de cartes égal au nombre de "Fouilles de la Destinée" dans votre Cimetière.
+  it: |-
+    Quando subisci danno da combattimento: pesca 1 carta. Se questa carta sotto il controllo del suo proprietario viene distrutta dall'effetto di una carta dell'avversario: puoi pescare carte pari al numero di "Scavo del Destino" nel tuo Cimitero.
+  pt: |-
+    Quando você sofrer dano de batalha: compre 1 card. Se este card sob o controle do seu dono for destruído por um efeito de card do oponente: você pode comprar cards igual ao número de "Escavar o Destino" no seu Cemitério.
+  ja: |-
+    ①：自分が戦闘ダメージを受けた時に発動できる。自分は１枚ドローする。②：フィールドのこのカードが相手の効果で破壊された場合に発動できる。自分の墓地の「運命の発掘」の数だけ自分はドローする。
+  ko: |-
+    ①: 자신이 전투 데미지를 받았을 때에 발동할 수 있다. 자신은 1장 드로우한다. ②: 필드의 이 카드가 상대 효과로 파괴되었을 경우에 발동할 수 있다. 자신 묘지의 "운명의 발굴"의 매수만큼만 자신은 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己受到战斗伤害时才能发动。自己从卡组抽1张。②：场上的这张卡被对方的效果破坏的场合才能发动。自己从卡组抽出自己墓地的「命运之发掘」的数量。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DigofDestiny-MVP1-EN-ScR-1E.png
+sets:
+  en:
+  - set_number: MVP1-EN022
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack
+    rarities:
+    - Ultra Rare
+  - set_number: MVP1-ENG22
+    set_name: 'Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack: Gold Edition'
+    rarities:
+    - Gold Rare
+  - set_number: MVP1-ENS22
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack Secret Edition
+    rarities:
+    - Secret Rare
+  de:
+  - set_number: MVP1-DE022
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack
+    rarities:
+    - Ultra Rare
+  - set_number: MVP1-DEG22
+    set_name: 'Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack: Gold Edition'
+    rarities:
+    - Gold Rare
+  - set_number: MVP1-DES22
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack Secret Edition
+    rarities:
+    - Secret Rare
+  es:
+  - set_number: MVP1-SP022
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack
+    rarities:
+    - Ultra Rare
+  - set_number: MVP1-SPG22
+    set_name: 'Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack: Gold Edition'
+    rarities:
+    - Gold Rare
+  - set_number: MVP1-SPS22
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack Secret Edition
+    rarities:
+    - Secret Rare
+  fr:
+  - set_number: MVP1-FR022
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack
+    rarities:
+    - Ultra Rare
+  - set_number: MVP1-FRG22
+    set_name: 'Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack: Gold Edition'
+    rarities:
+    - Gold Rare
+  - set_number: MVP1-FRS22
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack Secret Edition
+    rarities:
+    - Secret Rare
+  it:
+  - set_number: MVP1-IT022
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack
+    rarities:
+    - Ultra Rare
+  - set_number: MVP1-ITG22
+    set_name: 'Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack: Gold Edition'
+    rarities:
+    - Gold Rare
+  - set_number: MVP1-ITS22
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack Secret Edition
+    rarities:
+    - Secret Rare
+  pt:
+  - set_number: MVP1-PT022
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack
+    rarities:
+    - Ultra Rare
+  - set_number: MVP1-PTG22
+    set_name: 'Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack: Gold Edition'
+    rarities:
+    - Gold Rare
+  - set_number: MVP1-PTS22
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack Secret Edition
+    rarities:
+    - Secret Rare
+  ja:
+  - set_number: MVP1-JP022
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack
+    rarities:
+    - Kaiba Corporation Ultra Rare
+  - set_number: MVB1-JP047
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions 10th Anniversary Movie Box
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: MVP1-KR022
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack
+    rarities:
+    - Ultra Rare
+  - set_number: MVP1-KRQ22
+    set_name: Yu-Gi-Oh! The Dark Side of Dimensions Movie Pack Quarter Century Edition
+    rarities:
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 447068
+master_duel_rarity: R

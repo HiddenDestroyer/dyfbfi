@@ -1,0 +1,92 @@
+konami_id: 6618
+password: 44182827
+name:
+  en: Samsara
+  de: Samsara
+  es: Samsara
+  fr: Samsara
+  it: Samsara
+  pt: Samsara
+  ja: <ruby>輪<rt>りん</rt></ruby><ruby>廻<rt>ね</rt></ruby><ruby>転<rt>てん</rt></ruby><ruby>生<rt>しょう</rt></ruby>
+  ja_romaji: Rinnetenshō
+  ko: 윤회전생
+  ko_rr: Yunhuijeonsaeng
+  zh-TW: 輪迴轉生
+  zh-CN: 轮回转生
+text:
+  en: |-
+    Monster Cards Tributed for a Ritual Summon are returned to the owner's Deck instead of being sent to the Graveyard.
+  de: |-
+    Monsterkarten, welche für eine Ritualbeschwörung als Tribut angeboten werden, werden auf das Deck des Besitzers zurückgelegt, statt auf den Friedhof zu gehen. Mische das Deck anschließend.
+  es: |-
+    Las Cartas de Monstruo Sacrificadas en una Invocación de Ritual son devueltas al Deck de su propietario en lugar de ser mandadas al Cementerio. Luego baraja el Deck.
+  fr: |-
+    Les Cartes Monstre Sacrifiées pour une Invocation Rituelle sont renvoyées dans le Deck de leur propriétaire au lieu d'être envoyées au Cimetière. Mélangez ensuite le Deck.
+  it: |-
+    Carte Mostro offerte in Tributo per un'Evocazione tramite Rituale vengono fatte tornare nel Deck del proprietario invece di essere mandate al Cimitero. Dopo di che mischia il Deck.
+  pt:
+  ja: |-
+    儀式召喚の生け贄にしたモンスターカードは墓地へは行かず、持ち主のデッキに戻る。その後デッキをシャッフルする。
+  ko: |-
+    의식 소환의 제물로 한 몬스터 카드는 묘지로는 가지 않고, 주인의 덱으로 되돌아간다. 그 후 덱을 셔플한다.
+  zh-TW:
+  zh-CN: |-
+    作为仪式召唤的祭品的怪兽卡不去墓地，回到持有者卡组。那之后卡组洗切。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: Samsara-DR04-NA-C-UE.png
+sets:
+  en:
+  - set_number: SOI-EN048
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  - set_number: DR04-EN168
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: SOI-DE048
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  es:
+  - set_number: SOI-SP048
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  fr:
+  - set_number: SOI-FR048
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  it:
+  - set_number: SOI-IT048
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  ja:
+  - set_number: SOI-JP048
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  - set_number: EE04-JP168
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: SOI-KR048
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  - set_number: HGP4-KR168
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16272
+master_duel_rarity: N

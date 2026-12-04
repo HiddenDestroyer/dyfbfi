@@ -1,0 +1,272 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7934
+password: 53334471
+name:
+  en: Gozen Match
+  de: Gozen-Match
+  es: Emparejamiento de Atributos
+  fr: Combat en Présence de l'Empereur
+  it: Scontro Gozen
+  pt: Duelo Gozen
+  ja: <ruby>御<rt>ご</rt></ruby><ruby>前<rt>ぜん</rt></ruby><ruby>試<rt>じ</rt></ruby><ruby>合<rt>あい</rt></ruby>
+  ja_romaji: Gozenjiai
+  ko: 어전시합
+  ko_rr: Eojeonsihap
+  zh-TW: 御前比試
+  zh-CN: 御前比试
+text:
+  en: |-
+    Each player can only control 1 Attribute of monster. Send all other face-up monsters they control to the GY.
+  de: |-
+    Jeder Spieler kann nur 1 Eigenschaft von Monstern kontrollieren. Lege alle anderen offenen Monster, die er kontrolliert, auf den Friedhof.
+  es: |-
+    Cada jugador sólo puede controlar monstruos de 1 Atributo. Manda al Cementerio todos los demás monstruos boca arriba que controle el jugador.
+  fr: |-
+    Chaque joueur ne peut contrôler qu'1 Attribut de monstre. Envoyez tous les autres monstres face recto qu'il contrôle au Cimetière.
+  it: |-
+    Ogni giocatore può controllare solo 1 Attributo di mostri. Manda tutti gli altri mostri scoperti che controllate al Cimitero.
+  pt: |-
+    Cada duelista só pode controlar monstros de 1 único Atributo. Envie todos os outros monstros com a face para cima que eles controlam para o Cemitério.
+  ja: |-
+    ①：このカードが魔法＆罠ゾーンに存在する限り、お互いのフィールドにそれぞれ１種類の属性のモンスターしか表側表示で存在できない。お互いのプレイヤーは自身のフィールドの表側表示モンスターの属性が２種類以上の場合には１種類になるように墓地へ送らなければならない。
+  ko: |-
+    ①: 이 카드가 마법 & 함정 존에 존재하는 한, 서로의 필드에 각각 1종류의 속성의 몬스터밖에 앞면 표시로 존재할 수 없다. 양쪽 플레이어는 자신 필드의 앞면 표시 몬스터의 속성이 2종류 이상일 경우에는 1종류가 되도록 묘지로 보내야 한다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要此卡存在于魔法与陷阱区域，双方场上各自仅可有1种属性的怪兽以表侧表示存在。双方玩家自身场上的表侧表示怪兽的属性有2种以上的情况下，必须将怪兽送至墓地，直至只剩1种为止。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: GozenMatch-RA04-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: CSOC-EN079
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: TU08-EN011
+    set_name: 'Turbo Pack: Booster Eight'
+    rarities:
+    - Rare
+  - set_number: HISU-EN060
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-EN039
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAMA-EN098
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-EN134
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  de:
+  - set_number: CSOC-DE079
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: TU08-DE011
+    set_name: 'Turbo Pack: Booster Eight'
+    rarities:
+    - Rare
+  - set_number: HISU-DE060
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-DE039
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAMA-DE098
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-DE134
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  es:
+  - set_number: CSOC-SP079
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: TU08-SP011
+    set_name: 'Turbo Pack: Booster Eight'
+    rarities:
+    - Rare
+  - set_number: HISU-SP060
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-SP039
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAMA-SP098
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-SP134
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  fr:
+  - set_number: CSOC-FR079
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: TU08-FR011
+    set_name: 'Turbo Pack: Booster Eight'
+    rarities:
+    - Rare
+  - set_number: HISU-FR060
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-FR039
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAMA-FR098
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-FR134
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  it:
+  - set_number: CSOC-IT079
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: TU08-IT011
+    set_name: 'Turbo Pack: Booster Eight'
+    rarities:
+    - Rare
+  - set_number: HISU-IT060
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-IT039
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAMA-IT098
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-IT134
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  pt:
+  - set_number: HISU-PT060
+    set_name: Hidden Summoners
+    rarities:
+    - Super Rare
+  - set_number: SDSB-PT039
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: MAMA-PT098
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: RA04-PT134
+    set_name: Quarter Century Stampede
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: CSOC-JP079
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: DE03-JP065
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  - set_number: SR03-JP035
+    set_name: 'Structure Deck R: Machine Dragon Re-Volt'
+    rarities:
+    - Common
+  - set_number: SD35-JP039
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: SD45-JP038
+    set_name: 'Structure Deck: Forest of the Traptrix'
+    rarities:
+    - Common
+  - set_number: TDS2-JP038
+    set_name: 'Structure Deck: Forest of the Traptrix - The Legend of Duelist Quarter Century Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: TT01-JPC22
+    set_name: 'Tactical-Try Deck: Eldlich the Conqueror'
+    rarities:
+    - Common
+  - set_number: LOCR-JP080
+    set_name: 'Limit Over Collection: The Rivals'
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Ultimate Rare
+    - Prismatic Secret Rare
+  ko:
+  - set_number: CSOC-KR079
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: AE03-KR020
+    set_name: Advanced Event Pack 2014 Vol.1
+    rarities:
+    - Common
+  - set_number: SR03-KR035
+    set_name: 'Structure Deck R: Machine Dragon Re-Volt'
+    rarities:
+    - Common
+  - set_number: SD35-KR039
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: SD45-KR038
+    set_name: 'Structure Deck: Forest of the Traptrix'
+    rarities:
+    - Common
+  - set_number: TT01-KRC22
+    set_name: 'Tactical-Try Deck: Eldlich the Conqueror'
+    rarities:
+    - Common
+  - set_number: LOCR-KR080
+    set_name: 'Limit Over Collection: The Rivals'
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Ultimate Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: SD35-SC039
+    set_name: 'Structure Deck: Soulburner'
+    rarities:
+    - Common
+  - set_number: WT02-SCS22
+    set_name: 'Deluxe Duel Set: Maliss'
+    rarities:
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Forbidden
+  ocg: Limited
+yugipedia_page_id: 45549
+master_duel_rarity: SR

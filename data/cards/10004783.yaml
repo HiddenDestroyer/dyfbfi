@@ -1,0 +1,230 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7390
+password: 10004783
+name:
+  en: Crystal Release
+  de: Kristallfreisetzung
+  es: Liberación del Cristal
+  fr: Libération du Cristal
+  it: Rilascio di Cristallo
+  pt: Libertação Cristalina
+  ja: <ruby>宝<rt>ほう</rt></ruby><ruby>玉<rt>ぎょく</rt></ruby>の<ruby>解<rt>かい</rt></ruby><ruby>放<rt>ほう</rt></ruby>
+  ja_romaji: Hōgyoku no Kaihō
+  ko: 보옥의 해방
+  ko_rr: Book-ui Haebang
+  zh-TW: 寶玉的解放
+  zh-CN: 宝玉的解放
+text:
+  en: |-
+    Equip only to a "Crystal Beast" monster. It gains 800 ATK. When this card is sent from the field to the GY: You can place 1 "Crystal Beast" monster from your Deck face-up in your Spell & Trap Zone as a Continuous Spell.
+  de: |-
+    Rüste nur ein „Kristallungeheuer“-Monster mit dieser Karte aus. Es erhält 800 ATK. Wenn diese Karte vom Spielfeld auf den Friedhof gelegt wird: Du kannst 1 „Kristallungeheuer“-Monster von deinem Deck offen als Permanenten Zauber in deine Zauber- & Fallenzone legen.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo "Bestia de Cristal". Éste gana 800 ATK. Cuando esta carta es mandada del Campo al Cementerio: puedes poner boca arriba en tu Zona de Magia y Trampas 1 monstruo "Bestia de Cristal" en tu Deck, como una Mágica Continua.
+  fr: |-
+    Équipable uniquement à un monstre "Bête Cristalline". Il gagne 800 ATK. Lorsque cette carte est envoyée depuis le Terrain au Cimetière : vous pouvez placer 1 monstre "Bête Cristalline" depuis votre Deck, face recto dans votre Zone Magie & Piège comme Magie Continue.
+  it: |-
+    Equipaggia solo a un mostro "Bestia Cristallo". Esso guadagna 800 ATK. Quando questa carta viene mandata dal Terreno al Cimitero: puoi mettere 1 mostro "Bestia Cristallo" dal tuo Deck scoperto nella tua Zona Magie & Trappole come una Magia Continua.
+  pt: |-
+    Só pode ser equipado a um monstro "Fera Cristalina". Ele ganha 800 de ATK. Quando este card for enviado do campo para o Cemitério: você pode colocar 1 monstro "Fera Cristalina" do seu Deck com a face para cima na sua Zona de Magias & Armadilhas como uma Magia Contínua.
+  ja: |-
+    「宝玉獣」モンスターにのみ装備可能。①：装備モンスターの攻撃力は８００アップする。②：このカードがフィールドから墓地へ送られた時に発動できる。デッキから「宝玉獣」モンスター１体を選んで永続魔法カード扱いで自分の魔法＆罠ゾーンに表側表示で置く。
+  ko: |-
+    "보옥수" 몬스터에만 장착 가능. ①: 장착 몬스터의 공격력은 800 올린다. ②: 이 카드가 필드에서 묘지로 보내졌을 때에 발동할 수 있다. 덱에서 "보옥수" 몬스터 1장을 골라 지속 마법 카드로 취급하고 자신의 마법 & 함정 존에 앞면 표시로 놓는다.
+  zh-TW:
+  zh-CN: |-
+    「宝玉兽」怪兽才能装备。①：装备怪兽的攻击力上升800。②：这张卡从场上送去墓地时才能发动。从卡组把1只「宝玉兽」怪兽当作永续魔法卡使用在自己的魔法与陷阱区域表侧表示放置。
+card_type: Spell
+property: Equip
+series:
+- Crystal
+images:
+- index: 1
+  image: CrystalRelease-SDCB-EN-C-1E.png
+sets:
+  en:
+  - set_number: DP07-EN019
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Super Rare
+  - set_number: LCGX-EN169
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: RYMP-EN054
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: LED2-EN044
+    set_name: 'Legendary Duelists: Ancient Millennium'
+    rarities:
+    - Common
+  - set_number: LDS1-EN107
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-ENF14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-EN025
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  de:
+  - set_number: DP07-DE019
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Super Rare
+  - set_number: LCGX-DE169
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: RYMP-DE054
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: LED2-DE044
+    set_name: 'Legendary Duelists: Ancient Millennium'
+    rarities:
+    - Common
+  - set_number: LDS1-DE107
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-DEF14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-DE025
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  es:
+  - set_number: DP07-SP019
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Super Rare
+  - set_number: RYMP-SP054
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: LED2-SP044
+    set_name: 'Legendary Duelists: Ancient Millennium'
+    rarities:
+    - Common
+  - set_number: LDS1-SP107
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-SPF14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-SP025
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  fr:
+  - set_number: DP07-FR019
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Super Rare
+  - set_number: RYMP-FR054
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: LED2-FR044
+    set_name: 'Legendary Duelists: Ancient Millennium'
+    rarities:
+    - Common
+  - set_number: LDS1-FR107
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-FRF14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-FR025
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  it:
+  - set_number: DP07-IT019
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Super Rare
+  - set_number: LCGX-IT169
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: RYMP-IT054
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: LED2-IT044
+    set_name: 'Legendary Duelists: Ancient Millennium'
+    rarities:
+    - Common
+  - set_number: LDS1-IT107
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-ITF14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-IT025
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  pt:
+  - set_number: LED2-PT044
+    set_name: 'Legendary Duelists: Ancient Millennium'
+    rarities:
+    - Common
+  - set_number: LDS1-PT107
+    set_name: 'Legendary Duelists: Season 1'
+    rarities:
+    - Common
+  - set_number: SGX1-PTF14
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SDCB-PT025
+    set_name: 'Structure Deck: Legend of the Crystal Beasts'
+    rarities:
+    - Common
+  ja:
+  - set_number: DP07-JP023
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Rare
+  - set_number: DP19-JP044
+    set_name: 'Duelist Pack: Legend Duelist 2'
+    rarities:
+    - Common
+  - set_number: SD44-JP025
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+  ko:
+  - set_number: DP07-KR023
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Rare
+  - set_number: DP19-KR044
+    set_name: 'Duelist Pack: Legend Duelist 2'
+    rarities:
+    - Common
+  - set_number: SD44-KR025
+    set_name: 'Structure Deck: Legend of the Crystals'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 509039
+master_duel_rarity: R

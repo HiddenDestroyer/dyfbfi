@@ -1,0 +1,249 @@
+konami_id: 5675
+password: 69279219
+name:
+  en: My Body as a Shield
+  de: Mein Körper als Schutzschild
+  es: Mi Cuerpo como Escudo
+  fr: Bouclier Humain
+  it: Il mio Corpo come Scudo
+  pt: O Meu Corpo como Escudo
+  ja: <ruby>我<rt>わ</rt></ruby>が<ruby>身<rt>み</rt></ruby>を<ruby>盾<rt>たて</rt></ruby>に
+  ja_romaji: Waga Mi o Tate ni
+  ko: 내몸을 방패로
+  ko_rr:
+  zh-TW: 我身作盾
+  zh-CN: 我身作盾
+text:
+  en: |-
+    When your opponent activates a Spell/Trap Card or monster effect that would destroy a monster(s) on the field: Pay 1500 LP; negate the activation, and if you do, destroy it.
+  de: |-
+    Wenn dein Gegner eine Zauber-/Fallenkarte oder einen Monstereffekt aktiviert, die oder der ein oder mehr Monster auf dem Spielfeld zerstören würde: Zahle 1500 LP; annulliere die Aktivierung und falls du dies tust, zerstöre sie oder es.
+  es: |-
+    Cuando tu adversario activa una Carta Mágica/de Trampa o un efecto de monstruo que destruiría uno o más monstruos en el Campo: paga 1500 LP; niega la activación y, si lo haces, destruye la carta.
+  fr: |-
+    Lorsque votre adversaire active une Carte Magie/Piège ou un effet de monstre qui va détruire un ou plusieurs monstres sur le Terrain : payez 1500 LP ; annulez l'activation, et si vous le faites, détruisez-la.
+  it: |-
+    Quando il tuo avversario attiva una Carta Magia/Trappola o l'effetto di un mostro che sta per distruggere uno o più mostri sul Terreno: paga 1500 LP; annulla l'attivazione e, se lo fai, distruggila.
+  pt: |-
+    Quando seu oponente ativar um Card de Magia/Armadilha ou efeito de monstro que destruiria um ou mais monstros no campo: pague 1500 PV; negue a ativação e, se isso acontecer, destrua-o.
+  ja: |-
+    １５００ライフポイントを払って発動する。相手が発動した「フィールド上のモンスターを破壊する効果」を持つカードの発動を無効にし破壊する。
+  ko: |-
+    ①: 필드의 몬스터를 파괴하는 몬스터의 효과 / 마법 / 함정 카드를 상대가 발동했을 때, 1500 LP를 지불하고 발동할 수 있다. 그 발동을 무효로 하고 파괴한다.
+  zh-TW: |-
+    可支付1500生命点数进行发动。使对手发动的持有「破坏场上怪兽效果」以及效果怪兽的效果、魔法、陷阱卡的发动无效并破坏。
+  zh-CN: |-
+    支付1500基本分发动。对方发动的持有「把场上的怪兽破坏的效果」的卡的发动无效并破坏。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: MyBodyasaShield-OP10-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR1-EN147
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: CP01-EN015
+    set_name: 'Champion Pack: Game One'
+    rarities:
+    - Common
+  - set_number: TU02-EN007
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Rare
+  - set_number: GLD3-EN041
+    set_name: Gold Series 3
+    rarities:
+    - Gold Rare
+  - set_number: LCYW-EN135
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: PGL2-EN074
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: OP10-EN021
+    set_name: OTS Tournament Pack 10
+    rarities:
+    - Common
+  - set_number: MFC-092
+    set_name: Magician's Force
+    rarities:
+    - Common
+  - set_number: DT05-EN041
+    set_name: Duel Terminal 5a
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: DR1-DE147
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: CP01-DE015
+    set_name: 'Champion Pack: Game One'
+    rarities:
+    - Common
+  - set_number: TU02-DE007
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Rare
+  - set_number: GLD3-DE041
+    set_name: Gold Series 3
+    rarities:
+    - Gold Rare
+  - set_number: LCYW-DE135
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: PGL2-DE074
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: OP10-DE021
+    set_name: OTS Tournament Pack 10
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP147
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: TU02-SP007
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Rare
+  - set_number: GLD3-SP041
+    set_name: Gold Series 3
+    rarities:
+    - Gold Rare
+  - set_number: LCYW-SP135
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: PGL2-SP074
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: OP10-SP021
+    set_name: OTS Tournament Pack 10
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR147
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: CP01-FR015
+    set_name: 'Champion Pack: Game One'
+    rarities:
+    - Common
+  - set_number: TU02-FR007
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Rare
+  - set_number: GLD3-FR041
+    set_name: Gold Series 3
+    rarities:
+    - Gold Rare
+  - set_number: LCYW-FR135
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: PGL2-FR074
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: OP10-FR021
+    set_name: OTS Tournament Pack 10
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT147
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: CP01-IT015
+    set_name: 'Champion Pack: Game One'
+    rarities:
+    - Common
+  - set_number: TU02-IT007
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Rare
+  - set_number: GLD3-IT041
+    set_name: Gold Series 3
+    rarities:
+    - Gold Rare
+  - set_number: LCYW-IT135
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: PGL2-IT074
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: OP10-IT021
+    set_name: OTS Tournament Pack 10
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT147
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: PGL2-PT074
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: OP10-PT021
+    set_name: OTS Tournament Pack 10
+    rarities:
+    - Common
+  ja:
+  - set_number: 303-038
+    set_name: Champion of Black Magic
+    rarities:
+    - Common
+  - set_number: EE1-JP147
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: DT09-JP041
+    set_name: Duel Terminal - Vylon Descends!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  ko:
+  - set_number: MFC-KR092
+    set_name: Magician's Force
+    rarities:
+    - Common
+  - set_number: HGP1-KR147
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: ESP2-KR040
+    set_name: Expansion Pack Vol.2
+    rarities:
+    - Common
+  - set_number: MFC-KRPR1
+    set_name: Magician's Force promotional cards
+    rarities:
+    - Secret Rare
+  - set_number: SYP3-KR091
+    set_name: 'Synergy Pack 03: Heroes Universe'
+    rarities:
+    - Normal Parallel Rare
+    - Secret Rare
+  zh-TW:
+  - set_number: SP02-TC045
+    set_name: Starter Pack Volume 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 7496
+master_duel_rarity: R

@@ -1,0 +1,91 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7138
+password: 68875140
+name:
+  en: Hard-sellin' Goblin
+  de: Hart feilschender Goblin
+  es: Buen Vendedor Goblin
+  fr: Vendeur Gobelin Agressif
+  it: Venditore Goblin
+  pt: Goblin Vendedor
+  ja: <ruby>押<rt>お</rt></ruby>し<ruby>売<rt>う</rt></ruby>りゴブリン
+  ja_romaji: Oshiuri Goburin
+  ko: 강매 고블린
+  ko_rr:
+  zh-TW: 推銷員格布林
+  zh-CN: 格布林推销员
+text:
+  en: |-
+    Each time a monster you control inflicts Battle Damage to your opponent, return 1 card in your opponent's Spell & Trap Card Zone to its owner's hand.
+  de: |-
+    Jedes Mal, wenn ein Monster, das du kontrollierst, deinem Gegner Kampfschaden zufügt, gib 1 Karte in der Zauber- & Fallenkartenzone deines Gegners auf die Hand ihres Besitzers zurück.
+  es: |-
+    Cada vez que un monstruo que tú controles inflige daño de batalla a tu adversario, regresa 1 carta en su Zona de Cartas Mágicas y de Trampa a la mano de su dueño.
+  fr: |-
+    À chaque fois qu'un monstre que vous contrôlez inflige des dommages de combat à votre adversaire, retournez 1 carte de la Zone Carte Magie & Piège de votre adversaire dans la main de son propriétaire.
+  it: |-
+    Ogni volta che un mostro che controlli infligge danno da combattimento al tuo avversario, fai ritornare 1 carta nella Zona Carte Magia & Trappola in mano al suo proprietario.
+  pt:
+  ja: |-
+    自分フィールド上のモンスターが相手ライフに戦闘ダメージを与えた時、相手の魔法＆罠カードゾーンのカード１枚を選択して持ち主の手札に戻す。
+  ko: |-
+    자신 필드 위의 몬스터가 상대 라이프에 전투 데미지를 주었을 때, 상대의 마법 & 함정 카드 존의 카드 1장을 선택하고 주인의 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    自己场上的怪兽给与对方基本分战斗伤害时，选择对方的魔法与陷阱卡区域的1张卡回到持有者手卡。
+card_type: Trap
+property: Continuous
+series:
+- Goblin
+images:
+- index: 1
+  image: HardsellinGoblin-FOTB-EN-C-UE.jpg
+sets:
+  en:
+  - set_number: FOTB-EN056
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  de:
+  - set_number: FOTB-DE056
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  es:
+  - set_number: FOTB-SP056
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  fr:
+  - set_number: FOTB-FR056
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  it:
+  - set_number: FOTB-IT056
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  ja:
+  - set_number: FOTB-JP056
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DE01-JP156
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: FOTB-KR056
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: PC02-KR079
+    set_name: Precious Pack Volume 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 506029
+master_duel_rarity: N

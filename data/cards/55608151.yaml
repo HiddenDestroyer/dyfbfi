@@ -1,0 +1,147 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4892
+password: 55608151
+name:
+  en: Gryphon Wing
+  de: Greifenschwinge
+  es: Ala de Grifo
+  fr: Aile de Gryphon
+  it: Ali di Grifone
+  pt: Asa de Grifo
+  ja: グリフォンの<ruby>翼<rt>つばさ</rt></ruby>
+  ja_romaji: Gurifon no Tsubasa
+  ko: 그리폰의 날개
+  ko_rr:
+  zh-TW: 獅鷲之翼
+  zh-CN: 狮鹫之翼
+text:
+  en: |-
+    When your opponent activates "Harpie's Feather Duster": Negate its effect, and if you do, destroy all Spells and Traps your opponent controls.
+  de: |-
+    Wenn dein Gegner „Harpyien-Flederwisch“ aktiviert: Annulliere seinen Effekt und falls du dies tust, zerstöre alle Zauber und Fallen, die dein Gegner kontrolliert.
+  es: |-
+    Cuando tu adversario activa "Polvo de Pluma de Arpía": niega su efecto y, si lo haces, destruye todas las Mágicas y Trampas que controle tu adversario.
+  fr: |-
+    Lorsque votre adversaire active "Le Plumeau de Dame Harpie" : annulez son effet, et si vous le faites, détruisez toutes les Magies/Pièges contrôlés par votre adversaire.
+  it: |-
+    Quando il tuo avversario attiva "Spolverino dell'Arpia": annulla il suo effetto e, se lo fai, distruggi tutte le Magie e Trappole controllate dal tuo avversario.
+  pt: |-
+    Quando seu oponente ativar "Espanador de Penas da Harpia": negue seu efeito e, se isso acontecer, destrua todas as Magias e Armadilhas que seu oponente controla.
+  ja: |-
+    ①：相手が「ハーピィの羽根帚」を発動した時に発動できる。その効果を無効にし、相手フィールドの魔法・罠カードを全て破壊する。
+  ko: |-
+    ①: 상대가 "해피의 깃털"을 발동했을 때에 발동할 수 있다. 그 효과를 무효로 하고, 상대 필드의 마법 / 함정 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：对方把「鹰身女妖的羽毛扫」发动时才能发动。那个效果无效，对方场上的魔法·陷阱卡全部破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: GryphonWing-OP15-EN-C-UE.png
+sets:
+  en:
+  - set_number: LCJW-EN110
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP15-EN013
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  - set_number: SDP-050
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Super Rare
+  de:
+  - set_number: SDP-G050
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Super Rare
+  - set_number: LCJW-DE110
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP15-DE013
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  es:
+  - set_number: BIP-S050
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Super Rare
+  - set_number: LCJW-SP110
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP15-SP013
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  fr:
+  - set_number: DDP-F050
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Super Rare
+  - set_number: LCJW-FR110
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP15-FR013
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  it:
+  - set_number: MIP-I050
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Super Rare
+  - set_number: LCJW-IT110
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP15-IT013
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  pt:
+  - set_number: DIP-P050
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Super Rare
+  - set_number: LCJW-PT110
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: OP15-PT013
+    set_name: OTS Tournament Pack 15
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Booster 7
+    rarities:
+    - Common
+  - set_number: ME-82
+    set_name: Metal Raiders (Japanese)
+    rarities:
+    - Common
+  - set_number: AT09-JP008
+    set_name: Advanced Tournament Pack 2015 Vol.1
+    rarities:
+    - Common
+  ko:
+  - set_number: SDP-KR050
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Super Rare
+  - set_number: AE07-KR024
+    set_name: Advanced Event Pack 2015 Vol.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 95
+master_duel_rarity: N

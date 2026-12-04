@@ -1,0 +1,118 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 22161
+password: 27285068
+name:
+  en: Theorealize Liberation
+  de: Theorealisier-Befreiung
+  es: Teoresaber Liberación
+  fr: Théoréalisation Libérée
+  it: Teorealizzare Liberazione
+  pt: Teorealizar Liberação
+  ja: <ruby>開闢なる予幻視<rt>テオリアライズ・リベレーション</rt></ruby>
+  ja_romaji: Teoriaraizu Riberēshon
+  ko: 테오리얼라이즈 리버레이션
+  ko_rr:
+  zh-TW: 開闢預幻視
+  zh-CN: 开辟预幻视
+text:
+  en: |-
+    If you control "Medius the Pure": Add to your hand or Special Summon 1 monster with 300 ATK/200 DEF from your Deck. During your Main Phase: You can banish this card from your GY, then target 1 face-up monster you control; it is treated as a Tuner this turn. You can only use each effect of "Theorealize Liberation" once per turn.
+  de: |-
+    Falls du „Medius der Reine“ kontrollierst: Füge deiner Hand 1 Monster mit 300 ATK/200 DEF von deinem Deck hinzu oder beschwöre es als Spezialbeschwörung. Während deiner Main Phase: Du kannst diese Karte von deinem Friedhof verbannen und dann 1 offenes Monster wählen, das du kontrollierst; es wird in diesem Spielzug als Empfänger behandelt. Du kannst jeden Effekt von „Theorealisier-Befreiung“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Si controlas "Medius el Puro": añade a tu mano o Invoca de Modo Especial, desde tu Deck, 1 monstruo con 300 ATK/200 DEF. Durante tu Main Phase: puedes desterrar esta carta en tu Cementerio, y después selecciona 1 monstruo boca arriba que controles; éste se trata como un Cantante este turno. Sólo puedes usar cada efecto de "Teoresaber Liberación" una vez por turno.
+  fr: |-
+    Si vous contrôlez "Medius le Pur" : ajoutez à votre main ou Invoquez Spécialement 1 monstre avec 300 ATK/200 DEF depuis votre Deck. Durant votre Main Phase : vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez 1 monstre face recto que vous contrôlez ; ce tour, il est traité comme Syntoniseur. Vous ne pouvez utiliser chaque effet de "Théoréalisation Libérée" qu'une fois par tour.
+  it: |-
+    Se controlli "Medius il Puro": aggiungi alla tua mano o Evoca Specialmente 1 mostro con 300 ATK/200 DEF dal tuo Deck. Durante la tua Main Phase: puoi bandire questa carta dal tuo Cimitero, poi scegliere come bersaglio 1 mostro scoperto che controlli; esso viene considerato come un Tuner in questo turno. Puoi utilizzare ogni effetto di "Teorealizzare Liberazione" una sola volta per turno.
+  pt: |-
+    Se você controlar "Medius, o Puro": adicione à sua mão ou Invoque por Invocação-Especial 1 monstro com 300 ATK/200 DEF do seu Deck. Durante sua Fase Principal: você pode banir este card do seu Cemitério e, depois, escolha 1 monstro com a face para cima que você controla; ele é considerado como um Regulador neste turno. Você só pode usar cada efeito de "Teorealizar Liberação" uma vez por turno.
+  ja: |-
+    このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドに「無垢なる者 メディウス」が存在する場合に発動できる。デッキから攻撃力３００／守備力２００のモンスター１体を選び、手札に加えるか特殊召喚する。②：自分メインフェイズに墓地のこのカードを除外し、自分フィールドの表側表示モンスター１体を対象として発動できる。このターン、そのモンスターをチューナーとして扱う。
+  ko: |-
+    이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. ①: 자신 필드에 "무구한 자 메디우스"가 존재할 경우에 발동할 수 있다. 덱에서 공격력 300 / 수비력 200 의 몬스터 1장을 고르고, 패에 넣거나 특수 소환한다. ②: 자신 메인 페이즈에 묘지의 이 카드를 제외하고, 자신 필드의 앞면 표시 몬스터 1장을 대상으로 하여 발동할 수 있다. 이 턴에, 그 몬스터를 튜너로 취급한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的①②效果1回合仅可各使用1次。①：自己场上存在“无垢者 墨迪乌斯”的情况下可以发动。从牌组挑选1只攻击力300/守备力200的怪兽，加入手牌或特殊召唤。②：在自己的主要阶段将墓地的此卡除外，以自己场上的1只表侧表示怪兽为对象可以发动。此回合，将该怪兽视为协调。
+card_type: Spell
+property: Quick-Play
+series:
+- Theorealize
+images:
+- index: 1
+  image: TheorealizeLiberation-BLGG-EN-UR-1E.png
+sets:
+  en:
+  - set_number: BPRO-EN058
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  - set_number: BLGG-EN129
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: BPRO-DE058
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  - set_number: BLGG-DE129
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: BPRO-SP058
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  - set_number: BLGG-SP129
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: BPRO-FR058
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  - set_number: BLGG-FR129
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: BPRO-IT058
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  - set_number: BLGG-IT129
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: BPRO-PT058
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  - set_number: BLGG-PT129
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: BPRO-JP058
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  ko:
+  - set_number: BPRO-KR058
+    set_name: Burst Protocol
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: BPRO-SC058
+    set_name: Burst Protocol
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1152164
+master_duel_rarity: SR

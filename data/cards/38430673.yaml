@@ -1,0 +1,185 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6670
+password: 38430673
+name:
+  en: Grand Convergence
+  de: Große Annäherung
+  es: Gran Convergencia
+  fr: Convergence Majeure
+  it: Grande Convergenza
+  pt: Grã-Convergência
+  ja: グランドクロス
+  ja_romaji: Gurando Kurosu
+  ko: 그랜드 크로스
+  ko_rr:
+  zh-TW: 大十字
+  zh-CN: 大十字
+text:
+  en: |-
+    If you control "Macro Cosmos": Inflict 300 damage to your opponent, and if you do, destroy all monsters on the field.
+  de: |-
+    Falls du „Makrokosmos“ kontrollierst: Füge deinem Gegner 300 Schaden zu und falls du dies tust, zerstöre alle Monster auf dem Spielfeld.
+  es: |-
+    Si controlas "Macro Cosmos": inflige 300 puntos de daño a tu adversario y, si lo haces, destruye todos los monstruos en el Campo.
+  fr: |-
+    Si vous contrôlez "Macro Cosmos" : infligez 300 points de dommages à votre adversaire, et si vous le faites, détruisez tous les monstres sur le Terrain.
+  it: |-
+    Se controlli "Macro Cosmo": infliggi 300 danni al tuo avversario e, se lo fai, distruggi tutti i mostri sul Terreno.
+  pt: |-
+    Se você controlar "Macrocosmo": cause 300 de dano ao seu oponente e, se isso acontecer, destrua todos os monstros no campo.
+  ja: |-
+    自分フィールド上に「マクロコスモス」が存在する時に発動する事ができる。相手ライフに３００ポイントダメージを与え、フィールド上のモンスターを全て破壊する。
+  ko: |-
+    자신 필드 위에 "매크로 코스모스"가 존재할 때 발동할 수 있다. 상대 라이프에 300 포인트 데미지를 주고, 필드 위의 몬스터를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上存在“宏观宇宙”的情况下可以发动。给予对手300伤害，场上存在怪兽的情况下，将其全部破坏。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: GrandConvergence-LART-EN-UR-LE.png
+  illustration: GrandConvergence-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: GrandConvergence-SGX3-EN-C-1E.png
+  illustration: GrandConvergence-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: EOJ-EN046
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: LCGX-EN214
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-EN080
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: SGX3-ENF16
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: LART-EN062
+    set_name: The Lost Art Promotion 2023 I
+    rarities:
+    - Ultra Rare
+  - set_number: DR04-EN226
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Rare
+  de:
+  - set_number: EOJ-DE046
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: LCGX-DE214
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-DE080
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: SGX3-DEF16
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: LART-DE062
+    set_name: The Lost Art Promotion 2023 I
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: EOJ-SP046
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: RYMP-SP080
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: SGX3-SPF16
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: LART-SP062
+    set_name: The Lost Art Promotion 2023 I
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: EOJ-FR046
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: RYMP-FR080
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: SGX3-FRF16
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: LART-FR062
+    set_name: The Lost Art Promotion 2023 I
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: EOJ-IT046
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: LCGX-IT214
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: RYMP-IT080
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: SGX3-ITF16
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: LART-IT062
+    set_name: The Lost Art Promotion 2023 I
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: SGX3-PTF16
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: LART-PT062
+    set_name: The Lost Art Promotion 2023 I
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: EOJ-JP046
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: EE04-JP226
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Rare
+  ko:
+  - set_number: EOJ-KR046
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: HGP4-KR226
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: NE03-SC054
+    set_name: 'Nature Pack: Righteous Warriors'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 16445
+master_duel_rarity: N

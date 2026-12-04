@@ -1,0 +1,98 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 20793
+password: 39881252
+name:
+  en: Play the Diabell
+  de: Diabell spielen
+  es: Arruina Diabell
+  fr: Jouer la Diabell
+  it: Fare il Diabell
+  pt: Contra Diabell
+  ja: プレイ・ザ・ディアベル
+  ja_romaji: Purei Za Diaberu
+  ko: 프레이 더 디아벨
+  ko_rr:
+  zh-TW: 興妖迪亞貝爾
+  zh-CN: 兴妖迪亚贝尔
+text:
+  en: |-
+    If a Spell/Trap(s) is sent to the GY to activate a card or effect: Send 1 Illusion or Spellcaster monster from your hand, Deck, or Extra Deck to the GY. During your Main Phase: You can banish 3 Spells/Traps from your GY, including this card; Special Summon 1 "Diabell" monster from your hand or GY. You can only use each effect of "Play the Diabell" once per turn.
+  de: |-
+    Falls ein/e oder mehr Zauber/Fallen auf den Friedhof gelegt werden, um eine Karte oder einen Effekt zu aktivieren: Lege 1 Illusion- oder Hexer-Monster von deiner Hand, deinem Deck oder deinem Extra Deck auf den Friedhof. Während deiner Main Phase: Du kannst 3 Zauber/Fallen von deinem Friedhof verbannen, darunter diese Karte; beschwöre 1 „Diabell“-Monster als Spezialbeschwörung von deiner Hand oder deinem Friedhof. Du kannst jeden Effekt von „Diabell spielen“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Si una o más Mágicas/Trampas son mandadas al Cementerio para activar una carta o efecto: manda al Cementerio 1 monstruo Ilusión o Lanzador de Conjuros en tu mano, Deck o Deck Extra. Durante tu Main Phase: puedes desterrar 3 Mágicas/Trampas en tu Cementerio, incluyendo esta carta; Invoca de Modo Especial, desde tu mano o Cementerio, 1 monstruo "Diabell". Sólo puedes usar cada efecto de "Arruina Diabell" una vez por turno.
+  fr: |-
+    Si un ou plusieurs Magies/Pièges sont envoyés au Cimetière pour activer une carte ou un effet : envoyez 1 monstre Illusion ou Magicien depuis votre main, Deck ou Extra Deck au Cimetière. Durant votre Main Phase : vous pouvez bannir 3 Magies/Pièges (cette carte incluse) depuis votre Cimetière ; Invoquez Spécialement 1 monstre "Diabell" depuis votre main ou Cimetière. Vous ne pouvez utiliser chaque effet de "Jouer la Diabell" qu'une fois par tour.
+  it: |-
+    Se una o più Magie/Trappole vengono mandate al Cimitero per attivare una carta o un effetto: manda 1 mostro Illusione o Incantatore dalla tua mano, Deck o Extra Deck al Cimitero. Durante la tua Main Phase: puoi bandire 3 Magie/Trappole dal tuo Cimitero, compresa questa carta; Evoca Specialmente 1 mostro "Diabell" dalla tua mano o Cimitero. Puoi utilizzare ogni effetto di "Fare il Diabell" una sola volta per turno.
+  pt: |-
+    Se uma ou mais Magias/Armadilhas forem enviadas para o Cemitério para ativar um card ou efeito: envie 1 monstro Ilusão ou Mago da sua mão, do Deck ou do Deck Adicional para o Cemitério. Durante sua Fase Principal: você pode banir 3 Magias/Armadilhas do seu Cemitério, incluindo este card; Invoque por Invocação-Especial 1 monstro "Diabell" da sua mão ou do Cemitério. Você só pode usar cada efeito de "Contra Diabell" uma vez por turno.
+  ja: |-
+    このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：魔法・罠カードがカードの効果を発動するために墓地へ送られた場合に発動できる。手札・デッキ・ＥＸデッキから幻想魔族・魔法使い族モンスター１体を墓地へ送る。②：自分メインフェイズに、自分の墓地からこのカードを含む魔法・罠カード３枚を除外して発動できる。自分の手札・墓地から「ディアベル」モンスター１体を特殊召喚する。
+  ko: |-
+    이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. ①: 마법 / 함정 카드가 카드의 효과를 발동하기 위해 묘지로 보내졌을 경우에 발동할 수 있다. 패 / 덱 / 엑스트라 덱에서 환상마족 / 마법사족 몬스터 1장을 묘지로 보낸다. ②: 자신 메인 페이즈에, 자신 묘지에서 이 카드를 포함하는 마법 / 함정 카드 3장을 제외하고 발동할 수 있다. 자신의 패 / 묘지에서 "디아벨" 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的①②效果1回合仅可各使用1次。①：有魔法・陷阱卡为发动卡的效果被送至墓地的情况下可以发动。从手牌・牌组・额外牌组将1只幻想魔族・魔法师族怪兽送至墓地。②：在自己的主要阶段，从自己墓地将包含此卡在内的3张魔法・陷阱卡除外可以发动。从自己手牌・墓地将1只“迪亚贝尔”怪兽特殊召唤。
+card_type: Spell
+property: Quick-Play
+series:
+- Diabell
+images:
+- index: 1
+  image: PlaytheDiabell-SUDA-EN-C-1E.png
+sets:
+  en:
+  - set_number: SUDA-EN056
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: SUDA-DE056
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  es:
+  - set_number: SUDA-SP056
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  fr:
+  - set_number: SUDA-FR056
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  it:
+  - set_number: SUDA-IT056
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  pt:
+  - set_number: SUDA-PT056
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  ja:
+  - set_number: SUDA-JP056
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  - set_number: CF02-JP061
+    set_name: 'Complete File: Seeker of Sinful Spoils'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: SUDA-KR056
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SUDA-SC056
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1085770
+master_duel_rarity: SR

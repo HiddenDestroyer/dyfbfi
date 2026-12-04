@@ -1,0 +1,144 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6346
+password: 98792570
+name:
+  en: Gift of the Martyr
+  de: Geschenk des Märtyrers
+  es: Don del Mártir
+  fr: Don du Martyre
+  it: Dono del Martirio
+  pt: Prenda do Mártir
+  ja: <ruby>受<rt>う</rt></ruby>け<ruby>継<rt>つ</rt></ruby>がれる<ruby>力<rt>ちから</rt></ruby>
+  ja_romaji: Uketsugareru Chikara
+  ko: 물려받은 힘
+  ko_rr:
+  zh-TW: 繼承之力
+  zh-CN: 继承之力
+text:
+  en: |-
+    Send 1 monster you control to the GY, then target 1 face-up monster you control; it gains ATK equal to the original ATK of the sent monster until the end of this turn.
+  de: |-
+    Lege 1 Monster, das du kontrollierst, auf den Friedhof und wähle dann 1 offenes Monster, das du kontrollierst; es erhält bis zum Ende dieses Spielzugs ATK in Höhe der Grund-ATK des gelegten Monsters.
+  es: |-
+    Manda al Cementerio 1 monstruo que controles, y después selecciona 1 monstruo boca arriba que controles; hasta el final de este turno, éste gana ATK igual al ATK original del monstruo mandado.
+  fr: |-
+    Envoyez 1 monstre que vous contrôlez au Cimetière, puis ciblez 1 monstre face recto que vous contrôlez ; jusqu'à la fin de ce tour, il gagne une ATK égale à l'ATK d'origine du monstre envoyé.
+  it: |-
+    Manda 1 mostro che controlli al Cimitero, poi scegli come bersaglio 1 mostro scoperto che controlli; esso guadagna ATK pari all'ATK originale del mostro mandato fino alla fine di questo turno.
+  pt: |-
+    Envie 1 monstro que você controla para o Cemitério e, depois, escolha 1 monstro com a face para cima que você controla; até o final deste turno, ele ganha ATK igual ao ATK original do monstro enviado.
+  ja: |-
+    自分フィールド上のモンスター１体を墓地に送る。自分フィールド上のモンスター１体を選択する。選択したモンスター１体の攻撃力は、発動ターンのエンドフェイズまで墓地に送ったモンスターカードの攻撃力分アップする。
+  ko: |-
+    자신 필드 위의 몬스터 1장을 묘지로 보낸다. 자신 필드 위의 몬스터 1장을 선택한다. 선택한 몬스터 1장의 공격력은, 발동 턴의 엔드 페이즈까지 묘지로 보낸 몬스터 카드의 공격력만큼 올린다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上1只怪兽送去墓地。选择自己场上1只怪兽。选择的1只怪兽的攻击力直到发动回合的结束阶段上升送去墓地的怪兽卡的攻击力数值。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: GiftoftheMartyr-EE3-JP-C.jpg
+  illustration: GiftoftheMartyr-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: GiftoftheMartyr-SBC1-EN-C-1E.png
+  illustration: GiftoftheMartyr-OW.png
+sets:
+  en:
+  - set_number: TLM-EN039
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-EN219
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBC1-ENE13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: TLM-DE039
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-DE219
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBC1-DEE13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: TLM-SP039
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-SP219
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBC1-SPE13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: TLM-FR039
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-FR219
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBC1-FRE13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: TLM-IT039
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-IT219
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  - set_number: SBC1-ITE13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: TLM-PT039
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: SBC1-PTE13
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: TLM-JP039
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: EE3-JP219
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: TLM-KR039
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: HGP3-KR219
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 16622
+master_duel_rarity: N

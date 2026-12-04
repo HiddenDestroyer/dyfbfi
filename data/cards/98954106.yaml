@@ -1,0 +1,259 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 11749
+password: 98954106
+name:
+  en: Jar of Avarice
+  de: Krug der Trägheit
+  es: Tarro de la Avaricia
+  fr: Jarre d'Avarice
+  it: Anfora dell'Avarizia
+  pt: Jarra da Avarice
+  ja: <ruby>貪<rt>どん</rt></ruby><ruby>欲<rt>よく</rt></ruby>な<ruby>瓶<rt>かめ</rt></ruby>
+  ja_romaji: Don'yoku na Kame
+  ko: 탐욕의 단지
+  ko_rr:
+  zh-TW: 貪欲之瓶
+  zh-CN: 贪欲之瓶
+text:
+  en: |-
+    Target 5 cards in your GY, except "Jar of Avarice"; shuffle all 5 into the Deck, then draw 1 card. You can only activate 1 "Jar of Avarice" per turn.
+  de: |-
+    Wähle 5 Karten in deinem Friedhof, außer „Krug der Trägheit“; mische alle 5 ins Deck, dann ziehe 1 Karte. Du kannst nur 1 „Krug der Trägheit“ pro Spielzug aktivieren.
+  es: |-
+    Selecciona 5 cartas en tu Cementerio, excepto "Tarro de la Avaricia"; baraja las 5 al Deck, y después roba 1 carta. Sólo puedes activar 1 "Tarro de la Avaricia" por turno.
+  fr: |-
+    Ciblez 5 cartes ("Jarre d'Avarice" exclu) dans votre Cimetière ; mélangez-les toutes les 5 dans le Deck, puis piochez 1 carte. Vous ne pouvez activer qu'1 "Jarre d'Avarice" par tour.
+  it: |-
+    Scegli come bersaglio 5 carte nel tuo Cimitero, eccetto "Anfora dell'Avarizia"; mischiale tutte e 5 nel Deck, poi pesca 1 carta. Puoi attivare solo 1 "Anfora dell'Avarizia" per turno.
+  pt: |-
+    Escolha 5 cards no seu Cemitério, exceto "Jarra da Avarice"; embaralhe todos os 5 no Deck e, depois, compre 1 card. Você só pode ativar 1 "Jarra da Avarice" por turno.
+  ja: |-
+    「貪欲な瓶」は１ターンに１枚しか発動できない。①：「貪欲な瓶」以外の自分の墓地のカード５枚を対象として発動できる。そのカード５枚をデッキに加えてシャッフルする。その後、自分はデッキから１枚ドローする。
+  ko: |-
+    "탐욕의 단지"는 1턴에 1장밖에 발동할 수 없다. ①: "탐욕의 단지" 이외의 자신 묘지의 카드 5장을 대상으로 하고 발동할 수 있다. 그 카드 5장을 덱에 넣고 셔플한다. 그 후, 자신은 덱에서 1장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：以“贪欲之瓶”以外的、自己墓地的5张卡为对象可以发动。将该5张卡放回牌组。然后，自己抽1张。
+card_type: Trap
+property: Normal
+series:
+- Greed
+images:
+- index: 1
+  image: JarofAvarice-SGX1-EN-C-1E.png
+sets:
+  en:
+  - set_number: CROS-EN074
+    set_name: Crossed Souls
+    rarities:
+    - Secret Rare
+  - set_number: MP16-EN033
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-ENK38
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SR03-EN033
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: YS17-EN032
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: SS03-ENV02
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-ENE20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: 26DE-ENB20
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: CROS-DE074
+    set_name: Crossed Souls
+    rarities:
+    - Secret Rare
+  - set_number: MP16-DE033
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-DEK38
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SR03-DE033
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: YS17-DE032
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: SS03-DEV02
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-DEE20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: 26DE-DEB20
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: CROS-SP074
+    set_name: Crossed Souls
+    rarities:
+    - Secret Rare
+  - set_number: MP16-SP033
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-SPK38
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SR03-SP033
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: YS17-SP032
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: SS03-SPV02
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-SPE20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: 26DE-SPB20
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: CROS-FR074
+    set_name: Crossed Souls
+    rarities:
+    - Secret Rare
+  - set_number: MP16-FR033
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-FRK38
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SR03-FR033
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: YS17-FR032
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: SS03-FRV02
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-FRE20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: 26DE-FRB20
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: CROS-IT074
+    set_name: Crossed Souls
+    rarities:
+    - Secret Rare
+  - set_number: MP16-IT033
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-ITK38
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SR03-IT033
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: YS17-IT032
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: SS03-ITV02
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-ITE20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: 26DE-ITB20
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: CROS-PT074
+    set_name: Crossed Souls
+    rarities:
+    - Secret Rare
+  - set_number: MP16-PT033
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-PTK38
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SR03-PT033
+    set_name: Machine Reactor Structure Deck
+    rarities:
+    - Common
+  - set_number: YS17-PT032
+    set_name: 'Starter Deck: Link Strike'
+    rarities:
+    - Common
+  - set_number: SS03-PTV02
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-PTE20
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: CROS-JP074
+    set_name: Crossed Souls
+    rarities:
+    - Rare
+  ko:
+  - set_number: CROS-KR074
+    set_name: Crossed Souls
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: SGP1-SC071
+    set_name: Time Leap Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 143165
+master_duel_rarity: SR

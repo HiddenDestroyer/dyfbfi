@@ -1,0 +1,95 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6942
+password: 84361420
+name:
+  en: Edge Hammer
+  de: Kantenhammer
+  es: Martillo del Filo
+  fr: Tête de Marteau
+  it: Martello Edge
+  pt: Martelo do Edge
+  ja: エッジ・ハンマー
+  ja_romaji: Ejji Hanmā
+  ko: 에지 해머
+  ko_rr:
+  zh-TW: 鋒利之錘
+  zh-CN: 锋利之锤
+text:
+  en: |-
+    Tribute 1 "Elemental HERO Bladedge" to target 1 monster your opponent controls; destroy that target and inflict damage to your opponent equal to that target's original ATK.
+  de: |-
+    Biete 1 „Elementar-HELD Bladedge“ als Tribut an, um 1 Monster zu wählen, das dein Gegner kontrolliert; zerstöre das gewählte Ziel und füge deinem Gegner Schaden in Höhe der Grund-ATK des gewählten Ziels zu.
+  es: |-
+    Sacrifica 1 "HÉROE Elemental Bladedge". Destruye 1 monstruo controlado por tu adversario, e inflige daño a tu adversario igual al ATK original de ese monstruo.
+  fr: |-
+    Sacrifiez 1 "Tranchant, HÉROS Élémentaire". Détruisez 1 monstre contrôlé par votre adversaire, et infligez à votre adversaire des dommages égaux à l'ATK d'origine de ce monstre.
+  it: |-
+    Offri come Tributo 1 "Bladedge EROE Elementale" per scegliere come bersaglio 1 mostro controllato dal tuo avversario; distruggi quel bersaglio, e infliggi danni al tuo avversario pari all'ATK originale di quel bersaglio.
+  pt:
+  ja: |-
+    自分フィールド上に存在する「Ｅ・ＨＥＲＯ エッジマン」１体を生け贄に捧げる。相手フィールド上に存在するモンスター１体を破壊し、そのモンスターの元々の攻撃力分のダメージを相手ライフに与える。
+  ko: |-
+    자신 필드 위에 존재하는 "엘리멘틀 히어로 에지맨" 1장을 제물로 바친다. 상대 필드 위에 존재하는 몬스터 1장을 파괴하고, 그 몬스터의 원래 공격력만큼의 데미지를 상대 라이프에 준다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上存在的1只「元素英雄 金刃侠」作为祭品。对方场上存在的1只怪兽破坏，给与对方基本分那只怪兽的原本攻击力数值的伤害。
+card_type: Trap
+property: Normal
+series:
+- Signature move
+images:
+- index: 1
+  image: EdgeHammer-LCGX-EN-C-1E.png
+sets:
+  en:
+  - set_number: DP03-EN029
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Super Rare
+  - set_number: LCGX-EN113
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  de:
+  - set_number: DP03-DE029
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Super Rare
+  - set_number: LCGX-DE113
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  es:
+  - set_number: DP03-SP029
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: DP03-FR029
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Super Rare
+  it:
+  - set_number: DP03-IT029
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Super Rare
+  - set_number: LCGX-IT113
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  ja:
+  - set_number: DP03-JP029
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Super Rare
+  ko:
+  - set_number: DP03-KR029
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 20647
+master_duel_rarity: R

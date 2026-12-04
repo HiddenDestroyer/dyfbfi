@@ -1,0 +1,109 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 9935
+password: 30600344
+name:
+  en: Xyz Burst
+  de: Xyz-Ausbruch
+  es: Ráfaga Xyz
+  fr: Impact Xyz
+  it: Esplosione Xyz
+  pt: Explosão Xyz
+  ja: エクシーズ・バースト
+  ja_romaji: Ekushīzu Bāsuto
+  ko: 엑시즈 버스트
+  ko_rr:
+  zh-TW: 超量爆發
+  zh-CN: 超量爆发
+text:
+  en: |-
+    If you control a Rank 6 or higher Xyz Monster: Destroy all Set cards your opponent controls.
+  de: |-
+    Falls du ein Xyz-Monster des Ranges 6 oder höher kontrollierst: Zerstöre alle gesetzten Karten, die dein Gegner kontrolliert.
+  es: |-
+    Si controlas un Monstruo Xyz de Rango 6 o mayor: destruye todas las cartas Colocadas que controle tu adversario.
+  fr: |-
+    Si vous contrôlez un Monstre Xyz de min. Rang 6 : détruisez toutes les cartes Posées contrôlées par votre adversaire.
+  it: |-
+    Se tu controlli un Mostro Xyz di Rango 6 o superiore: distruggi tutte le carte Posizionate controllate dal tuo avversario.
+  pt: |-
+    Se você controlar um Monstro Xyz de Classe 6 ou mais: destrua todos os cards Baixados que seu oponente controla.
+  ja: |-
+    自分フィールド上にランク６以上のエクシーズモンスターが存在する場合に発動できる。相手フィールド上にセットされたカードを全て破壊する。
+  ko: |-
+    자신 필드 위에 랭크 6 이상의 엑시즈 몬스터가 존재할 경우에 발동할 수 있다. 상대 필드 위에 세트된 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有6阶以上的XYZ怪兽存在的场合才能发动。对方场上盖放的卡全部破坏。
+card_type: Spell
+property: Normal
+series:
+- Xyz
+images:
+- index: 1
+  image: XyzBurst-GFTP-EN-UR-1E.png
+sets:
+  en:
+  - set_number: ORCS-EN061
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: GFTP-EN116
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: ORCS-DE061
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: GFTP-DE116
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: ORCS-SP061
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: GFTP-SP116
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: ORCS-FR061
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: GFTP-FR116
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: ORCS-IT061
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: GFTP-IT116
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: GFTP-PT116
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: ORCS-JP061
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  ko:
+  - set_number: ORCS-KR061
+    set_name: Order of Chaos
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 194576
+master_duel_rarity: N

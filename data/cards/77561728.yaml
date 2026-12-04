@@ -1,0 +1,147 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5546
+password: 77561728
+name:
+  en: Disturbance Strategy
+  de: Strategie der Störung
+  es: Estrategia de Disturbio
+  fr: Stratégie de Confusion
+  it: Strategia di Disturbo
+  pt: Perturbação Estratégica
+  ja: <ruby>攪<rt>かく</rt></ruby><ruby>乱<rt>らん</rt></ruby><ruby>作<rt>さく</rt></ruby><ruby>戦<rt>せん</rt></ruby>
+  ja_romaji: Kakuran Sakusen
+  ko: 교란작전
+  ko_rr:
+  zh-TW: 攪亂作戰
+  zh-CN: 搅乱作战
+text:
+  en: |-
+    Your opponent shuffles their entire hand into the Deck, then draws the same number of cards.
+  de: |-
+    Dein Gegner mischt seine gesamte Hand ins Deck, dann zieht er dieselbe Anzahl Karten.
+  es: |-
+    Tu adversario baraja al Deck toda su mano, y después roba la misma cantidad de cartas.
+  fr: |-
+    Votre adversaire mélange toute sa main dans le Deck, puis pioche le même nombre de cartes.
+  it: |-
+    Il tuo avversario mischia tutta la sua mano nel Deck, poi pesca lo stesso numero di carte.
+  pt: |-
+    Seu oponente embaralha toda a sua mão no Deck e, depois, compra o mesmo número de cards.
+  ja: |-
+    相手は手札をデッキに加えてシャッフルした後、元の手札の数だけデッキからカードをドローする。
+  ko: |-
+    상대는 패를 덱에 넣고 셔플한 후, 원래의 패의 수만큼 덱에서 카드를 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    对方把手卡加入卡组并洗切后，从卡组抽出原本手卡数量的卡。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DisturbanceStrategy-OP06-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR1-EN046
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL15-EN019
+    set_name: Duelist League 15 participation cards
+    rarities:
+    - Rare
+  - set_number: OP06-EN023
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  - set_number: PGD-098
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE046
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL15-DE019
+    set_name: Duelist League 15 participation cards
+    rarities:
+    - Rare
+  - set_number: OP06-DE023
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP046
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL15-SP019
+    set_name: Duelist League 15 participation cards
+    rarities:
+    - Rare
+  - set_number: OP06-SP023
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR046
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL15-FR019
+    set_name: Duelist League 15 participation cards
+    rarities:
+    - Rare
+  - set_number: OP06-FR023
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT046
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL15-IT019
+    set_name: Duelist League 15 participation cards
+    rarities:
+    - Rare
+  - set_number: OP06-IT023
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT046
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DL15-PT019
+    set_name: Duelist League 15 participation cards
+    rarities:
+    - Rare
+  - set_number: OP06-PT023
+    set_name: OTS Tournament Pack 6
+    rarities:
+    - Common
+  ja:
+  - set_number: 301-046
+    set_name: The New Ruler
+    rarities:
+    - Common
+  - set_number: EE1-JP046
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR098
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  - set_number: HGP1-KR046
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 14535
+master_duel_rarity: N

@@ -1,0 +1,174 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5722
+password: 6850209
+name:
+  en: A Deal with Dark Ruler
+  de: Pakt mit dem Dunklen Herrscher
+  es: Un Trato con el Señor Oscuro
+  fr: Accord avec le Maître des Ténèbres
+  it: Un Accordo con l'Arcidemone
+  pt: Um Acordo com o Senhor das Trevas
+  ja: デーモンとの<ruby>駆<rt>か</rt></ruby>け<ruby>引<rt>ひ</rt></ruby>き
+  ja_romaji: Dēmon to no Kakehiki
+  ko: 데몬과의 거래
+  ko_rr:
+  zh-TW: 與惡魔的交涉
+  zh-CN: 与恶魔的交涉
+text:
+  en: |-
+    (This card is always treated as an "Archfiend" card.)
+    If a Level 8 or higher monster under your control was sent to the Graveyard this turn: Special Summon 1 "Berserk Dragon" from your hand or Deck.
+  de: |-
+    (Diese Karte wird immer als „Erzunterweltler“-Karte behandelt.)
+    Falls ein Monster der Stufe 8 oder höher unter deiner Kontrolle in diesem Spielzug auf den Friedhof gelegt wurde: Beschwöre 1 „Berserker-Drache“ als Spezialbeschwörung von deiner Hand oder deinem Deck.
+  es: |-
+    (Esta carta se trata siempre como una carta "Archidemonio").
+    Si este turno un monstruo de Nivel 8 o mayor que controlas fue mandado al Cementerio: Invoca de Modo Especial, desde tu mano o Deck, 1 "Dragón Berserker".
+  fr: |-
+    (Cette carte est toujours traitée comme une carte "Archdémon".)
+    Si un monstre de min. Niveau 8 sous votre contrôle a été envoyé au Cimetière ce tour : Invoquez Spécialement 1 "Dragon Furieux" depuis votre main ou Deck.
+  it: |-
+    Se un mostro di Livello 8 o superiore sotto il tuo controllo è stato mandato al Cimitero in questo turno: Evoca Specialmente 1 "Drago Berserk" dalla tua mano o Deck.
+  pt: |-
+    (Este card é tratado como um card "Arquidemônio".)
+    Se um monstro de Nível 8 ou mais sob o seu controle foi enviado para o Cemitério neste turno: Invoque por Invocação-Especial 1 "Dragão Furioso" da sua mão ou Deck.
+  ja: |-
+    レベル８以上の自分フィールド上のモンスターが墓地へ送られたターンに発動する事ができる。自分の手札またはデッキから「バーサーク・デッド・ドラゴン」１体を特殊召喚する。
+  ko: |-
+    자신 필드 위의 레벨 8 이상의 몬스터가 묘지로 보내진 턴에 발동할 수 있다. 자신의 패 또는 덱에서 "버서크 데드 드래곤" 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    8星以上的自己场上的怪兽被送去墓地的回合才能发动。从自己的手卡或者卡组把1只「狂暴死龙」特殊召唤。
+card_type: Spell
+property: Quick-Play
+series:
+- Archfiend
+images:
+- index: 1
+  image: ADealwithDarkRuler-EE1-JP-C.jpg
+  illustration: ADealwithDarkRuler-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: ADealwithDarkRuler-DCR-EN-C-UE-25thAnniversaryEdition.png
+  illustration: ADealwithDarkRuler-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DR1-EN192
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-EN030
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCJW-EN241
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Rare
+  - set_number: DCR-EN030
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: DCR-030
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE192
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-DE030
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCJW-DE241
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Rare
+  - set_number: DCR-DE030
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP192
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: LCJW-SP241
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Rare
+  - set_number: DCR-SP030
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR192
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-FR030
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCJW-FR241
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Rare
+  - set_number: DCR-FR030
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT192
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-IT030
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCJW-IT241
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Rare
+  - set_number: DCR-IT030
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT192
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: LCJW-PT241
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Rare
+  - set_number: DCR-PT030
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 304-030
+    set_name: Power of the Guardian
+    rarities:
+    - Common
+  - set_number: EE1-JP192
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: DCR-KR030
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: HGP1-KR192
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16746
+master_duel_rarity: SR

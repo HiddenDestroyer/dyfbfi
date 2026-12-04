@@ -1,0 +1,124 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5679
+password: 95451366
+name:
+  en: Exhausting Spell
+  de: Erschöpfender Zauber
+  es: Hechizo Exhaustante
+  fr: Sort d'Épuisement
+  it: Magia Spossante
+  pt: Mágica Exaustiva
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>力<rt>りょく</rt></ruby><ruby>枯<rt>こ</rt></ruby><ruby>渇<rt>かつ</rt></ruby>
+  ja_romaji: Maryoku Kokatsu
+  ko: 마력고갈
+  ko_rr:
+  zh-TW: 魔力枯竭
+  zh-CN: 魔力枯竭
+text:
+  en: |-
+    Remove all Spell Counters on the field.
+  de: |-
+    Entferne alle Zauberzählmarken auf dem Spielfeld.
+  es: |-
+    Retira todos los Contadores Mágicos en el Campo.
+  fr: |-
+    Retirez tous les Compteurs Magie sur le Terrain.
+  it: |-
+    Rimuovi tutti i Segnalini Magia sul Terreno.
+  pt: |-
+    Remova todos os Marcadores de Magia no campo.
+  ja: |-
+    自分と相手フィールド上に存在する魔力カウンターを全て取り除く。
+  ko: |-
+    자신과 상대 필드 위에 존재하는 마력 카운터를 전부 제거한다.
+  zh-TW:
+  zh-CN: |-
+    把自己和对方场上存在的魔力指示物全部取除。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ExhaustingSpell-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR1-EN153
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-ENI21
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: MFC-098
+    set_name: Magician's Force
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE153
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-DEI21
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP153
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-SPI21
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR153
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-FRI21
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT153
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-ITI21
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT153
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SBC1-PTI21
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: 303-044
+    set_name: Champion of Black Magic
+    rarities:
+    - Common
+  - set_number: EE1-JP153
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR098
+    set_name: Magician's Force
+    rarities:
+    - Common
+  - set_number: HGP1-KR153
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 13199
+master_duel_rarity: N

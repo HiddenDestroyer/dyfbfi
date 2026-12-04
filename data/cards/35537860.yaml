@@ -1,0 +1,151 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7692
+password: 35537860
+name:
+  en: Synch Blast Wave
+  de: Synch-Druckwelle
+  es: Ola de Choque en Armonía
+  fr: Vague Mentale Fréquentielle
+  it: Onda Esplosiva Synch
+  pt: Onda Explosiva Sinc
+  ja: <ruby>精<rt>せい</rt></ruby><ruby>神<rt>しん</rt></ruby><ruby>同<rt>どう</rt></ruby><ruby>調<rt>ちょう</rt></ruby><ruby>波<rt>は</rt></ruby>
+  ja_romaji: Seishin Dōchōha
+  ko: 정신동조파
+  ko_rr:
+  zh-TW: 精神同調波
+  zh-CN: 精神同调波
+text:
+  en: |-
+    If you control a Synchro Monster: Target 1 monster your opponent controls; destroy that target.
+  de: |-
+    Falls du ein Synchromonster kontrollierst: Wähle 1 Monster, das dein Gegner kontrolliert; zerstöre jenes gewählte Ziel.
+  es: |-
+    Si controlas un Monstruo de Sincronía: selecciona 1 monstruo que controle tu adversario; destruye ese objetivo.
+  fr: |-
+    Si vous contrôlez un Monstre Synchro : ciblez 1 monstre contrôlé par votre adversaire ; détruisez la cible.
+  it: |-
+    Se controlli un Mostro Synchro: scegli come bersaglio 1 mostro controllato dal tuo avversario; distruggi quel bersaglio.
+  pt: |-
+    Se você controlar um Monstro Sincro: escolha 1 monstro que seu oponente controla; destrua o alvo.
+  ja: |-
+    自分フィールド上にシンクロモンスターが表側表示で存在する場合のみ発動する事ができる。相手フィールド上に存在するモンスター１体を破壊する。
+  ko: |-
+    자신 필드 위에 싱크로 몬스터가 앞면 표시로 존재할 경우에만 발동할 수 있다. 상대 필드 위에 존재하는 몬스터 1장을 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有同调怪兽表侧表示存在的场合才能发动。对方场上存在的1只怪兽破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: SynchBlastWave-OP22-EN-C-UE.png
+sets:
+  en:
+  - set_number: 5DS1-EN021
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: DPCT-ENY03
+    set_name: Duelist Pack Collection Tin 2010
+    rarities:
+    - Super Rare
+  - set_number: LC5D-EN250
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: OP22-EN021
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  de:
+  - set_number: 5DS1-DE021
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: DPCT-DEY03
+    set_name: Duelist Pack Collection Tin 2010
+    rarities:
+    - Super Rare
+  - set_number: LC5D-DE250
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: OP22-DE021
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  es:
+  - set_number: 5DS1-SP021
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: DPCT-SPY03
+    set_name: Duelist Pack Collection Tin 2010
+    rarities:
+    - Super Rare
+  - set_number: LC5D-SP250
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: OP22-SP021
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  fr:
+  - set_number: 5DS1-FR021
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: DPCT-FRY03
+    set_name: Duelist Pack Collection Tin 2010
+    rarities:
+    - Super Rare
+  - set_number: LC5D-FR250
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: OP22-FR021
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  it:
+  - set_number: 5DS1-IT021
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: DPCT-ITY03
+    set_name: Duelist Pack Collection Tin 2010
+    rarities:
+    - Super Rare
+  - set_number: LC5D-IT250
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: OP22-IT021
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT250
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: OP22-PT021
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  ja:
+  - set_number: YSD3-JP021
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  ko:
+  - set_number: YSD3-KR021
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 92510
+master_duel_rarity: N

@@ -1,0 +1,155 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6291
+password: 60577362
+name:
+  en: Overpowering Eye
+  de: Übermächtiges Auge
+  es: Ojo Agobiante
+  fr: Œil de la Domination
+  it: Occhio Dominatore
+  pt: Olho Esmagador
+  ja: <ruby>威<rt>い</rt></ruby><ruby>圧<rt>あつ</rt></ruby>する<ruby>魔<rt>ま</rt></ruby><ruby>眼<rt>がん</rt></ruby>
+  ja_romaji: Iatsusuru Magan
+  ko: 위압하는 마안
+  ko_rr: Wiapha-neun Ma-an
+  zh-TW: 威壓之魔眼
+  zh-CN: 威压之魔眼
+text:
+  en: |-
+    Target 1 Zombie monster you control with 2000 or less ATK; it can attack directly this turn.
+  de: |-
+    Wähle 1 Zombie-Monster mit 2000 oder weniger ATK, das du kontrollierst; es kann in diesem Spielzug direkt angreifen.
+  es: |-
+    Selecciona 1 monstruo Zombi que controles con 2000 ATK o menos; este turno, éste puede atacar directamente.
+  fr: |-
+    Ciblez 1 monstre Zombie que vous contrôlez avec max. 2000 ATK ; ce tour, il peut attaquer directement.
+  it: |-
+    Scegli come bersaglio 1 mostro Zombie che controlli con ATK 2000 o inferiore; esso può attaccare direttamente in questo turno.
+  pt: |-
+    Escolha 1 monstro Zumbi que você controla com 2000 ou menos de ATK; neste turno ele pode atacar diretamente.
+  ja: |-
+    ①：自分フィールドの攻撃力２０００以下のアンデット族モンスター１体を対象として発動できる。このターン、そのモンスターは直接攻撃できる。
+  ko: |-
+    ①: 자신 필드의 공격력 2000 이하의 언데드족 몬스터 1장을 대상으로 하고 발동할 수 있다. 이 턴에, 그 몬스터는 직접 공격할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己场上1只攻击力2000以下的不死族怪兽为对象才能发动。这个回合，那只怪兽可以直接攻击。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: OverpoweringEye-SR07-EN-C-1E.png
+sets:
+  en:
+  - set_number: STOR-EN094
+    set_name: Storm of Ragnarok
+    rarities:
+    - Rare
+  - set_number: LCJW-EN216
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR07-EN026
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  de:
+  - set_number: STOR-DE094
+    set_name: Storm of Ragnarok
+    rarities:
+    - Rare
+  - set_number: LCJW-DE216
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR07-DE026
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  es:
+  - set_number: STOR-SP094
+    set_name: Storm of Ragnarok
+    rarities:
+    - Rare
+  - set_number: LCJW-SP216
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR07-SP026
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  fr:
+  - set_number: STOR-FR094
+    set_name: Storm of Ragnarok
+    rarities:
+    - Rare
+  - set_number: LCJW-FR216
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR07-FR026
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  it:
+  - set_number: STOR-IT094
+    set_name: Storm of Ragnarok
+    rarities:
+    - Rare
+  - set_number: LCJW-IT216
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR07-IT026
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT216
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SR07-PT026
+    set_name: 'Structure Deck: Zombie Horde'
+    rarities:
+    - Common
+  ja:
+  - set_number: PP8-JP005
+    set_name: Premium Pack 8
+    rarities:
+    - Secret Rare
+  - set_number: SD15-JP020
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: AT03-JP008
+    set_name: Advanced Tournament Pack 2013 Vol.3
+    rarities:
+    - Common
+  - set_number: SR07-JP026
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+  ko:
+  - set_number: PP02-KR007
+    set_name: Premium Pack Vol.2
+    rarities:
+    - Ultra Rare
+  - set_number: SD15-KR020
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: AE02-KR018
+    set_name: Advanced Event Pack 2013 Vol.2
+    rarities:
+    - Common
+  - set_number: SR07-KR026
+    set_name: 'Structure Deck R: Undead World'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 5899
+master_duel_rarity: N

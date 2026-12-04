@@ -1,0 +1,123 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 14875
+password: 78543464
+name:
+  en: Kuji-Kiri Curse
+  de: Kuji-Kiri-Fluch
+  es: Maldición Kuji-Kiri
+  fr: Malédiction Kuji-Kiri
+  it: Maledizione Kuji-Kiri
+  pt: Maldição Kuji-Kiri
+  ja: <ruby>九<rt>く</rt></ruby><ruby>字<rt>じ</rt></ruby><ruby>切<rt>き</rt></ruby>りの<ruby>呪<rt>じゅ</rt></ruby><ruby>符<rt>ふ</rt></ruby>
+  ja_romaji: Kujikiri no Jufu
+  ko: 쿠지키리의 부적
+  ko_rr: Kujikiri-ui Bujeok
+  zh-TW: 切紙九字的咒符
+  zh-CN: 切纸九字的咒符
+text:
+  en: |-
+    Send 1 Level 9 monster from your hand or face-up field to the GY; draw 2 cards. You can only activate 1 "Kuji-Kiri Curse" per turn.
+  de: |-
+    Lege 1 Monster der Stufe 9 von deiner Hand oder offen von deiner Spielfeldseite auf den Friedhof; ziehe 2 Karten. Du kannst nur 1 „Kuji-Kiri-Fluch“ pro Spielzug aktivieren.
+  es: |-
+    Manda al Cementerio 1 monstruo de Nivel 9 en tu mano o Campo boca arriba; roba 2 cartas. Sólo puedes activar 1 "Maldición Kuji-Kiri" por turno.
+  fr: |-
+    Envoyez 1 monstre de Niveau 9 depuis votre main ou Terrain face recto au Cimetière ; piochez 2 cartes. Vous ne pouvez activer qu'1 "Malédiction Kuji-Kiri" par tour.
+  it: |-
+    Manda 1 mostro di Livello 9 dalla tua mano o Terreno scoperto al Cimitero; pesca 2 carte. Puoi attivare solo 1 "Maledizione Kuji-Kiri" per turno.
+  pt: |-
+    Envie 1 monstro de Nível 9 da sua mão ou do campo com a face para cima para o Cemitério; compre 2 cards. Você só pode ativar 1 "Maldição Kuji-Kiri" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：手札及び自分フィールドの表側表示モンスターの中から、レベル９モンスター１体を墓地へ送って発動できる。自分はデッキから２枚ドローする。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 패 및 자신 필드의 앞면 표시 몬스터 중에서, 레벨 9 몬스터 1장을 묘지로 보내고 발동할 수 있다. 자신은 덱에서 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：从手牌及自己场上的表侧表示怪兽中，将1只等级9怪兽送至墓地可以发动。自己从牌组抽2张。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: KujiKiriCurse-IGAS-JP-SR.png
+  illustration: KujiKiriCurse-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: KujiKiriCurse-MP21-EN-C-1E.png
+  illustration: KujiKiriCurse-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: IGAS-EN066
+    set_name: Ignition Assault
+    rarities:
+    - Super Rare
+  - set_number: MP21-EN028
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  de:
+  - set_number: IGAS-DE066
+    set_name: Ignition Assault
+    rarities:
+    - Super Rare
+  - set_number: MP21-DE028
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  es:
+  - set_number: IGAS-SP066
+    set_name: Ignition Assault
+    rarities:
+    - Super Rare
+  - set_number: MP21-SP028
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  fr:
+  - set_number: IGAS-FR066
+    set_name: Ignition Assault
+    rarities:
+    - Super Rare
+  - set_number: MP21-FR028
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  it:
+  - set_number: IGAS-IT066
+    set_name: Ignition Assault
+    rarities:
+    - Super Rare
+  - set_number: MP21-IT028
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  pt:
+  - set_number: IGAS-PT066
+    set_name: Ignition Assault
+    rarities:
+    - Super Rare
+  - set_number: MP21-PT028
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Common
+  ja:
+  - set_number: IGAS-JP066
+    set_name: Ignition Assault
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - 20th Secret Rare
+  ko:
+  - set_number: IGAS-KR066
+    set_name: Ignition Assault
+    rarities:
+    - Super Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: MGP4-SC091
+    set_name: Mega Pack 04
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 663219
+master_duel_rarity: SR

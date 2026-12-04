@@ -1,0 +1,111 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6774
+password: 16616620
+name:
+  en: Contact
+  de: Kontakt
+  es: Contacto
+  fr: Contact
+  it: Contatto
+  pt: Contato
+  ja: コンタクト
+  ja_romaji: Kontakuto
+  ko: 콘택트
+  ko_rr:
+  zh-TW: 接觸
+  zh-CN: 接触
+text:
+  en: |-
+    Send all "Chrysalis" monsters you control to the Graveyard, and Special Summon 1 monster from your hand or Deck that is written in the card text of those cards.
+  de: |-
+    Lege alle Monster, deren Kartenname „Verpuppt“ enthält, von deiner Spielfeldseite auf den Friedhof und beschwöre als Spezialbeschwörung 1 Monster von deiner Hand oder deinem Deck, das im Kartentext dieser Karten erwähnt ist.
+  es: |-
+    Manda a todos los monstruos que incluyan "Crisálida" en su nombre de tu Campo al Cementerio e Invoca mediante una Invocación Especial 1 monstruo de tu mano o Deck que esté mencionado en el texto de una de esas cartas.
+  fr: |-
+    Envoyez tous les monstres "Chrysalide" que vous contrôlez au Cimetière, et faites l'Invocation Spéciale d'1 monstre depuis votre main ou votre Deck qui est inscrit dans le texte de carte de ces cartes.
+  it: |-
+    Manda tutti i mostri "Crisalide" che controlli al Cimitero, ed Evoca tramite Evocazione Speciale dalla tua mano o dal tuo Deck 1 mostro il cui nome sia scritto nel testo di quelle carte.
+  pt:
+  ja: |-
+    自分フィールド上の「Ｃ」と名のついたモンスター全てを墓地に送り、そのカードに記されているモンスター１体を手札またはデッキから特殊召喚する。
+  ko: |-
+    자신 필드 위의 "코쿤"이라는 이름이 붙은 몬스터 전부를 묘지로 보내고, 그 카드에 쓰여 있는 몬스터 1장을 패 또는 덱에서 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上的名字带有「茧状体」的怪兽全部送去墓地，那些卡记述的1只怪兽从手卡或者卡组特殊召唤。
+card_type: Spell
+property: Normal
+series:
+- Contact
+images:
+- index: 1
+  image: Contact-DP03-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: POTD-EN037
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP03-EN021
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  de:
+  - set_number: POTD-DE037
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP03-DE021
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  es:
+  - set_number: POTD-SP037
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP03-SP021
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  fr:
+  - set_number: POTD-FR037
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP03-FR021
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  it:
+  - set_number: POTD-IT037
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP03-IT021
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  ja:
+  - set_number: POTD-JP037
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP03-JP021
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  ko:
+  - set_number: POTD-KR037
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: DP03-KR021
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12494
+master_duel_rarity: N

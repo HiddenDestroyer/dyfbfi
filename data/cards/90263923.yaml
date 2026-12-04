@@ -1,0 +1,81 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8836
+password: 90263923
+name:
+  en: Leeching the Light
+  de: Licht schnorren
+  es: Absorbiendo la Luz
+  fr: Absorption de Lumière
+  it: Risucchiare la Luce
+  pt: Absorver a Luz
+  ja: シャイニング・アブソーブ
+  ja_romaji: Shainingu Abusōbu
+  ko: 샤이닝 앱소브
+  ko_rr:
+  zh-TW: 閃光吸收
+  zh-CN: 闪光吸收
+text:
+  en: |-
+    Select 1 face-up LIGHT monster your opponent controls. All face-up Attack Position monsters you control gain ATK equal to the ATK of the selected monster, until the End Phase.
+  de: |-
+    Wähle 1 offenes LICHT Monster, das dein Gegner kontrolliert. Alle Monster in offener Angriffsposition, die du kontrollierst, erhalten bis zur End Phase ATK in Höhe der ATK des gewählten Monsters.
+  es: |-
+    Selecciona 1 monstruo de LUZ boca arriba que controle tu adversario. Todos los monstruos en Posición de Ataque boca arriba que controles ganan ATK igual al ATK del monstruo seleccionado, hasta la End Phase.
+  fr: |-
+    Sélectionnez 1 monstre LUMIÈRE face recto contrôlé par votre adversaire. Tous les monstres en Position d'Attaque face recto que vous contrôlez gagnent un montant d'ATK égal à l'ATK du monstre sélectionné, jusqu'à la End Phase.
+  it: |-
+    Scegli 1 mostro LUCE scoperto controllato dal tuo avversario. Tutti i mostri scoperti in Posizione di Attacco che controlli guadagnano ATK pari all'ATK del mostro scelto, fino alla End Phase.
+  pt:
+  ja: |-
+    相手フィールド上に表側表示で存在する光属性モンスター１体を選択して発動する。自分フィールド上に表側攻撃表示で存在する全てのモンスターの攻撃力はエンドフェイズ時まで、選択したモンスターの攻撃力分アップする。
+  ko: |-
+    상대 필드 위에 앞면 표시로 존재하는 빛 속성 몬스터 1장을 선택하고 발동한다. 자신 필드 위에 앞면 공격 표시로 존재하는 모든 몬스터의 공격력은 엔드 페이즈시까지, 선택한 몬스터의 공격력만큼 올린다.
+  zh-TW:
+  zh-CN: |-
+    选择对方场上表侧表示存在的1只光属性怪兽发动。自己场上表侧攻击表示存在的全部怪兽的攻击力直到结束阶段时上升选择的怪兽的攻击力数值。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: LeechingtheLight-TSHD-EN-C-1E.png
+sets:
+  en:
+  - set_number: TSHD-EN061
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: TSHD-DE061
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  es:
+  - set_number: TSHD-SP061
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  fr:
+  - set_number: TSHD-FR061
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  it:
+  - set_number: TSHD-IT061
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  ja:
+  - set_number: TSHD-JP061
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+  ko:
+  - set_number: TSHD-KR061
+    set_name: The Shining Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 127943
+master_duel_rarity: R

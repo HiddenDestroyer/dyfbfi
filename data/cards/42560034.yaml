@@ -1,0 +1,92 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 16554
+password: 42560034
+name:
+  en: Night Flight
+  de: Nachtflug
+  es: Vuelo Nocturno
+  fr: Vol de Nuit
+  it: Volo Notturno
+  pt: Voo Noturno
+  ja: <ruby>夜の逃飛行<rt>ナイト・フライト</rt></ruby>
+  ja_romaji: Naito Furaito
+  ko: 나이트 플라이트
+  ko_rr: Naiteu Peullaiteu
+  zh-TW: 夜逃飛行
+  zh-CN: 夜之逃飞行
+text:
+  en: |-
+    Target 1 face-up monster you control; return that face-up monster to the hand, and if you do, for the rest of this turn, neither player can activate the effects of cards with the returned card's name.
+  de: |-
+    Wähle 1 offenes Monster, das du kontrollierst; gib das offene Monster auf die Hand zurück und falls du dies tust, kann für den Rest dieses Spielzugs kein Spieler die Effekte von Karten mit dem Namen der zurückgegebenen Karte aktivieren.
+  es: |-
+    Selecciona 1 monstruo boca arriba que controles; devuelve a la mano ese monstruo boca arriba y, si lo haces, por el resto de este turno ningún jugador puede activar los efectos de cartas con el nombre de la carta devuelta.
+  fr: |-
+    Ciblez 1 monstre face recto que vous contrôlez ; renvoyez le monstre face recto à la main, et si vous le faites, aucun joueur ne peut activer les effets de cartes du nom de la carte renvoyée le reste de ce tour.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto che controlli; fai ritornare quel mostro scoperto nella mano e, se lo fai, per il resto di questo turno, nessun giocatore può attivare gli effetti di carte con il nome della carta fatta ritornare.
+  pt: |-
+    Escolha 1 monstro com a face para cima que você controla; devolva esse monstro com a face para cima para a mão e, se isso acontecer, pelo resto deste turno, nenhum duelista pode ativar os efeitos de cards com o nome do card devolvido.
+  ja: |-
+    ①：自分フィールドの表側表示モンスター１体を対象として発動できる。その表側表示モンスターを持ち主の手札に戻す。このターン、お互いにこの効果で手札に加えたカード及びその同名カードの効果を発動できない。
+  ko: |-
+    ①: 자신 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 앞면 표시 몬스터를 주인의 패로 되돌린다. 이 턴에, 서로 이 효과로 패에 넣은 카드 및 그와 같은 이름의 카드의 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己场上的1只表侧表示怪兽为对象可以发动。将该表侧表示怪兽放回手牌。此回合，双方不可发动以此效果所加入手牌的卡及其同名卡的效果。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: NightFlight-BODE-EN-C-1E.png
+sets:
+  en:
+  - set_number: BODE-EN068
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  de:
+  - set_number: BODE-DE068
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  es:
+  - set_number: BODE-SP068
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  fr:
+  - set_number: BODE-FR068
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  it:
+  - set_number: BODE-IT068
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  pt:
+  - set_number: BODE-PT068
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  ja:
+  - set_number: BODE-JP068
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  ko:
+  - set_number: BODE-KR068
+    set_name: Burst of Destiny
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SGP1-SC054
+    set_name: Time Leap Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 716032
+master_duel_rarity: R

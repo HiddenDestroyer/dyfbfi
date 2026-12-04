@@ -1,0 +1,146 @@
+konami_id: 5848
+password: 95194279
+name:
+  en: Dimension Distortion
+  de: Dimensionskrümmung
+  es: Distorsión de Dimensión
+  fr: Distorsion Dimensionnelle
+  it: Distorsione Dimensionale
+  pt: Distorção da Dimensão
+  ja: <ruby>次<rt>じ</rt></ruby><ruby>元<rt>げん</rt></ruby>の<ruby>歪<rt>ひず</rt></ruby>み
+  ja_romaji: Jigen no Hizumi
+  ko: 차원의 왜곡
+  ko_rr:
+  zh-TW: 次元歪曲
+  zh-CN: 次元歪曲
+text:
+  en: |-
+    You can only activate this card if there are no cards in your Graveyard. Select 1 removed from play monster and Special Summon it on your side of the field.
+  de: |-
+    Du kannst diese Karte nur aktivieren, wenn sich keine Karten in deinem Friedhof befinden. Wähle 1 aus dem Spiel entferntes Monster und beschwöre es als Spezialbeschwörung auf deine Spielfeldseite.
+  es: |-
+    Sólo puedes activar esta carta si no hay cartas en tu Cementerio. Selecciona 1 monstruo retirado del juego e Invócalo mediante una Invocación Especial en tu Campo.
+  fr: |-
+    Vous ne pouvez activer cette carte que lorsqu'il n'y a pas de carte dans votre Cimetière. Sélectionnez 1 monstre retiré du jeu et Invoquez-le par Invocation Spéciale sur votre Terrain.
+  it: |-
+    Puoi attivare questa carta solo quando non ci sono carte nel tuo Cimitero. Scegli 1 mostro rimosso dal gioco e Evocalo tramite Evocazione Speciale sul tuo Terreno.
+  pt: |-
+    Você só pode ativar este card se não houver cards no seu Cemitério. Selecione 1 monstro removido do Duelo e Invoque-o por Invocação-Especial no seu campo.
+  ja: |-
+    自分の墓地にカードが存在しない場合に発動する事ができる。除外された自分のモンスター１体を選択し、自分フィールド上に特殊召喚する。
+  ko: |-
+    자신의 묘지에 카드가 존재하지 않을 경우에 발동할 수 있다. 제외된 자신의 몬스터 1장을 선택하여, 자신 필드 위에 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    自己墓地没有卡存在的场合才能发动。选择除外的1只自己怪兽在自己场上特殊召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: DimensionDistortion-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN044
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN044
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: IOC-EN044
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-044
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  de:
+  - set_number: DR2-DE044
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE044
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: IOC-DE044
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP044
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP044
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: IOC-SP044
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR044
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR044
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: IOC-FR044
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT044
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT044
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: IOC-IT044
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: IOC-PT044
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 306-044
+    set_name: Controller of Chaos
+    rarities:
+    - Common
+  - set_number: EE2-JP044
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD14-JP023
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR044
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR044
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD14-KR023
+    set_name: 'Structure Deck: Advent of the Emperor'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 14822
+master_duel_rarity: N

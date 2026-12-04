@@ -1,0 +1,436 @@
+konami_id: 12465
+password: 35261759
+name:
+  en: Pot of Desires
+  de: Topf der Begierden
+  es: Olla del Deseo
+  fr: Pot des Désirs
+  it: Giara dei Desideri
+  pt: Pote dos Desejos
+  ja: <ruby>強<rt>ごう</rt></ruby><ruby>欲<rt>よく</rt></ruby>で<ruby>貪<rt>どん</rt></ruby><ruby>欲<rt>よく</rt></ruby>な<ruby>壺<rt>つぼ</rt></ruby>
+  ja_romaji: Gōyoku de Don'yoku na Tsubo
+  ko: 욕망과 탐욕의 항아리
+  ko_rr: Yokmang-gwa Tamyok-ui Hang-ari
+  zh-TW: 強欲而貪欲之壺
+  zh-CN: 强欲而贪欲之壶
+text:
+  en: |-
+    Banish 10 cards from the top of your Deck, face-down; draw 2 cards. You can only activate 1 "Pot of Desires" per turn.
+  de: |-
+    Verbanne die obersten 10 Karten deines Decks verdeckt; ziehe 2 Karten. Du kannst nur 1 „Topf der Begierden“ pro Spielzug aktivieren.
+  es: |-
+    Destierra boca abajo las 10 cartas de la parte superior de tu Deck; roba 2 cartas. Sólo puedes activar 1 "Olla del Deseo" por turno.
+  fr: |-
+    Bannissez face verso 10 cartes du dessus de votre Deck ; piochez 2 cartes. Vous ne pouvez activer qu'1 "Pot des Désirs" par tour.
+  it: |-
+    Bandisci 10 carte dalla cima del tuo Deck, coperte; pesca 2 carte. Puoi attivare solo 1 "Giara dei Desideri" per turno.
+  pt: |-
+    Bana 10 cards do topo do seu Deck, com a face para baixo; compre 2 cards. Você só pode ativar 1 "Pote dos Desejos" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分のデッキの上からカード１０枚を裏側で除外して発動できる。自分は２枚ドローする。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신의 덱 위에서 카드 10장을 뒷면으로 제외하고 발동할 수 있다. 자신은 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：从自己牌组上面将10张卡以里侧除外可以发动。自己抽2张。
+card_type: Spell
+property: Normal
+series:
+- Greed
+images:
+- index: 1
+  image: PotofDesires-GLVI-EN-R-1E.png
+sets:
+  en:
+  - set_number: TDIL-EN066
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: CT14-EN004
+    set_name: 2017 Mega-Tins
+    rarities:
+    - Ultra Rare
+  - set_number: SR08-EN034
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: OP11-EN003
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Ultimate Rare
+  - set_number: TOCH-EN057
+    set_name: Toon Chaos
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: SDSA-EN029
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: RA01-EN056
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: TBC1-EN009
+    set_name: The Pot Collection
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: 25YC-ENP10
+    set_name: Yu-Gi-Oh! Championship Series 2025 prize cards
+    rarities:
+    - Rare
+  - set_number: UP02-EN044
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: GLVI-EN044
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  de:
+  - set_number: TDIL-DE066
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: CT14-DE004
+    set_name: 2017 Mega-Tins
+    rarities:
+    - Ultra Rare
+  - set_number: SR08-DE034
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: OP11-DE003
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Ultimate Rare
+  - set_number: TOCH-DE057
+    set_name: Toon Chaos
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: SDSA-DE029
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: RA01-DE056
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP02-DE044
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: GLVI-DE044
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  es:
+  - set_number: TDIL-SP066
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: CT14-SP004
+    set_name: 2017 Mega-Tins
+    rarities:
+    - Ultra Rare
+  - set_number: SR08-SP034
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: OP11-SP003
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Ultimate Rare
+  - set_number: TOCH-SP057
+    set_name: Toon Chaos
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: SDSA-SP029
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: RA01-SP056
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP02-SP044
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: GLVI-SP044
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  fr:
+  - set_number: TDIL-FR066
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: CT14-FR004
+    set_name: 2017 Mega-Tins
+    rarities:
+    - Ultra Rare
+  - set_number: SR08-FR034
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: OP11-FR003
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Ultimate Rare
+  - set_number: TOCH-FR057
+    set_name: Toon Chaos
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: SDSA-FR029
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: RA01-FR056
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP02-FR044
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: GLVI-FR044
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  it:
+  - set_number: TDIL-IT066
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: CT14-IT004
+    set_name: 2017 Mega-Tins
+    rarities:
+    - Ultra Rare
+  - set_number: SR08-IT034
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: OP11-IT003
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Ultimate Rare
+  - set_number: TOCH-IT057
+    set_name: Toon Chaos
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: SDSA-IT029
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: RA01-IT056
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP02-IT044
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: GLVI-IT044
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  pt:
+  - set_number: TDIL-PT066
+    set_name: The Dark Illusion
+    rarities:
+    - Secret Rare
+  - set_number: CT14-PT004
+    set_name: 2017 Mega-Tins
+    rarities:
+    - Ultra Rare
+  - set_number: SR08-PT034
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: OP11-PT003
+    set_name: OTS Tournament Pack 11
+    rarities:
+    - Ultimate Rare
+  - set_number: TOCH-PT057
+    set_name: Toon Chaos
+    rarities:
+    - Rare
+    - Collector's Rare
+  - set_number: SDSA-PT029
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  - set_number: RA01-PT056
+    set_name: 25th Anniversary Rarity Collection
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  - set_number: UP02-PT044
+    set_name: Ultimate Tournament Pack 2
+    rarities:
+    - Common
+  - set_number: GLVI-PT044
+    set_name: Glorious Victors
+    rarities:
+    - Rare
+  ja:
+  - set_number: TDIL-JP066
+    set_name: The Dark Illusion
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: RC02-JP010
+    set_name: Rarity Collection 20th Anniversary Edition
+    rarities:
+    - Ultimate Rare
+    - Secret Rare
+    - Collector's Rare
+  - set_number: SR08-JP034
+    set_name: 'Structure Deck R: Lord of Magician'
+    rarities:
+    - Common
+  - set_number: SD38-JP029
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+  - set_number: SR12-JP030
+    set_name: 'Structure Deck R: Lost Sanctuary'
+    rarities:
+    - Normal Parallel Rare
+  - set_number: RC04-JP057
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TBC1-JP009
+    set_name: The Pot Collection
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: DBGV-JP044
+    set_name: 'Deck-Build Pack: Glorious Victors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: TDIL-KR066
+    set_name: The Dark Illusion
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: RC02-KR010
+    set_name: Rarity Collection 20th Anniversary Edition
+    rarities:
+    - Ultimate Rare
+    - Secret Rare
+  - set_number: SR08-KR034
+    set_name: 'Structure Deck R: Lord of Magician'
+    rarities:
+    - Common
+  - set_number: SD38-KR029
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+  - set_number: SR12-KR030
+    set_name: 'Structure Deck R: Lost Sanctuary'
+    rarities:
+    - Normal Parallel Rare
+  - set_number: RC04-KR057
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: DBGV-KR044
+    set_name: 'Deck-Build Pack: Glorious Victors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: ST20-SC030
+    set_name: Starter Deck 2020
+    rarities:
+    - Common
+  - set_number: SCTP-SC049
+    set_name: Entry Pack Volume 3
+    rarities:
+    - Common
+  - set_number: SD38-SC029
+    set_name: 'Structure Deck: Sacred Beasts of Chaos'
+    rarities:
+    - Common
+  - set_number: 22RC-SC010
+    set_name: Rarity Collection 20th Anniversary Edition
+    rarities:
+    - Ultimate Rare
+    - Secret Rare
+    - Collector's Rare
+  - set_number: TBC1-SCS09
+    set_name: The Pot Collection
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: 23RC-SC061
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: DBGV-SC044
+    set_name: 'Deck-Build Pack: Glorious Victors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 380782
+master_duel_rarity: SR

@@ -1,0 +1,121 @@
+konami_id: 13866
+password: 4682617
+name:
+  en: Abyss Actors' Curtain Call
+  de: Abgrundschauspieler-Danksagung
+  es: Actor del Abismo Llamada del Telón
+  fr: Rappel d'Acteur des Abysses
+  it: Chiamata alla Ribalta degli Attori dell'Abisso
+  pt: Agradecimento Final do Ator do Abismo
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>界<rt>かい</rt></ruby><ruby>劇<rt>げき</rt></ruby><ruby>団<rt>だん</rt></ruby>のカーテンコール
+  ja_romaji: Makai Gekidan no Kāten Kōru
+  ko: 마계극단 커튼콜
+  ko_rr: Magyegeukdan Keoteunkol
+  zh-TW: 魔界劇團謝幕
+  zh-CN: 魔界剧团之谢幕
+text:
+  en: |-
+    If an "Abyss Script" Spell Card or effect is activated this turn: Add face-up "Abyss Actor" Pendulum Monsters from your Extra Deck to your hand, up to the number of "Abyss Script" Spells in your GY. Then, you can Special Summon "Abyss Actor" Pendulum Monsters from your hand with different names, up to the number of monsters added to the hand by this effect. You cannot Special Summon monsters for the rest of this turn, except "Abyss Actor" Pendulum Monsters. You can only activate 1 "Abyss Actors' Curtain Call" per turn.
+  de: |-
+    Falls in diesem Spielzug ein/e „Abgrundskript“-Zauberkarte oder -effekt aktiviert wird: Füge deiner Hand offene „Abgrundschauspieler“-Pendelmonster bis zur Anzahl der „Abgrundskript“-Zauber in deinem Friedhof von deinem Extra Deck hinzu. Dann kannst du „Abgrundschauspieler“-Pendelmonster mit unterschiedlichen Namen bis zur Anzahl der Monster, die der Hand durch diesen Effekt hinzugefügt wurden, als Spezialbeschwörung von deiner Hand beschwören. Du kannst für den Rest dieses Spielzugs keine Monster als Spezialbeschwörung beschwören, außer „Abgrundschauspieler“-Pendelmonstern. Du kannst nur 1 „Abgrundschauspieler-Danksagung“ pro Spielzug aktivieren.
+  es: |-
+    Si una Carta Mágica "Guión de Abismo" o efecto de Magia "Guión de Abismo" es activado este turno: añade a tu mano, desde tu Deck Extra, Monstruos de Péndulo "Actor del Abismo" boca arriba, hasta el número de Mágicas "Guión de Abismo" que hay en tu Cementerio. Después, puedes Invocar de Modo Especial Monstruos de Péndulo "Actor del Abismo" desde tu mano con nombres diferentes, hasta la cantidad de monstruos añadidos a la mano por este efecto. No puedes Invocar monstruos de Modo Especial por el resto de este turno, excepto Monstruos de Péndulo "Actor del Abismo". Sólo puedes activar 1 "Actor del Abismo Llamada del Telón" por turno.
+  fr: |-
+    Si une Carte Magie ou effet de Magie "Script des Abysses" est activé ce tour : ajoutez un nombre de Monstres Pendule "Acteur des Abysses" face recto depuis votre Extra Deck à votre main, inférieur ou égal au nombre de Magies "Script des Abysses" dans votre Cimetière. Puis, vous pouvez Invoquer Spécialement un nombre de Monstres Pendule "Acteur des Abysses" depuis votre main de noms différents, inférieur ou égal au nombre de monstres ajoutés à la main par cet effet. Vous ne pouvez pas Invoquer Spécialement de monstres (Monstres Pendule "Acteur des Abysses" exclus) le reste de ce tour. Vous ne pouvez activer qu'1 "Rappel d'Acteur des Abysses" par tour.
+  it: |-
+    Se una Carta Magia "Sceneggiatura dell'Abisso" o un suo effetto viene attivata in questo turno: aggiungi Mostri Pendulum "Attore dell'Abisso" scoperti dal tuo Extra Deck alla tua mano, fino al numero di Magie "Sceneggiatura dell'Abisso" nel tuo Cimitero. Poi, puoi Evocare Specialmente Mostri Pendulum "Attore dell'Abisso" con nomi diversi dalla tua mano, fino al numero di mostri aggiunti alla mano da questo effetto. Non puoi Evocare Specialmente mostri per il resto di questo turno, eccetto Mostri Pendulum "Attore dell'Abisso". Puoi attivare solo 1 "Chiamata alla Ribalta degli Attori dell'Abisso" per turno.
+  pt: |-
+    Se um Card de Magia "Script do Abismo" ou seus efeitos forem ativados neste turno: adicione Monstros Pêndulo "Ator do Abismo" com a face para cima do seu Deck Adicional à sua mão, até o número de Magias "Script do Abismo" no seu Cemitério. Depois, você pode Invocar por Invocação-Especial Monstros Pêndulo "Ator do Abismo" da sua mão com nomes diferentes, até o número de monstros adicionados à mão por este efeito. Você não pode Invocar monstros por Invocação-Especial pelo resto deste turno, exceto Monstros Pêndulo "Ator do Abismo". Você só pode ativar 1 "Agradecimento Final do Ator do Abismo" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：「魔界台本」魔法カードの効果が発動したターンに発動できる。自分の墓地の「魔界台本」魔法カードの数まで、自分のＥＸデッキから表側表示の「魔界劇団」Ｐモンスターを手札に加える。その後、この効果で手札に加えたモンスターの数まで手札から「魔界劇団」Ｐモンスターを特殊召喚できる（同名カードは１枚まで）。このカードの発動後、ターン終了時まで自分は「魔界劇団」Ｐモンスターしか特殊召喚できない。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: "마계대본" 마법 카드의 효과가 발동한 턴에 발동할 수 있다. 자신 묘지의 "마계대본" 마법 카드의 수까지, 자신의 엑스트라 덱에서 앞면 표시의 "마계극단" 펜듈럼 몬스터를 패에 넣는다. 그 후, 이 효과로 패에 넣은 몬스터의 수까지 패에서 "마계극단" 펜듈럼 몬스터를 특수 소환할 수 있다(같은 이름의 카드는 1장까지). 이 카드의 발동 후, 턴 종료시까지 자신은 "마계극단" 펜듈럼 몬스터밖에 특수 소환할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：发动了"魔界剧本"魔法卡的效果的回合可以发动。从自己的额外牌组将表侧表示的"魔界剧团"灵摆怪兽加入手牌，数量最多为自己墓地的"魔界剧本"魔法卡的数量。然后，可将最多为以此效果加入手牌的怪兽数量的"魔界剧团"灵摆怪兽从手牌特殊召唤（同名卡最多1张）。此卡发动后，直至回合结束时为止自己仅可特殊召唤"魔界剧团"灵摆怪兽。
+card_type: Trap
+property: Normal
+series:
+- Abyss Actor
+images:
+- index: 1
+  image: AbyssActorsCurtainCall-DP20-JP-R.png
+  illustration: AbyssActorsCurtainCall-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: AbyssActorsCurtainCall-LDS2-EN-C-1E.png
+  illustration: AbyssActorsCurtainCall-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: LED3-EN049
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: LDS2-EN064
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  de:
+  - set_number: LED3-DE049
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: LDS2-DE064
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  es:
+  - set_number: LED3-SP049
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: LDS2-SP064
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  fr:
+  - set_number: LED3-FR049
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: LDS2-FR064
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  it:
+  - set_number: LED3-IT049
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: LDS2-IT064
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  pt:
+  - set_number: LED3-PT049
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: LDS2-PT064
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  ja:
+  - set_number: DP20-JP049
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Rare
+  ko:
+  - set_number: DP20-KR049
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: DP20-SC049
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 562921
+master_duel_rarity: R

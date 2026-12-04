@@ -1,0 +1,182 @@
+konami_id: 7763
+password: 96216229
+name:
+  en: Gladiator Beast War Chariot
+  de: Gladiatorungeheuer-Streitwagen
+  es: Carro de Guerra de la Bestia Gladiador
+  fr: Chariot de Guerre des Bêtes Gladiateurs
+  it: Carro da Guerra dei Gladiatori Bestia
+  pt: Carruagem de Guerra da Besta Gladiadora
+  ja: <ruby>剣闘獣の戦車<rt>グラディアルビースト・チャリオット</rt></ruby>
+  ja_romaji: Guradiaru Bīsuto Chariotto
+  ko: 검투수의 전차
+  ko_rr:
+  zh-TW: 劍鬥獸的戰車
+  zh-CN: 剑斗兽的战车
+text:
+  en: |-
+    When a monster effect is activated, while you control a "Gladiator Beast" monster: Negate the activation, and if you do, destroy it.
+  de: |-
+    Wenn ein Monstereffekt aktiviert wird, solange du ein „Gladiatorungeheuer“-Monster kontrollierst: Annulliere die Aktivierung und falls du dies tust, zerstöre es.
+  es: |-
+    Cuando es activado el efecto de un monstruo, mientras controlas un monstruo "Bestia Gladiador": niega la activación y, si lo haces, destrúyelo.
+  fr: |-
+    Lorsqu'un effet de monstre est activé, tant que vous contrôlez un monstre "Bête Gladiateur" : annulez l'activation, et si vous le faites, détruisez-le.
+  it: |-
+    Quando viene attivato l'effetto di un mostro, mentre controlli un mostro "Gladiatore Bestia": annulla l'attivazione e, se lo fai, distruggilo.
+  pt: |-
+    Quando um efeito de monstro for ativado, enquanto você controlar um monstro "Besta Gladiadora": negue a ativação e, se isso acontecer, destrua-o.
+  ja: |-
+    ①：自分フィールドに「剣闘獣」モンスターが存在し、モンスターの効果が発動した時に発動できる。その発動を無効にし破壊する。
+  ko: |-
+    ①: 자신 필드에 "검투수" 몬스터가 존재하고, 몬스터의 효과가 발동했을 때에 발동할 수 있다. 그 발동을 무효로 하고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上存在“剑斗兽”怪兽，且怪兽的效果发动时可以发动。将该发动无效并破坏。
+card_type: Trap
+property: Counter
+series:
+- Gladiator
+- Gladiator Beast
+images:
+- index: 1
+  image: GladiatorBeastWarChariot-MZTM-EN-R-1E.png
+sets:
+  en:
+  - set_number: TDGS-EN074
+    set_name: The Duelist Genesis
+    rarities:
+    - Super Rare
+  - set_number: TU03-EN019
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Common
+  - set_number: LCGX-EN266
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Secret Rare
+  - set_number: RYMP-EN113
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Rare
+  - set_number: MZTM-EN105
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  de:
+  - set_number: TDGS-DE074
+    set_name: The Duelist Genesis
+    rarities:
+    - Super Rare
+  - set_number: TU03-DE019
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Common
+  - set_number: LCGX-DE266
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Secret Rare
+  - set_number: RYMP-DE113
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Rare
+  - set_number: MZTM-DE105
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  es:
+  - set_number: TDGS-SP074
+    set_name: The Duelist Genesis
+    rarities:
+    - Super Rare
+  - set_number: TU03-SP019
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Common
+  - set_number: RYMP-SP113
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Rare
+  - set_number: MZTM-SP105
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  fr:
+  - set_number: TDGS-FR074
+    set_name: The Duelist Genesis
+    rarities:
+    - Super Rare
+  - set_number: TU03-FR019
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Common
+  - set_number: RYMP-FR113
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Rare
+  - set_number: MZTM-FR105
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  it:
+  - set_number: TDGS-IT074
+    set_name: The Duelist Genesis
+    rarities:
+    - Super Rare
+  - set_number: TU03-IT019
+    set_name: 'Turbo Pack: Booster Three'
+    rarities:
+    - Common
+  - set_number: LCGX-IT266
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Secret Rare
+  - set_number: RYMP-IT113
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Rare
+  - set_number: MZTM-IT105
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  pt:
+  - set_number: OP12-PT036
+    set_name: OTS Tournament Pack 12
+    rarities:
+    - Common
+  - set_number: MZTM-PT105
+    set_name: Maze of the Master
+    rarities:
+    - Rare
+  ja:
+  - set_number: TDGS-JP074
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DE03-JP030
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Rare
+  - set_number: LVP1-JP010
+    set_name: LINK VRAINS Pack
+    rarities:
+    - Common
+  ko:
+  - set_number: TDGS-KR074
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: LVP1-KR010
+    set_name: LINK VRAINS Pack
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: WPS1-SC104
+    set_name: World Premiere Pack 2024
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 32589
+master_duel_rarity: SR

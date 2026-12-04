@@ -1,0 +1,139 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4948
+password: 74923978
+name:
+  en: Forced Requisition
+  de: Zwangsanforderung
+  es: Requisamiento Forzoso
+  fr: Réquisition Forcée
+  it: Richiesta Forzata
+  pt: Requisição Forçada
+  ja: <ruby>強<rt>きょう</rt></ruby><ruby>制<rt>せい</rt></ruby><ruby>接<rt>せっ</rt></ruby><ruby>収<rt>しゅう</rt></ruby>
+  ja_romaji: Kyōsei Sesshū
+  ko: 강제 접수
+  ko_rr:
+  zh-TW: 強制接收
+  zh-CN: 强制接收
+text:
+  en: |-
+    You can activate this card when you discard from your hand. After that, each time you discard from your hand, your opponent must also discard the same number of cards from his/her hand.
+  de: |-
+    Du kannst diese Karte aktivieren, wenn du Karten aus der Hand abwirfst. Anschließend, immer wenn du Karten aus deiner Hand abwirfst, muss dein Gegner die gleiche Anzahl Karten aus der Hand abwerfen.
+  es: |-
+    Puedes activar esta carta cuando descartas de tu mano. Después de eso, cada vez que descartas de tu mano, tu adversario también descarta el mismo numero de cartas de su mano.
+  fr: |-
+    Vous pouvez Activer cette carte lorsque vous vous défaussez. Par la suite, à chaque fois que vous vous défausserez, votre adversaire doit également se défausser du même nombre de cartes de sa main.
+  it: |-
+    Puoi attivare questa carta quando scarti dalla tua mano. Dopo di che, ogni volta che scarti dalla tua mano, anche il tuo avversario deve scartare dalla sua mano lo stesso numero di carte.
+  pt: |-
+    Você pode ativar este card quando descartar um card da sua mão. Depois disso, sempre que você descartar da sua mão, seu oponente também deve descartar o mesmo número de cards da mão dele.
+  ja: |-
+    自分が手札を捨てた時に発動する事ができる。その後自分が手札を捨てる度に、相手は同じ枚数分手札を選択して捨てる。
+  ko: |-
+    자신이 패를 버렸을 때 발동할 수 있다. 그 후 자신이 패를 버릴 때마다 상대도 같은 매수 만큼 패를 버린다.
+  zh-TW:
+  zh-CN: |-
+    自己丢弃手卡时才能发动。那之后每次自己丢弃手卡，对方选择相同数量手卡丢弃。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: ForcedRequisition-PSV-EN-R-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DB1-EN080
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-EN025
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: PSV-EN025
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: PSV-025
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: PSV-E025
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  de:
+  - set_number: PSV-G025
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: DB1-DE080
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-DE025
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  es:
+  - set_number: DB1-SP080
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: PSV-SP025
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  fr:
+  - set_number: SDP-F025
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: PSV-FR025
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  it:
+  - set_number: SDF-I025
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: PSV-IT025
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  pt:
+  - set_number: PSV-PT025
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Rare
+  ja:
+  - set_number: CA-25
+    set_name: Curse of Anubis (set)
+    rarities:
+    - Common
+  - set_number: DL1-113
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: BE1-JP080
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP072
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: PSV-K025
+    set_name: Pharaoh's Servant
+    rarities:
+    - Rare
+  - set_number: BP1-KR080
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 5501
+master_duel_rarity: R

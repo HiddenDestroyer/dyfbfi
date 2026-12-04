@@ -1,0 +1,136 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 9523
+password: 85775486
+name:
+  en: Reboot
+  de: Neustart
+  es: Reinicio
+  fr: Redémarrage
+  it: Re - inizializzare
+  pt: Reiniciar
+  ja: <ruby>再<rt>さい</rt></ruby><ruby>機<rt>き</rt></ruby><ruby>動<rt>どう</rt></ruby>
+  ja_romaji: Saikidō
+  ko: 재기동
+  ko_rr: Jaegidong
+  zh-TW: 再機動
+  zh-CN: 再机动
+text:
+  en: |-
+    Shuffle 1 "Meklord" monster from your hand into the Deck, then target 1 "Meklord" card in your GY; add that target to your hand.
+  de: |-
+    Mische 1 „Meklord“-Monster von deiner Hand ins Deck und wähle dann 1 „Meklord“-Karte in deinem Friedhof; füge das gewählte Ziel deiner Hand hinzu.
+  es: |-
+    Baraja al Deck 1 monstruo "Meklord" en tu mano, y después selecciona 1 carta "Meklord" en tu Cementerio; añade a tu mano ese objetivo.
+  fr: |-
+    Mélangez 1 monstre "Meklord" depuis votre main dans le Deck, puis ciblez 1 carte "Meklord" dans votre Cimetière ; ajoutez la cible à votre main.
+  it: |-
+    Mischia 1 mostro "Meklord" dalla tua mano nel Deck, poi scegli come bersaglio 1 carta "Meklord" nel tuo Cimitero; aggiungi quel bersaglio alla tua mano.
+  pt: |-
+    Embaralhe 1 monstro "Senhormek" da sua mão no Deck e, depois, escolha 1 card "Senhormek" no seu Cemitério; adicione o alvo à sua mão.
+  ja: |-
+    自分の手札から「機皇」と名のついたモンスター１体をデッキに戻して発動する。自分の墓地に存在する「機皇」と名のついたカード１枚を選択して手札に加える。
+  ko: |-
+    ①: 패에서 "기황" 몬스터 1장을 덱으로 되돌리고, 자신 묘지의 "기황" 카드 1장을 대상으로 하여 발동할 수 있다. 그 카드를 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    从自己手卡让1只名字带有「机皇」的怪兽回到卡组发动。选择自己墓地存在的1张名字带有「机皇」的卡加入手卡。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Reboot-LED7-EN-C-1E.png
+sets:
+  en:
+  - set_number: EXVC-EN052
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-EN172
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-EN051
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  de:
+  - set_number: EXVC-DE052
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-DE172
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-DE051
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  es:
+  - set_number: EXVC-SP052
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-SP172
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-SP051
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  fr:
+  - set_number: EXVC-FR052
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-FR172
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-FR051
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  it:
+  - set_number: EXVC-IT052
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: LC5D-IT172
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-IT051
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT172
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED7-PT051
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  ja:
+  - set_number: EXVC-JP052
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  ko:
+  - set_number: EXVC-KR052
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  - set_number: SYP1-KR079
+    set_name: 'Synergy Pack 01: Syncro Acceleration'
+    rarities:
+    - Common
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 148261
+master_duel_rarity: N

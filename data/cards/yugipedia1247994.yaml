@@ -1,0 +1,62 @@
+konami_id:
+password:
+name:
+  en: Dark Tuner Infernity Nightmare
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>ＤＴ<rt>ダークチューナー</rt></ruby>インフェルニティ・ナイトメア
+  ja_romaji: Dāku Chūnā Inferuniti Naitomea
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN: 黑暗协调 无限狱梦魇
+text:
+  en: |-
+    1 DARK Tuner + 1 non-Tuner
+    Must first be either Synchro Summoned, or Special Summoned (from your Extra Deck) by Tributing 2 face-up "Satisfaction" monsters. Once per turn, if you have no cards in your hand (Quick Effect): You can Tribute both this face-up card and 1 face-up non-Tuner with a lower Level, and if you do, Special Summon 1 DARK Synchro Monster from your Extra Deck with a Level equal to the difference in Levels of those monsters (this is treated as a Synchro Summon).
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN: |-
+    暗属性协调＋协调以外的怪兽1只
+    此卡从额外牌组仅可通过同步召唤及以下方法特殊召唤。●解放自己场上的2只表侧表示的“满足”怪兽的情况下可以特殊召唤。①：在每个自己・对手回合中1次，自己的手牌为0张的情况下可以发动。解放自己场上表侧表示的、此卡和1只等级低于此卡的协调以外的怪兽，根据其等级之差的数值，从额外牌组将1只相同等级的暗属性同步怪兽视为同步召唤特殊召唤。
+card_type: Monster
+monster_type_line: Warrior / Synchro / Tuner / Effect
+attribute: DARK
+level: 10
+atk: 0
+def: 0
+materials: 1 DARK Tuner + 1 non-Tuner monster
+series:
+- Dark Tuner
+- Infernity
+images:
+- index: 1
+  image: DarkTunerInfernityNightmare-PASO-JP-OP.png
+sets:
+  ja:
+  - set_number: PASO-JP037
+    set_name: Pride and Soul
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: PASO-SC037
+    set_name: Pride and Soul
+    rarities:
+limit_regulation:
+  tcg: Not yet released
+  ocg: Not yet released
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1247994

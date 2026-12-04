@@ -1,0 +1,176 @@
+konami_id: 4937
+password: 18161786
+name:
+  en: Mystic Plasma Zone
+  de: Mystische Plasma-Zone
+  es: Zona de Plasma Místico
+  fr: Zone de Plasma Mystique
+  it: Zona Mistica del Plasma
+  pt: Zona de Plasma Mística
+  ja: ダークゾーン
+  ja_romaji: Dāku Zōn
+  ko: 다크 존
+  ko_rr:
+  zh-TW: 黑暗地帶
+  zh-CN: 黑暗地带
+text:
+  en: |-
+    Increase the ATK of all DARK monsters by 500 points and decrease their DEF by 400 points.
+  de: |-
+    Erhöhe die ATK aller FINSTERNIS Monster um 500 Punkte und verringere ihre DEF um 400 Punkte.
+  es: |-
+    Aumenta el ATK de todos los monstruos de OSCURIDAD en 500 puntos y disminuye su DEF en 400 puntos.
+  fr: |-
+    Augmente l'ATK de tous les monstres TÉNÈBRES de 500 points et diminue leur DEF de 400 points.
+  it: |-
+    Aumenta l'ATK di tutti i mostri OSCURITÀ di 500 punti e diminuisce il loro DEF di 400 punti.
+  pt: |-
+    Aumente em 500 o ATK de todos os monstros de TREVAS e diminua em 400 suas DEF.
+  ja: |-
+    フィールド上に表側表示で存在する闇属性モンスターの攻撃力は５００ポイントアップし、守備力は４００ポイントダウンする。
+  ko: |-
+    모든 어둠 속성 몬스터의 공격력은 500 포인트 올리고, 수비력은 400 포인트 내린다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的暗属性的怪兽攻击力上升500，守备力下降400。
+card_type: Spell
+property: Field
+series:
+- Attribute Booster
+images:
+- index: 1
+  image: MysticPlasmaZone-SRL-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: SYE-038
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-EN064
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-EN101
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SRL-EN101
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRL-101
+    set_name: Magic Ruler
+    rarities:
+    - Common
+  - set_number: SRL-101
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: MRL-E101
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  de:
+  - set_number: SRL-G101
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SYE-DE038
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-DE064
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-DE101
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: SDH-S101
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SYE-SP038
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: DB1-SP064
+    set_name: Dark Beginning 1
+    rarities:
+    - Common
+  - set_number: SRL-SP101
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F101
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SYE-FR038
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SRL-FR101
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I101
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SYE-IT038
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SRL-IT101
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: SYE-PT038
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SRL-PT101
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: PS-50
+    set_name: Pharaoh's Servant (Japanese)
+    rarities:
+    - Common
+  - set_number: DL1-085
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  - set_number: BE1-JP064
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: BE01-JP059
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Common
+  ko:
+  - set_number: SRL-K101
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: BP1-KR064
+    set_name: Beginner's Edition 1
+    rarities:
+    - Common
+  - set_number: SYE-KR038
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 577
+master_duel_rarity: N

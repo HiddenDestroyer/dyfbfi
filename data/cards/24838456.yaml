@@ -1,0 +1,91 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6917
+password: 24838456
+name:
+  en: Vanity's Call
+  de: Einbildungsruf
+  es: Llamada de la Vanidad
+  fr: Appel de la Vanité
+  it: Richiamo della Vanità
+  pt: O Chamado da Vaidade
+  ja: <ruby>虚無を呼ぶ呪文<rt>ヴァニティー・コール</rt></ruby>
+  ja_romaji: Vanitī Kōru
+  ko: 배너티 콜
+  ko_rr:
+  zh-TW: 呼喚虛無的咒語
+  zh-CN: 呼唤虚无的咒文
+text:
+  en: |-
+    Activate only as Chain Link 4 or higher. Pay half your Life Points. Negate the activation and effects of all other cards in the same Chain, and destroy them.
+  de: |-
+    Aktiviere nur als Kettenglied 4 oder höher. Bezahle die Hälfte deiner Life Points. Annulliere die Aktivierung und die Effekte aller anderen Karten in derselben Kette und zerstöre sie.
+  es: |-
+    Activa esta carta sólo como Eslabón de Cadena 4 o más alto. Paga la mitad de tus Life Points. Niega la activación y los efectos de todas las demás cartas en esa Cadena, y destrúyelas.
+  fr: |-
+    Activable uniquement en tant que Block 4 ou supérieur d'une Chaîne. Payez la moitié de vos Life Points. Annulez l'activation et les effets de toutes les autres cartes de la même chaîne et détruisez-les.
+  it: |-
+    Attiva solo come Anello 4 o più di una Catena. Paga la metà dei tuoi Life Points. Annulla l'attivazione e l'effetto di tutte le altre carte nella stessa catena e distruggile.
+  pt:
+  ja: |-
+    チェーン４以降にライフポイントを半分払って発動できる。このカードの発動時に積まれていたチェーン上の全てのカードの発動を無効にし破壊する。
+  ko: |-
+    체인 4 이상에 라이프 포인트를 절반 지불하고 발동할 수 있다. 이 카드의 발동시에 쌓여 있던 체인 위의 모든 카드의 발동을 무효로 하고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    连锁4以后把基本分支付一半才能发动。这张卡的发动时积累的连锁上的全部卡的发动无效并破坏。
+card_type: Trap
+property: Counter
+series:
+- Vanity's
+images:
+- index: 1
+  image: VanitysCall-CDIP-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: CDIP-EN059
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  de:
+  - set_number: CDIP-DE059
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  es:
+  - set_number: CDIP-SP059
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  fr:
+  - set_number: CDIP-FR059
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  it:
+  - set_number: CDIP-IT059
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  ja:
+  - set_number: CDIP-JP059
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: DE01-JP074
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: CDIP-KR059
+    set_name: Cyberdark Impact
+    rarities:
+    - Common
+  - set_number: PC01-KR076
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 13216
+master_duel_rarity: R

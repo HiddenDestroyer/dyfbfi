@@ -1,0 +1,196 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5388
+password: 37684215
+name:
+  en: Fusion Sword Murasame Blade
+  de: Fusionsschwert Murasama-Klinge
+  es: Espada de Fusión Hoja Murasame
+  fr: Murasame l'Épée de Fusion
+  it: Spada-Fusione Lama Murasame
+  pt: Espada de Fusão Lâmina Murasame
+  ja: <ruby>融<rt>ゆう</rt></ruby><ruby>合<rt>ごう</rt></ruby><ruby>武<rt>ぶ</rt></ruby><ruby>器<rt>き</rt></ruby>ムラサメブレード
+  ja_romaji: Yūgō Buki Murasame Burēdo
+  ko: 융합무기 무라사메 검
+  ko_rr:
+  zh-TW: 融合武器村雨刀
+  zh-CN: 融合武器村雨刀
+text:
+  en: |-
+    Equip only to a Warrior monster. It gains 800 ATK. While equipped to a monster, this card cannot be destroyed by card effects.
+  de: |-
+    Rüste nur ein Krieger-Monster mit dieser Karte aus. Es erhält 800 ATK. Solange diese Karte ein Monster ausrüstet, kann sie nicht durch Karteneffekte zerstört werden.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo Guerrero. Éste gana 800 ATK. Mientras esté equipada a un monstruo, esta carta no puede ser destruida por efectos de cartas.
+  fr: |-
+    Équipable uniquement à un monstre Guerrier. Il gagne 800 ATK. Tant qu'elle est équipée à un monstre, cette carte ne peut pas être détruite par des effets de carte.
+  it: |-
+    Equipaggia solo a un mostro Guerriero. Esso guadagna 800 ATK. Mentre è equipaggiata a un mostro, questa carta non può essere distrutta dagli effetti delle carte.
+  pt: |-
+    Só pode ser equipado a um monstro Guerreiro. Ele ganha 800 de ATK. Enquanto estiver equipado a um monstro, este card não pode ser destruído por efeitos de card.
+  ja: |-
+    戦士族モンスターにのみ装備可能。①：装備モンスターの攻撃力は８００アップする。②：モンスターに装備されているこのカードは効果では破壊されない。
+  ko: |-
+    전사족만 장착가능. 공격력은 800 포인트 올린다. 이 카드는 마법 카드를 파괴하는 효과로는 파괴되지 않는다.
+  zh-TW:
+  zh-CN: |-
+    战士族怪兽才能装备。装备怪兽的攻击力上升800。怪兽装备的这张卡不会被卡的效果破坏。
+card_type: Spell
+property: Equip
+series:
+- Polymerization
+images:
+- index: 1
+  image: FusionSwordMurasameBlade-SBC2-NA-C-1E.png
+sets:
+  en:
+  - set_number: LOD-EN079
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  - set_number: DB2-EN188
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SD5-EN026
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: BP03-EN143
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SGX1-ENB12
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LOD-079
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  - set_number: SBC2-ENC16
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  de:
+  - set_number: DB2-DE188
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SD5-DE026
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: BP03-DE143
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SGX1-DEB12
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP188
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: BP03-SP143
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SGX1-SPB12
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR188
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SD5-FR026
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: BP03-FR143
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SGX1-FRB12
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT188
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SD5-IT026
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: BP03-IT143
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SGX1-ITB12
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: BP03-PT143
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SGX1-PTB12
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: MA-31
+    set_name: Mythological Age
+    rarities:
+    - Rare
+  - set_number: DL5-070
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Rare
+  - set_number: BE2-JP188
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: SD5-JP026
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+  - set_number: BE02-JP154
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: DR01-JPC23
+    set_name: Duel Royale Deck Set EX
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR079
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  - set_number: BP2-KR188
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: SD5-KR026
+    set_name: "Structure Deck: Warrior's Triumph"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 10226
+master_duel_rarity: R

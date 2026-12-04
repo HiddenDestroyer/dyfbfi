@@ -1,0 +1,143 @@
+konami_id: 7913
+password: 69584564
+name:
+  en: Fragrance Storm
+  de: Sturm der Wohlgerüche
+  es: Tormenta de Fragancias
+  fr: Tempête de Parfum
+  it: Tempesta di Profumo
+  pt: Tempestade das Fragrâncias
+  ja: フレグランス・ストーム
+  ja_romaji: Fureguransu Sutōmu
+  ko: 프레이그런스 스톰
+  ko_rr: Peureigeuranseu Seutom
+  zh-TW: 芳香風暴
+  zh-CN: 芳香风暴
+text:
+  en: |-
+    Target 1 Plant monster on the field; destroy that target, and if you do, draw 1 card, then if that card is a Plant monster, you can reveal it and draw 1 more card.
+  de: |-
+    Wähle 1 Pflanze-Monster auf dem Spielfeld; zerstöre jenes gewählte Ziel und falls du dies tust, ziehe 1 Karte, dann, falls jene Karte ein Pflanze-Monster ist, kannst du sie vorzeigen und 1 weitere Karte ziehen.
+  es: |-
+    Selecciona 1 monstruo Planta en el Campo; destruye ese objetivo y, si lo haces, roba 1 carta y después, si esa carta es un monstruo Planta, puedes mostrarlo y robar 1 carta más.
+  fr: |-
+    Ciblez 1 monstre Plante sur le Terrain ; détruisez la cible, et si vous le faites, piochez 1 carte, puis si la carte est un monstre Plante, vous pouvez la révéler, et piochez 1 carte supplémentaire.
+  it: |-
+    Scegli come bersaglio 1 mostro Pianta sul Terreno; distruggi quel bersaglio e, se lo fai, pesca 1 carta, poi se quella carta è un mostro Pianta, puoi rivelarla e pescare 1 altra carta.
+  pt: |-
+    Escolha 1 monstro Planta no campo; destrua o alvo e, se isso acontecer, compre 1 card e, depois, se esse card for um monstro Planta, você pode revelá-lo e comprar mais 1 card.
+  ja: |-
+    ①：フィールドの植物族モンスター１体を対象として発動できる。その植物族モンスターを破壊し、自分はデッキから１枚ドローする。そのドローしたカードが植物族モンスターだった場合、さらにそのカードをお互いに確認して自分はデッキから１枚ドローできる。
+  ko: |-
+    ①: 필드의 식물족 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 식물족 몬스터를 파괴하고, 자신은 덱에서 1장 드로우한다. 그 드로우한 카드가 식물족 몬스터였을 경우, 추가로 그 카드를 서로 확인하고 자신은 덱에서 1장 드로우할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：以场上的1只植物族怪兽为对象可以发动。将该植物族怪兽破坏，自己抽1张。抽到的卡是植物族怪兽的情况下，进而可将该卡给双方确认，自己抽1张。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: FragranceStorm-L5DD-EN-C-1E.png
+sets:
+  en:
+  - set_number: CSOC-EN058
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: LC5D-EN102
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-ENA19
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  de:
+  - set_number: CSOC-DE058
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: LC5D-DE102
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-DEA19
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  es:
+  - set_number: CSOC-SP058
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: LC5D-SP102
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-SPA19
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: CSOC-FR058
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: LC5D-FR102
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-FRA19
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  it:
+  - set_number: CSOC-IT058
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: LC5D-IT102
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-ITA19
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT102
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-PTA19
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: CSOC-JP058
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: LVP3-JP045
+    set_name: LINK VRAINS Pack 3
+    rarities:
+    - Common
+  ko:
+  - set_number: CSOC-KR058
+    set_name: Crossroads of Chaos
+    rarities:
+    - Common
+  - set_number: LVP3-KR045
+    set_name: LINK VRAINS Pack 3
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25BZ-SC214
+    set_name: Doom of Dimensions Patchwork Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 45492
+master_duel_rarity: N

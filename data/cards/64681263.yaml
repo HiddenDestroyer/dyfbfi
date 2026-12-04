@@ -1,0 +1,81 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9550
+password: 64681263
+name:
+  en: Localized Tornado
+  de: Örtlich begrenzter Tornado
+  es: Tornado Localizado
+  fr: Tornade Localisée
+  it: Tornado Localizzato
+  pt: Tornado Localizado
+  ja: <ruby>局<rt>きょく</rt></ruby><ruby>地<rt>ち</rt></ruby><ruby>的<rt>てき</rt></ruby><ruby>大<rt>だい</rt></ruby>ハリケーン
+  ja_romaji: Kyokuchiteki Dai Harikēn
+  ko: 로컬 빅 허리케인
+  ko_rr:
+  zh-TW: 局地性大颶風
+  zh-CN: 局地性大飓风
+text:
+  en: |-
+    Shuffle all cards from your hand and Graveyard into the Deck.
+  de: |-
+    Mische alle Karten in deiner Hand und in deinem Friedhof ins Deck zurück.
+  es: |-
+    Devuelve al Deck todas las cartas en tu mano y Cementerio, y baraja.
+  fr: |-
+    Mélangez toutes les cartes de votre main et Cimetière dans le Deck.
+  it: |-
+    Mischia nel Deck tutte le carte nella tua mano e nel tuo Cimitero.
+  pt:
+  ja: |-
+    自分の手札・墓地に存在するカードを全て持ち主のデッキに戻してシャッフルする。
+  ko: |-
+    자신의 패 / 묘지에 존재하는 카드를 전부 주인의 덱으로 되돌리고 셔플한다.
+  zh-TW:
+  zh-CN: |-
+    自己的手卡·墓地存在的卡全部回到持有者卡组洗切。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: LocalizedTornado-EXVC-EN-SP-1E.jpg
+sets:
+  en:
+  - set_number: EXVC-EN079
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  de:
+  - set_number: EXVC-DE079
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  es:
+  - set_number: EXVC-SP079
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  fr:
+  - set_number: EXVC-FR079
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  it:
+  - set_number: EXVC-IT079
+    set_name: Extreme Victory
+    rarities:
+    - Common
+  ja:
+  - set_number: EXVC-JP079
+    set_name: Extreme Victory
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: EXVC-KR079
+    set_name: Extreme Victory
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 159150
+master_duel_rarity: R

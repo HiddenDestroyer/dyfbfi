@@ -1,0 +1,296 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5857
+password: 83133491
+name:
+  en: Zero Gravity
+  de: Schwerelosigkeit
+  es: Gravedad Cero
+  fr: Gravité Zéro
+  it: Assenza di Gravità
+  pt: Gravidade Zero
+  ja: <ruby>重<rt>じゅう</rt></ruby><ruby>力<rt>りょく</rt></ruby><ruby>解<rt>かい</rt></ruby><ruby>除<rt>じょ</rt></ruby>
+  ja_romaji: Jūryoku Kaijo
+  ko: 중력 해제
+  ko_rr:
+  zh-TW: 重力解除
+  zh-CN: 重力解除
+text:
+  en: |-
+    Change the battle positions of all face-up monsters on the field.
+  de: |-
+    Ändere die Kampfpositionen aller offenen Monster auf dem Spielfeld.
+  es: |-
+    Cambia las posiciones de batalla de todos los monstruos boca arriba en el Campo.
+  fr: |-
+    Changez la position de combat de tous les monstres face recto sur le Terrain.
+  it: |-
+    Cambia la posizione di tutti i mostri scoperti sul Terreno.
+  pt: |-
+    Mude a posição de batalha de todos os monstros com a face para cima no campo.
+  ja: |-
+    ①：フィールドの全ての表側表示モンスターの表示形式を変更する。
+  ko: |-
+    자신과 상대 필드 위에 앞면 표시로 존재하는 모든 몬스터의 표시 형식을 변경한다.
+  zh-TW:
+  zh-CN: |-
+    把自己和对方场上表侧表示存在的全部怪兽的表示形式变更。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ZeroGravity-IOC-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN053
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN053
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: BP02-EN178
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-EN045
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-EN197
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS18-EN039
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: SBCB-EN035
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-EN027
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: IOC-EN053
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: IOC-053
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE053
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE053
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: BP02-DE178
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-DE045
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-DE197
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS18-DE039
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: SBCB-DE035
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-DE027
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: IOC-DE053
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP053
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP053
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: BP02-SP178
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-SP045
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-SP197
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS18-SP039
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: SBCB-SP035
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-SP027
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: IOC-SP053
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR053
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR053
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: BP02-FR178
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-FR045
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-FR197
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS18-FR039
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: SBCB-FR035
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-FR027
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: IOC-FR053
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT053
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT053
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: BP02-IT178
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-IT045
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-IT197
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS18-IT039
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: SBCB-IT035
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-IT027
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: IOC-IT053
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: BP02-PT178
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YSYR-PT045
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-PT197
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: YS18-PT039
+    set_name: 'Starter Deck: Codebreaker'
+    rarities:
+    - Common
+  - set_number: STP4-PT027
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Common
+  - set_number: IOC-PT053
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 306-053
+    set_name: Controller of Chaos
+    rarities:
+    - Common
+  - set_number: EE2-JP053
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: DR02-JPC29
+    set_name: Duel Royale Deck Set EX Round 2
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR053
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR053
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 10990
+master_duel_rarity: N

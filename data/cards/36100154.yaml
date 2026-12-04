@@ -1,0 +1,119 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8985
+password: 36100154
+name:
+  en: Amazoness Fighting Spirit
+  de: Amazonischer Kampfgeist
+  es: Espíritu de Lucha Amazoness
+  fr: Combativité Amazonesse
+  it: Spirito Combattente Amazoness
+  pt: Espírito Lutador de Amazoness
+  ja: アマゾネスの<ruby>闘<rt>とう</rt></ruby><ruby>志<rt>し</rt></ruby>
+  ja_romaji: Amazonesu no Tōshi
+  ko: 아마조네스의 투지
+  ko_rr:
+  zh-TW: 亞馬遜的鬥志
+  zh-CN: 亚马逊的斗志
+text:
+  en: |-
+    If your "Amazoness" monster attacks a monster with higher ATK, the attacking monster gains 1000 ATK during damage calculation only.
+  de: |-
+    Falls dein „Amazonisch“-Monster ein Monster mit höheren ATK angreift, erhält das angreifende Monster nur während der Schadensberechnung 1000 ATK.
+  es: |-
+    Si tu monstruo "Amazoness" ataca un monstruo con mayor ATK, el monstruo atacante gana 1000 ATK sólo durante el cálculo de daño.
+  fr: |-
+    Si votre monstre "Amazonesse" attaque un monstre avec une ATK supérieure, le monstre attaquant gagne 1000 ATK durant le calcul des dommages uniquement.
+  it: |-
+    Se un tuo mostro "Amazoness" attacca un mostro con ATK più alto, il mostro attaccante guadagna 1000 ATK solamente durante il calcolo dei danni.
+  pt: |-
+    Se um monstro "Amazoness" seu atacar um monstro com maior ATK, o monstro atacante ganha 1000 de ATK apenas durante o cálculo de dano.
+  ja: |-
+    「アマゾネス」と名のついたモンスターが、その攻撃力よりも高い攻撃力を持つモンスターを攻撃する場合、ダメージ計算時のみ攻撃モンスターの攻撃力は１０００ポイントアップする。
+  ko: |-
+    "아마조네스"라는 이름이 붙은 몬스터가 그 공격력보다도 높은 공격력을 가진 몬스터를 공격할 경우, 데미지 계산시에만 공격 몬스터의 공격력은 1000 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己的“亚马逊”怪兽的攻击力仅在攻击高于自身攻击力的怪兽的伤害计算时上升1000。
+card_type: Spell
+property: Continuous
+series:
+- Amazoness
+images:
+- index: 1
+  image: AmazonessFightingSpirit-SBC2-NA-C-1E.png
+sets:
+  en:
+  - set_number: DREV-EN054
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: SGX3-END14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: SBC2-ENH17
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  de:
+  - set_number: DREV-DE054
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: SGX3-DED14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  es:
+  - set_number: DREV-SP054
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: SGX3-SPD14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  fr:
+  - set_number: DREV-FR054
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: SGX3-FRD14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  it:
+  - set_number: DREV-IT054
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  - set_number: SGX3-ITD14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  pt:
+  - set_number: SGX3-PTD14
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  ja:
+  - set_number: DREV-JP054
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  ko:
+  - set_number: DREV-KR054
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26BZ-SC326
+    set_name: Immortal Phoenix Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 123493
+master_duel_rarity: N

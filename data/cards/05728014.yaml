@@ -1,0 +1,98 @@
+konami_id: 6443
+password: 5728014
+name:
+  en: A Rival Appears!
+  de: Eine Rivalin taucht auf!
+  es: ¡Aparece un Rival!
+  fr: Naissance d'un Rival !
+  it: Compare un Antagonista!
+  pt: Um Rival Aparece!
+  ja: ライバル<ruby>登<rt>とう</rt></ruby><ruby>場<rt>じょう</rt></ruby>！
+  ja_romaji: Raibaru Tōjō!
+  ko: 라이벌 등장!
+  ko_rr:
+  zh-TW: 勁敵登場！
+  zh-CN: 对手登场！
+text:
+  en: |-
+    Select 1 face-up monster your opponent controls. Special Summon 1 monster from your hand that has the same Level as the selected monster.
+  de: |-
+    Wähle 1 offenes Monster auf der Spielfeldseite deines Gegners. Beschwöre als Spezialbeschwörung 1 Monster von deiner Hand, das die gleiche Stufe wie das gewählte Monster hat.
+  es: |-
+    Selecciona 1 monstruo boca arriba en el Campo de tu adversario. Invoca mediante una Invocación Especial de tu mano 1 monstruo que tenga el mismo Nivel que el monstruo seleccionado.
+  fr: |-
+    Sélectionnez 1 monstre sur le Terrain de votre adversaire face recto. Faites l'Invocation Spéciale d'1 monstre de votre main qui a le même Niveau que le monstre sélectionné.
+  it: |-
+    Scegli 1 mostro scoperto sul Terreno del tuo avversario. Evoca tramite Evocazione Speciale dalla tua mano 1 mostro che abbia lo stesso Livello del mostro selezionato.
+  pt: |-
+    Escolha 1 monstro no Campo do seu adversário com a face para cima. Invoque, por Invocação-Especial, da sua mão, 1 monstro do mesmo Nível do monstro escolhido.
+  ja: |-
+    相手フィールド上に表側表示で存在するモンスター１体を選択する。選択したモンスターと同じレベルのモンスター１体を自分の手札から特殊召喚する。
+  ko: |-
+    상대 필드 위에 앞면 표시로 존재하는 몬스터 1장을 선택한다. 선택한 몬스터와 같은 레벨의 몬스터 1장을 자신의 패에서 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    选择对方场上表侧表示存在的1只怪兽。1只和选择的怪兽相同等级的怪兽从自己手卡特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ARivalAppears-DR04-NA-C-UE.png
+sets:
+  en:
+  - set_number: CRV-EN054
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: DR04-EN054
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: CRV-DE054
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  es:
+  - set_number: CRV-SP054
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  fr:
+  - set_number: CRV-FR054
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  it:
+  - set_number: CRV-IT054
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  pt:
+  - set_number: CRV-PT054
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  ja:
+  - set_number: CRV-JP054
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: EE04-JP054
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: CRV-KR054
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: HGP4-KR054
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10887
+master_duel_rarity: N

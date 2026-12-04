@@ -1,0 +1,88 @@
+konami_id: 7742
+password: 5052212
+name:
+  en: Battle Tuned
+  de: Angriffsbefehle empfangen
+  es: Afinado para la Batalla
+  fr: Syntonisation de Combat
+  it: Sintonizzato per la Battaglia
+  pt: Batalha Regulada
+  ja: イージーチューニング
+  ja_romaji: Ījī Chūningu
+  ko: 이지튜닝
+  ko_rr:
+  zh-TW: 簡易協調
+  zh-CN: 简易协调
+text:
+  en: |-
+    Remove from play 1 Tuner monster from your Graveyard. Target face-up monster you control gains ATK equal to the removed monster's ATK.
+  de: |-
+    Entferne 1 Empfänger-Monster in deinem Friedhof aus dem Spiel. Ein offenes Monster deiner Wahl, das du kontrollierst, erhält ATK in Höhe der ATK des entfernten Monsters.
+  es: |-
+    Retira del juego 1 monstruo Cantante en tu Cementerio. Elige como blanco un monstruo boca arriba que controles para que gane ATK igual al ATK del monstruo retirado.
+  fr: |-
+    Retirez du jeu 1 monstre Syntoniseur depuis votre Cimetière. Ciblez un monstre face recto que vous contrôlez, il gagne un montant d'ATK égal à l'ATK du monstre retiré.
+  it: |-
+    Rimuovi da gioco 1 mostro Tuner dal tuo Cimitero. Un mostro bersaglio scoperto che controlli guadagna ATK pari all'ATK del mostro rimosso.
+  pt:
+  ja: |-
+    ①：自分の墓地からチューナー１体を除外し、自分フィールドの表側表示モンスター１体を対象として発動できる。その自分のモンスターの攻撃力は、このカードを発動するために除外したチューナーの攻撃力分アップする。
+  ko: |-
+    자신의 묘지에 존재하는 튜너 1장을 게임에서 제외하고 발동한다. 자신 필드 위에 앞면 표시로 존재하는 몬스터 1장의 공격력은, 발동시에 게임에서 제외한 튜너의 공격력만큼 올린다.
+  zh-TW:
+  zh-CN: |-
+    把自己墓地1只调整从游戏中除外，选择自己场上1只怪兽才能发动。选择的自己怪兽的攻击力上升为这张卡发动而除外的调整的攻击力数值。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: BattleTuned-TDGS-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: TDGS-EN048
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  de:
+  - set_number: TDGS-DE048
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  es:
+  - set_number: TDGS-SP048
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  fr:
+  - set_number: TDGS-FR048
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  it:
+  - set_number: TDGS-IT048
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  ja:
+  - set_number: TDGS-JP048
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DE03-JP020
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  - set_number: 21TP-JP213
+    set_name: Tournament Pack 2021 Vol.2
+    rarities:
+    - Common
+  ko:
+  - set_number: TDGS-KR048
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 32240
+master_duel_rarity: N

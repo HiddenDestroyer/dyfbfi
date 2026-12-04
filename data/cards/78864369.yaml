@@ -1,0 +1,115 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6050
+password: 78864369
+name:
+  en: Soul Reversal
+  de: Seelenrückkehr
+  es: Revertir Alma
+  fr: Revirement d'Ame
+  it: Inverti Anima
+  pt: Revertir Alma
+  ja: リバースソウル
+  ja_romaji: Ribāsu Sōru
+  ko: 리버스 소울
+  ko_rr:
+  zh-TW: 反轉靈魂
+  zh-CN: 还魂
+text:
+  en: |-
+    Return 1 Flip Effect Monster from your Graveyard to the top of your Deck.
+  de: |-
+    Lege 1 Flippeffektmonster aus deinem Friedhof oben auf dein Deck zurück.
+  es: |-
+    Devuelve 1 Monstruo de Efecto de Volteo de tu Cementerio a la parte superior de tu Deck.
+  fr: |-
+    Renvoyez 1 Monstre à Effet Flip de votre Cimetière au dessus de votre Deck.
+  it: |-
+    Rimetti 1 Mostro con Effetto Scoperta dal tuo Cimitero in cima al tuo Deck.
+  pt: |-
+    Devolva 1 Monstro com Efeito de Virar do seu Cemitério para o topo do seu Deck.
+  ja: |-
+    自分の墓地に存在するリバース効果モンスター１体をデッキの一番上に戻す。
+  ko: |-
+    자신의 묘지에 존재하는 리버스 효과 몬스터 1장을 덱의 맨 위로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    自己墓地存在的1只反转效果怪兽回到卡组最上面。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: SoulReversal-DR2-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR2-EN201
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: AST-088
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  de:
+  - set_number: AST-DE088
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-DE201
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP088
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-SP201
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR088
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-FR201
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT088
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-IT201
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT088
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  ja:
+  - set_number: 309-033
+    set_name: Pharaoh's Inheritance
+    rarities:
+    - Common
+  - set_number: EE2-JP201
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR088
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: HGP2-KR201
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 7441
+master_duel_rarity: N

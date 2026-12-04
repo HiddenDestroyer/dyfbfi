@@ -1,0 +1,200 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7319
+password: 99735427
+name:
+  en: Shadow-Imprisoning Mirror
+  de: Schatteneinsperrender Spiegel
+  es: Espejo Atrapasombra
+  fr: Miroir Absorbant des Ténèbres
+  it: Specchio Imprigiona-Ombra
+  pt: Espelho Aprisionador de Sombras
+  ja: <ruby>暗<rt>くら</rt></ruby><ruby>闇<rt>やみ</rt></ruby>を<ruby>吸<rt>す</rt></ruby>い<ruby>込<rt>こ</rt></ruby>むマジック・ミラー
+  ja_romaji: Kurayami wo Suikomu Majikku Mirā
+  ko: 어둠을 흡수하는 마법 거울
+  ko_rr:
+  zh-TW: 吸收黑暗的魔鏡
+  zh-CN: 吸收黑暗之魔镜
+text:
+  en: |-
+    Negate all DARK monster effects activated on the field or in the GY.
+  de: |-
+    Annulliere alle FINSTERNIS Monstereffekte, die auf dem Spielfeld oder im Friedhof aktiviert werden.
+  es: |-
+    Niega todos los efectos de monstruos de OSCURIDAD activados en el Campo o el Cementerio.
+  fr: |-
+    Annulez tous les effets de monstre TÉNÈBRES activés sur le Terrain ou dans le Cimetière.
+  it: |-
+    Annulla tutti gli effetti dei mostri OSCURITÀ attivati Terreno o nel Cimitero.
+  pt: |-
+    Negue todos os efeitos de monstros de TREVAS que ativaram no campo ou no Cemitério.
+  ja: |-
+    このカードがフィールド上に存在する限り、フィールド上・墓地で発動する闇属性モンスターの効果は無効化される。
+  ko: |-
+    ①: 이 카드가 마법 & 함정 존에 존재하는 한, 필드 / 묘지에서 발동하는 어둠 속성 몬스터의 효과는 무효화된다.
+  zh-TW:
+  zh-CN: |-
+    ①：只要此卡存在于魔法与陷阱区域，在场上・墓地发动的暗属性怪兽的效果无效化。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: ShadowImprisoningMirror-MAMA-EN-UR-1E.png
+sets:
+  en:
+  - set_number: GLAS-EN070
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: TU02-EN011
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Rare
+  - set_number: DL14-EN020
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: AP07-EN026
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: MAMA-EN097
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: DT07-EN098
+    set_name: Duel Terminal 7b
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: GLAS-DE070
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: TU02-DE011
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Rare
+  - set_number: DL14-DE020
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: AP07-DE026
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: MAMA-DE097
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: GLAS-SP070
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: TU02-SP011
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Rare
+  - set_number: DL14-SP020
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: AP07-SP026
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: MAMA-SP097
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: GLAS-FR070
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: TU02-FR011
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Rare
+  - set_number: DL14-FR020
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: AP07-FR026
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: MAMA-FR097
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: GLAS-IT070
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: TU02-IT011
+    set_name: 'Turbo Pack: Booster Two'
+    rarities:
+    - Rare
+  - set_number: DL14-IT020
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: AP07-IT026
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: MAMA-IT097
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: AP07-PT026
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: MAMA-PT097
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: GLAS-JP070
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: DT14-JP048
+    set_name: Duel Terminal - Ouroboros, Wicked Dragon of Destruction!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DE02-JP060
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Rare
+  - set_number: DS13-JPL39
+    set_name: 'Duelist Set: Version Lightning Star'
+    rarities:
+    - Common
+  ko:
+  - set_number: GLAS-KR070
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: DS13-KRL39
+    set_name: 'Duelist Set: Version Lightning Star'
+    rarities:
+    - Common
+  - set_number: AE06-KR011
+    set_name: Advanced Event Pack 2014 Vol.4
+    rarities:
+    - Super Rare
+  zh-CN:
+  - set_number: 26SP-SC321
+    set_name: Tournament Pack 2026 Vol.3 (Simplified Chinese)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 505175
+master_duel_rarity: R

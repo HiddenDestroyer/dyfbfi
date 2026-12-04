@@ -1,0 +1,218 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4348
+password: 84257639
+name:
+  en: Dian Keto the Cure Master
+  de: Dian Keto, Meisterheiler
+  es: Dian Keto, el Señora de la Curación
+  fr: Dian Keto le Maître Guérisseur
+  it: Dian Keto il Curatore
+  pt: Dian Keto, Mestre da Cura
+  ja: <ruby>治<rt>ち</rt></ruby><ruby>療<rt>りょう</rt></ruby>の<ruby>神<rt>かみ</rt></ruby> ディアン・ケト
+  ja_romaji: Chiryō no Kami Dian Keto
+  ko: 치료의 신 다이안 켓
+  ko_rr: Chiryo-ui Sin Daian Ket
+  zh-TW: 治療之神 蒂安・凱特
+  zh-CN: 治疗之神 蒂安・凯特
+text:
+  en: |-
+    Increase your Life Points by 1000 points.
+  de: |-
+    Erhöhe deine Life Points um 1000 Punkte.
+  es: |-
+    Aumenta tus Life Points en 1000 puntos.
+  fr: |-
+    Augmente vos Life Points de 1000 points.
+  it: |-
+    Aumenta i tuoi Life Points di 1000 punti.
+  pt: |-
+    Aumente os seus Life Points em 1000 pontos.
+  ja: |-
+    ①：自分は１０００ＬＰ回復する。
+  ko: |-
+    ①: 자신은 1000 LP 회복한다.
+  zh-TW: |-
+    恢复我方1000点生命点数。
+  zh-CN: |-
+    自己回复1000基本分。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: DianKetotheCureMaster-SBPR-JP-ScR.png
+  illustration: DianKetotheCureMaster-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: DianKetotheCureMaster-SYE-EN-C-1E.jpg
+  illustration: DianKetotheCureMaster-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: SYE-027
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: SDY-023
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDJ-027
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-027
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SDY-E021
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDY-A023
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  de:
+  - set_number: SDY-G021
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDJ-G027
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-G027
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-DE027
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  es:
+  - set_number: BIY-S023
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: BIJ-S027
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: BIP-S027
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-SP027
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  fr:
+  - set_number: DDY-F021
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DDJ-F027
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DDP-F027
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-FR027
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: DDY-C023
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  it:
+  - set_number: MIY-I021
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: MIJ-I027
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: MIP-I027
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-IT027
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  pt:
+  - set_number: DIY-P023
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DIJ-P027
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DIP-P027
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-PT027
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: EX Starter Box
+    rarities:
+    - Common
+  - set_number: EX-23
+    set_name: EX-R Starter Box
+    rarities:
+    - Common
+  - set_number: SJ2-046
+    set_name: 'Structure Deck: Joey Volume 2'
+    rarities:
+    - Common
+  - set_number: YSD3-JP023
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  - set_number: SBPR-JP002
+    set_name: Remote Duel Twitter Campaigns
+    rarities:
+    - Secret Rare
+  ko:
+  - set_number: SDY-K023
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDJ-KR027
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-KR027
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-KR027
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: YSD3-KR023
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  - set_number: SYP1-KR090
+    set_name: 'Synergy Pack 01: Syncro Acceleration'
+    rarities:
+    - Super Rare
+    - Secret Rare
+  zh-TW:
+  - set_number: SP03-TC044
+    set_name: Starter Pack Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 8719
+master_duel_rarity: N

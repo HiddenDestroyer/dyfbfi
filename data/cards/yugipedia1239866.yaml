@@ -1,0 +1,58 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id:
+password:
+name:
+  en: Craydeath the Four Dimensional Dragon
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>四<rt>よ</rt></ruby><ruby>次<rt>じ</rt></ruby><ruby>元<rt>げん</rt></ruby><ruby>竜<rt>りゅう</rt></ruby>クレイデス
+  ja_romaji: Yojigenryū Kureidesu
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    1 Tuner + 1+ non-Tuners
+    When the fourth attack of each turn is declared: You can make this card's ATK become 4000. You can banish up to 4 cards from your hand, then activate this effect based on the number banished (but you can only use each of these effects of "Craydeath the Four Dimensional Dragon" once per turn);
+    ● 1: Special Summon 1 Level 4 or lower monster from your hand.
+    ● 2: Banish 1 Level 4 or lower monster on the field.
+    ● 3: Send 1 DARK monster from your Deck to the GY.
+    ● 4: Draw 5 cards instead of 1 for your normal draw during your next Draw Phase.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Dragon / Synchro / Effect
+attribute: DARK
+level: 8
+atk: 2400
+def: 2400
+materials: 1 Tuner + 1 or more non-Tuner monsters
+images:
+- index: 1
+  image: CraydeaththeFourDimensionalDragon-27PR-JP-OP.png
+sets:
+  ja:
+  - set_number: 27PR-JP003
+    set_name: Promotion Pack 2027
+    rarities:
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Not yet released
+  ocg: Not yet released
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1239866

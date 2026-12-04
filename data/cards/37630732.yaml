@@ -1,0 +1,354 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6398
+password: 37630732
+name:
+  en: Power Bond
+  de: Kraftbündnis
+  es: Vínculo de Poder
+  fr: Lien de Puissance
+  it: Vincolo di Potere
+  pt: Vínculo de Poder
+  ja: パワー・ボンド
+  ja_romaji: Pawā Bondo
+  ko: 파워 본드
+  ko_rr: Pawo Bondeu
+  zh-TW: 力量焊接
+  zh-CN: 力量焊接
+text:
+  en: |-
+    Fusion Summon 1 Machine Fusion Monster from your Extra Deck, using monsters from your hand or field as Fusion Material, and it gains ATK equal to its original ATK. During the End Phase of the turn this card is activated, you take damage equal to the amount of ATK gained from this effect at the time of the Summon.
+  de: |-
+    Beschwöre 1 Maschine-Fusionsmonster als Fusionsbeschwörung von deinem Extra Deck, verwende dafür Monster von deiner Hand oder Spielfeldseite als Fusionsmaterial, und es erhält ATK in Höhe seiner Grund-ATK. Während der End Phase des Spielzugs, in dem diese Karte aktiviert wird, erhältst du Schaden in Höhe der ATK, die das Monster bei seiner Beschwörung durch diesen Effekt erhalten hat.
+  es: |-
+    Invoca por Fusión, desde tu Deck Extra, 1 Monstruo de Fusión Máquina, usando monstruos en tu mano o Campo como Material de Fusión, y éste gana ATK igual a su ATK original. Durante la End Phase del turno en el que esta carta es activada, recibes daño igual a la cantidad de ATK ganado por este efecto en el momento de la Invocación.
+  fr: |-
+    Invoquez par Fusion 1 Monstre Fusion Machine depuis votre Extra Deck, en utilisant des monstres depuis votre main ou Terrain comme Matériel Fusion, et il gagne une ATK égale à son ATK d'origine. Durant la End Phase du tour où cette carte est activée, vous recevez des dommages égaux au montant d'ATK gagné par cet effet au moment de l'Invocation.
+  it: |-
+    Evoca tramite Fusione 1 Mostro Fusione Macchina dal tuo Extra Deck, utilizzando mostri dalla tua mano o Terreno come Materiale da Fusione, ed esso guadagna ATK pari al suo ATK originale. Durante la End Phase del turno in cui questa carta è stata attivata, subisci danni pari all'ammontare di ATK guadagnato tramite questo effetto nel momento dell'Evocazione.
+  pt: |-
+    Invoque por Invocação-Fusão 1 Monstro de Fusão Máquina do seu Deck Adicional, usando monstros da sua mão ou do campo como Matéria de Fusão, e ele ganha ATK igual ao seu próprio ATK original. Durante a Fase Final do turno em que este card for ativado, você sofre dano igual ao valor de ATK ganho por este efeito no momento da Invocação.
+  ja: |-
+    ①：自分の手札・フィールドのモンスターを融合素材とし、機械族の融合モンスター１体を融合召喚する。この効果で特殊召喚したモンスターの攻撃力は、その元々の攻撃力分アップする。このカードを発動したターンのエンドフェイズに自分はこの効果でアップした数値分のダメージを受ける。
+  ko: |-
+    ①: 자신의 패 / 필드의 몬스터를 융합 소재로 하고, 기계족 융합 몬스터 1장을 융합 소환한다. 이 효과로 특수 소환한 몬스터의 공격력은, 그 원래 공격력만큼 올린다. 이 카드를 발동한 턴의 엔드 페이즈에 자신은 이 효과로 올린 수치만큼의 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    ①：从自己的手牌・场上，将由机械族的融合怪兽卡决定的融合素材怪兽送至墓地，从额外牌组将1只该融合怪兽融合召唤。以此效果特殊召唤的怪兽的攻击力上升其原本攻击力的数值。发动了此卡的回合的结束阶段，自己将受到等同于以此效果上升的数值的伤害。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: PowerBond-SDCS-EN-C-1E.png
+sets:
+  en:
+  - set_number: CRV-EN037
+    set_name: Cybernetic Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DP04-EN020
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Rare
+  - set_number: LCGX-EN184
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Secret Rare
+  - set_number: RYMP-EN062
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: SDCR-EN022
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: LEDD-ENB15
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: LED3-EN022
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: OP17-EN004
+    set_name: OTS Tournament Pack 17
+    rarities:
+    - Super Rare
+  - set_number: SDCS-EN047
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  - set_number: DR04-EN037
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Super Rare
+  de:
+  - set_number: CRV-DE037
+    set_name: Cybernetic Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DP04-DE020
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Rare
+  - set_number: LCGX-DE184
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Secret Rare
+  - set_number: RYMP-DE062
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: SDCR-DE022
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: LEDD-DEB15
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: LED3-DE022
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: OP17-DE004
+    set_name: OTS Tournament Pack 17
+    rarities:
+    - Super Rare
+  - set_number: SDCS-DE047
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  es:
+  - set_number: CRV-SP037
+    set_name: Cybernetic Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DP04-SP020
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Rare
+  - set_number: RYMP-SP062
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: SDCR-SP022
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: LEDD-SPB15
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: LED3-SP022
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: OP17-SP004
+    set_name: OTS Tournament Pack 17
+    rarities:
+    - Super Rare
+  - set_number: SDCS-SP047
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  fr:
+  - set_number: CRV-FR037
+    set_name: Cybernetic Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DP04-FR020
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Rare
+  - set_number: RYMP-FR062
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: SDCR-FR022
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: LEDD-FRB15
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: LED3-FR022
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: OP17-FR004
+    set_name: OTS Tournament Pack 17
+    rarities:
+    - Super Rare
+  - set_number: SDCS-FR047
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  it:
+  - set_number: CRV-IT037
+    set_name: Cybernetic Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DP04-IT020
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Rare
+  - set_number: LCGX-IT184
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Secret Rare
+  - set_number: RYMP-IT062
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: SDCR-IT022
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: LEDD-ITB15
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: LED3-IT022
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: OP17-IT004
+    set_name: OTS Tournament Pack 17
+    rarities:
+    - Super Rare
+  - set_number: SDCS-IT047
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  pt:
+  - set_number: CRV-PT037
+    set_name: Cybernetic Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: SDCR-PT022
+    set_name: Cyber Dragon Revolution Structure Deck
+    rarities:
+    - Common
+  - set_number: LEDD-PTB15
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: LED3-PT022
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: OP17-PT004
+    set_name: OTS Tournament Pack 17
+    rarities:
+    - Super Rare
+  - set_number: SDCS-PT047
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  ja:
+  - set_number: CRV-JP037
+    set_name: Cybernetic Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DP04-JP020
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Rare
+  - set_number: EE04-JP037
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Super Rare
+  - set_number: SD26-JP022
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: DP20-JP022
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+  - set_number: SD41-JPP04
+    set_name: "Structure Deck: Cyber Style's Successor Secret Technique Inheritance Pack"
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: QCCP-JP029
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Ultimate Rare
+    - Quarter Century Secret Rare
+  - set_number: TT01-JPA11
+    set_name: 'Tactical-Try Deck: Decisive Strike Cyber Dragon'
+    rarities:
+    - Common
+  - set_number: LPG1-JP052
+    set_name: 'Limited Pack GX: Slifer Red'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  ko:
+  - set_number: CRV-KR037
+    set_name: Cybernetic Revolution
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: DP04-KR020
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Rare
+  - set_number: HGP4-KR037
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Super Rare
+  - set_number: SD26-KR022
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: DP20-KR022
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+  - set_number: SD41-KRP04
+    set_name: "Structure Deck: Cyber Style's Successor Secret Technique Inheritance Pack"
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: QCCP-KR029
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Ultimate Rare
+    - Quarter Century Secret Rare
+  - set_number: TT01-KRA11
+    set_name: 'Tactical-Try Deck: Decisive Strike Cyber Dragon'
+    rarities:
+    - Common
+  - set_number: SYP3-KR083
+    set_name: 'Synergy Pack 03: Heroes Universe'
+    rarities:
+    - Normal Parallel Rare
+    - Super Rare
+  zh-CN:
+  - set_number: SD26-SC022
+    set_name: 'Structure Deck: Blitzkrieg of the Mechlight Dragons'
+    rarities:
+    - Common
+  - set_number: DP20-SC022
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 425
+master_duel_rarity: R

@@ -1,0 +1,93 @@
+konami_id: 23377
+password: 39513225
+name:
+  en: Barian's Seventh Untopia
+  de: Barians siebentes Untopia
+  es: Intopía Séptima de Barian
+  fr: Septième Antopie de Barian
+  it: Untopia Settima di Barian
+  pt: Untopia de Barian do Sétimo
+  ja: <ruby>七皇の冀望郷<rt>セブンス・バリアンズ</rt></ruby>
+  ja_romaji: Sebunsu Barianzu
+  ko: 세븐스 바리언즈
+  ko_rr:
+  zh-TW:
+  zh-CN: 巴利安之七皇冀望乡
+text:
+  en: |-
+    Neither player can Special Summon from the Extra Deck more than 2 times per turn, except "Number" monsters. You can only use each of the following effects of "Barian's Seventh Untopia" once per turn. During your Main Phase: You can add 1 "Umbral Horror" monster from your Deck to your hand, then discard 1 card. During the End Phase: Each player takes damage equal to the number of Xyz Monsters on the field x 400.
+  de: |-
+    Kein Spieler kann mehr als 2 Spezialbeschwörungen vom Extra Deck pro Spielzug durchführen, außer von „Nummer“-Monstern. Du kannst jeden der folgenden Effekte von „Barians siebentes Untopia“ nur einmal pro Spielzug verwenden. Während deiner Main Phase: Du kannst deiner Hand 1 „Schattenhorror“-Monster von deinem Deck hinzufügen, dann wirf 1 Karte ab. Während der End Phase: Jeder Spieler erhält Schaden in Höhe der Anzahl der Xyz-Monster auf dem Spielfeld x 400.
+  es: |-
+    Ningún jugador puede Invocar de Modo Especial desde el Deck Extra más de 2 veces por turno, excepto monstruos "Número". Sólo puedes usar cada uno de los siguientes efectos de "Intopía Séptima de Barian" una vez por turno. Durante tu Main Phase: puedes añadir a tu mano 1 monstruo "Horror de las Sombras" en tu Deck, y después descarta 1 carta. Durante la End Phase: cada jugador recibe daño igual al número de Monstruos Xyz en el Campo x 400.
+  fr: |-
+    Aucun joueur ne peut Invoquer Spécialement (monstres "Numéro" exclus) depuis l'Extra Deck plus de 2 fois par tour. Vous ne pouvez utiliser chacun des effets suivants de "Septième Antopie de Barian" qu'une fois par tour. Durant votre Main Phase : vous pouvez ajouter 1 monstre "Horreur de l'Ombre" depuis votre Deck à votre main, puis défaussez 1 carte. Durant la End Phase : chaque joueur reçoit des dommages égaux au nombre de Monstres Xyz sur le Terrain x 400.
+  it: |-
+    Nessun giocatore può Evocare Specialmente dall'Extra Deck più di 2 volte per turno, eccetto mostri "Numero". Puoi utilizzare ognuno dei seguenti effetti di "Untopia Settima di Barian" una sola volta per turno. Durante la tua Main Phase: puoi aggiungere 1 mostro "Orrore Umbral" dal tuo Deck alla tua mano, poi scartare 1 carta. Durante la End Phase: ogni giocatore subisce danno pari al numero di Mostri Xyz sul Terreno x 400.
+  pt: |-
+    Nenhum duelista pode Invocar por Invocação-Especial do Deck Adicional mais de 2 vezes por turno, exceto monstros "Número". Você só pode usar cada um dos seguintes efeitos de "Untopia de Barian do Sétimo" uma vez por turno. Durante sua Fase Principal: você pode adicionar 1 monstro "Terror Umbral" do seu Deck à sua mão e, depois, descarte 1 card. Durante a Fase Final: cada duelista sofre dano igual ao número de Monstros Xyz no campo x 400.
+  ja: |-
+    このカード名の②③の効果はそれぞれ１ターンに１度しか使用できない。①：このカードがフィールドゾーンに存在する限り、その間はお互いに１ターンに２回までしか「Ｎｏ．」モンスター以外のモンスターをＥＸデッキから特殊召喚できない。②：自分メインフェイズに発動できる。デッキから「アンブラル」モンスター１体を手札に加える。その後、自分の手札を１枚選んで捨てる。③：自分・相手のエンドフェイズに発動する。お互いにフィールドのＸモンスターの数×４００ダメージを受ける。
+  ko: |-
+    이 카드명의 ②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다. ①: 이 카드가 필드 존에 존재하는 한, 그 동안은 서로 1턴에 2회까지밖에 "No." 몬스터 이외의 몬스터를 엑스트라 덱에서 특수 소환할 수 없다. ②: 자신 메인 페이즈에 발동할 수 있다. 덱에서 "엄브럴" 몬스터 1장을 패에 넣는다. 그 후, 자신의 패를 1장 고르고 버린다. ③: 자신 / 상대의 엔드 페이즈에 발동한다. 서로 필드의 엑시즈 몬스터의 수 × 400 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的②③效果1回合仅可各使用1次。①：只要此卡存在于场地区域，在此期间，双方1回合仅可从额外牌组特殊召唤“编号”怪兽以外的怪兽最多2次。②：在自己的主要阶段可以发动。从牌组将1只“黑影”怪兽加入手牌。然后，挑选自己的1张手牌舍弃。③：在自己・对手的结束阶段发动。双方受到场上的超量怪兽的数量×400的伤害。
+card_type: Spell
+property: Field
+series:
+- Barian's
+- Seventh
+images:
+- index: 1
+  image: BariansSeventhUntopia-BETB-EN-ScR-1E.png
+sets:
+  en:
+  - set_number: BETB-EN055
+    set_name: Beyond the Brave
+    rarities:
+    - Secret Rare
+  de:
+  - set_number: BETB-DE055
+    set_name: Beyond the Brave
+    rarities:
+    - Secret Rare
+  es:
+  - set_number: BETB-SP055
+    set_name: Beyond the Brave
+    rarities:
+    - Secret Rare
+  fr:
+  - set_number: BETB-FR055
+    set_name: Beyond the Brave
+    rarities:
+    - Secret Rare
+  it:
+  - set_number: BETB-IT055
+    set_name: Beyond the Brave
+    rarities:
+    - Secret Rare
+  pt:
+  - set_number: BETB-PT055
+    set_name: Beyond the Brave
+    rarities:
+    - Secret Rare
+  ja:
+  - set_number: BETB-JP055
+    set_name: Beyond the Brave
+    rarities:
+    - Rare
+  ko:
+  - set_number: BETB-KR055
+    set_name: Beyond the Brave
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: BETB-SC055
+    set_name: Beyond the Brave
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1205797

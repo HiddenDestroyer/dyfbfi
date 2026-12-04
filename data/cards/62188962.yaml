@@ -1,0 +1,166 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10795
+password: 62188962
+name:
+  en: Vampire Kingdom
+  de: Vampir-Königreich
+  es: Reino Vampiro
+  fr: Royaume Vampire
+  it: Regno dei Vampiri
+  pt: Reino Vampiro
+  ja: ヴァンパイア<ruby>帝国<rt>エンパイア</rt></ruby>
+  ja_romaji: Vanpaia Enpaia
+  ko: 뱀파이어 엠파이어
+  ko_rr:
+  zh-TW: 吸血鬼帝國
+  zh-CN: 吸血鬼帝国
+text:
+  en: |-
+    Zombie monsters gain 500 ATK during damage calculation only. Once per turn, when a card(s) is sent from your opponent's Deck to the GY: Target 1 card on the field; send 1 DARK "Vampire" monster from your hand or Deck to the GY, and if you do, destroy that target.
+  de: |-
+    Zombie-Monster erhalten nur während der Schadensberechnung 500 ATK. Einmal pro Spielzug, wenn eine oder mehr Karten vom Deck deines Gegners auf den Friedhof gelegt werden: Wähle 1 Karte auf dem Spielfeld; lege 1 FINSTERNIS „Vampir“-Monster von deiner Hand oder deinem Deck auf den Friedhof und falls du dies tust, zerstöre das gewählte Ziel.
+  es: |-
+    Los monstruos Zombi ganan 500 ATK, sólo durante el cálculo de daño. Una vez por turno, cuando una o más cartas en el Deck de tu adversario son mandadas al Cementerio: selecciona 1 carta en el Campo; manda al Cementerio 1 monstruo "Vampiro/a" de OSCURIDAD en tu mano o Deck y, si lo haces, destruye ese objetivo.
+  fr: |-
+    Durant le calcul des dommages uniquement, les monstres Zombie gagnent 500 ATK. Une fois par tour, lorsqu'une ou plusieurs cartes sont envoyées depuis le Deck de votre adversaire au Cimetière : ciblez 1 carte sur le Terrain ; envoyez 1 monstre "Vampire" TÉNÈBRES depuis votre main ou Deck au Cimetière, et si vous le faites, détruisez la cible.
+  it: |-
+    I mostri Zombie guadagnano 500 ATK solamente durante il calcolo dei danni. Una volta per turno, quando una o più carte vengono mandate dal Deck del tuo avversario al Cimitero: scegli come bersaglio 1 carta sul Terreno; manda 1 mostro OSCURITÀ "Vampiro" dalla tua mano o Deck al Cimitero e, se lo fai, distruggi quel bersaglio.
+  pt: |-
+    Monstros Zumbi ganham 500 de ATK apenas durante o cálculo de dano. Uma vez por turno, quando um ou mais cards forem enviados do Deck do seu oponente para o Cemitério: escolha 1 card no campo; envie 1 monstro "Vampiro(a)" de TREVAS da sua mão ou do Deck para o Cemitério e, se isso acontecer, destrua o alvo.
+  ja: |-
+    フィールド上のアンデット族モンスターの攻撃力はダメージ計算時のみ５００ポイントアップする。また、１ターンに１度、相手のデッキからカードが墓地へ送られた時、自分の手札・デッキから「ヴァンパイア」と名のついた闇属性モンスター１体を墓地へ送り、フィールド上のカード１枚を選択して破壊する。
+  ko: |-
+    필드 위의 언데드족 몬스터의 공격력은 데미지 계산시에만 500 포인트 올린다. 또한, 1턴에 1번, 상대의 덱에서 카드가 묘지로 보내졌을 때, 자신의 패 / 덱에서 "뱀파이어"라는 이름이 붙은 어둠 속성 몬스터 1장을 묘지로 보내고, 필드 위의 카드 1장을 선택하여 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：场上的不死族怪兽的攻击力仅在伤害计算时上升５００。②：１回合１次，卡从对手的牌组被送至墓地的情况下，以场上的１张卡为对象发动。从手牌・牌组将１只暗属性的“吸血鬼”怪兽送至墓地，将该卡破坏。
+card_type: Spell
+property: Field
+series:
+- Vampire
+images:
+- index: 1
+  image: VampireKingdom-GFP2-EN-UR-1E.png
+sets:
+  en:
+  - set_number: JOTL-ENDE4
+    set_name: 'Judgment of the Light: Deluxe Edition'
+    rarities:
+    - Super Rare
+  - set_number: SHSP-EN064
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-EN171
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: GFP2-EN157
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: JOTL-DEDE4
+    set_name: 'Judgment of the Light: Deluxe Edition'
+    rarities:
+    - Super Rare
+  - set_number: SHSP-DE064
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-DE171
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: GFP2-DE157
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: JOTL-SPDE4
+    set_name: 'Judgment of the Light: Deluxe Edition'
+    rarities:
+    - Super Rare
+  - set_number: SHSP-SP064
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-SP171
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: GFP2-SP157
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: JOTL-FRDE4
+    set_name: 'Judgment of the Light: Deluxe Edition'
+    rarities:
+    - Super Rare
+  - set_number: SHSP-FR064
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-FR171
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: GFP2-FR157
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: JOTL-ITDE4
+    set_name: 'Judgment of the Light: Deluxe Edition'
+    rarities:
+    - Super Rare
+  - set_number: SHSP-IT064
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-IT171
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: GFP2-IT157
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: JOTL-PTDE4
+    set_name: 'Judgment of the Light: Deluxe Edition'
+    rarities:
+    - Super Rare
+  - set_number: SHSP-PT064
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  - set_number: MP14-PT171
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: GFP2-PT157
+    set_name: 'Ghosts From the Past: The 2nd Haunting'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: SHSP-JP064
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  ko:
+  - set_number: SHSP-KR064
+    set_name: Shadow Specters
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: TM02-SC023
+    set_name: 'Theme Pack: Undead Rondo'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 270743
+master_duel_rarity: N

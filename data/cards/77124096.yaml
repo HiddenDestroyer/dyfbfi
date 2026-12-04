@@ -1,0 +1,116 @@
+konami_id: 20788
+password: 77124096
+name:
+  en: Dark Contact
+  de: Finsterer Kontakt
+  es: Contacto Oscuro
+  fr: Contact des Ténèbres
+  it: Contatto Oscuro
+  pt: Contato Negro
+  ja: ダーク・コンタクト
+  ja_romaji: Dāku Kontakuto
+  ko: 다크 콘택트
+  ko_rr:
+  zh-TW: 黑暗接觸
+  zh-CN: 黑暗接触
+text:
+  en: |-
+    Activate 1 of these effects (but you can only use each effect of "Dark Contact" once per turn);
+    ● Fusion Summon 1 Fusion Monster from your Extra Deck that must be Special Summoned with "Dark Fusion", by shuffling its materials from your field, GY, and/or banishment into the Deck. (This is treated as a Fusion Summon with "Dark Fusion".)
+    ● Add 1 "Supreme King's Castle" or "Dark Fusion" from your Deck to your hand.
+  de: |-
+    Aktiviere 1 dieser Effekte (aber du kannst jeden Effekt von „Finsterer Kontakt“ nur einmal pro Spielzug verwenden);
+    ● Beschwöre 1 Fusionsmonster, das durch „Finstere Fusion“ als Spezialbeschwörung beschworen werden muss, als Fusionsbeschwörung von deinem Extra Deck, indem du sein Material von deiner Spielfeldseite, deinem Friedhof und/oder deinen verbannten Karten ins Deck mischst. (Dies wird als Fusionsbeschwörung durch „Finstere Fusion“ behandelt.)
+    ● Füge deiner Hand 1 „Burg des Obersten Königs“ oder „Finstere Fusion“ von deinem Deck hinzu.
+  es: |-
+    Activa 1 de estos efectos (pero sólo puedes usar cada efecto de "Contacto Oscuro" una vez por turno);
+    ● Invoca por Fusión, desde tu Deck Extra, 1 Monstruo de Fusión que deba ser Invocado de Modo Especial con "Fusión Oscura", barajando al Deck sus materiales en tu Campo, Cementerio y/o destierro. (Esto se trata como una Invocación por Fusión con "Fusión Oscura").
+    ● Añade a tu mano 1 "Castillo del Rey Supremo" o "Fusión Oscura" en tu Deck.
+  fr: |-
+    Activez 1 de ces effets (mais vous ne pouvez utiliser chaque effet de "Contact des Ténèbres" qu'une fois par tour) ;
+    ● Invoquez par Fusion 1 Monstre Fusion depuis votre Extra Deck, qui doit être Invoqué Spécialement avec "Fusion des Ténèbres", en mélangeant ses Matériels depuis votre Terrain, Cimetière et/ou bannissement dans le Deck. (Ceci est traité comme Invocation Fusion avec "Fusion des Ténèbres".)
+    ● Ajoutez 1 "Château du Roi Suprême" ou "Fusion des Ténèbres" depuis votre Deck à votre main.
+  it: |-
+    Attiva 1 di questi effetti (ma puoi utilizzare ogni effetto di "Contatto Oscuro" una sola volta per turno);
+    ● Evoca tramite Fusione dal tuo Extra Deck 1 Mostro Fusione che deve essere Evocato Specialmente con "Fusione Oscura", mischiando i suoi materiali dal tuo Terreno, Cimitero e/o carte bandite nel Deck. (Questa viene considerata come un'Evocazione tramite Fusione con "Fusione Oscura".)
+    ● Aggiungi 1 "Castello del Re Supremo" o "Fusione Oscura" dal tuo Deck alla tua mano.
+  pt: |-
+    Ative 1 desses efeitos (mas você só pode usar cada efeito de "Contato Negro" uma vez por turno);
+    ● Invoque por Invocação-Fusão 1 Monstro de Fusão do seu Deck Adicional que deve ser Invocado por Invocação-Especial com "Fusão Negra", ao embaralhar no Deck suas matérias do seu campo, Cemitério e/ou banimento. (Isso é considerado uma Invocação-Fusão com "Fusão Negra".)
+    ● Adicione 1 "Castelo do Rei Supremo" ou "Fusão Negra" do seu Deck à sua mão.
+  ja: |-
+    ①：以下の効果から１つを選択して発動できる（このカード名の以下の効果はそれぞれ１ターンに１度しか選択できない）。
+    ●自分のフィールド・墓地・除外状態のモンスターを融合素材としてデッキに戻し、「ダーク・フュージョン」の効果でのみ特殊召喚できる融合モンスター１体を「ダーク・フュージョン」による融合召喚扱いで融合召喚する。
+    ●デッキから「覇王城」か「ダーク・フュージョン」１枚を手札に加える。
+  ko: |-
+    ①: 이하의 효과에서 1개를 선택하고 발동할 수 있다(이 카드명의 이하의 효과는 각각 1턴에 1번밖에 선택할 수 없다).
+    ●자신의 필드 / 묘지 / 제외 상태인 몬스터를 융합 소재로서 덱으로 되돌리고, "다크 퓨전"의 효과로만 특수 소환할 수 있는 융합 몬스터 1장을 "다크 퓨전"에 의한 융합 소환으로 취급하여 융합 소환한다.
+    ●덱에서 "패왕성"이나 "다크 퓨전" 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    ①：可从以下效果中选择1个发动（此卡名的以下效果1回合仅可各选择1次）。
+    ●将自己场上・墓地・除外状态的怪兽作为融合素材放回牌组，将1只仅可以“黑暗结合”的效果特殊召唤的融合怪兽，视为通过“黑暗结合”来融合召唤。
+    ●从牌组将1张“霸王城”或“黑暗结合”加入手牌。
+card_type: Spell
+property: Normal
+series:
+- Contact
+images:
+- index: 1
+  image: DarkContact-SUDA-EN-SR-1E.png
+sets:
+  en:
+  - set_number: SUDA-EN051
+    set_name: Supreme Darkness
+    rarities:
+    - Super Rare
+  de:
+  - set_number: SUDA-DE051
+    set_name: Supreme Darkness
+    rarities:
+    - Super Rare
+  es:
+  - set_number: SUDA-SP051
+    set_name: Supreme Darkness
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: SUDA-FR051
+    set_name: Supreme Darkness
+    rarities:
+    - Super Rare
+  it:
+  - set_number: SUDA-IT051
+    set_name: Supreme Darkness
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: SUDA-PT051
+    set_name: Supreme Darkness
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: SUDA-JP051
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  ko:
+  - set_number: SUDA-KR051
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+  - set_number: SYP2-KR079
+    set_name: 'Synergy Pack 02: The Generation Next'
+    rarities:
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: SUDA-SC051
+    set_name: Supreme Darkness
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1076012
+master_duel_rarity: R

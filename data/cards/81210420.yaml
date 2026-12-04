@@ -1,0 +1,415 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4962
+password: 81210420
+name:
+  en: Magical Hats
+  de: Magische Hüte
+  es: Sombreros Mágicos
+  fr: Chapeaux Magiques
+  it: Cappelli Magici
+  pt: Cartolas Mágicas
+  ja: マジカルシルクハット
+  ja_romaji: Majikaru Shiruku Hatto
+  ko: 매지컬 실크햇
+  ko_rr: Maejikeol Silkeuhaet
+  zh-TW: 魔術禮帽
+  zh-CN: 魔术礼帽
+text:
+  en: |-
+    During your opponent's Battle Phase: Choose 2 Spells/Traps from your Deck and 1 monster in your Main Monster Zone. Special Summon them as Normal Monsters (ATK 0/DEF 0) in face-down Defense Position, Set the chosen monster if it is face-up, and shuffle them on the field. The 2 cards chosen from your Deck are destroyed at the end of the Battle Phase, and cannot remain on the field except during this Battle Phase.
+  de: |-
+    Während der Battle Phase deines Gegners: Bestimme 2 Zauber/Fallen von deinem Deck und 1 Monster in deiner Main-Monsterzone. Beschwöre sie als Spezialbeschwörung als Normale Monster (ATK 0/DEF 0) in die verdeckte Verteidigungsposition, setze das bestimmte Monster, falls es offen liegt, und mische sie auf dem Spielfeld. Die 2 von deinem Deck bestimmten Karten werden am Ende der Battle Phase zerstört und können nicht auf dem Spielfeld verbleiben, außer während dieser Battle Phase.
+  es: |-
+    Durante la Battle Phase de tu adversario: elige 2 Mágicas/Trampas en tu Deck y 1 monstruo en tu Zona de Monstruos Principal. Invócalos de Modo Especial como Monstruos Normales (ATK 0/DEF 0) en Posición de Defensa boca abajo, Coloca el monstruo elegido si está boca arriba, y mézclalos en el Campo. Las 2 cartas elegidas en tu Deck son destruidas al final de la Battle Phase, y no pueden permanecer en el Campo excepto durante esta Battle Phase.
+  fr: |-
+    Durant la Battle Phase de votre adversaire : choisissez 2 Magies/Pièges depuis votre Deck et 1 monstre dans votre Zone Monstre Main. Invoquez-les Spécialement comme Monstres Normaux (ATK 0/DEF 0) en Position de Défense face verso, Posez le monstre choisi s'il est face recto, et mélangez-les sur le Terrain. Les 2 cartes choisies depuis votre Deck sont détruites à la fin de la Battle Phase, et elles ne peuvent pas rester sur le Terrain sauf durant cette Battle Phase.
+  it: |-
+    Durante la Battle Phase del tuo avversario: seleziona 2 Magie/Trappole dal tuo Deck e 1 mostro nella tua Zona Mostri Main. Evocali Specialmente come Mostri Normali (ATK 0/DEF 0) coperti in Posizione di Difesa, Posiziona il mostro selezionato se è scoperto, e mischiali sul Terreno. Le 2 carte selezionate dal tuo Deck vengono distrutte alla fine della Battle Phase, e non possono rimanere sul Terreno eccetto durante questa Battle Phase.
+  pt: |-
+    Durante a Fase de Batalha do seu oponente: selecione 2 Magias/Armadilhas do seu Deck e 1 monstro na sua Zona de Monstros Principal. Invoque-os por Invocação-Especial como Monstros Normais (ATK 0/DEF 0) com a face para baixo em Posição de Defesa, Baixe o monstro selecionado se ele estiver com a face para cima e embaralhe-os no campo. Os 2 cards selecionados do seu Deck são destruídos no final da Fase de Batalha e não podem permanecer no campo, exceto durante esta Fase de Batalha.
+  ja: |-
+    ①：相手バトルフェイズに発動できる。デッキから魔法・罠カード２枚を選び、そのカード２枚を通常モンスターカード扱い（攻／守０）として、自分のメインモンスターゾーンのモンスター１体と合わせてシャッフルして裏側守備表示でセットする。この効果でデッキから特殊召喚したカードはバトルフェイズの間しか存在できず、バトルフェイズ終了時に破壊される。
+  ko: |-
+    ①: 상대 배틀 페이즈에 발동할 수 있다. 덱에서 마법 / 함정 카드 2장을 고르고, 그 카드 2장을 일반 몬스터 카드로 취급(공 0 / 수 0)하여, 자신 메인 몬스터 존의 몬스터 1장과 합쳐서 셔플하고 뒷면 수비 표시로 세트한다. 이 효과로 덱에서 특수 소환한 카드는 배틀 페이즈 동안밖에 존재할 수 없으며, 배틀 페이즈 종료시에 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    ①：在对手的战斗阶段可以发动。从牌组挑选2张魔法・陷阱卡，将该2张卡视为通常怪兽（攻/守0），和自己主要怪兽区域的1只怪兽一起洗牌并以里侧守备表示放置。以此效果从牌组特殊召唤的卡仅可在战斗阶段期间存在，将在战斗阶段结束时被破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: MagicalHats-RA03-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: DB1-EN087
+    set_name: Dark Beginning 1
+    rarities:
+    - Rare
+  - set_number: PSV-EN033
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: CP06-EN019
+    set_name: 'Champion Pack: Game Six'
+    rarities:
+    - Common
+  - set_number: DPYG-EN028
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: RP02-EN010
+    set_name: Retro Pack 2
+    rarities:
+    - Rare
+  - set_number: LCYW-EN096
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-ENA38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: YGLD-ENB34
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LDK2-ENY36
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SBCB-EN017
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-EN014
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  - set_number: PSV-EN033
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-EN107
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: PSV-033
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: PSV-E033
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  de:
+  - set_number: PSV-G033
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: DB1-DE087
+    set_name: Dark Beginning 1
+    rarities:
+    - Rare
+  - set_number: CP06-DE019
+    set_name: 'Champion Pack: Game Six'
+    rarities:
+    - Common
+  - set_number: DPYG-DE028
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: RP02-DE010
+    set_name: Retro Pack 2
+    rarities:
+    - Rare
+  - set_number: LCYW-DE096
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-DEA38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: YGLD-DEB34
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LDK2-DEY36
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SBCB-DE017
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-DE014
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  - set_number: PSV-DE033
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-DE107
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  es:
+  - set_number: DB1-SP087
+    set_name: Dark Beginning 1
+    rarities:
+    - Rare
+  - set_number: DPYG-SP028
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: RP02-SP010
+    set_name: Retro Pack 2
+    rarities:
+    - Rare
+  - set_number: LCYW-SP096
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-SPA38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: YGLD-SPB34
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LDK2-SPY36
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SBCB-SP017
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-SP014
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  - set_number: PSV-SP033
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-SP107
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  fr:
+  - set_number: SDP-F033
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: CP06-FR019
+    set_name: 'Champion Pack: Game Six'
+    rarities:
+    - Common
+  - set_number: DPYG-FR028
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: RP02-FR010
+    set_name: Retro Pack 2
+    rarities:
+    - Rare
+  - set_number: LCYW-FR096
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-FRA38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: YGLD-FRB34
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LDK2-FRY36
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SBCB-FR017
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-FR014
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  - set_number: PSV-FR033
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-FR107
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  it:
+  - set_number: SDF-I033
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: CP06-IT019
+    set_name: 'Champion Pack: Game Six'
+    rarities:
+    - Common
+  - set_number: DPYG-IT028
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: RP02-IT010
+    set_name: Retro Pack 2
+    rarities:
+    - Rare
+  - set_number: LCYW-IT096
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YGLD-ITA38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: YGLD-ITB34
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LDK2-ITY36
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SBCB-IT017
+    set_name: 'Speed Duel: Battle City Box'
+    rarities:
+    - Common
+  - set_number: STP4-IT014
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  - set_number: PSV-IT033
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-IT107
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  pt:
+  - set_number: YGLD-PTA38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: YGLD-PTB34
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: LDK2-PTY36
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: STP4-PT014
+    set_name: Speed Duel Tournament Pack 4
+    rarities:
+    - Super Rare
+  - set_number: PSV-PT033
+    set_name: Pharaoh's Servant (25th Anniversary Edition)
+    rarities:
+    - Super Rare
+  - set_number: RA03-PT107
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: CA-34
+    set_name: Curse of Anubis (set)
+    rarities:
+    - Super Rare
+  - set_number: YU-33
+    set_name: 'Structure Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DL1-122
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Rare
+  - set_number: BE1-JP087
+    set_name: Beginner's Edition 1
+    rarities:
+    - Rare
+  - set_number: BE01-JP079
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Rare
+  - set_number: 15AY-JPA38
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+  - set_number: 15AY-JPB34
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Ultra Rare
+  - set_number: MB01-JP036
+    set_name: Millennium Box Gold Edition
+    rarities:
+    - Millennium Rare
+  - set_number: SDMY-JP037
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  - set_number: LG01-JP017
+    set_name: 'Yu-Gi-Oh! Duel Links Legend Deck Guide: Yami Yugi VS Seto Kaiba promotional cards'
+    rarities:
+    - Common
+  - set_number: YAS1-JP033
+    set_name: 'Original Artwork Duel Set: Yugi'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: PSV-K033
+    set_name: Pharaoh's Servant
+    rarities:
+    - Super Rare
+  - set_number: BP1-KR087
+    set_name: Beginner's Edition 1
+    rarities:
+    - Rare
+  - set_number: DP00-KR026
+    set_name: 'Duelist Pack: Yugi (OCG)'
+    rarities:
+    - Common
+  - set_number: MB01-KR036
+    set_name: Millennium Deck
+    rarities:
+    - Millennium Rare
+  - set_number: SDMY-KR037
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  - set_number: 15AY-KRA38
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+  - set_number: 15AY-KRB34
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Ultra Rare
+  zh-CN:
+  - set_number: 26BZ-SC102
+    set_name: Chaos Origins Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 2978
+master_duel_rarity: SR

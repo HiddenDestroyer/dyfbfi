@@ -1,0 +1,114 @@
+konami_id: 22710
+password: 32236916
+name:
+  en: Rainbow Bridge Bifrost
+  de: Regenbogenbrücke Bifröst
+  es: Puente de Arco Iris Bifrost
+  fr: Pont Arc-en-Ciel du Bifröst
+  it: Ponte Arcobaleno Bifrost
+  pt: Ponte do Arco-Íris Bifrost
+  ja: <ruby>虹<rt>にじ</rt></ruby>の<ruby>橋<rt>はし</rt></ruby> ビフレスト
+  ja_romaji: Niji no Hashi Bifuresuto
+  ko: 무지개 다리 비프로스트
+  ko_rr:
+  zh-TW: 虹之橋
+  zh-CN: 虹之桥
+text:
+  en: |-
+    (This card is not treated as a "Rainbow Bridge" card.)
+    Banish 3 Level 10 or higher monsters from your Extra Deck, including a LIGHT Synchro Monster; add 1 Field Spell from your Deck to your hand. You can only activate 1 "Rainbow Bridge Bifrost" per turn.
+  de: |-
+    (Diese Karte wird nicht als „Regenbogenbrücke“-Karte behandelt.)
+    Verbanne 3 Monster der Stufe 10 oder höher von deinem Extra Deck, darunter ein LICHT Synchromonster; füge deiner Hand 1 Spielfeldzauber von deinem Deck hinzu. Du kannst nur 1 „Regenbogenbrücke Bifröst“ pro Spielzug aktivieren.
+  es: |-
+    (Esta carta no se trata como una carta "Puente de Arco Iris").
+    Destierra 3 monstruos de Nivel 10 o mayor en tu Deck Extra, incluyendo un Monstruo de Sincronía de LUZ; añade a tu mano 1 Mágica de Campo en tu Deck. Sólo puedes activar 1 "Puente de Arco Iris Bifrost" por turno.
+  fr: |-
+    (Cette carte n'est pas traitée comme carte "Pont Arc-en-Ciel".)
+    Bannissez 3 monstres de min. Niveau 10 (un Monstre Synchro LUMIÈRE inclus) depuis votre Extra Deck ; ajoutez 1 Magie de Terrain depuis votre Deck à votre main. Vous ne pouvez activer qu'1 "Pont Arc-en-Ciel du Bifröst" par tour.
+  it: |-
+    (Questa carta non viene considerata come una carta "Ponte Arcobaleno".)
+    Bandisci 3 mostri di Livello 10 o superiore dal tuo Extra Deck, compreso un Mostro Synchro LUCE; aggiungi 1 Magia Terreno dal tuo Deck alla tua mano. Puoi attivare solo 1 "Ponte Arcobaleno Bifrost" per turno.
+  pt: |-
+    Bana 3 monstros de Nível 10 ou mais do seu Deck Adicional, incluindo um Monstro Sincro de LUZ; adicione 1 Magia de Campo do seu Deck à sua mão. Você só pode ativar 1 "Ponte do Arco-Íris Bifrost" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：光属性Ｓモンスターを含むレベル１０以上のモンスター３体をＥＸデッキから除外して発動できる。デッキからフィールド魔法カード１枚を手札に加える。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 빛 속성 싱크로 몬스터를 포함하는 레벨 10 이상의 몬스터 3장을 엑스트라 덱에서 제외하고 발동할 수 있다. 덱에서 필드 마법 카드 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：从额外牌组将包含光属性同步怪兽在内的、3只等级10以上的怪兽除外可以发动。从牌组将1张场地魔法卡加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: RainbowBridgeBifrost-MAMO-EN-UR-1E.png
+sets:
+  en:
+  - set_number: MAMO-EN023
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  de:
+  - set_number: MAMO-DE023
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  es:
+  - set_number: MAMO-SP023
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  fr:
+  - set_number: MAMO-FR023
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  it:
+  - set_number: MAMO-IT023
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  pt:
+  - set_number: MAMO-PT023
+    set_name: Magnificent Monsters
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Starlight Rare
+  ja:
+  - set_number: LOCH-JP021
+    set_name: 'Limit Over Collection: The Heroes'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  ko:
+  - set_number: LOCH-KR021
+    set_name: 'Limit Over Collection: The Heroes'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: LOCH-SC021
+    set_name: 'Limit Over Collection: The Heroes'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1174663
+master_duel_rarity: UR

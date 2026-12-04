@@ -1,0 +1,75 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 22643
+name:
+  en: Sparkhearts Familiar
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: スパークハーツ・ファミリア
+  ja_romaji: Supākuhātsu Famiria
+  ko: 스파크하츠 패밀리어
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    You have 10 or more cards in your Deck during the turn you Normal Summoned this card.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードを召喚したターンに、自分のデッキのカードが１０枚以上の場合に発動できる。
+  ko: |-
+    이 카드를 일반 소환한 턴에, 자신 덱의 카드가 10장 이상일 경우에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Send 2 other cards from your hand and/or field to the Graveyard. Then, if you have "Sparkhearts Girl", "Sparks", or "Curtain of Sparks" in your Graveyard, you can draw 2 cards. This turn, you can only attack with FIRE Attribute Spellcaster Type monsters.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカード以外の自分の手札・フィールドのカード２枚を選んで墓地へ送る。その後、自分の墓地に「スパークハーツ・ガール」「火の粉」「火の粉のカーテン」のいずれかがある場合、自分は２枚ドローできる。このターン、自分はモンスター（炎属性／魔法使い族）でしか攻撃できない。
+  ko: |-
+    이 카드 이외의 자신의 패 / 필드의 카드 2장을 고르고 묘지로 보낸다. 그 후, 자신 묘지에 "스파크하츠 걸" "스파크" "스파크 커튼" 중 어느 것이 있을 경우, 자신은 2장 드로우할 수 있다. 이 턴에, 자신은 몬스터(화염 속성 / 마법사족)로밖에 공격할 수 없다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Spellcaster / Effect
+attribute: FIRE
+level: 3
+atk: 600
+def: 1200
+series:
+- Sparkhearts
+images:
+- index: 1
+  image: SparkheartsFamiliar-RDAP02-JP-C.png
+sets:
+  ja:
+  - set_number: RD/AP02-JP027
+    set_name: 'Advance Pack: Revenge Hearts'
+    rarities:
+    - Common
+  - set_number: RD/B261-JP003
+    set_name: Battle Bonus Pack 2026 Vol.1
+    rarities:
+    - Super Parallel Rare
+  ko:
+  - set_number: RD/AP02-KR027
+    set_name: 'Advance Pack: Revenge Hearts'
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1166809

@@ -1,0 +1,117 @@
+konami_id: 11727
+password: 71705144
+name:
+  en: Performapal Recasting
+  de: Künstlerkumpel-Besetzungswechsel
+  es: Artistamigo Cambio de Reparto
+  fr: Changement de Casting Potartiste
+  it: Nuovo Cast Artistamico
+  pt: Renovar Elenco Camarartista
+  ja: <ruby>ＥＭ<rt>エンタメイト</rt></ruby>キャスト・チェンジ
+  ja_romaji: Entameito Kyasuto Chenji
+  ko: <ruby>EM<rt>엔터메이트</rt></ruby> 캐스트 체인지
+  ko_rr: Enteomeiteu Kaeseuteu Cheinji
+  zh-TW: 娛樂夥伴 角色變換
+  zh-CN: 娱乐伙伴角色转换
+text:
+  en: |-
+    Reveal any number of "Performapal" monsters from your hand and shuffle them into the Deck, then draw cards equal to the number of cards you shuffled into the Deck +1. You can only activate 1 "Performapal Recasting" per turn.
+  de: |-
+    Zeige eine beliebige Anzahl „Künstlerkumpel“-Monster von deiner Hand vor und mische sie ins Deck, dann ziehe Karten in Höhe der Anzahl der ins Deck gemischten Karten +1. Du kannst nur 1 „Künstlerkumpel-Besetzungswechsel“ pro Spielzug aktivieren.
+  es: |-
+    Muestra cualquier cantidad de monstruos "Artistamigo" en tu mano y barájalos al Deck, y después roba tantas cartas como la cantidad de cartas que barajaste al Deck +1. Sólo puedes activar 1 "Artistamigo Cambio de Reparto" por turno.
+  fr: |-
+    Révélez un nombre de votre choix de monstres "Potartiste" depuis votre main et mélangez-les dans le Deck, puis piochez un nombre de cartes égal au nombre de cartes que vous avez mélangées dans le Deck +1. Vous ne pouvez activer qu'1 "Changement de Casting Potartiste" par tour.
+  it: |-
+    Rivela un qualsiasi numero di mostri "Artistamico" dalla tua mano e mischiali nel Deck, poi pesca carte pari al numero di carte che hai mischiato nel Deck +1. Puoi attivare solo 1 "Nuovo Cast Artistamico" per turno.
+  pt: |-
+    Revele qualquer número de monstros "Camarartista" da sua mão e embaralhe-os no Deck e, depois, compre cards igual ao número de cards que você embaralhou no Deck +1. Você só pode ativar 1 "Renovar Elenco Camarartista" por turno.
+  ja: |-
+    「ＥＭキャスト・チェンジ」は１ターンに１枚しか発動できない。①：手札の「ＥＭ」モンスターを任意の数だけ相手に見せ、デッキに戻してシャッフルする。その後、自分はデッキに戻した数＋１枚をデッキからドローする。
+  ko: |-
+    "EM(엔터메이트) 캐스트 체인지"는 1턴에 1장밖에 발동할 수 없다. ①: 패의 "EM(엔터메이트)" 몬스터를 임의의 수만큼 상대에게 보여주고, 덱으로 되돌려 셔플한다. 그 후, 자신은 덱으로 되돌린 수 ＋ 1장을 덱에서 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    「娱乐伙伴阵容更换」在1回合只能发动1张。①：把手卡的「EM」怪兽任意数量给对方观看，回到卡组洗切。那之后，自己从卡组抽出回到卡组的数量＋1张。
+card_type: Spell
+property: Normal
+series:
+- Performapal
+- Change
+images:
+- index: 1
+  image: PerformapalRecasting-CROS-JP-C.png
+  illustration: PerformapalRecasting-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: PerformapalRecasting-MP16-EN-C-1E.png
+  illustration: PerformapalRecasting-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: CROS-EN052
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-EN023
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: CROS-DE052
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-DE023
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: CROS-SP052
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-SP023
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: CROS-FR052
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-FR023
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: CROS-IT052
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-IT023
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: CROS-PT052
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  - set_number: MP16-PT023
+    set_name: 2016 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: CROS-JP052
+    set_name: Crossed Souls
+    rarities:
+    - Common
+  ko:
+  - set_number: CROS-KR052
+    set_name: Crossed Souls
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 324679
+master_duel_rarity: N

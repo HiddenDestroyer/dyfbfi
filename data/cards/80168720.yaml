@@ -1,0 +1,122 @@
+konami_id: 4902
+password: 80168720
+name:
+  en: Darkness Approaches
+  de: Finsternis naht
+  es: La Oscuridad se Acerca
+  fr: Approche des Ténèbres
+  it: L'Oscurità si Avvicina
+  pt: A Escuridão se Aproxima
+  ja: <ruby>闇<rt>やみ</rt></ruby>の<ruby>訪<rt>おとず</rt></ruby>れ
+  ja_romaji: Yami no Otozure
+  ko: 어둠의 엄습
+  ko_rr:
+  zh-TW: 暗的到訪
+  zh-CN: 暗的到访
+text:
+  en: |-
+    Discard 2 cards from your hand. Select 1 face-up monster and change it to face-down Defense Position.
+  de: |-
+    Wirf 2 Karten von deiner Hand ab. Wähle 1 offenes Monster und ändere es in die verdeckte Verteidigungsposition.
+  es: |-
+    Descarta 2 cartas en tu mano. Selecciona 1 monstruo boca arriba y cámbialo a Posición de Defensa boca abajo.
+  fr: |-
+    Défaussez 2 cartes de votre main. Sélectionnez 1 monstre face recto et retournez-le face verso sans changer sa position de combat.
+  it: |-
+    Scarta 2 carte dalla tua mano. Scegli 1 mostro scoperto e giralo in posizione coperta ma senza cambiare la sua posizione di battaglia.
+  pt: |-
+    Descarte 2 cards da sua mão. Selecione 1 monstro com face para cima e coloque-o com a face para baixo em Posição de Defesa.
+  ja: |-
+    手札を２枚捨てる。表側表示のモンスター１体を選択し、表示形式はそのままで裏側表示にする。
+  ko: |-
+    패를 2장 버린다. 앞면 표시의 몬스터 1장을 선택하여, 표시 형식은 그대로 하고 뒷면 표시로 한다.
+  zh-TW:
+  zh-CN: |-
+    丢弃2张手卡。选择表侧表示的1只怪兽，表示形式直接变成里侧表示。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: DarknessApproaches-SRL-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: SRL-EN040
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: SRL-EN040
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: MRL-040
+    set_name: Magic Ruler
+    rarities:
+    - Super Short Print
+  - set_number: SRL-040
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: MRL-E040
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  de:
+  - set_number: SRL-G040
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: SRL-DE040
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: SDH-S040
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: SRL-SP040
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F040
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: SRL-FR040
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: SDM-I040
+    set_name: Spell Ruler
+    rarities:
+    - Super Short Print
+  - set_number: SRL-IT040
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: SRL-PT040
+    set_name: Spell Ruler (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: MR-40
+    set_name: Magic Ruler (Japanese)
+    rarities:
+    - Rare
+  - set_number: DL1-029
+    set_name: Duelist Legacy Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: SRL-K040
+    set_name: Spell Ruler
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 3435
+master_duel_rarity: N

@@ -1,0 +1,36 @@
+# JSON Schema: schema.yaml
+## Official cards without passwords
+# Obelisk
+- yugipedia: 51188
+  fake_password: 10000000
+# Ra
+- yugipedia: 114581
+  fake_password: 10000010
+# Osiris
+- yugipedia: 186605
+  fake_password: 10000020
+# Magi Magi
+- yugipedia: 177011
+  fake_password: 10000030
+# Horakhty
+- yugipedia: 187739
+  fake_password: 10000040
+# Sphere
+- yugipedia: 347067
+  fake_password: 10000080
+# Phoenix
+- yugipedia: 371832
+  fake_password: 10000090
+# Black Luster Soldier (Normal Monster)
+- yugipedia: 10276
+  fake_password: 10000100
+## Prereleases
+# Alliance Insight
+- set_abbreviation: ALIN
+  fake_password_range: 101208000
+# Saiba the Fighting Swordsmith
+- yugipedia: 1109856
+  fake_password: 100295101
+# Alliance Insight
+- set_abbreviation: DUAD
+  fake_password_range: 101301000

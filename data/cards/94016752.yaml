@@ -1,0 +1,175 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 13950
+password: 94016752
+name:
+  en: Herald of the Abyss
+  de: Herold des Abgrunds
+  es: Heraldo del Abismo
+  fr: Héraut des Abysses
+  it: Araldo dell'Abisso
+  pt: Arauto do Abismo
+  ja: <ruby>深<rt>しん</rt></ruby><ruby>淵<rt>えん</rt></ruby>の<ruby>宣<rt>せん</rt></ruby><ruby>告<rt>こく</rt></ruby><ruby>者<rt>しゃ</rt></ruby>
+  ja_romaji: Shin'en no Senkokusha
+  ko: 심연의 선고자
+  ko_rr: Simyeon-ui Seon-goja
+  zh-TW: 深淵宣告者
+  zh-CN: 深渊之宣告者
+text:
+  en: |-
+    Pay 1500 LP and declare 1 Monster Type and 1 Attribute; your opponent must send 1 face-up monster with the declared Type and Attribute from their field to the GY, if possible. For the rest of this turn, your opponent cannot activate the effects of monsters with that sent monster's name. You can only activate 1 "Herald of the Abyss" per turn.
+  de: |-
+    Zahle 1500 LP und deklariere 1 Monstertyp und 1 Eigenschaft; dein Gegner muss 1 offenes Monster mit dem deklarierten Typ und der deklarierten Eigenschaft von seiner Spielfeldseite auf den Friedhof legen, falls möglich. Für den Rest dieses Spielzugs kann dein Gegner die Effekte von Monstern mit dem Namen jenes gelegten Monsters nicht aktivieren. Du kannst nur 1 „Herold des Abgrunds“ pro Spielzug aktivieren.
+  es: |-
+    Paga 1500 LP y declara 1 Tipo de Monstruo y 1 Atributo; tu adversario debe mandar al Cementerio 1 monstruo en su Campo boca arriba con el Tipo y Atributo declarados, si es posible. Por el resto de este turno, tu adversario no puede activar los efectos de monstruos con el nombre de ese monstruo mandado. Sólo puedes activar 1 "Heraldo del Abismo" por turno.
+  fr: |-
+    Payez 1500 LP, et déclarez 1 Type de Monstre et 1 Attribut ; votre adversaire doit envoyer 1 monstre face recto du Type et Attribut déclarés depuis son Terrain au Cimetière, si possible. Le reste de ce tour, votre adversaire ne peut pas activer les effets des monstres du nom du monstre envoyé. Vous ne pouvez activer qu'1 "Héraut des Abysses" par tour.
+  it: |-
+    Paga 1500 LP e dichiara 1 Tipo di Mostro e 1 Attributo; il tuo avversario deve mandare 1 mostro scoperto con il Tipo e l'Attributo dichiarati dal suo Terreno al Cimitero, se possibile. Per il resto di questo turno, il tuo avversario non può attivare gli effetti dei mostri con il nome di quel mostro mandato. Puoi attivare solo 1 "Araldo dell'Abisso" per turno.
+  pt: |-
+    Pague 1500 PV e declare 1 Tipo de Monstro e 1 Atributo; seu oponente deve enviar 1 monstro com a face para cima com o Tipo e Atributo declarados do campo dele para o Cemitério, se possível. Pelo resto deste turno, seu oponente não pode ativar os efeitos dos monstros com o nome do monstro enviado. Você só pode ativar 1 "Arauto do Abismo" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：相手フィールドに表側表示モンスターが存在する場合、１５００ＬＰを払い、種族と属性を１つずつ宣言して発動できる。宣言した種族・属性のモンスターが相手フィールドに表側表示で存在する場合、相手はその内の１体を墓地へ送らなければならない。このターン、相手はそのモンスター及びその同名モンスターのモンスター効果を発動できない。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 상대 필드에 앞면 표시 몬스터가 존재할 경우, 1500 LP를 지불하고, 종족과 속성을 1개씩 선언하여 발동할 수 있다. 선언한 종족 / 속성의 몬스터가 상대 필드에 앞면 표시로 존재할 경우, 상대는 그 중의 1장을 묘지로 보내야 한다. 이 턴에, 상대는 그 몬스터 및 그와 같은 이름의 몬스터의 몬스터 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：支付1500LP，宣言种族和属性各1个可以发动。宣言的种族・属性的怪兽存在于对手场上的情况下，对手必须将1只该怪兽送至墓地。此回合，对手不可发动该怪兽及同名怪兽的怪兽效果。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: HeraldoftheAbyss-SR14-EN-C-1E.png
+sets:
+  en:
+  - set_number: SOFU-EN063
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MP19-EN201
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: OP22-EN025
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  - set_number: SR14-EN032
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  de:
+  - set_number: SOFU-DE063
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MP19-DE201
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: OP22-DE025
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  - set_number: SR14-DE032
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  es:
+  - set_number: SOFU-SP063
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MP19-SP201
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: OP22-SP025
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  - set_number: SR14-SP032
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  fr:
+  - set_number: SOFU-FR063
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MP19-FR201
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: OP22-FR025
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  - set_number: SR14-FR032
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  it:
+  - set_number: SOFU-IT063
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MP19-IT201
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: OP22-IT025
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  - set_number: SR14-IT032
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  pt:
+  - set_number: SOFU-PT063
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+  - set_number: MP19-PT201
+    set_name: 2019 Gold Sarcophagus Tin Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: OP22-PT025
+    set_name: OTS Tournament Pack 22
+    rarities:
+    - Common
+  - set_number: SR14-PT032
+    set_name: 'Structure Deck: Fire Kings'
+    rarities:
+    - Common
+  ja:
+  - set_number: SOFU-JP063
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - 20th Secret Rare
+  - set_number: SR14-JP032
+    set_name: 'Structure Deck R: Onslaught of the Fire Kings'
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: SOFU-KR063
+    set_name: Soul Fusion
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SR14-KR032
+    set_name: 'Structure Deck R: Onslaught of the Fire Kings'
+    rarities:
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: MGP2-SC147
+    set_name: Mega Pack 02
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 566168
+master_duel_rarity: SR

@@ -1,0 +1,207 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9666
+password: 33057951
+name:
+  en: Surface
+  de: Auftauchen
+  es: Superficie
+  fr: Surface
+  it: Riemersione
+  pt: Emergir
+  ja: <ruby>浮<rt>ふ</rt></ruby><ruby>上<rt>じょう</rt></ruby>
+  ja_romaji: Fujō
+  ko: 부상
+  ko_rr: Busang
+  zh-TW: 浮上
+  zh-CN: 浮上
+text:
+  en: |-
+    Target 1 Level 3 or lower Fish, Sea Serpent, or Aqua monster in your GY; Special Summon it in Defense Position.
+  de: |-
+    Wähle 1 Fisch-, Seeschlange- oder Aqua-Monster der Stufe 3 oder niedriger in deinem Friedhof; beschwöre es als Spezialbeschwörung in die Verteidigungsposition.
+  es: |-
+    Selecciona 1 monstruo Pez, Serpiente Marina o Aqua de Nivel 3 o menor en tu Cementerio; Invócalo de Modo Especial en Posición de Defensa.
+  fr: |-
+    Ciblez 1 monstre Poisson, Serpent de Mer ou Aqua de max. Niveau 3 dans votre Cimetière ; Invoquez-le Spécialement en Position de Défense.
+  it: |-
+    Scegli come bersaglio 1 mostro Pesce, Serpente Marino o Acqua di Livello 3 o inferiore nel tuo Cimitero; Evocalo Specialmente in Posizione di Difesa.
+  pt: |-
+    Escolha 1 monstro Peixe, Serpente Marinha ou Aqua de Nível 3 ou menos no seu Cemitério; Invoque-o por Invocação-Especial em Posição de Defesa.
+  ja: |-
+    ①：自分の墓地のレベル３以下の魚族・海竜族・水族モンスター１体を対象として発動できる。そのモンスターを守備表示で特殊召喚する。
+  ko: |-
+    ①: 자신 묘지의 레벨 3 이하의 어류족 / 해룡족 / 물족 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 수비 표시로 특수 소환한다.
+  zh-TW: |-
+    可从我方墓地选择1只等级3或以下的鱼族、海龙族、水族怪兽并发动。被选择的怪兽以表侧守备表示特殊召唤。
+  zh-CN: |-
+    选择自己墓地1只3星以下的鱼族·海龙族·水族怪兽才能发动。选择的怪兽表侧守备表示特殊召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Surface-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: GENF-EN049
+    set_name: Generation Force
+    rarities:
+    - Super Rare
+  - set_number: SDRE-EN028
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SBTK-EN036
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: SDFC-EN033
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: SBC1-ENC16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  de:
+  - set_number: GENF-DE049
+    set_name: Generation Force
+    rarities:
+    - Super Rare
+  - set_number: SDRE-DE028
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SBTK-DE036
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: SDFC-DE033
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: SBC1-DEC16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: GENF-SP049
+    set_name: Generation Force
+    rarities:
+    - Super Rare
+  - set_number: SDRE-SP028
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SBTK-SP036
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: SDFC-SP033
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: SBC1-SPC16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: GENF-FR049
+    set_name: Generation Force
+    rarities:
+    - Super Rare
+  - set_number: SDRE-FR028
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SBTK-FR036
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: SDFC-FR033
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: SBC1-FRC16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: GENF-IT049
+    set_name: Generation Force
+    rarities:
+    - Super Rare
+  - set_number: SDRE-IT028
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SBTK-IT036
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: SDFC-IT033
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: SBC1-ITC16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SBTK-PT036
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: SDFC-PT033
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: SBC1-PTC16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: GENF-JP049
+    set_name: Generation Force
+    rarities:
+    - Super Rare
+  - set_number: SD23-JP027
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+  - set_number: DP15-JP025
+    set_name: 'Duelist Pack: Kastle Siblings'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: SD40-JP032
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  ko:
+  - set_number: GENF-KR049
+    set_name: Generation Force
+    rarities:
+    - Super Rare
+  - set_number: SD23-KR027
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+  - set_number: DP15-KR025
+    set_name: 'Duelist Pack: Kastle Siblings'
+    rarities:
+    - Common
+  - set_number: SD40-KR032
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD23-TC028
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 163802
+master_duel_rarity: N

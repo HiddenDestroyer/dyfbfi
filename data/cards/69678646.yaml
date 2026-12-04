@@ -1,0 +1,125 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 22205
+password: 69678646
+name:
+  en: Stellarnova Binding
+  de: Sternennova-Band
+  es: Atado Novaestelar
+  fr: Stellnova Entrave
+  it: Legatura Stellnova
+  pt: Restrição Novastelar
+  ja: <ruby>神<rt>しん</rt></ruby><ruby>星<rt>せい</rt></ruby>なる<ruby>繋<rt>けい</rt></ruby><ruby>束<rt>そく</rt></ruby>
+  ja_romaji: Shinseinaru Keisoku
+  ko: 신성한 계속
+  ko_rr:
+  zh-TW: 神星之系束
+  zh-CN: 神星之系束
+text:
+  en: |-
+    Activate 1 of these effects, but you cannot Special Summon from the Extra Deck for the rest of this turn, except Xyz Monsters;
+    ● Discard 1 card, and if you do, Special Summon 1 "tellarknight" or "Constellar" monster from your Deck with a different Type from the monsters you control.
+    ● Target face-up monsters your opponent controls, up to the number of "tellarknight" and "Constellar" monsters you control; negate their effects until the end of this turn.
+    You can only activate 1 "Stellarnova Binding" per turn.
+  de: |-
+    Aktiviere 1 dieser Effekte, aber du kannst für den Rest dieses Spielzugs keine Spezialbeschwörungen vom Extra Deck durchführen, außer von Xyz-Monstern;
+    ● Wirf 1 Karte ab und falls du dies tust, beschwöre 1 „Sternritter“- oder „Sternzeichen“-Monster mit einem unterschiedlichen Typ als die Monster, die du kontrollierst, als Spezialbeschwörung von deinem Deck.
+    ● Wähle offene Monster, die dein Gegner kontrolliert, bis zur Anzahl der „Sternritter“- und „Sternzeichen“-Monster, die du kontrollierst; annulliere bis zum Ende dieses Spielzugs ihre Effekte.
+    Du kannst nur 1 „Sternennova-Band“ pro Spielzug aktivieren.
+  es: |-
+    Activa 1 de estos efectos, pero no puedes Invocar de Modo Especial desde el Deck Extra por el resto de este turno, excepto Monstruos Xyz;
+    ● Descarta 1 carta y, si lo haces, Invoca de Modo Especial, desde tu Deck, 1 monstruo "telcaballero" o "Constelación" con un Tipo diferente al de los monstruos que controles.
+    ● Selecciona monstruos boca arriba que controle tu adversario, hasta el número de monstruos "telcaballero" y "Constelación" que controles; niega sus efectos hasta el final de este turno.
+    Sólo puedes activar 1 "Atado Novaestelar" por turno.
+  fr: |-
+    Activez 1 de ces effets, mais vous ne pouvez pas Invoquer Spécialement (Monstres Xyz exclus) depuis l'Extra Deck le reste de ce tour ;
+    ● Défaussez 1 carte, et si vous le faites, Invoquez Spécialement 1 monstre "tellchevalier" ou "Constellée" depuis votre Deck de Type différent des monstres que vous contrôlez.
+    ● Ciblez un nombre de monstres face recto contrôlés par votre adversaire, inférieur ou égal au nombre de monstres "tellchevalier" et "Constellée" que vous contrôlez ; jusqu'à la fin de ce tour, annulez leurs effets.
+    Vous ne pouvez activer qu'1 "Stellnova Entrave" par tour.
+  it: |-
+    Attiva 1 di questi effetti, ma non puoi Evocare Specialmente dall'Extra Deck per il resto di questo turno, eccetto Mostri Xyz;
+    ● Scarta 1 carta e, se lo fai, Evoca Specialmente dal tuo Deck 1 mostro "tellcavaliere" o "Costellazione" con Tipo diverso dai mostri che controlli.
+    ● Scegli come bersaglio mostri scoperti controllati dal tuo avversario, fino al numero di mostri "tellcavaliere" e "Costellazione" che controlli; annulla i loro effetti fino alla fine di questo turno.
+    Puoi attivare solo 1 "Legatura Stellnova" per turno.
+  pt: |-
+    Ative 1 desses efeitos, mas você não pode Invocar por Invocação-Especial do Deck Adicional pelo resto deste turno, exceto Monstros Xyz;
+    ● Descarte 1 card e, se isso acontecer, Invoque por Invocação-Especial 1 monstro "Cavaleirost" ou "Constelar" do seu Deck com um Tipo diferente que o dos monstros que você controla.
+    ● Escolha monstros com a face para cima que seu oponente controla, até o número de monstros "Cavaleirost" e "Constelar" que você controla; negue seus efeitos até o final deste turno.
+    Você só pode ativar 1 "Restrição Novastelar" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：以下の効果から１つを選択して発動できる。このターン、自分はＸモンスターしかＥＸデッキから特殊召喚できない。
+    ●自分の手札を１枚選んで捨て、同じ種族のモンスターが自分フィールドに存在しない「テラナイト」、「セイクリッド」モンスター１体をデッキから特殊召喚する。
+    ●自分フィールドの「テラナイト」、「セイクリッド」モンスターの数まで相手フィールドの表側表示モンスターを対象として発動できる。そのモンスターの効果をターン終了時まで無効にする。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 이하의 효과에서 1개를 선택하고 발동할 수 있다. 이 턴에, 자신은 엑시즈 몬스터밖에 엑스트라 덱에서 특수 소환할 수 없다.
+    ●자신의 패를 1장 골라 버리고, 같은 종족의 몬스터가 자신 필드에 존재하지 않는 "테라나이트", "세이크리드" 몬스터 1장을 덱에서 특수 소환한다.
+    ●자신 필드의 "테라나이트", "세이크리드" 몬스터의 수까지 상대 필드의 앞면 표시 몬스터를 대상으로 하고 발동할 수 있다. 그 몬스터의 효과를 턴 종료시까지 무효로 한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：可从以下效果中选择1个发动。此回合，自己从额外牌组仅可特殊召唤超量怪兽。
+    ●挑选自己的1张手牌舍弃，从牌组将1只自己场上不存在同种族怪兽的“星骑士”、“星圣”怪兽特殊召唤。
+    ●以自己场上的“星骑士”、“星圣”怪兽的数量为上限，以对手场上的表侧表示怪兽为对象可以发动。将该怪兽的效果直至回合结束时为止无效。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: StellarnovaBinding-BLGG-EN-ScR-1E.png
+sets:
+  en:
+  - set_number: BLGG-EN020
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  de:
+  - set_number: BLGG-DE020
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  es:
+  - set_number: BLGG-SP020
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  fr:
+  - set_number: BLGG-FR020
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  it:
+  - set_number: BLGG-IT020
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  pt:
+  - set_number: BLGG-PT020
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+    - Starlight Rare
+  ja:
+  - set_number: TW03-JP044
+    set_name: Terminal World 3
+    rarities:
+    - Super Parallel Rare
+    - Secret Parallel Rare
+  ko:
+  - set_number: TW03-KR044
+    set_name: Terminal World 3
+    rarities:
+    - Super Parallel Rare
+    - Secret Parallel Rare
+  zh-CN:
+  - set_number: TW03-SC057
+    set_name: Terminal World 3
+    rarities:
+    - Super Parallel Rare
+    - Secret Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1156575
+master_duel_rarity: SR

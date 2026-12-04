@@ -1,0 +1,139 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6491
+password: 19394153
+name:
+  en: Feather Shot
+  de: Federschuss
+  es: Tiro de Pluma
+  fr: Lancer de Plume
+  it: Colpo di Piuma
+  pt: Disparo de Pena
+  ja: フェザー・ショット
+  ja_romaji: Fezā Shotto
+  ko: 페더 샷
+  ko_rr:
+  zh-TW: 羽翼射擊
+  zh-CN: 羽翼射击
+text:
+  en: |-
+    Target 1 face-up "Elemental HERO Avian" you control; during this turn, that target can attack a number of times equal to the number of monsters you control when this card resolves, but cannot attack directly, and other monsters you control cannot attack this turn.
+  de: |-
+    Wähle 1 offenen „Elementar-HELD Avian“, den du kontrollierst; während dieses Spielzugs kann das gewählte Ziel so oft angreifen, wie die Anzahl der Monster, die du kontrollierst, wenn diese Karte aufgelöst wird, kann aber nicht direkt angreifen, und andere Monster, die du kontrollierst, können in diesem Spielzug nicht angreifen.
+  es: |-
+    Selecciona 1 "HÉROE Elemental Avian" boca arriba en tu Campo para activar esta carta. Este turno, la carta seleccionada puede atacar tantas veces como monstruos tengas en tu Campo cuando se resuelve esta carta. En ese caso, la carta seleccionada no puede atacar los Life Points de tu adversario directamente y tus otros monstruos no pueden atacar.
+  fr: |-
+    Sélectionnez 1 "Avian, HÉROS Élémentaire" face recto sur votre Terrain pour activer cette carte. Ce tour, la carte sélectionnée peut attaquer autant de fois que le nombre de monstre(s) sur votre Terrain lorsque cette carte se résout. Dans ce cas, elle ne peut pas attaquer directement les Life Points de votre adversaire et vos autres monstres ne peuvent pas attaquer.
+  it: |-
+    Scegli come bersaglio 1 "Avian EROE Elementale" scoperto che controlli; durante questo turno, quel bersaglio può attaccare un numero di volte pari al numero di mostri che controlli quando questa carta si risolve, ma non può attaccare direttamente, e gli altri mostri che controlli non possono attaccare in questo turno.
+  pt:
+  ja: |-
+    自分フィールド上に表側表示で存在する「Ｅ・ＨＥＲＯ フェザーマン」１体を選択して発動する。このターン、選択したカードは自分フィールド上のモンスターの数だけ攻撃する事ができる。その場合、相手プレイヤーに直接攻撃をする事はできず、他の自分のモンスターは攻撃する事ができない。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "엘리멘틀 히어로 페더맨" 1장을 선택하고 발동한다. 이 턴, 선택한 카드는 자신 필드 위의 몬스터의 수만큼 공격할 수 있다. 그 경우, 상대 플레이어에게 직접 공격을 할 수 없으며, 다른 자신의 몬스터는 공격할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    选择自己场上表侧表示存在的1只「元素英雄 羽翼侠」发动。这个回合，选择的卡可以作自己场上的怪兽数量次的攻击。那个场合，不能向对方玩家直接攻击，其他的自己怪兽不能攻击。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: FeatherShot-LCGX-EN-R-1E.png
+sets:
+  en:
+  - set_number: EEN-EN042
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-EN017
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-EN083
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  - set_number: DR04-EN102
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: EEN-DE042
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-DE017
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-DE083
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  es:
+  - set_number: EEN-SP042
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-SP017
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  fr:
+  - set_number: EEN-FR042
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-FR017
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  it:
+  - set_number: EEN-IT042
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP1-IT017
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-IT083
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Rare
+  ja:
+  - set_number: EEN-JP042
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+  - set_number: DP1-JP017
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: EE04-JP102
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: DP1-KR017
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: EEN-KR042
+    set_name: Elemental Energy
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: HGP4-KR102
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 2494
+master_duel_rarity: N

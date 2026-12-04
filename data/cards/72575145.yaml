@@ -1,0 +1,111 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5603
+password: 72575145
+name:
+  en: Demotion
+  de: Degradierung
+  es: Degradar
+  fr: Rétrogradation
+  it: Degradazione
+  pt: Despromoção
+  ja: <ruby>降<rt>こう</rt></ruby><ruby>格<rt>かく</rt></ruby><ruby>処<rt>しょ</rt></ruby><ruby>分<rt>ぶん</rt></ruby>
+  ja_romaji: Kōkakushobun
+  ko: 강격처분
+  ko_rr:
+  zh-TW: 降職處分
+  zh-CN: 降格处分
+text:
+  en: |-
+    Downgrade the monster equipped with this card by 2 Levels.
+  de: |-
+    Die Stufe des Monsters, das mit dieser Karte ausgerüstet wird, verringert sich um 2.
+  es: |-
+    Disminuye en 2 Niveles el monstruo equipado con esta carta.
+  fr: |-
+    Réduisez le monstre équipé par cette carte de 2 Niveaux.
+  it: |-
+    Diminuisci di 2 il Livello del mostro equipaggiato con questa carta.
+  pt: |-
+    Diminua em 2 Níveis o monstro equipado com este card.
+  ja: |-
+    装備モンスターのレベルを２つ下げる。
+  ko: |-
+    이 카드를 장착한 몬스터의 레벨을 2개 내린다.
+  zh-TW:
+  zh-CN: |-
+    装备怪兽的等级下降2星。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: Demotion-YSD3-JP-C.jpg
+  illustration: Demotion-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: Demotion-DR1-EN-C-UE.png
+  illustration: Demotion-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DR1-EN084
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: MFC-029
+    set_name: Magician's Force
+    rarities:
+    - Short Print
+  de:
+  - set_number: DR1-DE084
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP084
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR084
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT084
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT084
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  ja:
+  - set_number: 302-029
+    set_name: Advent of Union
+    rarities:
+    - Common
+  - set_number: EE1-JP084
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: YSD3-JP025
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR029
+    set_name: Magician's Force
+    rarities:
+    - Common
+  - set_number: HGP1-KR084
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: YSD3-KR025
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 17831
+master_duel_rarity: N

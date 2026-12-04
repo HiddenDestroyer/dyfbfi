@@ -1,0 +1,60 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id:
+password:
+name:
+  en: Infernity Necromancer ZERO
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: インフェルニティ・ネクロマンサー・<ruby>ＺＥＲＯ<rt>ゼロ</rt></ruby>
+  ja_romaji: Inferuniti Nekuromansā Zero
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN: 无限狱死灵师・零
+text:
+  en: |-
+    (This card is always treated as a "Satisfaction" card.)
+    You can discard this card; immediately after this effect resolves, Normal Summon 1 DARK monster with 0 ATK/DEF. You can target 1 DARK monster with 0 ATK/DEF in your GY or banishment, or you can target 2 if you have no cards in your hand; Special Summon that monster(s), also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can only use each effect of "Infernity Necromancer ZERO" once per turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja:
+  ko:
+  zh-TW:
+  zh-CN: |-
+    此卡名在规则上也视为“满足”卡。此卡名的①②效果1回合仅可各使用1次。①：从手牌将此卡舍弃可以发动。进行1只攻击力和守备力为0的暗属性怪兽的召唤。②：以自己墓地・除外状态的1只攻击力和守备力为0的暗属性怪兽为对象可以发动（自己的手牌为0张的情况下，可将此效果的对象改成2只）。将该怪兽特殊召唤。此回合，自己从额外牌组仅可特殊召唤同步怪兽。
+card_type: Monster
+monster_type_line: Fiend / Effect
+attribute: DARK
+level: 3
+atk: 0
+def: 0
+series:
+- Infernity
+- Satisfaction
+images:
+- index: 1
+  image: InfernityNecromancerZERO-PASO-JP-OP.png
+sets:
+  ja:
+  - set_number: PASO-JP011
+    set_name: Pride and Soul
+    rarities:
+  zh-CN:
+  - set_number: PASO-SC011
+    set_name: Pride and Soul
+    rarities:
+limit_regulation:
+  tcg: Not yet released
+  ocg: Not yet released
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1247990

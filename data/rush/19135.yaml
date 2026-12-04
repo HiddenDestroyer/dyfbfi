@@ -1,0 +1,64 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 19135
+name:
+  en: Destructor Art - Total Destruction
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>幻<rt>げん</rt></ruby><ruby>壊<rt>かい</rt></ruby><ruby>奥<rt>おう</rt></ruby><ruby>義<rt>ぎ</rt></ruby>－<ruby>一<rt>いっ</rt></ruby><ruby>式<rt>しき</rt></ruby><ruby>攻<rt>こう</rt></ruby><ruby>事<rt>じ</rt></ruby>
+  ja_romaji: Genkai Ōgi - Isshikikōji
+  ko: 환괴오의－일식공사
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    When an opponent's monster declares an attack.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手モンスターの攻撃宣言時に発動できる。
+  ko: |-
+    상대 몬스터의 공격 선언시에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Shuffle up to 6 Wyrm Type monsters from your Graveyard into the Deck. If [the total Levels of the monsters shuffled into the Deck by this effect] is 16 or higher, you can also destroy all Attack Position monsters on your opponent's field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地のモンスター（幻竜族）を６体まで選んでデッキに戻す。［この効果で戻したモンスターのレベルの合計］が１６以上の場合、さらに相手フィールドの攻撃表示モンスターを全て破壊できる。
+  ko: |-
+    자신 묘지의 몬스터(환룡족)를 6장까지 고르고 덱으로 되돌린다. [이 효과로 되돌린 몬스터의 레벨의 합계]가 16 이상일 경우, 추가로 상대 필드의 공격 표시 몬스터를 전부 파괴할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Trap
+property: Normal
+series:
+- Destructor
+images:
+- index: 1
+  image: DestructorArtTotalDestruction-RDTB01-JP-NPR.png
+sets:
+  ja:
+  - set_number: RD/TB01-JP058
+    set_name: 'Triple Build Pack: Godbreath Wing'
+    rarities:
+    - Normal Parallel Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/TB01-KR058
+    set_name: 'Triple Build Pack: Godbreath Wing'
+    rarities:
+    - Normal Parallel Rare
+    - Secret Rare
+yugipedia_page_id: 986110

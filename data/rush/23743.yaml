@@ -1,0 +1,71 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23743
+name:
+  en: The Sacred Spear of Arthenée
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: アルテネの<ruby>聖<rt>せい</rt></ruby><ruby>槍<rt>そう</rt></ruby>
+  ja_romaji: Arutene no Seisō
+  ko: 아르테네의 성창
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Equip this card to 1 face-up Fairy Type monster on your field as an Equip Spell Card with the following effect. ●The equipped monster gains 800 ATK, and it inflicts piercing battle damage.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドの表側表示モンスター（天使族）１体を選び、このカードを以下の効果を持つ装備魔法カード扱いで装備する。●装備モンスターの攻撃力は８００アップし、その攻撃は貫通する。
+  ko: |-
+    자신 필드의 앞면 표시 몬스터(천사족) 1장을 고르고, 이 카드를 이하의 효과를 가지는 장착 마법 카드로 취급하여 장착한다. ●장착 몬스터의 공격력은 800 올리고, 그 공격은 관통한다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Fairy / Union / Effect
+attribute: LIGHT
+level: 1
+atk: 0
+def: 1200
+series:
+- Arthenée
+images:
+- index: 1
+  image: TheSacredSpearofArthenée-RDKP26-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP26-JP031
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP26-KR031
+    set_name: Headliner of Reigning
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1209568

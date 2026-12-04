@@ -1,0 +1,97 @@
+konami_id: 21635
+password: 79436874
+name:
+  en: R.B. VALCan Rocket
+  de: R.B. VALCan Rakete
+  es: R.B. Cohete VALCan
+  fr: Fusée VALCan R.B.
+  it: R.B. VALCan Razzo
+  pt: Foguete R.B. VALCan
+  ja: <ruby>Ｒ．Ｂ．<rt>リボルボット</rt></ruby>バルカンロケット
+  ja_romaji: Riborubotto Barukan Roketto
+  ko: R.B.발칸로켓
+  ko_rr:
+  zh-TW: R.B.火神火箭
+  zh-CN: R.B.沃肯火箭
+text:
+  en: |-
+    If you control no face-up monsters, or the only face-up monsters you control are "R.B." monsters, you can Special Summon this card (from your hand). You can only Special Summon "R.B. VALCan Rocket" once per turn this way. If this card is linked to an "R.B." Link Monster: You can pay 1000 LP, then target up to 2 cards your opponent controls; destroy them, also this card, and if you do, inflict 500 damage to your opponent for each card destroyed. You can only use this effect of "R.B. VALCan Rocket" once per turn.
+  de: |-
+    Falls du keine offenen Monster kontrollierst oder die einzigen offenen Monster, die du kontrollierst, „R.B.“-Monster sind, kannst du diese Karte als Spezialbeschwörung (von deiner Hand) beschwören. Du kannst „R.B. VALCan Rakete“ nur einmal pro Spielzug auf diese Art als Spezialbeschwörung beschwören. Falls diese Karte mit einem „R.B.“-Linkmonster verlinkt ist: Du kannst 1000 LP zahlen und dann bis zu 2 Karten wählen, die dein Gegner kontrolliert; zerstöre sie, zusätzlich diese Karte und falls du dies tust, füge deinem Gegner für jede zerstörte Karte 500 Schaden zu. Du kannst diesen Effekt von „R.B. VALCan Rakete“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Si no controlas monstruos boca arriba, o los únicos monstruos boca arriba que controlas son monstruos "R.B.", puedes Invocar esta carta de Modo Especial (desde tu mano). Sólo puedes Invocar de Modo Especial "R.B. Cohete VALCan" una vez por turno de esta forma. Si esta carta está enlazada a un Monstruo de Enlace "R.B.": puedes pagar 1000 LP, y después selecciona hasta 2 cartas que controle tu adversario; destrúyelas, y además esta carta y, si lo haces, inflige 500 puntos de daño a tu adversario por cada carta destruida. Sólo puedes usar este efecto de "R.B. Cohete VALCan" una vez por turno.
+  fr: |-
+    Si vous ne contrôlez aucun monstre face recto, ou que les seuls monstres face recto que vous contrôlez sont des monstres "R.B.", vous pouvez Invoquer Spécialement cette carte (depuis votre main). Vous ne pouvez Invoquer Spécialement "Fusée VALCan R.B." qu'une fois par tour de cette façon. Si cette carte est liée à un Monstre Lien "R.B." : vous pouvez payer 1000 LP, puis ciblez max. 2 cartes contrôlées par votre adversaire ; détruisez-les et aussi cette carte, et si vous le faites, infligez 500 points de dommages à votre adversaire pour chaque carte détruite. Vous ne pouvez utiliser cet effet de "Fusée VALCan R.B." qu'une fois par tour.
+  it: |-
+    Se non controlli nessun mostro scoperto, o gli unici mostri scoperti che controlli sono mostri "R.B.", puoi Evocare Specialmente questa carta (dalla tua mano). Puoi Evocare Specialmente "R.B. VALCan Razzo" una sola volta per turno in questo modo. Se questa carta è linkata a un Mostro Link "R.B.": puoi pagare 1000 LP, poi scegliere come bersaglio fino a 2 carte controllate dal tuo avversario; distruggile, inoltre distruggi questa carta e, se lo fai, infliggi 500 danni al tuo avversario per ogni carta distrutta. Puoi utilizzare questo effetto di "R.B. VALCan Razzo" una sola volta per turno.
+  pt: |-
+    Se você não controlar nenhum monstro com a face para cima, ou os únicos monstros com a face para cima que você controla forem monstros "R.B.", você pode Invocar este card por Invocação-Especial (da sua mão). Você só pode Invocar "Foguete R.B. VALCan" por Invocação-Especial uma vez por turno desta forma. Se este card estiver linkado a um Monstro Link "R.B.": você pode pagar 1000 PV e, depois, escolha até 2 cards que seu oponente controla; destrua-os, e também este card e, se isso acontecer, cause 500 de dano ao seu oponente para cada card destruído. Você só pode usar este efeito de "Foguete R.B. VALCan" uma vez por turno.
+  ja: |-
+    このカード名の、①の方法による特殊召喚は１ターンに１度しかできず、②の効果は１ターンに１度しか使用できない。①：自分フィールドの表側表示モンスターが、存在しない場合または「Ｒ．Ｂ．」モンスターのみの場合、このカードは手札から特殊召喚できる。②：このカードが「Ｒ．Ｂ．」Ｌモンスターとリンク状態の場合、１０００ＬＰを払い、相手フィールドのカードを２枚まで対象として発動できる。そのカード及びこのカードを破壊し、破壊した数×５００ダメージを相手に与える。
+  ko: |-
+    이 카드명의, ①의 방법에 의한 특수 소환은 1턴에 1번밖에 할 수 없으며, ②의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 자신 필드의 앞면 표시 몬스터가, 존재하지 않을 경우 또는 "R.B.(리볼봇)" 몬스터뿐일 경우, 이 카드는 패에서 특수 소환할 수 있다. ②: 이 카드가 "R.B.(리볼봇)" 링크 몬스터와 링크 상태일 경우, 1000 LP를 지불하고, 상대 필드의 카드를 2장까지 대상으로 하여 발동할 수 있다. 그 카드 및 이 카드를 파괴하고, 파괴한 수 × 500 데미지를 상대에게 준다.
+  zh-TW:
+  zh-CN: |-
+    此卡名以①方法的特殊召唤1回合仅可进行1次，且②效果1回合仅可使用1次。①：自己场上的表侧表示怪兽，不存在的情况下或均为“R.B.”怪兽的情况下，此卡可从手牌特殊召唤。②：此卡和“R.B.”连接怪兽为连接状态的情况下，支付1000LP，以对手场上的最多2张卡为对象可以发动。将该卡及此卡破坏，给予对手所破坏的数量×500的伤害。
+card_type: Monster
+monster_type_line: Machine / Effect
+attribute: FIRE
+level: 5
+atk: 1000
+def: 1000
+series:
+- R.B.
+images:
+- index: 1
+  image: RBVALCanRocket-DUAD-EN-SR-1E.png
+sets:
+  en:
+  - set_number: DUAD-EN092
+    set_name: Duelist's Advance
+    rarities:
+    - Super Rare
+  de:
+  - set_number: DUAD-DE092
+    set_name: Duelist's Advance
+    rarities:
+    - Super Rare
+  es:
+  - set_number: DUAD-SP092
+    set_name: Duelist's Advance
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: DUAD-FR092
+    set_name: Duelist's Advance
+    rarities:
+    - Super Rare
+  it:
+  - set_number: DUAD-IT092
+    set_name: Duelist's Advance
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: DUAD-PT092
+    set_name: Duelist's Advance
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: WPP7-JP014
+    set_name: World Premiere Pack 2026
+    rarities:
+    - Common
+  ko:
+  - set_number: WPP7-KR014
+    set_name: World Premiere Pack 2026
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: WPS3-SC014
+    set_name: World Premiere Pack 2026
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1132077
+master_duel_rarity: SR

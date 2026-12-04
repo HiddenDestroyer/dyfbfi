@@ -1,0 +1,140 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 14156
+password: 36458063
+name:
+  en: Witch's Strike
+  de: Schlag der Hexe
+  es: Golpe de Bruja
+  fr: Assaut de la Sorcière
+  it: Colpo della Strega
+  pt: Golpe da Bruxa
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>女<rt>じょ</rt></ruby>の<ruby>一<rt>いち</rt></ruby><ruby>撃<rt>げき</rt></ruby>
+  ja_romaji: Majo no Ichigeki
+  ko: 마녀의 일격
+  ko_rr: Manyeo-ui Ilgyeok
+  zh-TW: 魔女的一擊
+  zh-CN: 魔女的一击
+text:
+  en: |-
+    If your opponent negates the Normal or Special Summon of a monster(s), or the activation of a card or effect: Destroy all cards your opponent controls and in their hand.
+  de: |-
+    Falls dein Gegner die Normal- oder Spezialbeschwörung eines oder mehr Monster oder die Aktivierung einer Karte oder eines Effekts annulliert: Zerstöre alle Karten, die dein Gegner kontrolliert und die er in seiner Hand hat.
+  es: |-
+    Si tu adversario niega la Invocación Normal o Especial de uno o más monstruos, o la activación de una carta o efecto: destruye todas las cartas que controle tu adversario y en su mano.
+  fr: |-
+    Si votre adversaire annule l'Invocation Normale ou Spéciale d'un ou plusieurs monstres, ou l'activation d'une carte ou d'un effet : détruisez toutes les cartes contrôlées par votre adversaire et dans sa main.
+  it: |-
+    Se il tuo avversario annulla l'Evocazione Normale o Speciale di uno o più mostri, o l'attivazione di una carta o un effetto: distruggi tutte le carte controllate dal tuo avversario e nella sua mano.
+  pt: |-
+    Se seu oponente negar a Invocação-Normal ou Especial de um ou mais monstros ou a ativação de um card ou efeito: destrua todos os cards que seu oponente controla e na mão dele.
+  ja: |-
+    ①：相手がモンスターの召喚・特殊召喚を無効にした場合、または相手が魔法・罠・モンスターの効果の発動を無効にした場合に発動できる。相手の手札・フィールドのカードを全て破壊する。
+  ko: |-
+    ①: 상대가 몬스터의 일반 소환 / 특수 소환을 무효로 했을 경우, 또는 상대가 마법 / 함정 / 몬스터의 효과의 발동을 무효로 했을 경우에 발동할 수 있다. 상대의 패 / 필드의 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：对手将怪兽的召唤・特殊召唤无效的情况下，或对手将魔法・陷阱・怪兽效果的发动无效的情况下可以发动。将对手手牌・场上的卡全部破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: WitchsStrike-BLGG-EN-UR-1E.png
+sets:
+  en:
+  - set_number: SAST-EN079
+    set_name: Savage Strike
+    rarities:
+    - Secret Rare
+  - set_number: MP20-EN035
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: BLGG-EN133
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: SAST-DE079
+    set_name: Savage Strike
+    rarities:
+    - Secret Rare
+  - set_number: MP20-DE035
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: BLGG-DE133
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: SAST-SP079
+    set_name: Savage Strike
+    rarities:
+    - Secret Rare
+  - set_number: MP20-SP035
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: BLGG-SP133
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: SAST-FR079
+    set_name: Savage Strike
+    rarities:
+    - Secret Rare
+  - set_number: MP20-FR035
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: BLGG-FR133
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: SAST-IT079
+    set_name: Savage Strike
+    rarities:
+    - Secret Rare
+  - set_number: MP20-IT035
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: BLGG-IT133
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: SAST-PT079
+    set_name: Savage Strike
+    rarities:
+    - Secret Rare
+  - set_number: MP20-PT035
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Ultra Rare
+  - set_number: BLGG-PT133
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: SAST-JP079
+    set_name: Savage Strike
+    rarities:
+    - Common
+  ko:
+  - set_number: SAST-KR079
+    set_name: Savage Strike
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP3-SC047
+    set_name: Mega Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 572253
+master_duel_rarity: N

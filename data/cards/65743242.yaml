@@ -1,0 +1,170 @@
+konami_id: 6010
+password: 65743242
+name:
+  en: Call of the Earthbound
+  de: Einladung des Erdgeistes
+  es: Invitación de los Espíritus Terrestres
+  fr: Invitation de l'Esprit de la Terre
+  it: Invito dello Spirito della Terra
+  pt: Chamado do Terrestre
+  ja: <ruby>地<rt>じ</rt></ruby><ruby>縛<rt>ばく</rt></ruby><ruby>霊<rt>れい</rt></ruby>の<ruby>誘<rt>いざな</rt></ruby>い
+  ja_romaji: Jibakurei no Izanai
+  ko: 지박령의 권유
+  ko_rr: Jibangnyong-ui Gwon-yu
+  zh-TW: 地縛靈的引誘
+  zh-CN: 地缚灵的引诱
+text:
+  en: |-
+    When an opponent's monster declares an attack: You choose the target of the attack.
+  de: |-
+    (Diese Karte wird immer als „Erdgebunden“-Karte behandelt.)
+    Wenn ein Monster eines Gegners einen Angriff deklariert: Du bestimmst das Angriffsziel.
+  es: |-
+    Cuando un monstruo del adversario declara un ataque: tú eliges el objetivo del ataque.
+  fr: |-
+    Lorsqu'un monstre de l'adversaire déclare une attaque : vous choisissez la cible de l'attaque.
+  it: |-
+    (Questa carta viene sempre considerata come una carta "Terrestre".)
+    Quando un mostro dell'avversario dichiara un attacco: seleziona tu il bersaglio dell'attacco.
+  pt: |-
+    Quando um monstro do oponente declarar um ataque: você seleciona o alvo do ataque.
+  ja: |-
+    ①：相手モンスターの攻撃宣言時に発動できる。その攻撃対象を自分が選択し直す。
+  ko: |-
+    ①: 상대 몬스터의 공격 선언시에 발동할 수 있다. 그 공격 대상을 자신이 다시 선택한다.
+  zh-TW:
+  zh-CN: |-
+    ①：对方怪兽的攻击宣言时才能发动。那个攻击对象由自己重新选择。
+card_type: Trap
+property: Normal
+series:
+- Earthbound
+images:
+- index: 1
+  image: CalloftheEarthbound-DP22-JP-C.png
+  illustration: CalloftheEarthbound-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: CalloftheEarthbound-BLMM-EN-UR-1E.png
+  illustration: CalloftheEarthbound-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: PTDN-EN096
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: LED5-EN011
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-EN020
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: BLMM-EN174
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: PTDN-DE096
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: LED5-DE011
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-DE020
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: BLMM-DE174
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: PTDN-SP096
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: LED5-SP011
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-SP020
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: BLMM-SP174
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: PTDN-FR096
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: LED5-FR011
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-FR020
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: BLMM-FR174
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: PTDN-IT096
+    set_name: Phantom Darkness
+    rarities:
+    - Rare
+  - set_number: LED5-IT011
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-IT020
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: BLMM-IT174
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: LED5-PT011
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-PT020
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: BLMM-PT174
+    set_name: 'Battles of Legend: Monster Mayhem'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: MG1-JP002
+    set_name: Master Guide promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: DP22-JP011
+    set_name: 'Duelist Pack: Legend Duelist 5'
+    rarities:
+    - Common
+  ko:
+  - set_number: PP04-KR023
+    set_name: Premium Pack Vol.4
+    rarities:
+    - Ultra Rare
+  - set_number: DP22-KR011
+    set_name: 'Duelist Pack: Legend Duelist 5'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 18574
+master_duel_rarity: N

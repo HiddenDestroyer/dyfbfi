@@ -1,0 +1,85 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8351
+password: 11830996
+name:
+  en: Ancient Leaf
+  de: Antikes Blatt
+  es: Hoja Antigua
+  fr: Ancienne Feuille
+  it: Antica Foglia
+  pt: Folha Antiga
+  ja: エンシェント・リーフ
+  ja_romaji: Enshento Rīfu
+  ko: 고대 리프
+  ko_rr:
+  zh-TW: 上古綠葉
+  zh-CN: 上古绿叶
+text:
+  en: |-
+    If you have 9000 or more Life Points, you can pay 2000 Life Points to draw 2 cards.
+  de: |-
+    Falls du 9000 oder mehr Life Points hast, kannst du 2000 Life Points zahlen, um 2 Karten zu ziehen.
+  es: |-
+    Si tienes 9000 Life Points o más, puedes pagar 2000 Life Points para robar 2 cartas.
+  fr: |-
+    Si vous avez 9000 Life Points ou plus, vous pouvez payer 2000 Life Points pour piocher 2 cartes.
+  it: |-
+    Se hai 9000 o più Life Points, puoi pagare 2000 Life Points per pescare 2 carte.
+  pt:
+  ja: |-
+    ①：自分のＬＰが９０００以上の場合、２０００ＬＰを払って発動できる。自分はデッキから２枚ドローする。
+  ko: |-
+    자신의 라이프 포인트가 9000 이상일 경우, 2000 라이프 포인트를 지불하고 발동할 수 있다. 자신의 덱에서 카드를 2장 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己基本分是9000以上的场合，支付2000基本分才能发动。自己从卡组抽2张。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: AncientLeaf-ANPR-EN-SP-1E.png
+sets:
+  en:
+  - set_number: ANPR-EN061
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  de:
+  - set_number: ANPR-DE061
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  es:
+  - set_number: ANPR-SP061
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  fr:
+  - set_number: ANPR-FR061
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  it:
+  - set_number: ANPR-IT061
+    set_name: Ancient Prophecy
+    rarities:
+    - Short Print
+  ja:
+  - set_number: ANPR-JP061
+    set_name: Ancient Prophecy
+    rarities:
+    - Normal Rare
+  - set_number: AT11-JP003
+    set_name: Advanced Tournament Pack 2015 Vol.3
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: ANPR-KR061
+    set_name: Ancient Prophecy
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 103964
+master_duel_rarity: SR

@@ -1,0 +1,81 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9355
+password: 17521642
+name:
+  en: Zero Force
+  de: Nullkraft
+  es: Fuerza Cero
+  fr: Force Zéro
+  it: Forza Zero
+  pt: Força Zero
+  ja: ゼロ・フォース
+  ja_romaji: Zero Fōsu
+  ko: 제로 포스
+  ko_rr:
+  zh-TW: 零之力
+  zh-CN: 零之力
+text:
+  en: |-
+    Activate only when a face-up monster you control is removed from play. The ATK of all face-up monsters on the field becomes 0.
+  de: |-
+    Aktiviere diese Karte nur, wenn ein offenes Monster, das du kontrollierst, aus dem Spiel entfernt wird. Die ATK aller offenen Monster auf dem Spielfeld werden zu 0.
+  es: |-
+    Sólo puedes activar esta carta cuando un monstruo boca arriba que controlas es retirado del juego. El ATK de todos los monstruos boca arriba en el Campo se convierte en 0.
+  fr: |-
+    Activable uniquement lorsqu'un monstre face recto que vous contrôlez est retiré du jeu. L'ATK de tous les monstres face recto sur le Terrain devient 0.
+  it: |-
+    Attiva solo quando un mostro scoperto che controlli viene rimosso dal gioco. L'ATK di tutti i mostri scoperti sul Terreno diventa 0.
+  pt:
+  ja: |-
+    自分フィールド上に表側表示で存在するモンスターがゲームから除外された時に発動する事ができる。フィールド上に表側表示で存在する全てのモンスターの攻撃力を０にする。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 몬스터가 게임에서 제외되었을 때 발동할 수 있다. 필드 위에 앞면 표시로 존재하는 모든 몬스터의 공격력을 0 으로 한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的怪兽从游戏中除外时才能发动。场上表侧表示存在的全部怪兽的攻击力变成0。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ZeroForce-STOR-EN-C-UE.png
+sets:
+  en:
+  - set_number: STOR-EN064
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  de:
+  - set_number: STOR-DE064
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  es:
+  - set_number: STOR-SP064
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  fr:
+  - set_number: STOR-FR064
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  it:
+  - set_number: STOR-IT064
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  ja:
+  - set_number: STOR-JP064
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+  ko:
+  - set_number: STOR-KR064
+    set_name: Storm of Ragnarok
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 151883
+master_duel_rarity: N

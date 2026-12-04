@@ -1,0 +1,123 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5682
+password: 94739788
+name:
+  en: Remove Brainwashing
+  de: Gehirnwäsche aufheben
+  es: Retirar Lavado de Cerebro
+  fr: Annulation de Lavage de Cerveau
+  it: Cura del Lavaggio del Cervello
+  pt: Remover Lavagem Cerebral
+  ja: <ruby>洗<rt>せん</rt></ruby><ruby>脳<rt>のう</rt></ruby><ruby>解<rt>かい</rt></ruby><ruby>除<rt>じょ</rt></ruby>
+  ja_romaji: Sennō Kaijo
+  ko: 세뇌 해제
+  ko_rr:
+  zh-TW: 洗腦解除
+  zh-CN: 洗脑解除
+text:
+  en: |-
+    The control of all monsters on the field returns to the owners.
+  de: |-
+    Die Kontrolle über alle Monster auf dem Spielfeld geht an ihre Besitzer zurück.
+  es: |-
+    Devuelve a sus dueños el control de todos los monstruos en el Campo.
+  fr: |-
+    Le contrôle de tous les monstres sur le Terrain revient à leur propriétaire.
+  it: |-
+    Il controllo di tutti i mostri sul Terreno ritorna ai rispettivi proprietari.
+  pt: |-
+    O controle de todos os monstros no campo volta aos seus donos.
+  ja: |-
+    このカードがフィールド上に存在する限り、自分と相手のフィールド上に存在する全てのモンスターのコントロールは、元々の持ち主に戻る。
+  ko: |-
+    이 카드가 필드 위에 존재하는 한, 자신과 상대의 필드 위에 존재하는 모든 몬스터의 컨트롤은 원래 주인에게 되돌아간다.
+  zh-TW:
+  zh-CN: |-
+    只要这张卡在场上存在，自己和对方的场上存在的全部怪兽的控制权回到持有者手中。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: RemoveBrainwashing-PGL3-EN-GUR-1E.png
+sets:
+  en:
+  - set_number: DR1-EN156
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: PGL3-EN091
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: MFC-101
+    set_name: Magician's Force
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE156
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: PGL3-DE091
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  es:
+  - set_number: DR1-SP156
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: PGL3-SP091
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  fr:
+  - set_number: DR1-FR156
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: PGL3-FR091
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  it:
+  - set_number: DR1-IT156
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: PGL3-IT091
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  pt:
+  - set_number: DR1-PT156
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: PGL3-PT091
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  ja:
+  - set_number: 303-047
+    set_name: Champion of Black Magic
+    rarities:
+    - Common
+  - set_number: EE1-JP156
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR101
+    set_name: Magician's Force
+    rarities:
+    - Common
+  - set_number: HGP1-KR156
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 13089
+master_duel_rarity: UR

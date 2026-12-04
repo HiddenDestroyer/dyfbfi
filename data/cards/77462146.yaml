@@ -1,0 +1,207 @@
+konami_id: 11404
+password: 77462146
+name:
+  en: The Phantom Knights of Shadow Veil
+  de: Die Phantomritter des Schattenschleiers
+  es: Los Caballeros Fantasma del Velo de las Sombras
+  fr: Les Chevaliers Fantômes du Voile de l'Ombre
+  it: I Cavalieri Fantasma del Velo d'Ombra
+  pt: Os Cavaleiros Fantasmas do Véu Sombrio
+  ja: <ruby>幻影騎士団<rt>ファントム・ナイツ</rt></ruby>シャドーベイル
+  ja_romaji: Fantomu Naitsu Shadō Beiru
+  ko: 팬텀 나이츠 섀도우베일
+  ko_rr:
+  zh-TW: 魅影騎士團 影佑
+  zh-CN: 魅影骑士团影披幕
+text:
+  en: |-
+    Target 1 face-up monster you control; it gains 300 ATK/DEF. When an opponent's monster declares a direct attack while this card is in your GY: Special Summon this card in Defense Position as a Normal Monster (Warrior/DARK/Level 4/ATK 0/DEF 300). (This card is NOT treated as a Trap.) If Summoned this way, banish this card when it leaves the field.
+  de: |-
+    Wähle 1 offenes Monster, das du kontrollierst; es erhält 300 ATK/DEF. Wenn ein Monster eines Gegners einen direkten Angriff deklariert, solange sich diese Karte in deinem Friedhof befindet: Beschwöre diese Karte als Spezialbeschwörung als Normales Monster (Krieger/FINSTERNIS/Stufe 4/ATK 0/DEF 300) in die Verteidigungsposition. (Diese Karte wird NICHT als Falle behandelt.) Falls diese Karte auf diese Art beschworen wird, verbanne sie, wenn sie das Spielfeld verlässt.
+  es: |-
+    Selecciona 1 monstruo boca arriba que controles; éste gana 300 ATK/DEF. Cuando un monstruo del adversario declare un ataque directo mientras esta carta está en tu Cementerio: Invoca esta carta de Modo Especial en Posición de Defensa como un Monstruo Normal (Guerrero/OSCURIDAD/Nivel 4/ATK 0/DEF 300). (Esta carta NO se trata como una Trampa). Si es Invocada de esta forma, destierra esta carta cuando deje el Campo.
+  fr: |-
+    Ciblez 1 monstre face recto que vous contrôlez ; il gagne 300 ATK/DEF. Lorsqu'un monstre de l'adversaire déclare une attaque directe tant que cette carte est dans votre Cimetière : Invoquez Spécialement cette carte en Position de Défense comme un Monstre Normal (Guerrier/TÉNÈBRES/Niveau 4/ATK 0/DEF 300). (Cette carte N'EST PAS traitée comme un Piège.) Si elle est Invoquée de cette façon, bannissez cette carte lorsqu'elle quitte le Terrain.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto che controlli; esso guadagna 300 ATK/DEF. Quando un mostro dell'avversario dichiara un attacco diretto mentre questa carta è nel tuo Cimitero: Evoca Specialmente questa carta in Posizione di Difesa come Mostro Normale (Guerriero/OSCURITÀ/Livello 4/ATK 0/DEF 300). (Questa carta NON viene considerata come una Trappola.) Se viene Evocata in questo modo, bandisci questa carta quando lascia il Terreno.
+  pt: |-
+    Escolha 1 monstro com a face para cima que você controla; ele ganha 300 de ATK/DEF. Quando um monstro do oponente declarar um ataque direto enquanto este card estiver no seu Cemitério: Invoque este card por Invocação-Especial em Posição de Defesa como um Monstro Normal (Guerreiro/TREVAS/Nível 4/ATK 0/DEF 300). (Este card NÃO é considerado como uma Armadilha.) Se Invocado desta forma, bana este card quando ele deixar o campo.
+  ja: |-
+    ①：自分フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターの攻撃力・守備力は３００アップする。②：このカードが墓地に存在する場合、相手の直接攻撃宣言時に発動できる。このカードは通常モンスター（戦士族・闇・星４・攻０／守３００）となり、モンスターゾーンに守備表示で特殊召喚する（罠カードとしては扱わない）。この効果で特殊召喚したこのカードは、フィールドから離れた場合に除外される。
+  ko: |-
+    ①: 자신 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터의 공격력 / 수비력은 300 올린다. ②: 이 카드가 묘지에 존재할 경우, 상대의 직접 공격 선언시에 발동할 수 있다. 이 카드는 일반 몬스터(전사족 / 어둠 / 레벨 4 / 공 0 / 수 300)가 되고, 몬스터 존에 수비 표시로 특수 소환한다(함정 카드로는 취급하지 않는다). 이 효과로 특수 소환한 이 카드는, 필드에서 벗어났을 경우에 제외된다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己场上的1只表侧表示怪兽为对象可以发动。该怪兽的攻击力・守备力上升300。②：此卡存在于墓地的情况下，每次对手的直接攻击宣言时有1次可以发动。此卡变为通常怪兽（战士族・暗・星4・攻0/守300），以守备表示特殊召唤至怪兽区域（不视为陷阱卡）。以此效果特殊召唤的此卡从场上离开的情况下，将其除外。
+card_type: Trap
+property: Normal
+series:
+- Phantom Knights
+- The Phantom Knights
+- Trap Monster
+images:
+- index: 1
+  image: ThePhantomKnightsofShadowVeil-LEHD-EN-C-1E.png
+sets:
+  en:
+  - set_number: NECH-EN072
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-EN048
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-EN181
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: WIRA-EN012
+    set_name: Wing Raiders
+    rarities:
+    - Common
+  - set_number: LEHD-ENC24
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  de:
+  - set_number: NECH-DE072
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-DE048
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-DE181
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: WIRA-DE012
+    set_name: Wing Raiders
+    rarities:
+    - Common
+  - set_number: LEHD-DEC24
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  es:
+  - set_number: NECH-SP072
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-SP048
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-SP181
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: WIRA-SP012
+    set_name: Wing Raiders
+    rarities:
+    - Common
+  - set_number: LEHD-SPC24
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: NECH-FR072
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-FR048
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-FR181
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: WIRA-FR012
+    set_name: Wing Raiders
+    rarities:
+    - Common
+  - set_number: LEHD-FRC24
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  it:
+  - set_number: NECH-IT072
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-IT048
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-IT181
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: WIRA-IT012
+    set_name: Wing Raiders
+    rarities:
+    - Common
+  - set_number: LEHD-ITC24
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: NECH-PT072
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-PT048
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-PT181
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  - set_number: WIRA-PT012
+    set_name: Wing Raiders
+    rarities:
+    - Common
+  - set_number: LEHD-PTC24
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: NECH-JP072
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SPWR-JP012
+    set_name: 'Booster SP: Wing Raiders'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: NECH-KR072
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SPWR-KR012
+    set_name: 'Booster SP: Wing Raiders'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: 26BZ-SC106
+    set_name: Chaos Origins Complement Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 356191
+master_duel_rarity: N

@@ -1,0 +1,80 @@
+konami_id: 4670
+password: 56606928
+name:
+  en: Eternal Drought
+  de: Ewige Dürre
+  es: Sequía Eterna
+  fr: Sécheresse Éternelle
+  it: Siccità Eterna
+  pt: Aridez Eterna
+  ja: <ruby>永<rt>えい</rt></ruby><ruby>遠<rt>えん</rt></ruby>の<ruby>渇<rt>かっ</rt></ruby><ruby>水<rt>すい</rt></ruby>
+  ja_romaji: Eien no Kassui
+  ko: 영원한 가뭄
+  ko_rr:
+  zh-TW: 永久的乾涸
+  zh-CN: 永久的干涸
+text:
+  en: |-
+    Destroy all face-up Fish-Type monsters on the field.
+  de: |-
+    Zerstöre alle offenen Monster vom Typ Fisch auf dem Spielfeld.
+  es: |-
+    Destruye todos los monstruos de Tipo Pez boca arriba en el Campo.
+  fr: |-
+    Détruisez tous les monstres de Type Poisson face recto sur le Terrain.
+  it: |-
+    Distruggi tutti i mostri di Tipo Pesce scoperti sul Terreno.
+  pt:
+  ja: |-
+    フィールド上の魚族モンスターは、すべて破壊される。
+  ko:
+  zh-TW:
+  zh-CN: |-
+    场上的鱼族怪兽全部破坏。
+card_type: Spell
+property: Normal
+series:
+- Type Destroyer
+images:
+- index: 1
+  image: EternalDrought-GLD4-EN-C-LE.png
+sets:
+  en:
+  - set_number: GLD4-EN033
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  de:
+  - set_number: GLD4-DE033
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  es:
+  - set_number: GLD4-SP033
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  fr:
+  - set_number: GLD4-FR033
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  it:
+  - set_number: GLD4-IT033
+    set_name: 'Gold Series 4: Pyramids Edition'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.4
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Booster 4
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 8849
+master_duel_rarity: R

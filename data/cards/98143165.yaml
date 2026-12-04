@@ -1,0 +1,147 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7691
+password: 98143165
+name:
+  en: Synchro Boost
+  de: Synchro-Stärkung
+  es: Aumento de la Sincronía
+  fr: Turbo Synchro
+  it: Potenziamento Synchro
+  pt: Reforço Sincro
+  ja: シンクロ・ヒーロー
+  ja_romaji: Shinkuro Hīrō
+  ko: 싱크로 히어로
+  ko_rr:
+  zh-TW: 同步英雄
+  zh-CN: 同步英雄
+text:
+  en: |-
+    The equipped monster gains 500 ATK, and its Level is increased by 1.
+  de: |-
+    Das ausgerüstete Monster erhält 500 ATK und seine Stufe wird um 1 erhöht.
+  es: |-
+    El monstruo equipado con esta carta gana 500 ATK, y su Nivel se incrementa en 1.
+  fr: |-
+    Le monstre équipé gagne 500 points d'ATK et son Niveau augmente de 1.
+  it: |-
+    Il mostro equipaggiato guadagna 500 ATK, e il suo Livello è aumentato di 1.
+  pt:
+  ja: |-
+    ①：装備モンスターのレベルは１つ上がり、攻撃力は５００アップする。
+  ko: |-
+    장착 몬스터의 레벨을 1개 올리고, 공격력은 500 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    ①：装备怪兽的等级上升1星，攻击力上升500。
+card_type: Spell
+property: Equip
+series:
+- Synchro
+images:
+- index: 1
+  image: SynchroBoost-5DS3-EN-C-1E.png
+sets:
+  en:
+  - set_number: 5DS1-EN020
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: 5DS2-EN032
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: 5DS3-EN028
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  de:
+  - set_number: 5DS1-DE020
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: 5DS2-DE032
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: 5DS3-DE028
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  es:
+  - set_number: 5DS1-SP020
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: 5DS2-SP032
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: 5DS3-SP028
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  fr:
+  - set_number: 5DS1-FR020
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: 5DS2-FR032
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: 5DS3-FR028
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  it:
+  - set_number: 5DS1-IT020
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: 5DS2-IT032
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Common
+  - set_number: 5DS3-IT028
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  ja:
+  - set_number: YSD3-JP020
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  - set_number: YSD4-JP032
+    set_name: Starter Deck 2009
+    rarities:
+    - Common
+  - set_number: YSD5-JP030
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+  - set_number: AT02-JP007
+    set_name: Advanced Tournament Pack 2013 Vol.2
+    rarities:
+    - Common
+  - set_number: EN01-JP016
+    set_name: Entry Pack
+    rarities:
+    - Common
+  ko:
+  - set_number: YSD3-KR020
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  - set_number: YSD4-KR032
+    set_name: Starter Deck 2009
+    rarities:
+    - Common
+  - set_number: YSD5-KR030
+    set_name: Starter Deck 2010
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 91548
+master_duel_rarity: N

@@ -1,0 +1,223 @@
+konami_id: 8220
+password: 59839761
+name:
+  en: Delta Crow - Anti Reverse
+  de: Deltakrähe - Antiumkehrung
+  es: Cuervo Delta - Anti Reversión
+  fr: Corbeaux Delta - Anti Retournement
+  it: Corvo Delta - Anti Inversione
+  pt: Corvo Delta - Anti Reversão
+  ja: デルタ・クロウ－アンチ・リバース
+  ja_romaji: Deruta Kurō - Anchi Ribāsu
+  ko: 델타 크로우 － 안티 리버스
+  ko_rr: Delta Keurou - Anti Ribeoseu
+  zh-TW: 三角烏鴉－逆反轉
+  zh-CN: 三角乌鸦－反埋伏
+text:
+  en: |-
+    If you control a "Blackwing" monster: Destroy all face-down Spells/Traps your opponent controls. If you control exactly 3 "Blackwing" monsters, you can activate this card from your hand.
+  de: |-
+    Falls du ein „Schwarzflügel“-Monster kontrollierst: Zerstöre alle verdeckten Zauber/Fallen, die dein Gegner kontrolliert. Falls du genau 3 „Schwarzflügel“-Monster kontrollierst, kannst du diese Karte von deiner Hand aktivieren.
+  es: |-
+    Si controlas un monstruo "Alanegra": destruye todas las Mágicas/Trampas boca abajo que controle tu adversario. Si controlas exactamente 3 monstruos "Alanegra", puedes activar esta carta desde tu mano.
+  fr: |-
+    Si vous contrôlez un monstre "Aile Noire" : détruisez toutes les Magies et tous les Pièges face verso contrôlés par votre adversaire. Si vous contrôlez exactement 3 monstres "Aile Noire", vous pouvez activer cette carte depuis votre main.
+  it: |-
+    Se controlli un mostro "Alanera": distruggi tutte le Magie/Trappole coperte controllate dal tuo avversario. Se controlli esattamente 3 mostri "Alanera", puoi attivare questa carta dalla tua mano.
+  pt: |-
+    Se você controlar um monstro "Asanegra": destrua todas as Magias/Armadilhas com a face para baixo que seu oponente controla. Se você controlar exatamente 3 monstros "Asanegra", você pode ativar este card da sua mão.
+  ja: |-
+    自分フィールドの「<ruby>ＢＦ<rt>ブラックフェザー</rt></ruby>」モンスターが３体のみの場合、このカードの発動は手札からもできる。①：自分フィールドに「<ruby>ＢＦ<rt>ブラックフェザー</rt></ruby>」モンスターが存在する場合に発動できる。相手フィールドにセットされた魔法・罠カードを全て破壊する。
+  ko: |-
+    자신 필드의 "BF(블랙 페더)" 몬스터가 3장뿐일 경우, 이 카드의 발동은 패에서도 할 수 있다. ①: 자신 필드에 "BF(블랙 페더)" 몬스터가 존재할 경우에 발동할 수 있다. 상대 필드에 세트된 마법 / 함정 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上的“黑羽”怪兽仅有3只的情况下，此卡也可从手牌发动。①：在自己场上有“黑羽”怪兽存在的情况下可以发动。将被放置于对手场上的魔法・陷阱卡全部破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DeltaCrowAntiReverse-L5DD-EN-C-1E.png
+sets:
+  en:
+  - set_number: RGBT-EN068
+    set_name: Raging Battle
+    rarities:
+    - Super Rare
+  - set_number: DP11-EN022
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  - set_number: DL17-EN019
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: LC5D-EN140
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-EN033
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: L5DD-ENC24
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  de:
+  - set_number: RGBT-DE068
+    set_name: Raging Battle
+    rarities:
+    - Super Rare
+  - set_number: DP11-DE022
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  - set_number: DL17-DE019
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: LC5D-DE140
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-DE033
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: L5DD-DEC24
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  es:
+  - set_number: RGBT-SP068
+    set_name: Raging Battle
+    rarities:
+    - Super Rare
+  - set_number: DP11-SP022
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  - set_number: DL17-SP019
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: LC5D-SP140
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-SP033
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: L5DD-SPC24
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: RGBT-FR068
+    set_name: Raging Battle
+    rarities:
+    - Super Rare
+  - set_number: DP11-FR022
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  - set_number: DL17-FR019
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: LC5D-FR140
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-FR033
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: L5DD-FRC24
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  it:
+  - set_number: RGBT-IT068
+    set_name: Raging Battle
+    rarities:
+    - Super Rare
+  - set_number: DP11-IT022
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  - set_number: DL17-IT019
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: LC5D-IT140
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-IT033
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: L5DD-ITC24
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: DL17-PT019
+    set_name: Duelist League 17 participation cards
+    rarities:
+    - Rare
+  - set_number: LC5D-PT140
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LED3-PT033
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Common
+  - set_number: L5DD-PTC24
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: RGBT-JP068
+    set_name: Raging Battle
+    rarities:
+    - Rare
+  - set_number: DP11-JP022
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  - set_number: DE03-JP151
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  - set_number: DP20-JP033
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+  ko:
+  - set_number: RGBT-KR068
+    set_name: Raging Battle
+    rarities:
+    - Rare
+  - set_number: DP11-KR022
+    set_name: 'Duelist Pack: Crow'
+    rarities:
+    - Common
+  - set_number: DP20-KR033
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DP20-SC033
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 51000
+master_duel_rarity: N

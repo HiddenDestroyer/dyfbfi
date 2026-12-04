@@ -1,0 +1,162 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11426
+password: 88610708
+name:
+  en: Bashing Shield
+  de: Angriffsschild
+  es: Escudo Golpeador
+  fr: Bouclier Violent
+  it: Scudo Perforante
+  pt: Escudo de Golpear
+  ja: シールドバッシュ
+  ja_romaji: Shīrudo Basshu
+  ko: 배싱 실드
+  ko_rr:
+  zh-TW: 盾牌猛擊
+  zh-CN: 盾牌猛击
+text:
+  en: |-
+    Equip only to a Normal Summoned/Set monster. It gains 1000 ATK. You take no battle damage from battles involving it.
+  de: |-
+    Rüste nur ein als Normalbeschwörung beschworenes/gesetztes Monster mit dieser Karte aus. Es erhält 1000 ATK. Du erhältst keinen Kampfschaden aus Angriffen, an denen es beteiligt ist.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo Invocado de Modo Normal/Colocado. Éste gana 1000 ATK. No recibes daño de batalla de ataques que lo involucren.
+  fr: |-
+    Équipable uniquement à un monstre Invoqué/Posé Normalement. Il gagne 1000 ATK. Vous ne recevez aucun dommage de combat des attaques l'impliquant.
+  it: |-
+    Equipaggia solo a un mostro Evocato Normalmente/Posizionato. Esso guadagna 1000 ATK. Non subisci danno da combattimento da attacchi che lo coinvolgono.
+  pt: |-
+    Só pode ser equipado a um monstro Invocado por Invocação-Normal/Baixado. Ele ganha 1000 de ATK. Você não sofre dano de batalha dos ataques que o envolvam.
+  ja: |-
+    通常召喚されたモンスターにのみ装備可能。①：装備モンスターの攻撃力は１０００アップする。②：装備モンスターの戦闘で発生する自分への戦闘ダメージは０になる。
+  ko: |-
+    통상 소환된 몬스터에만 장착 가능. ①: 장착 몬스터의 공격력은 1000 올린다. ②: 장착 몬스터의 전투로 발생하는 자신에게로의 전투 데미지는 0 이 된다.
+  zh-TW:
+  zh-CN: |-
+    通常召唤的怪兽才能装备。装备怪兽的攻击力上升1000。装备怪兽的战斗发生的对自己的战斗伤害变成0。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: BashingShield-SBC2-NA-C-1E.png
+sets:
+  en:
+  - set_number: BP03-EN186
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBTK-EN037
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: STP3-EN028
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: SBC2-ENF16
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  - set_number: DEM3-EN016
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  de:
+  - set_number: BP03-DE186
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: DEM3-DE016
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  - set_number: SBTK-DE037
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: STP3-DE028
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  es:
+  - set_number: BP03-SP186
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBTK-SP037
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: STP3-SP028
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  fr:
+  - set_number: BP03-FR186
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: DEM3-FR016
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  - set_number: SBTK-FR037
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: STP3-FR028
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  it:
+  - set_number: BP03-IT186
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: DEM3-IT016
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  - set_number: SBTK-IT037
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: STP3-IT028
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  pt:
+  - set_number: BP03-PT186
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SBTK-PT037
+    set_name: 'Speed Duel: Trials of the Kingdom'
+    rarities:
+    - Super Rare
+  - set_number: STP3-PT028
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  ja:
+  - set_number: EP15-JP071
+    set_name: Extra Pack 2015
+    rarities:
+    - Common
+  ko:
+  - set_number: EP15-KR085
+    set_name: Extra Pack 2015
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 315453
+master_duel_rarity: N

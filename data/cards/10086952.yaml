@@ -1,0 +1,81 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23149
+password: 10086952
+name:
+  en: Quick Summon
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>速<rt>そっ</rt></ruby><ruby>攻<rt>こう</rt></ruby><ruby>召<rt>しょう</rt></ruby><ruby>喚<rt>かん</rt></ruby>
+  ja_romaji: Sokkō Shōkan
+  ko: 속공소환
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    Immediately after this effect resolves, Normal Summon/Set 1 monster. When you do, if your opponent controls a monster, you can Normal Summon a Level 5 or higher monster without Tributing. During your Main Phase, if this card is in your GY, except the turn it was sent there: You can banish it; add 1 Level 5 or higher monster that can be Normal Summoned/Set from your Deck or GY to your hand, then immediately after this effect resolves, Tribute Summon it. You can only use this effect of "Quick Summon" once per turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカード名の②の効果は１ターンに１度しか使用できない。①：モンスター１体の通常召喚を行う。その際、相手フィールドにモンスターが存在していれば、レベル５以上のモンスターを召喚する場合に必要なリリースをなくす事ができる。②：自分メインフェイズに、このターンに墓地へ送られていないこのカードを墓地から除外して発動できる。通常召喚可能なレベル５以上のモンスター１体を自分のデッキ・墓地から手札に加える。その後、そのモンスター１体のＡ召喚を行う。
+  ko: |-
+    이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 몬스터 1장의 통상 소환을 실행한다. 그 시기에, 상대 필드에 몬스터가 존재하고 있으면, 레벨 5 이상의 몬스터를 일반 소환할 경우에 필요한 릴리스를 없앨 수 있다. ②: 자신 메인 페이즈에, 이 턴에 묘지로 보내져 있지 않은 이 카드를 묘지에서 제외하고 발동할 수 있다. 통상 소환 가능한 레벨 5 이상의 몬스터 1장을 자신의 덱 / 묘지에서 패에 넣는다. 그 후, 그 몬스터 1장의 어드밴스 소환을 실행한다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: QuickSummon-LPG2-JP-UR.png
+sets:
+  en:
+  - set_number: MZMC-EN0??
+    set_name: Maze of Machines
+    rarities:
+  de:
+  - set_number: MZMC-DE0??
+    set_name: Maze of Machines
+    rarities:
+  es:
+  - set_number: MZMC-SP0??
+    set_name: Maze of Machines
+    rarities:
+  fr:
+  - set_number: MZMC-FR0??
+    set_name: Maze of Machines
+    rarities:
+  it:
+  - set_number: MZMC-IT0??
+    set_name: Maze of Machines
+    rarities:
+  pt:
+  - set_number: MZMC-PT0??
+    set_name: Maze of Machines
+    rarities:
+  ja:
+  - set_number: LPG2-JP009
+    set_name: 'Limited Pack GX: Ra Yellow'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+  ko:
+  - set_number: SYP3-KR096
+    set_name: 'Synergy Pack 03: Heroes Universe'
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Prismatic Secret Rare
+limit_regulation:
+  tcg: Not yet released
+  ocg: Unlimited
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1185694

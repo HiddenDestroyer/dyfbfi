@@ -1,0 +1,133 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6680
+password: 62868900
+name:
+  en: D - Shield
+  de: D - Schild
+  es: D- Escudo
+  fr: Bouclier D
+  it: D - Scudo
+  pt: Escudo-D
+  ja: <ruby>Ｄ<rt>ディー</rt></ruby>－シールド
+  ja_romaji: Dī - Shīrudo
+  ko: D－실드
+  ko_rr:
+  zh-TW: D－護盾
+  zh-CN: D－护盾
+text:
+  en: |-
+    When an Attack Position "Destiny HERO" monster you control is targeted for an attack: Target it; change it to Defense Position and equip it with this card. The equipped monster cannot be destroyed by battle.
+  de: |-
+    Wenn ein „Schicksals-HELD“-Monster in Angriffsposition, das du kontrollierst, als Ziel für einen Angriff gewählt wird: Wähle es; ändere es in die Verteidigungsposition und rüste es mit dieser Karte aus. Das ausgerüstete Monster kann nicht durch Kampf zerstört werden.
+  es: |-
+    Sólo puedes activar esta carta cuando un monstruo en Posición de Ataque en tu Campo que incluya "HÉROE del Destino" en su nombre es seleccionado como objetivo de un ataque. Cambia al monstruo atacado a Posición de Defensa y equípalo con esta carta (esta carta se considera una Carta de Equipo). El monstruo equipado no puede ser destruido como resultado de una batalla.
+  fr: |-
+    Vous ne pouvez activer cette carte que lorsqu'un monstre en Position d'Attaque sur votre Terrain qui inclut "HÉROS de la Destinée" dans son nom de carte est sélectionné comme cible d'une attaque. Changez le monstre ciblé par l'attaque en Position de Défense et équipez-le avec cette carte (cette carte est traitée comme une Carte Équipement). Ce monstre équipé ne peut pas être détruit à l'issue d'un combat.
+  it: |-
+    Quando un mostro "EROE del Destino" in Posizione di Attacco che controlli viene scelto come bersaglio per un attacco: sceglilo come bersaglio; mettilo in Posizione di Difesa ed equipaggialo con questa carta. Il mostro equipaggiato non può essere distrutto in battaglia.
+  pt:
+  ja: |-
+    自分フィールド上に攻撃表示で存在する「Ｄ－ＨＥＲＯ」と名のついたモンスターが攻撃対象になった時に発動する事ができる。このカードは装備カードとなり、攻撃対象になったモンスターを守備表示にしてこのカードを装備する。装備モンスターは戦闘によっては破壊されない。
+  ko: |-
+    자신 필드 위에 공격 표시로 존재하는 "데스티니 히어로"라는 이름이 붙은 몬스터가 공격 대상이 되었을 때 발동할 수 있다. 이 카드는 장착 카드가 되어, 공격 대상이 된 몬스터를 수비 표시로 하고 이 카드를 장착한다. 장착 몬스터는 전투에 의해서는 파괴되지 않는다.
+  zh-TW:
+  zh-CN: |-
+    自己场上攻击表示存在的名字带有「命运英雄」的怪兽成为攻击对象时才能发动。这张卡变成装备卡，成为攻击对象的怪兽变成守备表示把这张卡装备。装备怪兽不会被战斗破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DShield-LCGX-EN-C-1E.png
+sets:
+  en:
+  - set_number: EOJ-EN054
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP05-EN026
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: LCGX-EN150
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: DR04-EN234
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: EOJ-DE054
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP05-DE026
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: LCGX-DE150
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  es:
+  - set_number: EOJ-SP054
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP05-SP026
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  fr:
+  - set_number: EOJ-FR054
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP05-FR026
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  it:
+  - set_number: EOJ-IT054
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP05-IT026
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: LCGX-IT150
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  ja:
+  - set_number: EOJ-JP054
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP05-JP026
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: EE04-JP234
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: EOJ-KR054
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP05-KR026
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: HGP4-KR234
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 2873
+master_duel_rarity: N

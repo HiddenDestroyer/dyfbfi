@@ -1,0 +1,197 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4309
+password: 4614116
+name:
+  en: Dark Energy
+  de: Dunkle Energie
+  es: Energía Oscura
+  fr: Énergie Sombre
+  it: Energia Oscura
+  pt: Energia das Trevas
+  ja: <ruby>闇<rt>やみ</rt></ruby>・エネルギー
+  ja_romaji: Yami Enerugī
+  ko: 어둠의 에너지
+  ko_rr:
+  zh-TW: 暗之能量
+  zh-CN: 暗之能量
+text:
+  en: |-
+    Equip only to a Fiend monster. It gains 300 ATK/DEF.
+  de: |-
+    Ein Monster vom Typ Unterweltler, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.
+  es: |-
+    Un monstruo de Tipo Demonio equipado con esta carta aumenta su ATK y su DEF en 300 puntos.
+  fr: |-
+    Un monstre de Type Démon équipé de cette carte augmente son ATK et sa DEF de 300 points.
+  it: |-
+    Un mostro di Tipo Demone equipaggiato con questa carta aumenta i propri ATK e DEF di 300 punti.
+  pt: |-
+    Um monstro do Tipo Demônio, equipado com este card, aumenta o seu ATK e DEF em 300 pontos.
+  ja: |-
+    悪魔族モンスターにのみ装備可能。①：装備モンスターの攻撃力・守備力は３００アップする。
+  ko: |-
+    악마족만 장착 가능. 장착 몬스터 1장의 공격력과 수비력은 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    恶魔族才能装备。1只装备怪兽的攻击力和守备力上升300。
+card_type: Spell
+property: Equip
+series:
+- Type Booster
+images:
+- index: 1
+  image: DarkEnergy-KC01-EN-UR-UE.png
+sets:
+  en:
+  - set_number: LOB-EN088
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-EN088
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: KC01-EN051
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  - set_number: LOB-088
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SDK-020
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: LOB-E068
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SDK-E019
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: LOB-A088
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SDK-A020
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  de:
+  - set_number: LOB-G068
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SDK-G019
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: LOB-DE088
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S088
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: BIK-S020
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: LOB-SP088
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F068
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: DDK-F019
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: LOB-FR088
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C088
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: DDK-C020
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  it:
+  - set_number: LDD-I068
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: MIK-I019
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: LOB-IT088
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P088
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: DIK-P020
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: LOB-PT088
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.2
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: EX Starter Box
+    rarities:
+    - Common
+  - set_number: PG-27
+    set_name: Phantom God
+    rarities:
+    - Rare
+  - set_number: B2-17
+    set_name: Booster R2
+    rarities:
+    - Rare
+  - set_number: EX-67
+    set_name: EX-R Starter Box
+    rarities:
+    - Common
+  - set_number: DL2-057
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  - set_number: KC01-JP051
+    set_name: 25th Anniversary Ultimate Kaiba Set
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: LOB-K088
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Normal Rare
+  - set_number: SDK-K020
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 506281
+master_duel_rarity: N

@@ -1,0 +1,289 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5290
+password: 93260132
+name:
+  en: Spell Shattering Arrow
+  de: Zauberbrechender Pfeil
+  es: Flecha Rompedora de Hechizos
+  fr: Flèche Brise-Sort
+  it: Freccia Spezza-Magia
+  pt: Flecha Destruidora de Magia
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>法<rt>ほう</rt></ruby><ruby>効<rt>こう</rt></ruby><ruby>果<rt>か</rt></ruby>の<ruby>矢<rt>や</rt></ruby>
+  ja_romaji: Mahōkōka no Ya
+  ko: 마법 효과의 화살
+  ko_rr:
+  zh-TW: 魔法效果之矢
+  zh-CN: 魔法效果之矢
+text:
+  en: |-
+    Destroy as many face-up Spells your opponent controls as possible, and if you do, inflict 500 damage to your opponent for each.
+  de: |-
+    Zerstöre so viele offene Zauber, die dein Gegner kontrolliert, wie möglich und falls du dies tust, füge deinem Gegner für jeden 500 Schaden zu.
+  es: |-
+    Destruye tantas Mágicas boca arriba que controle tu adversario como sea posible y, si lo haces, inflige 500 puntos de daño a tu adversario por cada una.
+  fr: |-
+    Détruisez autant de Magies face recto contrôlées par votre adversaire que possible, et si vous le faites, infligez 500 points de dommages à votre adversaire pour chacune d'elles.
+  it: |-
+    Distruggi tante Magie scoperte controllate dal tuo avversario quante possibile e, se lo fai, infliggi 500 danni al tuo avversario per ognuna di esse.
+  pt: |-
+    Destrua tantas Magias com a face para cima que seu oponente controla quanto possível e, se isso acontecer, cause 500 de dano ao seu oponente para cada uma.
+  ja: |-
+    ①：相手フィールドの表側表示の魔法カードを全て破壊し、破壊した数×５００ダメージを相手に与える。
+  ko: |-
+    ①: 상대 필드의 앞면 표시의 마법 카드를 전부 파괴하고, 파괴한 수 × 500 데미지를 상대에게 준다.
+  zh-TW:
+  zh-CN: |-
+    ①：对方场上的表侧表示的魔法卡全部破坏，给与对方破坏的数量×500伤害。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: SpellShatteringArrow-SBC2-NA-C-1E.png
+sets:
+  en:
+  - set_number: SDZW-EN018
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: TU05-EN005
+    set_name: 'Turbo Pack: Booster Five'
+    rarities:
+    - Super Rare
+  - set_number: LCYW-EN085
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: AP07-EN003
+    set_name: Astral Pack Seven
+    rarities:
+    - Ultimate Rare
+  - set_number: YGLD-ENA28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PGL3-EN082
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDMY-EN030
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  - set_number: SS04-ENA20
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  - set_number: STP7-EN013
+    set_name: Speed Duel Tournament Pack 7
+    rarities:
+    - Super Rare
+  - set_number: SBC2-ENA17
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  de:
+  - set_number: SDZW-DE018
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: TU05-DE005
+    set_name: 'Turbo Pack: Booster Five'
+    rarities:
+    - Super Rare
+  - set_number: LCYW-DE085
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: AP07-DE003
+    set_name: Astral Pack Seven
+    rarities:
+    - Ultimate Rare
+  - set_number: YGLD-DEA28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PGL3-DE082
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDMY-DE030
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  - set_number: SS04-DEA20
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  es:
+  - set_number: SDZW-SP018
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: TU05-SP005
+    set_name: 'Turbo Pack: Booster Five'
+    rarities:
+    - Super Rare
+  - set_number: LCYW-SP085
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: AP07-SP003
+    set_name: Astral Pack Seven
+    rarities:
+    - Ultimate Rare
+  - set_number: YGLD-SPA28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PGL3-SP082
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDMY-SP030
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  - set_number: SS04-SPA20
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  fr:
+  - set_number: SDZW-FR018
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: TU05-FR005
+    set_name: 'Turbo Pack: Booster Five'
+    rarities:
+    - Super Rare
+  - set_number: LCYW-FR085
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: AP07-FR003
+    set_name: Astral Pack Seven
+    rarities:
+    - Ultimate Rare
+  - set_number: YGLD-FRA28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PGL3-FR082
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDMY-FR030
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  - set_number: SS04-FRA20
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  it:
+  - set_number: SDZW-IT018
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: TU05-IT005
+    set_name: 'Turbo Pack: Booster Five'
+    rarities:
+    - Super Rare
+  - set_number: LCYW-IT085
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: AP07-IT003
+    set_name: Astral Pack Seven
+    rarities:
+    - Ultimate Rare
+  - set_number: YGLD-ITA28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PGL3-IT082
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDMY-IT030
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  - set_number: SS04-ITA20
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  pt:
+  - set_number: AP07-PT003
+    set_name: Astral Pack Seven
+    rarities:
+    - Ultimate Rare
+  - set_number: YGLD-PTA28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: PGL3-PT082
+    set_name: 'Premium Gold: Infinite Gold'
+    rarities:
+    - Gold Rare
+  - set_number: SDMY-PT030
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  - set_number: SS04-PTA20
+    set_name: 'Speed Duel Starter Decks: Match of the Millennium'
+    rarities:
+    - Common
+  ja:
+  - set_number: GB7-004
+    set_name: 'Yu-Gi-Oh! Duel Monsters 7: The Duelcity Legend promotional cards'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  - set_number: TP04-JP009
+    set_name: Tournament Pack 2007 Vol.4
+    rarities:
+    - Common
+  - set_number: SD15-JP018
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: BE02-JP209
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Secret Rare
+  - set_number: 15AY-JPA28
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+  - set_number: SDMY-JP030
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD15-KR018
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: TP04-KR009
+    set_name: Tournament Pack 2009 Vol.4 (Korean)
+    rarities:
+    - Common
+  - set_number: AE06-KR021
+    set_name: Advanced Event Pack 2014 Vol.4
+    rarities:
+    - Common
+  - set_number: SDMY-KR030
+    set_name: 'Structure Deck: Yugi Muto'
+    rarities:
+    - Common
+  - set_number: 15AY-KRA28
+    set_name: 'Memories of the Duel King: Duelist Kingdom Arc'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 16282
+master_duel_rarity: R

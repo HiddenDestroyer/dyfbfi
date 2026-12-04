@@ -1,0 +1,93 @@
+konami_id: 8982
+password: 37322745
+name:
+  en: Naturia Forest
+  de: Naturia-Wald
+  es: Bosque Naturia
+  fr: Forêt Naturia
+  it: Naturia Foresta
+  pt: Floresta de Naturia
+  ja: ナチュルの<ruby>森<rt>もり</rt></ruby>
+  ja_romaji: Nachuru no Mori
+  ko: 나츄르의 숲
+  ko_rr:
+  zh-TW: 大植然森林
+  zh-CN: 大植然森林
+text:
+  en: |-
+    If you negate the activation of a card your opponent controls, you can add 1 Level 3 or lower "Naturia" monster from your Deck to your hand.
+  de: |-
+    Falls du die Aktivierung einer Karte annullierst, die dein Gegner kontrolliert, kannst du deiner Hand 1 „Naturia“-Monster der Stufe 3 oder niedriger von deinem Deck hinzufügen.
+  es: |-
+    Si niegas la activación de una carta que controle tu adversario, puedes añadir a tu mano, desde tu Deck, 1 monstruo "Naturia" de Nivel 3 o menor.
+  fr: |-
+    Si vous annulez l'activation d'une carte contrôlée par votre adversaire, vous pouvez ajouter 1 monstre "Naturia" de Niveau 3 ou moins depuis votre Deck à votre main.
+  it: |-
+    Se annulli l'attivazione di una carta controllata dal tuo avversario, puoi aggiungere 1 mostro "Naturia" di Livello 3 o inferiore dal tuo Deck alla tua mano.
+  pt: |-
+    Se você negar a ativação de um ou mais Cards de Magia/Armadilha do oponente, ou um ou mais efeitos de monstro do oponente (exceto durante a Etapa de Dano): você pode adicionar 1 monstro "Naturia" de Nível 3 ou menos do seu Deck à sua mão.
+  ja: |-
+    相手がコントロールするカードの発動を無効にした場合、自分のデッキからレベル３以下の「ナチュル」と名のついたモンスター１体を手札に加える事ができる。
+  ko: |-
+    상대가 컨트롤하는 카드의 발동을 무효로 했을 경우, 자신의 덱에서 레벨 3 이하의 "나츄르"라는 이름이 붙은 몬스터 1장을 패에 넣을 수 있다.
+  zh-TW:
+  zh-CN: |-
+    ①：将对手的怪兽效果・魔法・陷阱卡的发动无效了的情况下可以发动。从牌组将１只等级３以下的“大植然”怪兽加入手牌。
+card_type: Spell
+property: Field
+series:
+- Naturia
+images:
+- index: 1
+  image: NaturiaForest-DREV-EN-C-1E.png
+sets:
+  en:
+  - set_number: DREV-EN051
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  de:
+  - set_number: DREV-DE051
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  es:
+  - set_number: DREV-SP051
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  fr:
+  - set_number: DREV-FR051
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  it:
+  - set_number: DREV-IT051
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  pt:
+  - set_number: OP18-PT035
+    set_name: OTS Tournament Pack 18
+    rarities:
+    - Common
+  ja:
+  - set_number: DREV-JP051
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  ko:
+  - set_number: DREV-KR051
+    set_name: Duelist Revolution
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL04-SC129
+    set_name: Classic Pack 04
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 129286
+master_duel_rarity: R

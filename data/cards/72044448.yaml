@@ -1,0 +1,99 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 11115
+password: 72044448
+name:
+  en: Photon Stream of Destruction
+  de: Photonenstrom der Zerstörung
+  es: Haz Fotónico de Destrucción
+  fr: Flot Photon de Destruction
+  it: Soffio Fotonico di Distruzione
+  pt: Raio de Fóton de Destruição
+  ja: <ruby>破<rt>は</rt></ruby><ruby>滅<rt>めつ</rt></ruby>のフォトン・ストリーム
+  ja_romaji: Hametsu no Foton Sutorīmu
+  ko: 파멸의 포톤 스트림
+  ko_rr:
+  zh-TW: 破滅的光子疾風彈
+  zh-CN: 破灭的光子狂流
+text:
+  en: |-
+    If you control a "Galaxy-Eyes" monster: Target 1 card on the field; banish that target. You can only activate this card during your turn, unless you control "Galaxy-Eyes Photon Dragon".
+  de: |-
+    Falls du ein „Galaxieaugen“-Monster kontrollierst: Wähle 1 Karte auf dem Spielfeld; verbanne das gewählte Ziel. Du kannst diese Karte nur während deines Spielzugs aktivieren, es sei denn, du kontrollierst „Galaxieaugen-Photonendrache“.
+  es: |-
+    Si controlas un monstruo "Ojos Galácticos" u "Ojos de Galaxia": selecciona 1 carta en el Campo; destierra ese objetivo. Sólo puedes activar esta carta durante tu turno, a menos que controles "Dragón Fotónico de Ojos Galácticos".
+  fr: |-
+    Si vous contrôlez un monstre "Yeux Galactiques" : ciblez 1 carte sur le Terrain ; bannissez la cible. Vous ne pouvez activer cette carte que durant votre tour, sauf si vous contrôlez "Dragon Photon aux Yeux Galactiques".
+  it: |-
+    Se controlli un mostro "Occhi Galattici" o "Galattico Occhi": scegli come bersaglio 1 carta sul Terreno; bandisci quel bersaglio. Puoi attivare questa carta solamente durante il tuo turno, a meno che tu controlli "Drago Fotonico Occhi Galattici".
+  pt: |-
+    Se você controlar um monstro "Olhos das Galáxias": escolha 1 card no campo; bana o alvo. Você só pode ativar este card durante o seu turno, a não ser que você controle "Dragão de Fóton de Olhos das Galáxias".
+  ja: |-
+    自分フィールドに「銀河眼の光子竜」が存在しない場合、このカードは自分ターンにしか発動できない。①：自分フィールドに「ギャラクシーアイズ」モンスターが存在する場合、フィールドのカード１枚を対象として発動できる。そのカードを除外する。
+  ko: |-
+    자신 필드에 "갤럭시아이즈 포톤 드래곤"이 존재하지 않을 경우, 이 카드는 자신 턴에 밖에 발동할 수 없다. ①: 자신 필드에 "갤럭시아이즈" 몬스터가 존재할 경우, 필드의 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드를 제외한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上没有“银河眼光子龙”存在的情况下，此卡仅可在自己的回合发动。①：自己场上有“银河眼”怪兽存在的情况下，以场上的１张卡为对象可以发动。将该卡除外。
+card_type: Spell
+property: Quick-Play
+series:
+- Photon
+- Signature move
+images:
+- index: 1
+  image: PhotonStreamofDestruction-WSUP-EN-SR-1E.png
+sets:
+  en:
+  - set_number: WSUP-EN011
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  de:
+  - set_number: WSUP-DE011
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  es:
+  - set_number: WSUP-SP011
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: WSUP-FR011
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  it:
+  - set_number: WSUP-IT011
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: WSUP-PT011
+    set_name: World Superstars
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: PRIO-JP086
+    set_name: Primal Origin
+    rarities:
+    - Common
+  - set_number: 26YJ-JPO01
+    set_name: Galaxy-Eyes Duel Set
+    rarities:
+    - Ultra Parallel Rare
+  ko:
+  - set_number: EP14-KR051
+    set_name: 'Extra Pack: Knights of Order'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: CL03-SC079
+    set_name: Classic Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 298863
+master_duel_rarity: SR

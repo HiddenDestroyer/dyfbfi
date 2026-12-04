@@ -1,0 +1,183 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5531
+password: 85562745
+name:
+  en: Dark Room of Nightmare
+  de: Finstere Kammer der Alpträume
+  es: Habitación Oscura de Pesadilla
+  fr: Chambre Ténébreuse du Cauchemar
+  it: Camera Oscura dell'Incubo
+  pt: Quarto Escuro do Pesadelo
+  ja: <ruby>悪<rt>あく</rt></ruby><ruby>夢<rt>む</rt></ruby>の<ruby>拷<rt>ごう</rt></ruby><ruby>問<rt>もん</rt></ruby><ruby>部<rt>べ</rt></ruby><ruby>屋<rt>や</rt></ruby>
+  ja_romaji: Akumu no Gōmonbeya
+  ko: 악몽의 고문실
+  ko_rr:
+  zh-TW: 惡夢的拷問室
+  zh-CN: 恶梦的拷问室
+text:
+  en: |-
+    Each time your opponent takes damage from a card effect, except "Dark Room of Nightmare", inflict 300 damage to your opponent.
+  de: |-
+    Jedes Mal, wenn dein Gegner Schaden von einem Karteneffekt erhält, außer von „Finstere Kammer der Alpträume“, füge deinem Gegner 300 Schaden zu.
+  es: |-
+    Cada vez que tu adversario reciba daño por el efecto de una carta, excepto por "Habitación Oscura de Pesadilla", inflige 300 puntos de daño a tu adversario.
+  fr: |-
+    Chaque fois que votre adversaire subit des dommages par l'effet d'une carte, excepté "Chambre Ténébreuse du Cauchemar", infligez 300 points de dommages à votre adversaire.
+  it: |-
+    Ogni volta che il tuo avversario subisce danni dall'effetto di una carta, eccetto "Camera Oscura dell'Incubo", infliggi 300 danni al tuo avversario.
+  pt: |-
+    Cada vez que você inflige dano que não seja dano de batalha aos Life Points do seu adversário, inflija 300 pontos de dano aos Life Points do seu adversário. O efeito deste card não é aplicado ao efeito de "Quarto Escuro do Pesadelo".
+  ja: |-
+    ①：「悪夢の拷問部屋」以外のカードの効果で相手がダメージを受ける度に発動する。相手に３００ダメージを与える。
+  ko: |-
+    상대 라이프에 전투 데미지 이외의 데미지를 줄 때마다, 상대 라이프에 300 포인트 데미지를 준다. "악몽의 고문실"의 효과로는 이 카드의 효과는 적용되지 않는다.
+  zh-TW:
+  zh-CN: |-
+    每次给与对方基本分战斗伤害以外的伤害，给与对方基本分300分伤害。「噩梦之拷问室」的效果不会被这张卡的效果适用。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: DarkRoomofNightmare-SDMA-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR1-EN030
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SD3-EN022
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: RP02-EN078
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SDMA-EN024
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  - set_number: PGD-082
+    set_name: Pharaonic Guardian
+    rarities:
+    - Super Rare
+  de:
+  - set_number: SD3-DE022
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR1-DE030
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: RP02-DE078
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SDMA-DE024
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP030
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SD3-SP022
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: RP02-SP078
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SDMA-SP024
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR030
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SD3-FR022
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: RP02-FR078
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SDMA-FR024
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT030
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SD3-IT022
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: RP02-IT078
+    set_name: Retro Pack 2
+    rarities:
+    - Common
+  - set_number: SDMA-IT024
+    set_name: 'Structure Deck: Marik (TCG)'
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT030
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SD3-PT022
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  ja:
+  - set_number: 301-030
+    set_name: The New Ruler
+    rarities:
+    - Rare
+  - set_number: SDM-027
+    set_name: 'Structure Deck: Marik (OCG)'
+    rarities:
+    - Common
+  - set_number: EE1-JP030
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  - set_number: SD3-JP022
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: DR02-JPA22
+    set_name: Duel Royale Deck Set EX Round 2
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR082
+    set_name: Pharaonic Guardian
+    rarities:
+    - Super Rare
+  - set_number: SD3-KR022
+    set_name: 'Structure Deck: Blaze of Destruction'
+    rarities:
+    - Common
+  - set_number: HGP1-KR030
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Super Rare
+  - set_number: ESP2-KR038
+    set_name: Expansion Pack Vol.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 15610
+master_duel_rarity: SR

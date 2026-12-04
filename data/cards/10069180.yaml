@@ -1,0 +1,121 @@
+konami_id: 6365
+password: 10069180
+name:
+  en: Spell-Stopping Statute
+  de: Zauberstoppende Statue
+  es: Estatua Para-Hechizos
+  fr: Loi d'Interruption de Sort
+  it: Statuto Blocca-Magia
+  pt: Estatuto Pára-Magias
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>力<rt>りょく</rt></ruby><ruby>終<rt>しゅう</rt></ruby><ruby>了<rt>りょう</rt></ruby><ruby>宣<rt>せん</rt></ruby><ruby>告<rt>こく</rt></ruby>
+  ja_romaji: Maryoku Shūryō Senkoku
+  ko: 마력 종료 선고
+  ko_rr:
+  zh-TW: 魔力終了宣告
+  zh-CN: 魔力终了宣告
+text:
+  en: |-
+    Activate only when your opponent activates a Continuous Spell Card. Negate the activation and the effect of the card and destroy it.
+  de: |-
+    Du kannst diese Karte nur aktivieren, wenn dein Gegner eine Permanente Zauberkarte aktiviert. Annulliere die Aktivierung und den Effekt von der Karte und zerstöre sie.
+  es: |-
+    Sólo puedes activar esta carta cuando tu adversario activa una Carta Mágica Continua. Niega la activación y el efecto de la carta y destrúyela.
+  fr: |-
+    Vous ne pouvez activer cette carte que lorsque votre adversaire active une Carte Magie Continue. Annulez l'activation et l'effet de la carte et détruisez-la.
+  it: |-
+    Puoi attivare questa carta solo quando il tuo avversario attiva una Carta Magia Continua. Annulla l'attivazione e l'effetto della carta e distruggila.
+  pt: |-
+    Você pode ativar este card apenas quando o seu adversário ativa um Card de Magia Contínua. Anule a ativação e o efeito do card e destrua-o.
+  ja: |-
+    相手が永続魔法カードを発動した時に発動する事ができる。そのカードの発動と効果を無効にし破壊する。
+  ko: |-
+    상대가 지속 마법 카드를 발동했을 때 발동할 수 있다. 그 카드의 발동과 효과를 무효로 하여 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    对方把永续魔法卡发动时才能发动。那张卡的发动和效果无效并破坏。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: SpellStoppingStatute-DR3-EN-R-UE.png
+sets:
+  en:
+  - set_number: TLM-EN058
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-EN238
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  de:
+  - set_number: TLM-DE058
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-DE238
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  es:
+  - set_number: TLM-SP058
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-SP238
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  fr:
+  - set_number: TLM-FR058
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-FR238
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  it:
+  - set_number: TLM-IT058
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-IT238
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  pt:
+  - set_number: TLM-PT058
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  ja:
+  - set_number: TLM-JP058
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+  - set_number: EE3-JP238
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+  ko:
+  - set_number: TLM-KR058
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: HGP3-KR238
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 13602
+master_duel_rarity: N

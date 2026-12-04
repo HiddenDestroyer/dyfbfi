@@ -1,0 +1,69 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 19802
+name:
+  en: Celeb Blade - Death Wild
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: セレブレード・デスワイルド
+  ja_romaji: Sereburēdo Desuwairudo
+  ko: 셀레브레이드 데스와일드
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Equip to 1 face-up LIGHT Attribute Spellcaster Type monster on your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分フィールドの表側表示モンスター（光属性／魔法使い族）１体に装備できる。
+  ko: |-
+    자신 필드의 앞면 표시 몬스터(빛 속성 / 마법사족) 1장에 장착할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    The equipped monster gains 400 ATK, and it inflicts piercing battle damage. If you use the equipped monster as material for a Fusion Summon while you have "Celeb Rose Witch" in your Graveyard, its name can be treated as "Celeb Rose Witch".
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    装備モンスターの攻撃力は４００アップし、その攻撃は貫通する。自分の墓地に「セレブローズ・ウィッチ」がいて、自分が装備モンスターをフュージョン召喚の素材とする場合、そのカード名を「セレブローズ・ウィッチ」にできる。
+  ko: |-
+    장착 몬스터의 공격력은 400 올리고, 그 공격은 관통한다. 자신 묘지에 "셀레브로즈 위치"가 있고, 자신이 장착 몬스터를 퓨전 소환의 소재로 할 경우, 그 카드명을 "셀레브로즈 위치"로 할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Equip
+series:
+- Celeb Rose
+images:
+- index: 1
+  image: CelebBladeDeathWild-RDHC01-JP-C.png
+sets:
+  ja:
+  - set_number: RD/HC01-JP086
+    set_name: High-Grade Collection
+    rarities:
+    - Common
+    - Super Rare
+  ko:
+  - set_number: RD/HC01-KR080
+    set_name: High-Grade Collection
+    rarities:
+    - Common
+    - Super Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1032027

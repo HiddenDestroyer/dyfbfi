@@ -1,0 +1,69 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 22407
+name:
+  en: The Draco
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ザ☆ドラコ
+  ja_romaji: Za☆Dorako
+  ko: 더☆드라코
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During the turn you Normal Summoned this card, send 1 card from your hand to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードを召喚したターンに、手札１枚を墓地へ送って発動できる。
+  ko:
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    This turn, this card's name becomes "The Dragon". If you only have High Dragon and/or Dragon Type monsters in your Graveyard, you can also Fusion Summon a High Dragon Type monster with 2000 DEF by shuffling monsters from your hand and/or field as material into the owner's Deck.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードのカード名はこのターン、「ザ☆ドラゴン」になる。自分の墓地のモンスターがハイドラゴン族・ドラゴン族のみの場合、さらに自分の手札・フィールドのモンスターを素材として持ち主のデッキに戻してモンスター（ハイドラゴン族／守備力２０００）をフュージョン召喚できる。
+  ko: |-
+    【조건】이 카드를 일반 소환한 턴에, 패 1장을 묘지로 보내고 발동할 수 있다.
+    【효과】이 카드의 카드명은 이 턴에, "더☆드래곤"이 된다. 자신 묘지의 몬스터가 하이드래곤족 / 드래곤족뿐일 경우, 추가로 자신의 패 / 필드의 몬스터를 소재로서 주인의 덱으로 되돌리고 몬스터(하이드래곤족 / 수비력 2000)를 퓨전 소환할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Dragon / Effect
+attribute: FIRE
+level: 1
+atk: 0
+def: 1400
+series:
+- Draco
+- The
+images:
+- index: 1
+  image: TheDraco-RDKP23-JP-R.png
+sets:
+  ja:
+  - set_number: RD/KP23-JP002
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/KP23-KR002
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Rare
+    - Secret Rare
+yugipedia_page_id: 1145882

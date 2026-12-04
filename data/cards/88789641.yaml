@@ -1,0 +1,148 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6149
+password: 88789641
+name:
+  en: Hallowed Life Barrier
+  de: Mystische Lebensbarriere
+  es: Barrera de Vida Mística
+  fr: Barrière Mystique de Vie
+  it: Mistica Barriera della Vita
+  pt: Barreira de Vida Mística
+  ja: ホーリーライフバリアー
+  ja_romaji: Hōrī Raifu Bariā
+  ko: 홀리 라이프 베리어
+  ko_rr:
+  zh-TW: 神聖生命防護罩
+  zh-CN: 神圣生命防护罩
+text:
+  en: |-
+    Discard 1 card; you take no damage from your opponent's cards this turn, also your monsters cannot be destroyed by battle this turn.
+  de: |-
+    Wirf 1 Karte ab; du erhältst in diesem Spielzug keinen Schaden durch Karten deines Gegners, zusätzlich können deine Monster in diesem Spielzug nicht durch Kampf zerstört werden.
+  es: |-
+    Descarta 1 carta; este turno no recibes daño por las cartas de tu adversario, y además este turno tus monstruos no pueden ser destruidos en batalla.
+  fr: |-
+    Défaussez 1 carte ; vous ne recevez aucun dommage des cartes de votre adversaire ce tour, et aussi, vos monstres ne peuvent pas être détruits au combat ce tour.
+  it: |-
+    Scarta 1 carta; non subisci danno dalle carte del tuo avversario in questo turno, inoltre i tuoi mostri non possono essere distrutti in battaglia in questo turno.
+  pt: |-
+    Descarte 1 card; você não sofre dano dos cards do seu oponente neste turno e, além disso, seus monstros não podem ser destruídos em batalha neste turno.
+  ja: |-
+    手札を１枚捨てる。このカードを発動したターン、相手から受ける全てのダメージを０にする。
+  ko: |-
+    패를 1장 버린다. 이 카드를 발동한 턴, 상대로부터 받는 모든 데미지를 0 으로 한다.
+  zh-TW:
+  zh-CN: |-
+    丢弃1张手卡。这张卡发动的回合，从对方来受到的全部伤害变成0。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: HallowedLifeBarrier-SGX1-EN-C-1E.png
+sets:
+  en:
+  - set_number: SOD-EN060
+    set_name: Soul of the Duelist
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-EN060
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: SGX1-ENE18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  de:
+  - set_number: SOD-DE060
+    set_name: Soul of the Duelist
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-DE060
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: SGX1-DEE18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  es:
+  - set_number: SOD-SP060
+    set_name: Soul of the Duelist
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-SP060
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: SGX1-SPE18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: SOD-FR060
+    set_name: Soul of the Duelist
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-FR060
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: SGX1-FRE18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  it:
+  - set_number: SOD-IT060
+    set_name: Soul of the Duelist
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-IT060
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: SGX1-ITE18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: SOD-PT060
+    set_name: Soul of the Duelist
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: SGX1-PTE18
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: SOD-JP060
+    set_name: Soul of the Duelist
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: EE3-JP060
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Super Rare
+  ko:
+  - set_number: SOD-KR060
+    set_name: Soul of the Duelist
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: HGP3-KR060
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 2758
+master_duel_rarity: R

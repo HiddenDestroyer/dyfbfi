@@ -1,0 +1,150 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 18852
+password: 96352712
+name:
+  en: Overexaggeration
+  de: Gewaltige Übertreibung
+  es: Sobreexageración
+  fr: Surexagération
+  it: Superesagerazione
+  pt: Sobrexagero
+  ja: <ruby>誇<rt>こ</rt></ruby><ruby>大<rt>だい</rt></ruby><ruby>化<rt>か</rt></ruby>
+  ja_romaji: Kodaika
+  ko: 과대화
+  ko_rr: Gwadaehwa
+  zh-TW: 誇大化
+  zh-CN: 夸大化
+text:
+  en: |-
+    At the start of the Damage Step, if 2 monsters battle: Activate 1 of these effects;
+    ● Change the attacking monster to Defense Position.
+    ● Return the attack target monster to the hand.
+    ● Destroy both battling monsters.
+    You can only activate 1 "Overexaggeration" per turn.
+  de: |-
+    Am Beginn des Damage Steps, falls 2 Monster kämpfen: Aktiviere 1 dieser Effekte;
+    ● Ändere das angreifende Monster in die Verteidigungsposition.
+    ● Gib das Angriffsziel-Monster auf die Hand zurück.
+    ● Zerstöre beide kämpfenden Monster.
+    Du kannst nur 1 „Gewaltige Übertreibung“ pro Spielzug aktivieren.
+  es: |-
+    Al comienzo del Damage Step, si 2 monstruos batallan: activa 1 de estos efectos;
+    ● Cambia el monstruo atacante a Posición de Defensa.
+    ● Devuelve a la mano el monstruo objetivo del ataque.
+    ● Destruye ambos monstruos batallantes.
+    Sólo puedes activar 1 "Sobreexageración" por turno.
+  fr: |-
+    Au début de la Damage Step, si 2 monstres combattent : activez 1 de ces effets ;
+    ● Changez le monstre attaquant en Position de Défense.
+    ● Renvoyez le monstre cible de l'attaque à la main.
+    ● Détruisez les deux monstres combattants.
+    Vous ne pouvez activer qu'1 "Surexagération" par tour.
+  it: |-
+    All'inizio del Damage Step, se 2 mostri combattono: attiva 1 di questi effetti;
+    ● Metti il mostro attaccante in Posizione di Difesa.
+    ● Fai ritornare il mostro bersaglio dell'attacco nella mano.
+    ● Distruggi entrambi i mostri che stanno combattendo.
+    Puoi attivare solo 1 "Superesagerazione" per turno.
+  pt: |-
+    No começo da Etapa de Dano, se 2 monstros estiverem batalhando: ative 1 desses efeitos;
+    ● Coloque o monstro atacante em Posição de Defesa.
+    ● Devolva o monstro alvo do ataque para a mão.
+    ● Destrua os dois monstros que estiverem batalhando.
+    Você só pode ativar 1 "Sobrexagero" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：モンスター同士が戦闘を行うダメージステップ開始時に、以下の効果から１つを選択して発動できる。
+    ●その攻撃モンスターを守備表示にする。
+    ●その攻撃対象モンスターを手札に戻す。
+    ●その戦闘を行うモンスター２体を破壊する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 몬스터끼리가 전투를 실행하는 데미지 스텝 개시시에, 이하의 효과에서 1개를 선택하고 발동할 수 있다.
+    ●그 공격 몬스터를 수비 표시로 한다.
+    ●그 공격 대상 몬스터를 패로 되돌린다.
+    ●그 전투를 실행하는 몬스터 2장을 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。
+    ①：怪兽之间进行战斗的伤害步骤开始时，可从以下效果中选择１个发动。
+    ●将该攻击怪兽改成守备表示。
+    ●将该攻击对象怪兽放回手牌。
+    ●将该２只进行战斗的怪兽破坏。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: Overexaggeration-MP24-EN-C-1E.png
+sets:
+  en:
+  - set_number: DUNE-EN065
+    set_name: Duelist Nexus
+    rarities:
+    - Common
+  - set_number: MP24-EN376
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Common
+  de:
+  - set_number: DUNE-DE065
+    set_name: Duelist Nexus
+    rarities:
+    - Common
+  - set_number: MP24-DE376
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Common
+  es:
+  - set_number: DUNE-SP065
+    set_name: Duelist Nexus
+    rarities:
+    - Common
+  - set_number: MP24-SP376
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Common
+  fr:
+  - set_number: DUNE-FR065
+    set_name: Duelist Nexus
+    rarities:
+    - Common
+  - set_number: MP24-FR376
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Common
+  it:
+  - set_number: DUNE-IT065
+    set_name: Duelist Nexus
+    rarities:
+    - Common
+  - set_number: MP24-IT376
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Common
+  pt:
+  - set_number: DUNE-PT065
+    set_name: Duelist Nexus
+    rarities:
+    - Common
+  - set_number: MP24-PT376
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Common
+  ja:
+  - set_number: DUNE-JP065
+    set_name: Duelist Nexus
+    rarities:
+    - Common
+  ko:
+  - set_number: DUNE-KR065
+    set_name: Duelist Nexus
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DUNE-SC065
+    set_name: Duelist Nexus
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 911977
+master_duel_rarity: SR

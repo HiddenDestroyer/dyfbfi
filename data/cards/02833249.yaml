@@ -1,0 +1,131 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5550
+password: 2833249
+name:
+  en: D. Tribe
+  de: Drachenvolk
+  es: Tribu D.
+  fr: Tribu D.
+  it: Tribù D.
+  pt: D. Tribo
+  ja: <ruby>竜<rt>りゅう</rt></ruby>の<ruby>血<rt>けつ</rt></ruby><ruby>族<rt>ぞく</rt></ruby>
+  ja_romaji: Ryū no Ketsuzoku
+  ko: 용의 혈족
+  ko_rr:
+  zh-TW: 龍之血族
+  zh-CN: 龙之血族
+text:
+  en: |-
+    All monsters on your side of the field are treated as Dragon-Types until the End Phase of this turn.
+  de: |-
+    Alle Monster auf deiner Spielfeldseite werden bis zum Ende dieses Spielzugs als Monster vom Typ Drache behandelt.
+  es: |-
+    Todos los monstruos en tu Campo son tratados como Tipo Dragón hasta el final del turno.
+  fr: |-
+    Tous les monstres sur votre Terrain deviennent de Type Dragon jusqu'à la End Phase.
+  it: |-
+    Tutti i mostri sul tuo Terreno diventano di Tipo Drago fino alla fine di questo turno.
+  pt: |-
+    Todos os monstros no seu Campo são tratados como sendo do Tipo Dragão até ao final do turno.
+  ja: |-
+    自分フィールド上の全てのモンスターは、エンドフェイズ時までドラゴン族になる。
+  ko: |-
+    자신 필드 위의 모든 몬스터는 턴 종료시까지 드래곤족이 된다.
+  zh-TW:
+  zh-CN: |-
+    自己场上的全部怪兽直到结束阶段时变成龙族。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DTribe-DR1-EN-C-UE.png
+sets:
+  en:
+  - set_number: SKE-050
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DR1-EN050
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: PGD-102
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  de:
+  - set_number: SKE-DE050
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DR1-DE050
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  es:
+  - set_number: SKE-SP050
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DR1-SP050
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  fr:
+  - set_number: SKE-FR050
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DR1-FR050
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  it:
+  - set_number: SKE-IT050
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DR1-IT050
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  pt:
+  - set_number: SKE-PT050
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: DR1-PT050
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  ja:
+  - set_number: 301-050
+    set_name: The New Ruler
+    rarities:
+    - Common
+  - set_number: SK2-053
+    set_name: 'Structure Deck: Kaiba Volume 2'
+    rarities:
+    - Common
+  - set_number: EE1-JP050
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR102
+    set_name: Pharaonic Guardian
+    rarities:
+    - Common
+  - set_number: SKE-KR050
+    set_name: 'Starter Deck: Kaiba Evolution'
+    rarities:
+    - Common
+  - set_number: HGP1-KR050
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 7996
+master_duel_rarity: N

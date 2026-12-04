@@ -1,0 +1,121 @@
+konami_id: 12651
+password: 38848158
+name:
+  en: Igknights Unite
+  de: Feueritter vereinigt
+  es: Caballerígneos Unidos
+  fr: Union des Chevaliardents
+  it: Fuocavalieri Uniti
+  pt: União dos Cavaleirardores
+  ja: イグナイト・ユナイト
+  ja_romaji: Igunaito Yunaito
+  ko: 이그나이트 유나이트
+  ko_rr:
+  zh-TW: 燧騎士 聯盟
+  zh-CN: 点火骑士・团结
+text:
+  en: |-
+    Target 1 "Igknight" card you control; destroy it, and if you do, Special Summon 1 "Igknight" monster from your Deck. You can only activate 1 "Igknights Unite" per turn.
+  de: |-
+    Wähle 1 „Feueritter“-Karte, die du kontrollierst; zerstöre sie und falls du dies tust, beschwöre 1 „Feueritter“-Monster als Spezialbeschwörung von deinem Deck. Du kannst nur 1 „Feueritter vereinigt“ pro Spielzug aktivieren.
+  es: |-
+    Selecciona 1 carta "Caballerígneo" que controles; destrúyela y, si lo haces, Invoca de Modo Especial, desde tu Deck, 1 monstruo "Caballerígneo". Sólo puedes activar 1 "Caballerígneos Unidos" por turno.
+  fr: |-
+    Ciblez 1 carte "Chevaliardent" que vous contrôlez ; détruisez-la, et si vous le faites, Invoquez Spécialement 1 monstre "Chevaliardent" depuis votre Deck. Vous ne pouvez activer qu'1 "Union des Chevaliardents" par tour.
+  it: |-
+    Scegli come bersaglio 1 carta "Fuocavaliere" che controlli; distruggila e, se lo fai, Evoca Specialmente 1 mostro "Fuocavaliere" dal tuo Deck. Puoi attivare solo 1 "Fuocavalieri Uniti" per turno.
+  pt: |-
+    Escolha 1 card "Cavaleirardor" que você controla; destrua-o e, se isso acontecer, Invoque por Invocação-Especial 1 monstro "Cavaleirardor" do seu Deck. Você só pode ativar 1 "União dos Cavaleirardores" por turno.
+  ja: |-
+    「イグナイト・ユナイト」は１ターンに１枚しか発動できない。①：自分フィールドの「イグナイト」カード１枚を対象として発動できる。そのカードを破壊し、デッキから「イグナイト」モンスター１体を特殊召喚する。
+  ko: |-
+    "이그나이트 유나이트"는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드의 "이그나이트" 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드를 파괴하고, 덱에서 "이그나이트" 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。①：以自己场上的１张“点火骑士”卡为对象可以发动。将该卡破坏，从牌组将１只“点火骑士”怪兽特殊召唤。
+card_type: Spell
+property: Quick-Play
+series:
+- Igknight
+images:
+- index: 1
+  image: IgknightsUnite-INOV-JP-C.png
+  illustration: IgknightsUnite-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: IgknightsUnite-MP17-EN-C-1E.png
+  illustration: IgknightsUnite-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: INOV-EN061
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Common
+  - set_number: MP17-EN155
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: INOV-DE061
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Common
+  - set_number: MP17-DE155
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: INOV-SP061
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Common
+  - set_number: MP17-SP155
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: INOV-FR061
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Common
+  - set_number: MP17-FR155
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: INOV-IT061
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Common
+  - set_number: MP17-IT155
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: INOV-PT061
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Common
+  - set_number: MP17-PT155
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: INOV-JP061
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Common
+  ko:
+  - set_number: INOV-KR061
+    set_name: 'Invasion: Vengeance'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: TM03-SC034
+    set_name: 'Theme Pack: Dragon Sword Trail'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 445821
+master_duel_rarity: SR

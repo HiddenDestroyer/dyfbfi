@@ -1,0 +1,158 @@
+konami_id: 18849
+password: 97474300
+name:
+  en: Duelist Genesis
+  de: Ursprung des Duellanten
+  es: Génesis del Duelista
+  fr: La Genèse du Duelliste
+  it: Genesi del Duellante
+  pt: Gênese do Duelista
+  ja: デュエリスト・ジェネシス
+  ja_romaji: Dyuerisuto Jeneshisu
+  ko: 듀얼리스트 제네시스
+  ko_rr: Dyu-eolliseuteu Jenesiseu
+  zh-TW: 決鬥者創世
+  zh-CN: 决斗者创世
+text:
+  en: |-
+    If you have a Tuner in your field or GY: Add 1 "Synchro" Spell/Trap from your Deck to your hand. You can only activate 1 "Duelist Genesis" per turn.
+  de: |-
+    Falls du einen Empfänger auf deiner Spielfeldseite oder in deinem Friedhof hast: Füge deiner Hand 1 „Synchro“-Zauber/Falle von deinem Deck hinzu. Du kannst nur 1 „Ursprung des Duellanten“ pro Spielzug aktivieren.
+  es: |-
+    Si tienes un Cantante en tu Campo o Cementerio: añade a tu mano 1 Mágica/Trampa "Sincro" en tu Deck. Sólo puedes activar 1 "Génesis del Duelista" por turno.
+  fr: |-
+    Si vous avez un Syntoniseur dans votre Terrain ou Cimetière : ajoutez 1 Magie/Piège "Synchro" depuis votre Deck à votre main. Vous ne pouvez activer qu'1 "La Genèse du Duelliste" par tour.
+  it: |-
+    Se hai un Tuner nel tuo Terreno o Cimitero: aggiungi 1 Magia/Trappola "Synchro" dal tuo Deck alla tua mano. Puoi attivare solo 1 "Genesi del Duellante" per turno.
+  pt: |-
+    Se você tiver um Regulador no seu campo ou Cemitério: adicione 1 Magia/Armadilha "Sincro" do seu Deck à sua mão. Você só pode ativar 1 "Gênese do Duelista" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分のフィールドか墓地にチューナーが存在する場合に発動できる。デッキから「シンクロ」魔法・罠カード１枚を手札に加える。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신의 필드나 묘지에 튜너가 존재할 경우에 발동할 수 있다. 덱에서 "싱크로" 또는 "싱크론" 마법 / 함정 카드 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：自己场上或墓地存在协调的情况下可以发动。从牌组将1张“同步”魔法・陷阱卡加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: DuelistGenesis-L5DD-EN-C-1E.png
+sets:
+  en:
+  - set_number: DUNE-EN062
+    set_name: Duelist Nexus
+    rarities:
+    - Super Rare
+  - set_number: MP24-EN223
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-ENY21
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  de:
+  - set_number: DUNE-DE062
+    set_name: Duelist Nexus
+    rarities:
+    - Super Rare
+  - set_number: MP24-DE223
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-DEY21
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  es:
+  - set_number: DUNE-SP062
+    set_name: Duelist Nexus
+    rarities:
+    - Super Rare
+  - set_number: MP24-SP223
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-SPY21
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: DUNE-FR062
+    set_name: Duelist Nexus
+    rarities:
+    - Super Rare
+  - set_number: MP24-FR223
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-FRY21
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  it:
+  - set_number: DUNE-IT062
+    set_name: Duelist Nexus
+    rarities:
+    - Super Rare
+  - set_number: MP24-IT223
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-ITY21
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: DUNE-PT062
+    set_name: Duelist Nexus
+    rarities:
+    - Super Rare
+  - set_number: MP24-PT223
+    set_name: '25th Anniversary Tin: Dueling Mirrors'
+    rarities:
+    - Ultra Rare
+  - set_number: L5DD-PTY21
+    set_name: Legendary 5D's Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: DUNE-JP062
+    set_name: Duelist Nexus
+    rarities:
+    - Rare
+  - set_number: SD48-JP021
+    set_name: 'Structure Deck: Power of Fellows'
+    rarities:
+    - Common
+  ko:
+  - set_number: DUNE-KR062
+    set_name: Duelist Nexus
+    rarities:
+    - Rare
+  - set_number: SD48-KR021
+    set_name: 'Structure Deck: Power of Fellows Special Set'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DUNE-SC062
+    set_name: Duelist Nexus
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: DUNE-SC062
+    set_name: Duelist Nexus +1 Bonus Pack
+    rarities:
+    - Super Rare
+    - Quarter Century Secret Rare
+  - set_number: SD48-SC021
+    set_name: 'Structure Deck: Power of Fellows'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 143579
+master_duel_rarity: SR

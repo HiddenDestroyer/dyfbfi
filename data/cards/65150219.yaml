@@ -1,0 +1,109 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9942
+password: 65150219
+name:
+  en: Armor Ninjitsu Art of Freezing
+  de: Rüstungs-Ninjitsu-Kunst des Einfrierens
+  es: Armadura Ninjitsu Arte de la Congelación
+  fr: Art Ninjitsu Armure d'Immobilisation
+  it: Armatura Arte Ninjitsu del Congelamento
+  pt: Habilidade Ninjitsu do Congelamento
+  ja: <ruby>機<rt>き</rt></ruby><ruby>甲<rt>こう</rt></ruby><ruby>忍<rt>にん</rt></ruby><ruby>法<rt>ぽう</rt></ruby>フリーズ・ロック
+  ja_romaji: Kikō Ninpō Furīzu Rokku
+  ko: 기갑인법 프리즈 록
+  ko_rr:
+  zh-TW: 械甲忍法 凍結封鎖
+  zh-CN: 械甲忍法 冻结封锁
+text:
+  en: |-
+    When an opponent's monster declares an attack, if you control a "Ninja" monster: You can flip this card face-up; negate that attack and end the Battle Phase. While this card is face-up on the field and you control a "Ninja" monster, monsters your opponent controls cannot change their battle positions.
+  de: |-
+    Wenn ein Monster deines Gegners einen Angriff deklariert, falls du ein „Ninja“-Monster kontrollierst: Du kannst diese Karte aufdecken; annulliere den Angriff und beende die Battle Phase. Solange diese Karte offen auf dem Spielfeld liegt und du ein „Ninja“-Monster kontrollierst, können Monster, die dein Gegner kontrolliert, ihre Kampfpositionen nicht ändern.
+  es: |-
+    Cuando un monstruo de tu adversario declara un ataque, si controlas un monstruo "Ninja": puedes voltear esta carta boca arriba; niega ese ataque y termina la Battle Phase. Mientras esta carta está boca arriba en el Campo y tú controlas un monstruo "Ninja", los monstruos que controle tu adversario no pueden cambiar sus posiciones de batalla.
+  fr: |-
+    Lorsqu'un monstre de votre adversaire déclare une attaque, si vous contrôlez un monstre "Ninja" : vous pouvez retourner cette carte face recto ; annulez l'attaque et terminez la Battle Phase. Tant que cette carte est face recto sur le Terrain et que vous contrôlez un monstre "Ninja", les monstres contrôlés par votre adversaire ne peuvent pas changer leur position de combat.
+  it: |-
+    Quando un mostro dell'avversario dichiara un attacco, se controlli un mostro "Ninja": puoi scoprire questa carta; annulla quell'attacco e termina la Battle Phase. Mentre questa carta è scoperta sul Terreno, e tu controlli un mostro "Ninja", i mostri controllati dal tuo avversario non possono cambiare posizione.
+  pt: |-
+    Quando um monstro do oponente declarar um ataque, se você controlar um monstro "Ninja": você pode virar este card com a face para cima; negue o ataque e encerre a Fase de Batalha. Enquanto este card estiver com a face para cima no campo e você controlar um monstro "Ninja", os monstros que seu oponente controla não podem mudar suas posições de batalha.
+  ja: |-
+    自分フィールド上に「忍者」と名のついたモンスターが存在する場合、セットされたこのカードを相手モンスターの攻撃宣言時に発動できる。その攻撃を無効にし、バトルフェイズを終了する。また、自分フィールド上にこのカードと「忍者」と名のついたモンスターが存在する限り、相手フィールド上の全てのモンスターは表示形式を変更できない。
+  ko: |-
+    자신 필드 위에 "첩자"라는 이름이 붙은 몬스터가 존재할 경우, 세트된 이 카드를 상대 몬스터의 공격 선언시에 발동할 수 있다. 그 공격을 무효로 하고, 배틀 페이즈를 종료한다. 또한, 자신 필드 위에 이 카드와 "첩자"라는 이름이 붙은 몬스터가 존재하는 한, 상대 필드 위의 모든 몬스터는 표시 형식을 변경할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有名字带有「忍者」的怪兽存在的场合，对方怪兽的攻击宣言时才能把盖放的这张卡发动。那次攻击无效，战斗阶段结束。此外，只要自己场上有这张卡和名字带有「忍者」的怪兽存在，对方场上的全部怪兽不能把表示形式变更。
+card_type: Trap
+property: Continuous
+series:
+- Ninjitsu Art
+images:
+- index: 1
+  image: ArmorNinjitsuArtofFreezing-OP02-EN-SR-UE.png
+sets:
+  en:
+  - set_number: ORCS-EN068
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: OP02-EN012
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Super Rare
+  de:
+  - set_number: ORCS-DE068
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: OP02-DE012
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Super Rare
+  es:
+  - set_number: ORCS-SP068
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: OP02-SP012
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: ORCS-FR068
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: OP02-FR012
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Super Rare
+  it:
+  - set_number: ORCS-IT068
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  - set_number: OP02-IT012
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: OP02-PT012
+    set_name: OTS Tournament Pack 2
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: ORCS-JP068
+    set_name: Order of Chaos
+    rarities:
+    - Common
+  ko:
+  - set_number: ORCS-KR068
+    set_name: Order of Chaos
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 186784
+master_duel_rarity: N

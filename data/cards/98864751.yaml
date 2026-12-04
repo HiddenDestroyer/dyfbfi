@@ -1,0 +1,141 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 13094
+password: 98864751
+name:
+  en: Air Cracking Storm
+  de: Luftknackender Sturm
+  es: Tormenta Aérea de Cracking
+  fr: Tempête Crackage Aérien
+  it: Tempesta Crack Aria
+  pt: Crack de Tempestade de Ar
+  ja: エアークラック・ストーム
+  ja_romaji: Eākurakku Sutōmu
+  ko: 에어크랙 스톰
+  ko_rr:
+  zh-TW: 空氣爆裂風暴
+  zh-CN: 空气爆裂风暴
+text:
+  en: |-
+    Equip only to a Machine monster. When that attacking monster destroys your opponent's monster by battle: You can activate this effect; it can make a second attack during this Battle Phase. Your other monsters cannot attack the turn you activate this effect.
+  de: |-
+    Rüste nur ein Maschine-Monster mit dieser Karte aus. Wenn das angreifende Monster ein Monster deines Gegners durch Kampf zerstört: Du kannst diesen Effekt aktivieren; es kann während dieser Battle Phase einen zweiten Angriff durchführen. Deine anderen Monster können in dem Spielzug, in dem du diesen Effekt aktivierst, nicht angreifen.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo Máquina. Cuando ese monstruo atacante destruye un monstruo de tu adversario en batalla: puedes activar este efecto; durante esta Battle Phase, este monstruo puede hacer un segundo ataque. El turno en el que activas este efecto tus otros monstruos no pueden atacar.
+  fr: |-
+    Équipable uniquement à un monstre Machine. Lorsque le monstre attaquant détruit un monstre de votre adversaire au combat : vous pouvez activer cet effet ; il peut faire une seconde attaque durant cette Battle Phase. Vos autres monstres ne peuvent pas attaquer le tour où vous activez cet effet.
+  it: |-
+    Equipaggia solo a un mostro Macchina. Quando quel mostro attaccante distrugge un mostro del tuo avversario in battaglia: puoi attivare questo effetto; esso può effettuare un secondo attacco durante questa Battle Phase. I tuoi altri mostri non possono attaccare nel turno in cui attivi questo effetto.
+  pt: |-
+    Só pode ser equipado a um monstro Máquina. Quando esse monstro atacante destruir um monstro do seu oponente em batalha: você pode ativar este efeito; ele pode realizar um segundo ataque durante esta Fase de Batalha. Seus outros monstros não podem atacar no turno em que você ativar este efeito.
+  ja: |-
+    機械族モンスターにのみ装備可能。①：装備モンスターの攻撃で相手モンスターを破壊した時に発動できる。このバトルフェイズ中、装備モンスターはもう１度だけ攻撃できる。この効果を発動するターン、装備モンスター以外の自分のモンスターは攻撃できない。
+  ko: |-
+    기계족 몬스터에만 장착 가능. ①: 장착 몬스터의 공격으로 상대 몬스터를 파괴했을 때에 발동할 수 있다. 이 배틀 페이즈 중, 장착 몬스터는 1번만 더 공격할 수 있다. 이 효과를 발동하는 턴에, 장착 몬스터 이외의 자신 몬스터는 공격할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    机械族怪兽才能装备。①：装备怪兽的攻击破坏对方怪兽时才能发动。这次战斗阶段中，装备怪兽只再1次可以攻击。这个效果发动的回合，装备怪兽以外的自己怪兽不能攻击。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: AirCrackingStorm-MP18-EN-C-1E.png
+sets:
+  en:
+  - set_number: COTD-EN055
+    set_name: Code of the Duelist
+    rarities:
+    - Common
+  - set_number: SP18-EN042
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-EN071
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: COTD-DE055
+    set_name: Code of the Duelist
+    rarities:
+    - Common
+  - set_number: SP18-DE042
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-DE071
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: COTD-SP055
+    set_name: Code of the Duelist
+    rarities:
+    - Common
+  - set_number: SP18-SP042
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-SP071
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: COTD-FR055
+    set_name: Code of the Duelist
+    rarities:
+    - Common
+  - set_number: SP18-FR042
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-FR071
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: COTD-IT055
+    set_name: Code of the Duelist
+    rarities:
+    - Common
+  - set_number: SP18-IT042
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-IT071
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: COTD-PT055
+    set_name: Code of the Duelist
+    rarities:
+    - Common
+  - set_number: SP18-PT042
+    set_name: Star Pack VRAINS
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: MP18-PT071
+    set_name: 2018 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: COTD-JP055
+    set_name: Code of the Duelist
+    rarities:
+    - Common
+  ko:
+  - set_number: COTD-KR055
+    set_name: Code of the Duelist
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 492316
+master_duel_rarity: R

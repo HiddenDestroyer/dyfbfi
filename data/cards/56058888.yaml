@@ -1,0 +1,124 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6366
+password: 56058888
+name:
+  en: Royal Surrender
+  de: Königliche Kapitulation
+  es: Rendición Real
+  fr: Capitulation Royale
+  it: Resa Reale
+  pt: Rendição Real
+  ja: <ruby>王<rt>おう</rt></ruby><ruby>宮<rt>きゅう</rt></ruby>の<ruby>陥<rt>かん</rt></ruby><ruby>落<rt>らく</rt></ruby>
+  ja_romaji: Ōkyū no Kanraku
+  ko: 왕궁의 함락
+  ko_rr:
+  zh-TW: 王宮的陷落
+  zh-CN: 王宫的陷落
+text:
+  en: |-
+    Activate only when your opponent activates a Continuous Trap Card. Negate the activation and the effect of the card and destroy it.
+  de: |-
+    Du kannst diese Karte nur aktivieren, wenn dein Gegner eine Permanente Fallenkarte aktiviert. Annulliere die Aktivierung und den Effekt von der Karte und zerstöre sie.
+  es: |-
+    Sólo puedes activar esta carta cuando tu adversario activa una Carta de Trampa Continua. Niega la activación y el efecto de la carta y destrúyela.
+  fr: |-
+    Vous ne pouvez activer cette carte que lorsque votre adversaire active une Carte Piège Continu. Annulez l'activation et l'effet de la carte et détruisez-la.
+  it: |-
+    Puoi attivare questa carta solo quando il tuo avversario attiva una Carta Trappola Continua. Annulla l'attivazione e l'effetto della carta e distruggila.
+  pt: |-
+    Você pode ativar este card apenas quando o seu adversário ativa um Card de Armadilha Contínua. Anule a ativação e o efeito do card e destrua-o.
+  ja: |-
+    相手が永続罠カードを発動した時に発動する事ができる。そのカードの発動と効果を無効にし破壊する。
+  ko: |-
+    상대가 지속 함정 카드를 발동했을 때 발동할 수 있다. 그 카드의 발동과 효과를 무효로 하여 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    对方把永续陷阱卡发动时才能发动。那张卡的发动和效果无效并破坏。
+card_type: Trap
+property: Counter
+series:
+- Royal
+images:
+- index: 1
+  image: RoyalSurrender-DR3-EN-R-UE.png
+sets:
+  en:
+  - set_number: TLM-EN059
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-EN239
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  de:
+  - set_number: TLM-DE059
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-DE239
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  es:
+  - set_number: TLM-SP059
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-SP239
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  fr:
+  - set_number: TLM-FR059
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-FR239
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  it:
+  - set_number: TLM-IT059
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DR3-IT239
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Rare
+  pt:
+  - set_number: TLM-PT059
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  ja:
+  - set_number: TLM-JP059
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+  - set_number: EE3-JP239
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+  ko:
+  - set_number: TLM-KR059
+    set_name: The Lost Millennium
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: HGP3-KR239
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 177
+master_duel_rarity: N

@@ -1,0 +1,86 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 20467
+name:
+  en: Skyscraper
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>摩<rt>ま</rt></ruby><ruby>天<rt>てん</rt></ruby><ruby>楼<rt>ろう</rt></ruby> －スカイスクレイパー－
+  ja_romaji:
+  ko: 마천루－스카이스크레이퍼－
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    While this card is face-up in the Field Zone, face-up "Elemental HERO Avian", "Elemental HERO Burstinatrix", "Elemental HERO Clayman", "Elemental HERO Sparkman", "Elemental HERO Bubbleman", "Elemental HERO Neos", and Level 5-8 Warrior Type Fusion Monsters on the turn player's field gain 1000 ATK.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードがフィールドゾーンに表側表示である限り、ターンプレイヤーのフィールドの表側表示の「Ｅ・ＨＥＲＯ フェザーマン」、「Ｅ・ＨＥＲＯ バーストレディ」、「Ｅ・ＨＥＲＯ クレイマン」、「Ｅ・ＨＥＲＯ スパークマン」、「Ｅ・ＨＥＲＯ バブルマン」、「Ｅ・ＨＥＲＯ ネオス」、フュージョンモンスター（レベル５～８／戦士族）の攻撃力は１０００アップする。
+  ko: |-
+    이 카드가 필드 존에 앞면 표시인 한, 턴 플레이어의 필드의 앞면 표시인 "엘리멘틀 히어로 페더맨", "엘리멘틀 히어로 버스트 레이디", "엘리멘틀 히어로 클레이맨", "엘리멘틀 히어로 스파크맨", "엘리멘틀 히어로 버블맨", "엘리멘틀 히어로 네오스", 퓨전 몬스터(레벨 5~8 / 전사족)의 공격력은 1000 올린다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Field
+series:
+- Elemental HERO
+- Neos
+images:
+- index: 1
+  image: Skyscraper-RDAP01-JP-ScR.png
+sets:
+  ja:
+  - set_number: RD/SD0B-JP032
+    set_name: 'Structure Deck: Birth of Hero'
+    rarities:
+    - Common
+  - set_number: RD/SD0B-JPS14
+    set_name: 'Structure Deck: Birth of Hero'
+    rarities:
+    - Super Rare
+  - set_number: RD/AP01-JP096
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Secret Rare
+  - set_number: RD/LP02-JP038
+    set_name: Limited Pack Another Style Edition
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: RD/SD0B-KR032
+    set_name: 'Structure Deck: Birth of Hero'
+    rarities:
+    - Common
+  - set_number: RD/SD0B-KRS14
+    set_name: 'Structure Deck: Birth of Hero'
+    rarities:
+    - Super Rare
+  - set_number: RD/AP01-KR096
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Secret Rare
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1059074

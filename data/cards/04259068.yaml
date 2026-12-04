@@ -1,0 +1,144 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6051
+password: 4259068
+name:
+  en: Spell Economics
+  de: Zauberwirtschaftslehre
+  es: Economía de Hechizos
+  fr: Magie Economique
+  it: Economia della Magia
+  pt: Economia de Spells
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>力<rt>りょく</rt></ruby><ruby>倹<rt>けん</rt></ruby><ruby>約<rt>やく</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>
+  ja_romaji: Maryoku Ken'yakujutsu
+  ko: 마력 절약술
+  ko_rr:
+  zh-TW: 魔力節約術
+  zh-CN: 魔力节约术
+text:
+  en: |-
+    You do not pay Life Points to activate Spell Cards.
+  de: |-
+    Du brauchst keine Life Points zu zahlen, um Zauberkarten zu aktivieren.
+  es: |-
+    No pagas Life Points para activar Cartas Mágicas.
+  fr: |-
+    Vous ne payez pas de Life Points pour activer des Cartes Magie.
+  it: |-
+    Non devi pagare Life Point per attivare le Carte Magia.
+  pt: |-
+    Você não tem de pagar nenhuns Life Points para activar um Card de Magia.
+  ja: |-
+    魔法カードを発動するために払うライフポイントが必要なくなる。
+  ko: |-
+    마법 카드를 발동하기 위해 지불하는 라이프 포인트가 필요 없게 된다.
+  zh-TW:
+  zh-CN: |-
+    为把魔法卡发动而支付的基本分变成不需要。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: SpellEconomics-LCYW-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR2-EN202
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: LCYW-EN278
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: AST-089
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  de:
+  - set_number: AST-DE089
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  - set_number: DR2-DE202
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: LCYW-DE278
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP089
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  - set_number: DR2-SP202
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: LCYW-SP278
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR089
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  - set_number: DR2-FR202
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: LCYW-FR278
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT089
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  - set_number: DR2-IT202
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Rare
+  - set_number: LCYW-IT278
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT089
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  ja:
+  - set_number: 309-034
+    set_name: Pharaoh's Inheritance
+    rarities:
+    - Rare
+  - set_number: EE2-JP202
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Rare
+  - set_number: PC09-JP006
+    set_name: 'World Ranking Promos: Series 9'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: AST-KR089
+    set_name: Ancient Sanctuary
+    rarities:
+    - Rare
+  - set_number: HGP2-KR202
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Rare
+  - set_number: ESP3-KR032
+    set_name: Expansion Pack Vol.3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 17286
+master_duel_rarity: R

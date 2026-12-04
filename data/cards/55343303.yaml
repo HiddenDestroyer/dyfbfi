@@ -1,0 +1,121 @@
+konami_id: 16542
+password: 55343303
+name:
+  en: Icejade Cradle
+  de: Eisjade-Wiege
+  es: Cuna Hielojade
+  fr: Berceau Jadeglace
+  it: Culla Ghiacciogiada
+  pt: Berço de Gelojade
+  ja: <ruby>氷<rt>ヒ</rt></ruby><ruby>水<rt>スイ</rt></ruby><ruby>揺<rt>ヨウ</rt></ruby><ruby>籃<rt>ラン</rt></ruby>
+  ja_romaji: Hisui Youran
+  ko: 히스이요람
+  ko_rr: Hiseuiyoram
+  zh-TW: 冰翡搖籃
+  zh-CN: 冰翡摇篮
+text:
+  en: |-
+    Add 1 "Icejade" monster from your Deck to your hand with a different name from the cards you control or in your GY.
+  de: |-
+    Füge deiner Hand 1 „Eisjade“-Monster mit einem unterschiedlichen Namen als die Karten, die du kontrollierst oder sich in deinem Friedhof befinden, von deinem Deck hinzu.
+  es: |-
+    Añade a tu mano 1 monstruo "Hielojade" en tu Deck, con un nombre diferente al de las cartas que controlas o en tu Cementerio.
+  fr: |-
+    Ajoutez 1 monstre "Jadeglace" depuis votre Deck à votre main de nom différent des cartes que vous contrôlez ou dans votre Cimetière.
+  it: |-
+    Aggiungi dal tuo Deck alla tua mano 1 mostro "Ghiacciogiada" con un nome diverso dalle carte che controlli o nel tuo Cimitero.
+  pt: |-
+    Adicione 1 monstro "Gelojade" do seu Deck à sua mão com um nome diferente que o dos cards que você controla ou no seu Cemitério.
+  ja: |-
+    ①：同名カードが自分のフィールド・墓地に存在しない「氷水」モンスター１体をデッキから手札に加える。
+  ko: |-
+    ①: 같은 이름의 카드가 자신의 필드 / 묘지에 존재하지 않는 "히스이" 몬스터 1장을 덱에서 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    ①：将同名卡不存在于自己场上・墓地的１只“冰翡”怪兽从牌组加入手牌。
+card_type: Spell
+property: Normal
+series:
+- Icejade
+images:
+- index: 1
+  image: IcejadeCradle-MP22-EN-C-1E.png
+sets:
+  en:
+  - set_number: BODE-EN056
+    set_name: Burst of Destiny
+    rarities:
+    - Super Rare
+  - set_number: MP22-EN218
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  de:
+  - set_number: BODE-DE056
+    set_name: Burst of Destiny
+    rarities:
+    - Super Rare
+  - set_number: MP22-DE218
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  es:
+  - set_number: BODE-SP056
+    set_name: Burst of Destiny
+    rarities:
+    - Super Rare
+  - set_number: MP22-SP218
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  fr:
+  - set_number: BODE-FR056
+    set_name: Burst of Destiny
+    rarities:
+    - Super Rare
+  - set_number: MP22-FR218
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  it:
+  - set_number: BODE-IT056
+    set_name: Burst of Destiny
+    rarities:
+    - Super Rare
+  - set_number: MP22-IT218
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  pt:
+  - set_number: BODE-PT056
+    set_name: Burst of Destiny
+    rarities:
+    - Super Rare
+  - set_number: MP22-PT218
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  ja:
+  - set_number: BODE-JP056
+    set_name: Burst of Destiny
+    rarities:
+    - Rare
+  - set_number: CF01-JP085
+    set_name: 'Complete File: Story of White'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: BODE-KR056
+    set_name: Burst of Destiny
+    rarities:
+    - Rare
+  zh-CN:
+  - set_number: MGP6-SC149
+    set_name: Mega Pack 06
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 715375
+master_duel_rarity: SR

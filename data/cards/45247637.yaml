@@ -1,0 +1,243 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7903
+password: 45247637
+name:
+  en: Mark of the Rose
+  de: Mal der Rose
+  es: Marca de la Rosa
+  fr: Sceau de la Rose
+  it: Marchio della Rosa
+  pt: Máscara da Rosa
+  ja: <ruby>薔<rt>ば</rt></ruby><ruby>薇<rt>ら</rt></ruby>の<ruby>刻<rt>こく</rt></ruby><ruby>印<rt>いん</rt></ruby>
+  ja_romaji: Bara no Kokuin
+  ko: 장미의 각인
+  ko_rr: Jangmi-ui Gakin
+  zh-TW: 薔薇之刻印
+  zh-CN: 蔷薇之刻印
+text:
+  en: |-
+    Activate this card by banishing 1 Plant monster from your GY, then target 1 face-up monster your opponent controls; equip this card to it. Take control of the equipped monster. Once per turn, during your End Phase: Negate this card's effect until your next Standby Phase.
+  de: |-
+    Aktiviere diese Karte, indem du 1 Pflanze-Monster von deinem Friedhof verbannst, und wähle dann 1 offenes Monster, das dein Gegner kontrolliert; rüste es mit dieser Karte aus. Übernimm die Kontrolle über das ausgerüstete Monster. Einmal pro Spielzug, während deiner End Phase: Annulliere den Effekt dieser Karte bis zu deiner nächsten Standby Phase.
+  es: |-
+    Activa esta carta desterrando 1 monstruo Planta en tu Cementerio, y después selecciona 1 monstruo boca arriba que controle tu adversario; equípale esta carta. Toma el control del monstruo equipado. Una vez por turno, durante tu End Phase: niega el efecto de esta carta hasta tu próxima Standby Phase.
+  fr: |-
+    Activez cette carte en bannissant 1 monstre Plante depuis votre Cimetière, puis ciblez 1 monstre face recto contrôlé par votre adversaire ; équipez-lui cette carte. Prenez le contrôle du monstre équipé. Une fois par tour, durant votre End Phase : jusqu'à votre prochaine Standby Phase, annulez l'effet de cette carte.
+  it: |-
+    Attiva questa carta bandendo 1 mostro Pianta dal tuo Cimitero, poi scegli come bersaglio 1 mostro scoperto controllato dal tuo avversario; equipaggia questa carta ad esso. Prendi il controllo del mostro equipaggiato. Una volta per turno, durante la tua End Phase: annulla l'effetto di questa carta fino alla tua prossima Standby Phase.
+  pt: |-
+    Ative este card ao banir 1 monstro Planta do seu Cemitério e, depois, escolha 1 monstro com a face para cima que seu oponente controla; equipe este card a ele. Tome o controle do monstro equipado. Uma vez por turno, durante sua Fase Final: negue o efeito deste card até sua próxima Fase de Apoio.
+  ja: |-
+    自分の墓地から植物族モンスター１体を除外し、相手フィールドの表側表示モンスター１体を対象としてこのカードを発動できる。①：装備モンスターのコントロールを得る。②：自分エンドフェイズに発動する。このカードの①の効果は次の自分スタンバイフェイズまで無効になる。
+  ko: |-
+    자신 묘지에서 식물족 몬스터 1장을 제외하고, 상대 필드의 앞면 표시 몬스터 1장을 대상으로 하여 이 카드를 발동할 수 있다. ①: 장착 몬스터의 컨트롤을 얻는다. ②: 자신 엔드 페이즈에 발동한다. 이 카드의 ①의 효과는 다음 자신 스탠바이 페이즈까지 무효가 된다.
+  zh-TW:
+  zh-CN: |-
+    从自己墓地将1只植物族怪兽除外，以对手场上的1只表侧表示怪兽为对象可以发动此卡。①：获得装备怪兽的控制权。②：在自己的结束阶段发动。此卡的①效果直至下一个自己准备阶段为止无效。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: MarkoftheRose-LDS2-EN-C-1E.png
+sets:
+  en:
+  - set_number: CSOC-EN047
+    set_name: Crossroads of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: BP03-EN160
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: FUEN-EN054
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: LED4-EN033
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DUPO-EN056
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: LDS2-EN115
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: DT02-EN091
+    set_name: Duel Terminal 2
+    rarities:
+    - Duel Terminal Rare Parallel Rare
+  de:
+  - set_number: CSOC-DE047
+    set_name: Crossroads of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: BP03-DE160
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: FUEN-DE054
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: LED4-DE033
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DUPO-DE056
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: LDS2-DE115
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  es:
+  - set_number: CSOC-SP047
+    set_name: Crossroads of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: BP03-SP160
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: FUEN-SP054
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: LED4-SP033
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DUPO-SP056
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: LDS2-SP115
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  fr:
+  - set_number: CSOC-FR047
+    set_name: Crossroads of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: BP03-FR160
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: FUEN-FR054
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: LED4-FR033
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DUPO-FR056
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: LDS2-FR115
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  it:
+  - set_number: CSOC-IT047
+    set_name: Crossroads of Chaos
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: BP03-IT160
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: FUEN-IT054
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: LED4-IT033
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DUPO-IT056
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: LDS2-IT115
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  pt:
+  - set_number: BP03-PT160
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: FUEN-PT054
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: LED4-PT033
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DUPO-PT056
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: LDS2-PT115
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  ja:
+  - set_number: CSOC-JP047
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: DT04-JP041
+    set_name: Duel Terminal - Demon Roar God Revival!!
+    rarities:
+    - Duel Terminal Rare Parallel Rare
+  - set_number: DE03-JP055
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  - set_number: DP21-JP033
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  ko:
+  - set_number: CSOC-KR047
+    set_name: Crossroads of Chaos
+    rarities:
+    - Super Rare
+  - set_number: DP21-KR033
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DP21-SC042
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: SGD1-SCF18
+    set_name: Classic Times Deck
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 38360
+master_duel_rarity: R

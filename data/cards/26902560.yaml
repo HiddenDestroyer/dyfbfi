@@ -1,0 +1,231 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4872
+password: 26902560
+name:
+  en: Fusion Sage
+  de: Fusionsweiser
+  es: Sabio de la Fusión
+  fr: Sage Fusion
+  it: Saggio delle Fusioni
+  pt: Sábio da Fusão
+  ja: <ruby>融<rt>ゆう</rt></ruby><ruby>合<rt>ごう</rt></ruby><ruby>賢<rt>けん</rt></ruby><ruby>者<rt>じゃ</rt></ruby>
+  ja_romaji: Yūgō Kenja
+  ko: 융합 현자
+  ko_rr:
+  zh-TW: 融合賢者
+  zh-CN: 融合贤者
+text:
+  en: |-
+    Add 1 "Polymerization" from your Deck to your hand.
+  de: |-
+    Füge deiner Hand 1 „Polymerisation“ von deinem Deck hinzu.
+  es: |-
+    Añade a tu mano 1 "Polimerización" en tu Deck.
+  fr: |-
+    Ajoutez 1 "Polymérisation" depuis votre Deck à votre main.
+  it: |-
+    Aggiungi 1 "Polimerizzazione" dal tuo Deck alla tua mano.
+  pt: |-
+    Adicione 1 "Polimerização" do seu Deck à sua mão.
+  ja: |-
+    自分のデッキから「融合」魔法カード１枚を手札に加える。
+  ko: |-
+    ①: 덱에서 "융합" 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    从自己卡组把1张「融合」魔法卡加入手卡。
+card_type: Spell
+property: Normal
+series:
+- Polymerization
+images:
+- index: 1
+  image: FusionSage-SGX1-EN-C-1E.png
+sets:
+  en:
+  - set_number: TP6-EN003
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: DB2-EN109
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: DP1-EN015
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCKC-EN089
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-ENA13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  de:
+  - set_number: TP6-DE003
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: DB2-DE109
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: DP1-DE015
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCKC-DE089
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-DEA13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  es:
+  - set_number: TP6-SP003
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: DB2-SP109
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: DP1-SP015
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCKC-SP089
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-SPA13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  fr:
+  - set_number: TP6-FR003
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: DB2-FR109
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: DP1-FR015
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCKC-FR089
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-FRA13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  it:
+  - set_number: TP6-IT003
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: DB2-IT109
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: DP1-IT015
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCKC-IT089
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-ITA13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  pt:
+  - set_number: TP6-PT003
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: LCKC-PT089
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-PTA13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Booster 6
+    rarities:
+    - Common
+  - set_number: B3-50
+    set_name: Booster R3
+    rarities:
+    - Common
+  - set_number: BC-80
+    set_name: Booster Chronicle
+    rarities:
+    - Common
+  - set_number: JY-46
+    set_name: 'Structure Deck: Joey'
+    rarities:
+    - Common
+  - set_number: PE-32
+    set_name: 'Structure Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: DL4-122
+    set_name: Duelist Legacy Volume.4
+    rarities:
+    - Common
+  - set_number: SY2-024
+    set_name: 'Structure Deck: Yugi Volume 2'
+    rarities:
+    - Common
+  - set_number: BE2-JP109
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: DP1-JP015
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: BE02-JP083
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: YAS2-JP046
+    set_name: 'Original Artwork Duel Set: Joey'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: BP2-KR109
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: DP1-KR015
+    set_name: 'Duelist Pack: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: TP6-KR003
+    set_name: Tournament Pack 6
+    rarities:
+    - Super Rare
+  - set_number: SYP3-KR075
+    set_name: 'Synergy Pack 03: Heroes Universe'
+    rarities:
+    - Normal Parallel Rare
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 2487
+master_duel_rarity: N

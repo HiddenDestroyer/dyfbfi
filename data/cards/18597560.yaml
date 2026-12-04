@@ -1,0 +1,149 @@
+konami_id: 13851
+password: 18597560
+name:
+  en: Cybernetic Revolution
+  de: Kybernetische Revolution
+  es: Revolución Cibernética
+  fr: Révolution Cybernétique
+  it: Rivoluzione Cibernetica
+  pt: Revolução Cibernética
+  ja: サイバネティック・レボリューション
+  ja_romaji: Saibanetikku Reboryūshon
+  ko: 사이버네틱 레볼루션
+  ko_rr: Saibeonetik Rebollusyeon
+  zh-TW: 人工腦革命
+  zh-CN: 人工脑革命
+text:
+  en: |-
+    Tribute 1 "Cyber Dragon"; Special Summon 1 Fusion Monster from your Extra Deck that lists a "Cyber Dragon" monster as material, but it cannot attack directly, and is destroyed during the End Phase of the next turn. You can only activate 1 "Cybernetic Revolution" per turn.
+  de: |-
+    Biete 1 „Cyber Drache“ als Tribut an; beschwöre 1 Fusionsmonster, das ein „Cyber Drache“-Monster als Material aufführt, als Spezialbeschwörung von deinem Extra Deck, aber es kann nicht direkt angreifen und wird während der End Phase des nächsten Spielzugs zerstört. Du kannst nur 1 „Kybernetische Revolution“ pro Spielzug aktivieren.
+  es: |-
+    Sacrifica 1 "Ciber Dragón"; Invoca de Modo Especial, desde tu Deck Extra, 1 Monstruo de Fusión que liste un monstruo "Ciber Dragón" como material, pero éste no puede atacar directamente, y es destruido durante la End Phase del próximo turno. Sólo puedes activar 1 "Revolución Cibernética" por turno.
+  fr: |-
+    Sacrifiez 1 "Cyber Dragon" ; Invoquez Spécialement 1 Monstre Fusion depuis votre Extra Deck qui liste un monstre "Cyber Dragon" comme Matériel, mais il ne peut pas attaquer directement, et il est détruit durant la End Phase du prochain tour. Vous ne pouvez activer qu'1 "Révolution Cybernétique" par tour.
+  it: |-
+    Offri come Tributo 1 "Cyber Drago"; Evoca Specialmente dal tuo Extra Deck 1 Mostro Fusione che indica un mostro "Cyber Drago" come materiale, ma esso non può attaccare direttamente, e viene distrutto durante la End Phase del prossimo turno. Puoi attivare solo 1 "Rivoluzione Cibernetica" per turno.
+  pt: |-
+    Ofereça como Tributo 1 "Dragão Cibernético"; Invoque por Invocação-Especial 1 Monstro de Fusão do seu Deck Adicional que liste um monstro "Dragão Cibernético" como matéria, mas ele não pode atacar diretamente e é destruído durante a Fase Final do próximo turno. Você só pode ativar 1 "Revolução Cibernética" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドの「サイバー・ドラゴン」１体をリリースして発動できる。「サイバー・ドラゴン」モンスターを融合素材とする融合モンスター１体をＥＸデッキから特殊召喚する。この効果で特殊召喚したモンスターは、直接攻撃できず、次のターンのエンドフェイズに破壊される。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드의 "사이버 드래곤" 1장을 릴리스하고 발동할 수 있다. "사이버 드래곤" 몬스터를 융합 소재로 하는 융합 몬스터 1장을 엑스트라 덱에서 특수 소환한다. 이 효과로 특수 소환한 몬스터는, 직접 공격할 수 없으며, 다음 턴의 엔드 페이즈에 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：解放自己场上的1只“电子龙”可以发动。将1只以“电子龙”怪兽作为融合素材的融合怪兽从额外牌组特殊召唤。以此效果特殊召唤的怪兽不可直接攻击，在下一个回合的结束阶段将被破坏。
+card_type: Trap
+property: Normal
+series:
+- Cybernetic
+images:
+- index: 1
+  image: CyberneticRevolution-SDCS-EN-C-1E.png
+sets:
+  en:
+  - set_number: LED3-EN016
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Super Rare
+  - set_number: LDS2-EN037
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDCS-EN035
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  de:
+  - set_number: LED3-DE016
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Super Rare
+  - set_number: LDS2-DE037
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDCS-DE035
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  es:
+  - set_number: LED3-SP016
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Super Rare
+  - set_number: LDS2-SP037
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDCS-SP035
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  fr:
+  - set_number: LED3-FR016
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Super Rare
+  - set_number: LDS2-FR037
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDCS-FR035
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  it:
+  - set_number: LED3-IT016
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Super Rare
+  - set_number: LDS2-IT037
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDCS-IT035
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  pt:
+  - set_number: LED3-PT016
+    set_name: 'Legendary Duelists: White Dragon Abyss'
+    rarities:
+    - Super Rare
+  - set_number: LDS2-PT037
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDCS-PT035
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  ja:
+  - set_number: DP20-JP016
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Super Rare
+  - set_number: SD41-JP036
+    set_name: "Structure Deck: Cyber Style's Successor"
+    rarities:
+    - Common
+  ko:
+  - set_number: DP20-KR016
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Super Rare
+  - set_number: SD41-KR036
+    set_name: "Structure Deck: Cyber Style's Successor"
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: DP20-SC016
+    set_name: 'Duelist Pack: Legend Duelist 3'
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 560292
+master_duel_rarity: R

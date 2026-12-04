@@ -1,0 +1,160 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9132
+password: 10691144
+name:
+  en: Mirror of the Ice Barrier
+  de: Spiegel der Eisbarriere
+  es: Espejo de la Barrera de Hielo
+  fr: Miroir de la Barrière de Glace
+  it: Specchio della Barriera di Ghiaccio
+  pt: Espelho da Barreira de Gelo
+  ja: <ruby>氷<rt>ひょう</rt></ruby><ruby>結<rt>けっ</rt></ruby><ruby>界<rt>かい</rt></ruby>の<ruby>鏡<rt>かがみ</rt></ruby>
+  ja_romaji: Hyōkekkai no Kagami
+  ko: 빙결계의 거울
+  ko_rr: Binggyeolgye-ui Geoul
+  zh-TW: 冰結界之鏡
+  zh-CN: 冰结界之镜
+text:
+  en: |-
+    During this turn, each time a card(s) is banished from your hand, field, and/or GY by your opponent's activated monster effect, apply the following effects, based on where the cards were banished from.
+    ● Hand: Banish up to 2 random cards from your opponent's hand.
+    ● Field: Banish up to 2 cards your opponent controls.
+    ● GY: Banish up to 2 cards from your opponent's GY.
+  de: |-
+    Jedes Mal während dieses Spielzugs, wenn eine oder mehr Karten durch einen aktivierten Monstereffekt deines Gegners von deiner Hand, deiner Spielfeldseite und/oder deinem Friedhof verbannt werden, führe die folgenden Effekte aus, basierend darauf, von wo die Karten verbannt wurden.
+    ● Hand: Verbanne bis zu 2 zufällige Karten von der Hand deines Gegners.
+    ● Spielfeld: Verbanne bis zu 2 Karten, die dein Gegner kontrolliert.
+    ● Friedhof: Verbanne bis zu 2 Karten vom Friedhof deines Gegners.
+  es: |-
+    Durante este turno, cada vez que una o más cartas en tu mano, Campo y/o Cementerio son desterradas por el efecto activado de un monstruo de tu adversario, aplica los siguientes efectos, basándote en de dónde fueron desterradas las cartas.
+    ● Mano: Destierra hasta 2 cartas al azar en la mano de tu adversario.
+    ● Campo: Destierra hasta 2 cartas que controle tu adversario.
+    ● Cementerio: Destierra hasta 2 cartas en el Cementerio de tu adversario.
+  fr: |-
+    Durant ce tour, chaque fois qu'une ou plusieurs cartes sont bannies depuis votre main, Terrain et/ou Cimetière par un effet de monstre de votre adversaire activé, appliquez les effets suivants, selon d'où les cartes ont été bannies.
+    ● Main : Bannissez max. 2 cartes au hasard depuis la main de votre adversaire.
+    ● Terrain : Bannissez max. 2 cartes contrôlées par votre adversaire.
+    ● Cimetière : Bannissez max. 2 cartes depuis le Cimetière de votre adversaire.
+  it: |-
+    Durante questo turno, ogni volta che una o più carte vengono bandite dalla tua mano, Terreno e/o Cimitero dall'effetto attivato di un mostro del tuo avversario, applica i seguenti effetti, a seconda di dove le carte sono state bandite.
+    ● Mano: Bandisci fino a 2 carte a caso dalla mano del tuo avversario.
+    ● Terreno: Bandisci fino a 2 carte controllate dal tuo avversario.
+    ● Cimitero: Bandisci fino a 2 carte dal Cimitero del tuo avversario.
+  pt: |-
+    Durante este turno, sempre que um ou mais cards forem banidos da sua mão, do campo e/ou do Cemitério pela ativação de um efeito de monstro do seu oponente, aplique os seguintes efeitos, de acordo com de onde os cards foram banidos.
+    ● Mão: Bana até 2 cards aleatórios da mão do seu oponente.
+    ● Campo: Bana até 2 cards que seu oponente controla.
+    ● Cemitério: Bana até 2 cards no Cemitério do seu oponente.
+  ja: |-
+    ①：このターン中、相手が発動したモンスターの効果でカードが除外される度に、そのカードがどこから除外されたかによって以下の効果を適用する。
+    ●自分の手札：相手の手札をランダムに２枚まで除外する。
+    ●自分フィールド：相手フィールドのカードを２枚まで除外する。
+    ●自分の墓地：相手の墓地のカードを２枚まで除外する。
+  ko: |-
+    ①: 이 턴 중에, 상대가 발동한 몬스터의 효과로 카드가 제외될 때마다, 그 카드가 어디에서 제외되었는지에 따라 이하의 효과를 적용한다.
+    ●자신의 패: 상대의 패를 무작위로 2장까지 제외한다.
+    ●자신 필드: 상대 필드의 카드를 2장까지 제외한다.
+    ●자신 묘지: 상대 묘지의 카드를 2장까지 제외한다.
+  zh-TW:
+  zh-CN: |-
+    ①：此回合中，每次卡因对手所发动的怪兽的效果被除外，根据该卡是从何处被除外的，适用以下效果。
+    ●自己手牌：随机将对手的最多２张手牌除外。
+    ●自己场上：将对手场上的最多２张卡除外。
+    ●自己墓地：将对手墓地的最多２张卡除外。
+card_type: Spell
+property: Quick-Play
+series:
+- Ice Barrier
+images:
+- index: 1
+  image: MirroroftheIceBarrier-SDFC-EN-C-1E.png
+sets:
+  en:
+  - set_number: STBL-EN055
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: SDFC-EN031
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  de:
+  - set_number: STBL-DE055
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: SDFC-DE031
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  es:
+  - set_number: STBL-SP055
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: SDFC-SP031
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  fr:
+  - set_number: STBL-FR055
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: SDFC-FR031
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  it:
+  - set_number: STBL-IT055
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: SDFC-IT031
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  pt:
+  - set_number: SDFC-PT031
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  ja:
+  - set_number: STBL-JP055
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  - set_number: SD40-JP030
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  - set_number: TW01-JP043
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: STBL-KR055
+    set_name: Starstrike Blast
+    rarities:
+    - Rare
+  - set_number: SD40-KR030
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Common
+  - set_number: TW01-KR043
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: TW01-SC043
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 132169
+master_duel_rarity: N

@@ -1,0 +1,333 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5345
+password: 81385346
+name:
+  en: Stamping Destruction
+  de: Stampfende Zerstörung
+  es: Destrucción Aplastante
+  fr: Écrasement Destructeur
+  it: Distruzione Schiacciante
+  pt: Destruição com os Pés
+  ja: スタンピング・クラッシュ
+  ja_romaji: Sutanpingu Kurasshu
+  ko: 스탬핑 크러시
+  ko_rr:
+  zh-TW: 粉碎踐踏
+  zh-CN: 践踏粉碎
+text:
+  en: |-
+    If you control a Dragon monster: Target 1 Spell/Trap on the field; destroy that target, and if you do, inflict 500 damage to its controller.
+  de: |-
+    Falls du ein Drache-Monster kontrollierst: Wähle 1 Zauber/Falle auf dem Spielfeld; zerstöre jenes gewählte Ziel und falls du dies tust, füge seinem Beherrscher 500 Schaden zu.
+  es: |-
+    Si controlas un monstruo Dragón: selecciona 1 Mágica/Trampa en el Campo; destruye ese objetivo y, si lo haces, inflige 500 puntos de daño a su controlador.
+  fr: |-
+    Si vous contrôlez un monstre Dragon : ciblez 1 Magie/Piège sur le Terrain ; détruisez la cible, et si vous le faites, infligez 500 points de dommages à son contrôleur.
+  it: |-
+    Se controlli un mostro Drago: scegli come bersaglio 1 Magia/Trappola sul Terreno; distruggi quel bersaglio e, se lo fai, infliggi 500 danni al suo controllore.
+  pt: |-
+    Se você controlar um monstro Dragão: escolha 1 Magia/Armadilha no campo; destrua o alvo e, se isso acontecer, cause 500 de dano ao seu controlador.
+  ja: |-
+    ①：自分フィールドにドラゴン族モンスターが存在する場合、フィールドの魔法・罠カード１枚を対象として発動できる。そのカードを破壊し、そのコントローラーに５００ダメージを与える。
+  ko: |-
+    자신 필드 위에 앞면 표시의 드래곤족 몬스터가 존재할 때만 발동할 수 있다. 필드 위의 마법/함정 카드 1장을 파괴하여, 그 컨트롤러에게 500 포인트 데미지를 준다.
+  zh-TW: |-
+    我方场上存在龙族怪兽的场合可发动。选择存在于场上的１张魔法、陷阱卡破坏，并给予该控制者５００点的伤害。
+  zh-CN: |-
+    ①：自己场上存在龙族怪兽的情况下，以场上的1张魔法・陷阱卡为对象可以发动。将该卡破坏，给予其控制者500伤害。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: StampingDestruction-SGX3-EN-C-1E.png
+sets:
+  en:
+  - set_number: LOD-EN046
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: SD1-EN017
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DB2-EN161
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDDL-EN026
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: SDBE-EN022
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-EN034
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-EN142
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS02-ENA11
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: MYFI-EN051
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SGX3-ENB13
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: LOD-046
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  de:
+  - set_number: SD1-DE017
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DB2-DE161
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDDL-DE026
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: SDBE-DE022
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-DE034
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-DE142
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS02-DEA11
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: MYFI-DE051
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SGX3-DEB13
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  es:
+  - set_number: SD1-SP017
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DB2-SP161
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDDL-SP026
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: SDBE-SP022
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-SP034
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-SP142
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS02-SPA11
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: MYFI-SP051
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SGX3-SPB13
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  fr:
+  - set_number: SD1-FR017
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DB2-FR161
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDDL-FR026
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: SDBE-FR022
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-FR034
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-FR142
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS02-FRA11
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: MYFI-FR051
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SGX3-FRB13
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  it:
+  - set_number: SD1-IT017
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: DB2-IT161
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: SDDL-IT026
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: SDBE-IT022
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-IT034
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-IT142
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS02-ITA11
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: MYFI-IT051
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SGX3-ITB13
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  pt:
+  - set_number: SD1-PT017
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: SDBE-PT022
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-PT034
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: BP03-PT142
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SS02-PTA11
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: MYFI-PT051
+    set_name: Mystic Fighters
+    rarities:
+    - Super Rare
+  - set_number: SGX3-PTB13
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  ja:
+  - set_number: SC-46
+    set_name: Struggle of Chaos
+    rarities:
+    - Common
+  - set_number: DL5-042
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: BE2-JP161
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: SD1-JP017
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: SD19-JP024
+    set_name: 'Structure Deck: Dragunity Drive'
+    rarities:
+    - Common
+  - set_number: BE02-JP128
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: TH01-JP013
+    set_name: 'Half Deck: Dragon-Type x Fusion Summon'
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR046
+    set_name: Legacy of Darkness
+    rarities:
+    - Common
+  - set_number: SD1-KR017
+    set_name: "Structure Deck: Dragon's Roar"
+    rarities:
+    - Common
+  - set_number: BP2-KR161
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: SD19-KR024
+    set_name: 'Structure Deck: Dragunity Drive'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: PR01-TC002
+    set_name: Special Promotional Pack 2015 Volume 1
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: TH01-SC013
+    set_name: Teaching Deck Dragon x Fusion Summon
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 9705
+master_duel_rarity: N

@@ -1,0 +1,89 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7766
+password: 85080048
+name:
+  en: Judgment of Thunder
+  de: Urteil des Donners
+  es: Juicio del Trueno
+  fr: Jugement du Tonnerre
+  it: Giudizio del Tuono
+  pt: Julgamento do Trovão
+  ja: <ruby>雷<rt>いかずち</rt></ruby>の<ruby>裁<rt>さば</rt></ruby>き
+  ja_romaji: Ikazuchi no Sabaki
+  ko: 번개의 심판
+  ko_rr:
+  zh-TW: 雷之制裁
+  zh-CN: 雷之制裁
+text:
+  en: |-
+    Activate only when you Summon a Thunder-Type monster(s). Destroy 1 card your opponent controls.
+  de: |-
+    Aktiviere diese Karte nur, wenn du (ein) Monster vom Typ Donner beschwörst. Zerstöre 1 Karte, die dein Gegner kontrolliert.
+  es: |-
+    Sólo puedes activar esta carta cuando Invocas un(os) monstruo(s) de Tipo Trueno. Destruye 1 carta que controle tu adversario.
+  fr: |-
+    Activable uniquement lorsque vous Invoquez un ou plusieurs monstres de Type Tonnerre. Détruisez 1 carte contrôlée par votre adversaire.
+  it: |-
+    Attiva solo quando Evochi uno o più mostri di Tipo Tuono. Distruggi 1 carta controllata dal tuo avversario.
+  pt:
+  ja: |-
+    ①：自分フィールドに雷族モンスターが召喚・反転召喚・特殊召喚された時、相手フィールドのカード１枚を対象として発動できる。その相手のカードを破壊する。
+  ko: |-
+    자신 필드 위에 번개족 몬스터가 일반 소환/반전 소환/특수 소환되었을 때 발동할 수 있다. 상대 필드 위의 카드 1장을 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上有雷族怪兽召唤·反转召唤·特殊召唤时，以对方场上1张卡为对象才能发动。那张对方的卡破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: JudgmentofThunder-TDGS-EN-C-UE.png
+sets:
+  en:
+  - set_number: TDGS-EN077
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  de:
+  - set_number: TDGS-DE077
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  es:
+  - set_number: TDGS-SP077
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  fr:
+  - set_number: TDGS-FR077
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  it:
+  - set_number: TDGS-IT077
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  ja:
+  - set_number: TDGS-JP077
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+  - set_number: DE03-JP031
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  - set_number: 18TP-JP113
+    set_name: Tournament Pack 2018 Vol.1
+    rarities:
+    - Common
+  ko:
+  - set_number: TDGS-KR077
+    set_name: The Duelist Genesis
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 31565
+master_duel_rarity: R

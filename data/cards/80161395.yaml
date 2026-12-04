@@ -1,0 +1,147 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5978
+password: 80161395
+name:
+  en: Mystik Wok
+  de: Mystischer Wok
+  es: Wok Mystik
+  fr: Wok Mystique
+  it: Wok Mistico
+  pt: Mystik Wok
+  ja: <ruby>神<rt>しん</rt></ruby><ruby>秘<rt>ぴ</rt></ruby>の<ruby>中<rt>ちゅう</rt></ruby><ruby>華<rt>か</rt></ruby>なべ
+  ja_romaji: Shinpi no Chūka Nabe
+  ko: 신비의 중화냄비
+  ko_rr:
+  zh-TW: 神秘的中華鍋
+  zh-CN: 神秘的中华锅
+text:
+  en: |-
+    Tribute 1 monster. Select either its ATK or DEF and gain that many Life Points.
+  de: |-
+    Biete 1 Monster als Tribut an. Wähle dessen ATK oder DEF und erhöhe deine Life Points um diesen Betrag.
+  es: |-
+    Ofrece 1 monstruo en tu Campo como Sacrificio. Selecciona el ATK o la DEF del Monstruo de Sacrificio, y aumenta tus Life Points en la cantidad seleccionada.
+  fr: |-
+    Sacrifiez 1 monstre sur votre Terrain. Sélectionnez l'ATK ou la DEF du Monstre Sacrifié, et augmentez vos Life Points du même montant.
+  it: |-
+    Offri 1 mostro sul tuo Terreno come Tributo. Scegli l'ATK o il DEF del mostro offerto come Tributo e aumenta i tuoi Life Points dell' ammontare di punti scelto.
+  pt: |-
+    Ofereça 1 monstro no seu Campo como Tributo. Escolha o ATK ou o DEF do monstro oferecido como Tributo e aumente os seus Life Points pelo mesmo valor.
+  ja: |-
+    自分フィールド上のモンスター１体を生け贄に捧げる。生け贄に捧げたモンスターの攻撃力か守備力を選択し、その数値だけ自分のライフポイントを回復する。
+  ko: |-
+    자신 필드 위의 몬스터 1장을 제물로 바친다. 제물로 바친 몬스터의 공격력이나 수비력을 선택하여, 그 수치만큼 자신의 라이프 포인트를 회복한다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上1只怪兽作为祭品。选择作为祭品的怪兽攻击力或守备力，自己基本分回复那个数值。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: MystikWok-SDRL-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR2-EN148
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SDRL-EN028
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  - set_number: AST-036
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  de:
+  - set_number: AST-DE036
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-DE148
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SDRL-DE028
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP036
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-SP148
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SDRL-SP028
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR036
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-FR148
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SDRL-FR028
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT036
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-IT148
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SDRL-IT028
+    set_name: Rise of the Dragon Lords Structure Deck
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT036
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  ja:
+  - set_number: 308-036
+    set_name: The Sanctuary in the Sky (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP148
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD13-JP025
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR036
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: HGP2-KR148
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD13-KR025
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  - set_number: ESP3-KR043
+    set_name: Expansion Pack Vol.3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12160
+master_duel_rarity: R

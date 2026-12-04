@@ -1,0 +1,133 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6522
+password: 27581098
+name:
+  en: Non-Fusion Area
+  de: Nichtfusions-Gebiet
+  es: Área de No-Fusión
+  fr: Zone de Non Fusion
+  it: Area di Non-Fusione
+  pt: Área de Não Fusão
+  ja: <ruby>融<rt>ゆう</rt></ruby><ruby>合<rt>ごう</rt></ruby><ruby>禁<rt>きん</rt></ruby><ruby>止<rt>し</rt></ruby>エリア
+  ja_romaji: Yūgō Kinshi Eria
+  ko: 융합 금지 구역
+  ko_rr:
+  zh-TW: 融合禁止區域
+  zh-CN: 融合禁止区域
+text:
+  en: |-
+    Neither player can Fusion Summon.
+  de: |-
+    Kein Spieler kann Fusionsbeschwörungen durchführen.
+  es: |-
+    Ninguno de los jugadores puede realizar Invocaciones de Fusión.
+  fr: |-
+    Aucun joueur ne peut faire d'Invocation Fusion.
+  it: |-
+    Nessun giocatore può Evocare tramite Fusione.
+  pt: |-
+    Nenhum duelista pode Invocar por Invocação-Fusão.
+  ja: |-
+    お互いのプレイヤーは融合召喚をする事ができない。
+  ko: |-
+    양쪽 플레이어는 융합 소환을 할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    双方玩家不能融合召唤。
+card_type: Trap
+property: Continuous
+series:
+- Polymerization
+images:
+- index: 1
+  image: NonFusionArea-MAMA-EN-UR-1E.png
+sets:
+  en:
+  - set_number: EEN-EN059
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  - set_number: LCGX-EN260
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: MAMA-EN095
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: DR04-EN119
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: EEN-DE059
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  - set_number: LCGX-DE260
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: MAMA-DE095
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: EEN-SP059
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  - set_number: MAMA-SP095
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: EEN-FR059
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  - set_number: MAMA-FR095
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: EEN-IT059
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  - set_number: LCGX-IT260
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: MAMA-IT095
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: MAMA-PT095
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: EEN-JP059
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  - set_number: EE04-JP119
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: EEN-KR059
+    set_name: Elemental Energy
+    rarities:
+    - Common
+  - set_number: HGP4-KR119
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 7982
+master_duel_rarity: R

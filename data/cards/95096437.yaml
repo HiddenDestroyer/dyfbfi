@@ -1,0 +1,89 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 7136
+password: 95096437
+name:
+  en: Secrets of the Gallant
+  de: Geheimnisse des Galanten
+  es: Secretos del Cortés
+  fr: Les Secrets de la Bravoure
+  it: Segreti del Galante
+  pt: Segredos do Galante
+  ja: <ruby>義<rt>ぎ</rt></ruby><ruby>賊<rt>ぞく</rt></ruby>の<ruby>極<rt>ごく</rt></ruby><ruby>意<rt>い</rt></ruby><ruby>書<rt>しょ</rt></ruby>
+  ja_romaji: Gizoku no Gokuisho
+  ko: 의적의 비법서
+  ko_rr:
+  zh-TW: 義賊的精奧書
+  zh-CN: 义贼的精奥书
+text:
+  en: |-
+    Select 1 Normal Monster you control. When the selected monster inflicts Battle Damage to your opponent this turn, your opponent discards 2 random cards.
+  de: |-
+    Wähle 1 Normales Monster, das du kontrollierst. Wenn das gewählte Monster in diesem Spielzug deinem Gegner Kampfschaden zufügt, wirft dein Gegner 2 zufällige Karten ab.
+  es: |-
+    Selecciona 1 Monstruo Normal que tú controles. Cuando el monstruo seleccionado inflige daño de batalla a tu adversario este turno, tu adversario descarta 2 cartas al azar.
+  fr: |-
+    Sélectionnez 1 Monstre Normal que vous contrôlez. Lorsque le monstre sélectionné inflige des dommages de combat à votre adversaire ce tour, votre adversaire défausse 2 cartes au hasard.
+  it: |-
+    Scegli 1 Mostro Normale che controlli. Quando il mostro scelto infligge danno da combattimento al tuo avversario in questo turno, il tuo avversario scarta 2 carte a caso.
+  pt:
+  ja: |-
+    自分フィールド上の通常モンスター１体を選択して発動できる。このターン選択したモンスターが相手ライフに戦闘ダメージを与えた時、相手の手札をランダムに２枚捨てる。
+  ko: |-
+    자신 필드 위의 일반 몬스터 1장을 선택하고 발동할 수 있다. 이 턴에 선택한 몬스터가 상대 라이프에 전투 데미지를 주었을 때, 상대의 패를 무작위로 2장 버린다.
+  zh-TW:
+  zh-CN: |-
+    选择自己场上1只通常怪兽才能发动。这个回合选择的怪兽给与对方基本分战斗伤害时，对方手卡随机丢弃2张。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SecretsoftheGallant-FOTB-EN-C-1E.png
+sets:
+  en:
+  - set_number: FOTB-EN054
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  de:
+  - set_number: FOTB-DE054
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  es:
+  - set_number: FOTB-SP054
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  fr:
+  - set_number: FOTB-FR054
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  it:
+  - set_number: FOTB-IT054
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  ja:
+  - set_number: FOTB-JP054
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DE01-JP155
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: FOTB-KR054
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: PC02-KR078
+    set_name: Precious Pack Volume 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 505997
+master_duel_rarity: N

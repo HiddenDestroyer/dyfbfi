@@ -1,0 +1,164 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5729
+password: 21900719
+name:
+  en: Twin Swords of Flashing Light - Tryce
+  de: Tryce, Zwillingsschwerter des Blitzenden Lichts
+  es: Espadas Gemelas de Luz Cegadora - Tryce
+  fr: Tryce - Épées Jumelles aux Éclats Lumineux
+  it: Spade Gemelle Irradianti - Tryce
+  pt: Espadas Gémes da Luz que Pisca - Tryce
+  ja: <ruby>閃<rt>せん</rt></ruby><ruby>光<rt>こう</rt></ruby>の<ruby>双<rt>そう</rt></ruby><ruby>剣<rt>けん</rt></ruby>－トライス
+  ja_romaji: Senkō no Sōken Toraisu
+  ko: 섬광의 쌍검－트라이스
+  ko_rr:
+  zh-TW: 閃光之雙劍－特萊斯
+  zh-CN: 闪光之双剑－特莱斯
+text:
+  en: |-
+    Send 1 card from your hand to the Graveyard; equip this card to a monster. It loses 500 ATK, but it can make a second attack during each Battle Phase.
+  de: |-
+    Lege 1 Karte von deiner Hand auf den Friedhof; rüste ein Monster mit dieser Karte aus. Es verliert 500 ATK, aber es kann während jeder Battle Phase einen zweiten Angriff durchführen.
+  es: |-
+    Manda al Cementerio 1 carta en tu mano; equipa esta carta a un monstruo. Éste pierde 500 ATK, pero puede atacar una segunda vez durante cada Battle Phase.
+  fr: |-
+    Envoyez 1 carte depuis votre main au Cimetière ; équipez cette carte à un monstre. Il perd 500 ATK, mais durant chaque Battle Phase, il peut attaquer une seconde fois.
+  it: |-
+    Manda 1 carta dalla tua mano al Cimitero; equipaggia questa carta a un mostro. Esso perde 500 ATK, ma può attaccare una seconda volte durante ogni Battle Phase.
+  pt: |-
+    Envie 1 card da sua mão para o Cemitério para activar este card. Um monstro equipado com este card diminui o seu ATK em 500 pontos. Um monstro equipado com este card pode atacar duas vezes durante a mesma Battle Phase.
+  ja: |-
+    手札のカード１枚を墓地に送って装備する。装備モンスターの攻撃力は５００ポイントダウンする。装備モンスターはバトルフェイズ中に２回攻撃をする事ができる。
+  ko: |-
+    패의 카드 1장을 묘지로 보내고 장착한다. 장착 몬스터의 공격력은 500 포인트 내린다. 장착 몬스터는 배틀 페이즈 중에 2회 공격을 할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    将1张手牌送至墓地可以发动此卡。①：装备怪兽攻击力下降500，在1次战斗阶段中可攻击2次。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: TwinSwordsofFlashingLightTryce-DCR-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR1-EN199
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-EN037
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCYW-EN141
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DCR-EN037
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: DCR-037
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE199
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-DE037
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCYW-DE141
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DCR-DE037
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP199
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: LCYW-SP141
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DCR-SP037
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR199
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-FR037
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCYW-FR141
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DCR-FR037
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT199
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-IT037
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: LCYW-IT141
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DCR-IT037
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT199
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-PT037
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 304-037
+    set_name: Power of the Guardian
+    rarities:
+    - Common
+  - set_number: EE1-JP199
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: DCR-KR037
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: HGP1-KR199
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25SP-SC320
+    set_name: Entry Pack 2025 Vol.3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 15281
+master_duel_rarity: N

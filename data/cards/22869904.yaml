@@ -1,0 +1,122 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10299
+password: 22869904
+name:
+  en: That Wacky Alchemy!
+  de: Welch verrückte Alchemie!
+  es: ¡Esa Alquimia Loca!
+  fr: Quelle Alchimie !
+  it: Quella Bizzarra Alchimia!
+  pt: Essa Alquimia Louca!
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>力<rt>りょく</rt></ruby><ruby>誘<rt>ゆう</rt></ruby><ruby>爆<rt>ばく</rt></ruby>
+  ja_romaji: Maryoku Yūbaku
+  ko: 마력유폭
+  ko_rr:
+  zh-TW: 魔力誘爆
+  zh-CN: 魔力诱爆
+text:
+  en: |-
+    If a face-up Spell Card(s) in your opponent's Spell & Trap Card Zones is sent to the Graveyard: You can target 1 face-up monster on the field; destroy that target.
+  de: |-
+    Falls offene Zauberkarten in den Zauber- & Fallenkartenzonen deines Gegners auf den Friedhof gelegt werden: Du kannst 1 offenes Monster auf dem Spielfeld wählen; zerstöre das gewählte Ziel.
+  es: |-
+    Si una o más Cartas Mágicas boca arriba en la Zona de Cartas Mágicas y de Trampa de tu adversario son mandadas al Cementerio: puedes seleccionar 1 monstruo boca arriba en el Campo; destruye ese objetivo.
+  fr: |-
+    Si une ou plusieurs Cartes Magie face recto dans les Zones Carte Magie & Piège de votre adversaire sont envoyées au Cimetière : vous pouvez cibler 1 monstre face recto sur le Terrain ; détruisez la cible.
+  it: |-
+    Se una o più Carte Magia scoperte nella Zona Carte Magia & Trappola del tuo avversario vengono mandate al Cimitero: puoi scegliere come bersaglio 1 mostro scoperto sul Terreno; distruggi quel bersaglio.
+  pt: |-
+    Se um ou mais Cards de Magia com a face para cima na Zona dos Cards de Magia e Armadilha do seu oponente forem enviados para o Cemitério: você pode escolher 1 monstro com a face para cima no campo; destrua o alvo.
+  ja: |-
+    相手の魔法＆罠カードゾーンに表側表示で存在する魔法カードが墓地へ送られた場合に発動できる。フィールド上に表側表示で存在するモンスター１体を選択して破壊する。
+  ko: |-
+    상대의 마법 & 함정 카드 존에 앞면 표시로 존재하는 마법 카드가 묘지로 보내졌을 경우에 발동할 수 있다. 필드 위에 앞면 표시로 존재하는 몬스터 1장을 선택하고 파괴한다.
+  zh-TW: |-
+    对手魔法&陷阱区中以表侧表示存在的魔法卡被送入墓地的场合可发动。选择场上1只以表侧表示存在的怪兽并破坏。
+  zh-CN: |-
+    对方的魔法与陷阱卡区域表侧表示存在的魔法卡被送去墓地的场合才能发动。选择场上表侧表示存在的1只怪兽破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ThatWackyAlchemy-BPW2-NA-SR-1E.png
+sets:
+  en:
+  - set_number: ABYR-EN077
+    set_name: Abyss Rising
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: BPW2-EN095
+    set_name: 'War of the Giants: Round 2'
+    rarities:
+    - Super Rare
+  - set_number: WGRT-EN095
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  de:
+  - set_number: ABYR-DE077
+    set_name: Abyss Rising
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: WGRT-DE095
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  es:
+  - set_number: ABYR-SP077
+    set_name: Abyss Rising
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: WGRT-SP095
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: ABYR-FR077
+    set_name: Abyss Rising
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: WGRT-FR095
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  it:
+  - set_number: ABYR-IT077
+    set_name: Abyss Rising
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: WGRT-IT095
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: WGRT-PT095
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: ABYR-JP077
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  ko:
+  - set_number: ABYR-KR077
+    set_name: Abyss Rising
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: ABYR-TC077
+    set_name: Abyss Rising
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 243051
+master_duel_rarity: N

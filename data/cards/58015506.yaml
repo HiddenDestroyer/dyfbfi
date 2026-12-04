@@ -1,0 +1,115 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6357
+password: 58015506
+name:
+  en: Pikeru's Second Sight
+  de: Pikerus zweiter Gedanke
+  es: Segunda Visión de Pikeru
+  fr: Double Vue de Pikeru
+  it: Seconda Vista di Pikeru
+  pt: Segunda Visão de Pikeru
+  ja: ピケルの<ruby>読<rt>どく</rt></ruby><ruby>心<rt>しん</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>
+  ja_romaji: Pikeru no Dokushinjutsu
+  ko: 피켈의 독심술
+  ko_rr:
+  zh-TW: 比可兒的讀心術
+  zh-CN: 比可儿的读心术
+text:
+  en: |-
+    Until your opponent's second End Phase, your opponent shows you all cards that they draw before adding them to their hand.
+  de: |-
+    Bis zum Ende der zweiten End Phase deines Gegners zeigt dir dein Gegner alle Karten, die er zieht, und fügt sie dann seiner Hand hinzu.
+  es: |-
+    Hasta la segunda End Phase de tu adversario, tu adversario muestra todas las cartas que roba y entonces las añade a su mano.
+  fr: |-
+    Jusqu'à la seconde End Phase de votre adversaire, celui-ci vous révèle toutes les cartes qu'il pioche puis les ajoute à sa main.
+  it: |-
+    Fino alla seconda End Phase del tuo avversario, il tuo avversario ti mostra tutte le carte che pesca e quindi le aggiunge alla sua mano.
+  pt: |-
+    Até à segunda End Phase do seu adversário, ele revela a você todos os cards que ele compra e em seguida, adiciona-os à sua respectiva mão.
+  ja: |-
+    相手の２回目のエンドフェイズまで、相手はドローしたカードを公開してから手札に加える。
+  ko: |-
+    상대의 2번째 엔드 페이즈까지, 상대는 드로우한 카드를 공개하고 나서 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    直到对方的第2次的结束阶段，对方抽到的卡公开并加入手卡。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: PikerusSecondSight-DR3-EN-C-UE.png
+sets:
+  en:
+  - set_number: TLM-EN050
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-EN230
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  de:
+  - set_number: TLM-DE050
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-DE230
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  es:
+  - set_number: TLM-SP050
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-SP230
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  fr:
+  - set_number: TLM-FR050
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-FR230
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  it:
+  - set_number: TLM-IT050
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: DR3-IT230
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  pt:
+  - set_number: TLM-PT050
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  ja:
+  - set_number: TLM-JP050
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: EE3-JP230
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: TLM-KR050
+    set_name: The Lost Millennium
+    rarities:
+    - Common
+  - set_number: HGP3-KR230
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 17964
+master_duel_rarity: N

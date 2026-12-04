@@ -1,0 +1,180 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 9549
+password: 38296564
+name:
+  en: Safe Zone
+  de: Sichere Zone
+  es: Zona Segura
+  fr: Zone Sûre
+  it: Zona Sicura
+  pt: Zona Segura
+  ja: <ruby>安<rt>あん</rt></ruby><ruby>全<rt>ぜん</rt></ruby><ruby>地<rt>ち</rt></ruby><ruby>帯<rt>たい</rt></ruby>
+  ja_romaji: Anzen Chitai
+  ko: 안전지대
+  ko_rr:
+  zh-TW: 安全地帶
+  zh-CN: 安全地带
+text:
+  en: |-
+    Activate this card by targeting 1 face-up Attack Position monster on the field; that face-up monster cannot be destroyed by battle or your opponent's card effects, your opponent cannot target it with card effects, also it cannot attack your opponent directly. When this card leaves the field, destroy that monster. When that monster leaves the field, destroy this card.
+  de: |-
+    Aktiviere diese Karte, indem du 1 Monster in offener Angriffsposition auf dem Spielfeld wählst; das offene Monster kann weder durch Kampf noch durch Karteneffekte deines Gegners zerstört werden, dein Gegner kann es nicht als Ziel für Karteneffekte wählen, zusätzlich kann es deinen Gegner nicht direkt angreifen. Wenn diese Karte das Spielfeld verlässt, zerstöre das Monster. Wenn das Monster das Spielfeld verlässt, zerstöre diese Karte.
+  es: |-
+    Activa esta carta seleccionando 1 monstruo en Posición de Ataque boca arriba en el Campo; ese monstruo boca arriba no puede ser destruido en batalla o por efectos de cartas de tu adversario, tu adversario no puede seleccionarlo con efectos de cartas, y además no puede atacar a tu adversario directamente. Cuando esta carta deja el Campo, destruye ese monstruo. Cuando ese monstruo deja el Campo, destruye esta carta.
+  fr: |-
+    Activez cette carte en ciblant 1 monstre en Position d'Attaque face recto sur le Terrain ; le monstre face recto ne peut être détruit ni au combat ni par les effets de carte de votre adversaire, votre adversaire ne peut pas le cibler avec des effets de carte, et aussi, il ne peut pas attaquer directement votre adversaire. Lorsque cette carte quitte le Terrain, détruisez le monstre. Lorsque le monstre quitte le Terrain, détruisez cette carte.
+  it: |-
+    Attiva questa carta scegliendo come bersaglio 1 mostro scoperto in Posizione di Attacco sul Terreno; quel mostro scoperto non può essere distrutto in battaglia o dagli effetti delle carte del tuo avversario, il tuo avversario non può sceglierlo come bersaglio con gli effetti delle carte, inoltre esso non può attaccare il tuo avversario direttamente. Quando questa carta lascia il Terreno, distruggi quel mostro. Quando quel mostro lascia il Terreno, distruggi questa carta.
+  pt: |-
+    Ative este card ao escolher 1 monstro com a face para cima em Posição de Ataque no campo; esse monstro com a face para cima não pode ser destruído em batalha ou por efeitos de card do seu oponente, seu oponente não pode escolhê-lo como alvo de efeitos de card e, além disso, ele não pode atacar seu oponente diretamente. Quando este card deixar o campo, destrua esse monstro. Quando esse monstro deixar o campo, destrua este card.
+  ja: |-
+    フィールドの表側攻撃表示モンスター１体を対象としてこのカードを発動できる。①：このカードが魔法＆罠ゾーンに存在する限り、その表側表示モンスターは、相手の効果の対象にならず、戦闘及び相手の効果では破壊されず、相手に直接攻撃できない。このカードがフィールドから離れた時にそのモンスターは破壊される。そのモンスターがフィールドから離れた時にこのカードは破壊される。
+  ko: |-
+    필드의 앞면 공격 표시 몬스터 1장을 대상으로 하고 이 카드를 발동할 수 있다. ①: 이 카드가 마법 & 함정 존에 존재하는 한, 그 앞면 표시 몬스터는, 상대 효과의 대상이 되지 않고, 전투 및 상대 효과로는 파괴되지 않으며, 상대에게 직접 공격할 수 없다. 이 카드가 필드에서 벗어났을 때에 그 몬스터는 파괴된다. 그 몬스터가 필드에서 벗어났을 때에 이 카드는 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    以场上的1只表侧攻击表示怪兽为对象可以发动此卡。①：只要此卡存在于魔法与陷阱区域，该表侧表示怪兽不会因战斗及对手的效果被破坏，不可直接攻击对手，且对手不可将其作为效果的对象。此卡从场上离开时该怪兽将被破坏。该怪兽从场上离开时此卡将被破坏。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: SafeZone-SDPL-EN-C-1E.png
+sets:
+  en:
+  - set_number: EXVC-EN078
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: AP08-EN026
+    set_name: Astral Pack Eight
+    rarities:
+    - Common
+  - set_number: SDPL-EN036
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  - set_number: BPW2-EN103
+    set_name: 'War of the Giants: Round 2'
+    rarities:
+    - Ultra Rare
+  - set_number: WGRT-EN103
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: EXVC-DE078
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: WGRT-DE103
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Ultra Rare
+  - set_number: AP08-DE026
+    set_name: Astral Pack Eight
+    rarities:
+    - Common
+  - set_number: SDPL-DE036
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  es:
+  - set_number: EXVC-SP078
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: WGRT-SP103
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Ultra Rare
+  - set_number: AP08-SP026
+    set_name: Astral Pack Eight
+    rarities:
+    - Common
+  - set_number: SDPL-SP036
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  fr:
+  - set_number: EXVC-FR078
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: WGRT-FR103
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Ultra Rare
+  - set_number: AP08-FR026
+    set_name: Astral Pack Eight
+    rarities:
+    - Common
+  - set_number: SDPL-FR036
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  it:
+  - set_number: EXVC-IT078
+    set_name: Extreme Victory
+    rarities:
+    - Super Rare
+  - set_number: WGRT-IT103
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Ultra Rare
+  - set_number: AP08-IT026
+    set_name: Astral Pack Eight
+    rarities:
+    - Common
+  - set_number: SDPL-IT036
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  pt:
+  - set_number: WGRT-PT103
+    set_name: War of the Giants Reinforcements
+    rarities:
+    - Ultra Rare
+  - set_number: AP08-PT026
+    set_name: Astral Pack Eight
+    rarities:
+    - Common
+  - set_number: SDPL-PT036
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  ja:
+  - set_number: EXVC-JP078
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: DS14-JPM40
+    set_name: 'Duelist Set: Version Machine-Gear Troopers Enhancement Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: SD33-JP036
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  ko:
+  - set_number: EXVC-KR078
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: AE01-KR011
+    set_name: Advanced Event Pack 2013 Vol.1
+    rarities:
+    - Super Rare
+  - set_number: SD33-KR036
+    set_name: 'Structure Deck: Powercode Link'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25SP-SC422
+    set_name: Tournament Pack 2025 Vol.4 (Simplified Chinese)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 158867
+master_duel_rarity: SR

@@ -1,0 +1,339 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5908
+password: 96947648
+name:
+  en: Salvage
+  de: Reparieren
+  es: Rescate
+  fr: Sauvetage
+  it: Recupero
+  pt: Salvamento
+  ja: サルベージ
+  ja_romaji: Sarubēji
+  ko: 샐비지
+  ko_rr: Saelbiji
+  zh-TW: 打撈
+  zh-CN: 打捞
+text:
+  en: |-
+    Target 2 WATER monsters with 1500 or less ATK in your GY; add those targets to your hand.
+  de: |-
+    Wähle 2 WASSER Monster mit 1500 oder weniger ATK in deinem Friedhof; füge jene gewählten Ziele deiner Hand hinzu.
+  es: |-
+    Selecciona 2 monstruos de AGUA con 1500 ATK o menos en tu Cementerio; añade esos objetivos a tu mano.
+  fr: |-
+    Ciblez 2 monstres EAU avec max. 1500 ATK dans votre Cimetière ; ajoutez les cibles à votre main.
+  it: |-
+    Scegli come bersaglio 2 mostri ACQUA con ATK 1500 o inferiore nel tuo Cimitero; aggiungi quei bersagli alla tua mano.
+  pt: |-
+    Escolha 2 monstros da ÁGUA com 1500 ou menos de ATK no seu Cemitério; adicione os alvos à sua mão.
+  ja: |-
+    ①：自分の墓地の攻撃力１５００以下の水属性モンスター２体を対象として発動できる。その水属性モンスターを手札に加える。
+  ko: |-
+    ①: 자신 묘지의 공격력 1500 이하의 물 속성 몬스터 2장을 대상으로 하고 발동할 수 있다. 그 물 속성 몬스터를 패에 넣는다.
+  zh-TW: |-
+    选择我方墓地的2只攻击力1500或以下的水属性怪兽加入手牌。
+  zh-CN: |-
+    ①：以自己墓地的2只攻击力1500以下的水属性怪兽为对象可以发动。将该水属性怪兽加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Salvage-SBC1-EN-C-1E.png
+sets:
+  en:
+  - set_number: IOC-EN096
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SD4-EN023
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: DR2-EN097
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DL12-EN014
+    set_name: Duelist League 3 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-EN276
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: SDRE-EN030
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SDFC-EN032
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: GFTP-EN107
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-EN096
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-ENC12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: IOC-096
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  de:
+  - set_number: IOC-DE096
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SD4-DE023
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: DR2-DE097
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DL12-DE014
+    set_name: Duelist League 3 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-DE276
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: SDRE-DE030
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SDFC-DE032
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: GFTP-DE107
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-DE096
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-DEC12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  es:
+  - set_number: IOC-SP096
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SD4-SP023
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: DR2-SP097
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DL12-SP014
+    set_name: Duelist League 3 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-SP276
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: SDRE-SP030
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SDFC-SP032
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: GFTP-SP107
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-SP096
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-SPC12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  fr:
+  - set_number: IOC-FR096
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SD4-FR023
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: DR2-FR097
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DL12-FR014
+    set_name: Duelist League 3 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-FR276
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: SDRE-FR030
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SDFC-FR032
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: GFTP-FR107
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-FR096
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-FRC12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  it:
+  - set_number: IOC-IT096
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SD4-IT023
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: DR2-IT097
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: DL12-IT014
+    set_name: Duelist League 3 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-IT276
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: SDRE-IT030
+    set_name: Realm of the Sea Emperor Structure Deck
+    rarities:
+    - Common
+  - set_number: SDFC-IT032
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: GFTP-IT107
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-IT096
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-ITC12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  pt:
+  - set_number: SD4-PT023
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: SDFC-PT032
+    set_name: 'Structure Deck: Freezing Chains'
+    rarities:
+    - Common
+  - set_number: GFTP-PT107
+    set_name: Ghosts From the Past (set)
+    rarities:
+    - Ultra Rare
+  - set_number: IOC-PT096
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: SBC1-PTC12
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  ja:
+  - set_number: 307-041
+    set_name: Invader of Darkness (set)
+    rarities:
+    - Common
+  - set_number: SD4-JP023
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: EE2-JP097
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD23-JP029
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+  - set_number: SD40-JP031
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Normal Parallel Rare
+  - set_number: DR02-JPB19
+    set_name: Duel Royale Deck Set EX Round 2
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR096
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: SD4-KR023
+    set_name: 'Structure Deck: Fury from the Deep'
+    rarities:
+    - Common
+  - set_number: HGP2-KR097
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD23-KR029
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+  - set_number: AE14-KR002
+    set_name: Advanced Event Pack 2019 Vol.2
+    rarities:
+    - Secret Rare
+  - set_number: SD40-KR031
+    set_name: 'Structure Deck: Ice Barrier of the Frozen Prison'
+    rarities:
+    - Normal Parallel Rare
+  zh-TW:
+  - set_number: SD23-TC030
+    set_name: 'Structure Deck: Roar of the Sea Emperor'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SCTP-SC095
+    set_name: Entry Pack Volume 6
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 10395
+master_duel_rarity: N

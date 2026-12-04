@@ -1,0 +1,97 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 18735
+password: 91951471
+name:
+  en: Vanquish Soul Dust Devil
+  de: Bezwingerseelen-Staubwirbel
+  es: Derrota Almas Demonio del Polvo
+  fr: Âme du Vainqueur Tourbillon de Poussière
+  it: Sgomina Anima Diavolo di Sabbia
+  pt: Redemoinho da Alma Aniquiladora
+  ja: <ruby>ＶＳ<rt>ヴァンキッシュ・ソウル</rt></ruby> <ruby>螺旋流辻風<rt>ダストデビル</rt></ruby>
+  ja_romaji: Vankisshu Souru Dasuto Debiru
+  ko: <ruby>VS<rt>뱅키시 소울</rt></ruby> 더스트데블
+  ko_rr: Baengkisi Soul Deoseuteudebeul
+  zh-TW: 對擊鬥魂 螺旋流辻風
+  zh-CN: 对击斗魂 螺旋流辻风
+text:
+  en: |-
+    Target 1 "Vanquish Soul" monster you control; change its battle position, then you can change face-up monsters your opponent controls to face-down Defense Position, up to the number of "Vanquish Soul" monsters you control with different names. You can only activate 1 "Vanquish Soul Dust Devil" per turn.
+  de: |-
+    Wähle 1 „Bezwingerseele“-Monster, das du kontrollierst; ändere seine Kampfposition, dann kannst du offene Monster, die dein Gegner kontrolliert, bis zur Anzahl der „Bezwingerseele“-Monster mit unterschiedlichen Namen, die du kontrollierst, in die verdeckte Verteidigungsposition ändern. Du kannst nur 1 „Bezwingerseelen-Staubwirbel“ pro Spielzug aktivieren.
+  es: |-
+    Selecciona 1 monstruo "Derrota Almas" que controles; cambia su posición de batalla, y después puedes cambiar monstruos boca arriba que controle tu adversario a Posición de Defensa boca abajo, hasta el número de monstruos "Derrota Almas" con nombres diferentes que tú controles. Sólo puedes activar 1 "Derrota Almas Demonio del Polvo" por turno.
+  fr: |-
+    Ciblez 1 monstre "Âme du Vainqueur" que vous contrôlez ; changez sa position de combat, puis vous pouvez changer un nombre de monstres face recto contrôlés par votre adversaire en Position de Défense face verso, inférieur ou égal au nombre de monstres "Âme du Vainqueur" que vous contrôlez de noms différents. Vous ne pouvez activer qu'1 "Âme du Vainqueur Tourbillon de Poussière" par tour.
+  it: |-
+    Scegli come bersaglio 1 mostro "Sgomina Anima" che controlli; cambia la sua posizione, poi puoi mettere coperti in Posizione di Difesa mostri scoperti controllati dal tuo avversario, fino al numero di mostri "Sgomina Anima" che controlli con nomi diversi. Puoi attivare solo 1 "Sgomina Anima Diavolo di Sabbia" per turno.
+  pt: |-
+    Escolha 1 monstro "Alma Aniquiladora" que você controla; mude sua posição de batalha e, depois, você pode colocar monstros com a face para cima que seu oponente controla com a face para baixo em Posição de Defesa, até o número de monstros "Alma Aniquiladora" que você controla com nomes diferentes. Você só pode ativar 1 "Redemoinho da Alma Aniquiladora" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドの「ＶＳ」モンスター１体を対象として発動できる。そのモンスターの表示形式を変更する。その後、自分フィールドの「ＶＳ」モンスターの種類の数まで、相手フィールドの表側表示モンスターを選んで裏側守備表示にできる。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신 필드의 "VS(뱅키시 소울)" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터의 표시 형식을 변경한다. 그 후, 자신 필드의 "VS(뱅키시 소울)" 몬스터 종류의 수까지, 상대 필드의 앞면 표시 몬스터를 고르고 뒷면 수비 표시로 할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡１回合仅可发动１张。
+    ①：以自己场上的１只“对击斗魂”怪兽为对象可以发动。变更该怪兽的表示形式。然后，可将对手场上的表侧表示怪兽改成里侧守备表示，数量最多为自己场上的“对击斗魂”怪兽的种类数量。
+card_type: Spell
+property: Quick-Play
+series:
+- Vanquish Soul
+images:
+- index: 1
+  image: VanquishSoulDustDevil-WISU-EN-SR-1E.png
+sets:
+  en:
+  - set_number: WISU-EN024
+    set_name: Wild Survivors
+    rarities:
+    - Super Rare
+  de:
+  - set_number: WISU-DE024
+    set_name: Wild Survivors
+    rarities:
+    - Super Rare
+  es:
+  - set_number: WISU-SP024
+    set_name: Wild Survivors
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: WISU-FR024
+    set_name: Wild Survivors
+    rarities:
+    - Super Rare
+  it:
+  - set_number: WISU-IT024
+    set_name: Wild Survivors
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: WISU-PT024
+    set_name: Wild Survivors
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: DBWS-JP024
+    set_name: 'Deck-Build Pack: Wild Survivors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: DBWS-KR024
+    set_name: 'Deck-Build Pack: Wild Survivors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DUNE-SC113
+    set_name: Duelist Nexus
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 806109
+master_duel_rarity: SR

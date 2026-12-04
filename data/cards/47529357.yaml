@@ -1,0 +1,141 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6546
+password: 47529357
+name:
+  en: Mist Body
+  de: Nebelkörper
+  es: Cuerpo de Niebla
+  fr: Corps Brumeux
+  it: Corpo di Nebbia
+  pt: Corpo de Névoa
+  ja: ミスト・ボディ
+  ja_romaji: Misuto Bodi
+  ko: 미스트 바디
+  ko_rr:
+  zh-TW: 霧影之身
+  zh-CN: 雾影之身
+text:
+  en: |-
+    The equipped monster cannot be destroyed by battle.
+  de: |-
+    Das ausgerüstete Monster kann nicht durch Kampf zerstört werden. (Führe die Schadensberechnung normal durch.)
+  es: |-
+    Un monstruo equipado con esta carta no puede ser destruido en batalla. (El cálculo de daño se aplica normalmente.)
+  fr: |-
+    Le monstre équipé ne peut pas être détruit au combat (le calcul des dommages s'applique normalement).
+  it: |-
+    Il mostro equipaggiato non può venire distrutto in battaglia. (Il calcolo dei danni viene applicato normalmente.)
+  pt:
+  ja: |-
+    装備モンスターは戦闘では破壊されない。
+  ko: |-
+    이 카드를 장착하고 있는 한, 장착 몬스터는 전투에 의해서는 파괴되지 않는다(데미지 계산은 적용한다).
+  zh-TW:
+  zh-CN: |-
+    装备怪兽不会被战斗破坏。
+card_type: Spell
+property: Equip
+images:
+- index: 1
+  image: MistBody-SDSC-EN-C-UE.png
+sets:
+  en:
+  - set_number: GLD1-EN036
+    set_name: Gold Series
+    rarities:
+    - Common
+  - set_number: SDSC-EN022
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: MDP2-EN005
+    set_name: McDonald's Promotional Cards 2
+    rarities:
+    - Rare
+  - set_number: 26DE-ENH03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  - set_number: MDP2-EN005
+    set_name: McDonald's Promotional Cards 2
+    rarities:
+    - Rare
+  de:
+  - set_number: GLD1-DE036
+    set_name: Gold Series
+    rarities:
+    - Common
+  - set_number: SDSC-DE022
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: 26DE-DEH03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  es:
+  - set_number: GLD1-SP036
+    set_name: Gold Series
+    rarities:
+    - Common
+  - set_number: SDSC-SP022
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: 26DE-SPH03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: MDP2-FR005
+    set_name: McDonald's Promotional Cards 2
+    rarities:
+    - Rare
+  - set_number: GLD1-FR036
+    set_name: Gold Series
+    rarities:
+    - Common
+  - set_number: SDSC-FR022
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: 26DE-FRH03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  it:
+  - set_number: GLD1-IT036
+    set_name: Gold Series
+    rarities:
+    - Common
+  - set_number: SDSC-IT022
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: 26DE-ITH03
+    set_name: Demo Progression Sets 2026
+    rarities:
+    - Common
+  ja:
+  - set_number: PP9-JP010
+    set_name: Premium Pack 9
+    rarities:
+    - Secret Rare
+  - set_number: SD16-JP024
+    set_name: 'Structure Deck: Lord of Magician'
+    rarities:
+    - Common
+  ko:
+  - set_number: PP02-KR017
+    set_name: Premium Pack Vol.2
+    rarities:
+    - Ultra Rare
+  - set_number: SD16-KR024
+    set_name: 'Structure Deck: Lord of Magician'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16791
+master_duel_rarity: R

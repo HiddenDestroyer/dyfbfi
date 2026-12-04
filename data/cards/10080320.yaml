@@ -1,0 +1,112 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6823
+password: 10080320
+name:
+  en: Jurassic World
+  de: Jurassische Welt
+  es: Mundo Jurásico
+  fr: Monde Jurassique
+  it: Mondo Giurassico
+  pt: Mundo Jurássico
+  ja: ジュラシックワールド
+  ja_romaji: Jurashikku Wārudo
+  ko: 쥐라기 월드
+  ko_rr:
+  zh-TW: 侏羅紀世界
+  zh-CN: 侏罗纪世界
+text:
+  en: |-
+    All Dinosaur monsters on the field gain 300 ATK/DEF.
+  de: |-
+    Alle Monster vom Typ Dinosaurier erhalten 300 ATK und DEF.
+  es: |-
+    Todos los monstruos de Tipo Dinosaurio ganan 300 ATK y DEF.
+  fr: |-
+    Tous les monstres de Type Dinosaure gagnent 300 ATK/DEF.
+  it: |-
+    Tutti i mostri di Tipo Dinosauro guadagnano 300 ATK e DEF.
+  pt: |-
+    Todos os monstros do Tipo Dinossauro ganham 300 de ATK e DEF.
+  ja: |-
+    フィールド上に表側表示で存在する恐竜族モンスターは攻撃力と守備力が３００ポイントアップする。
+  ko: |-
+    필드 위에 앞면 표시로 존재하는 공룡족 몬스터는 공격력과 수비력을 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    场上表侧表示存在的恐龙族怪兽攻击力和守备力上升300。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: JurassicWorld-SGX4-NA-C-1E.png
+sets:
+  en:
+  - set_number: SD09-EN019
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-EN163
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: SGX4-ENC15
+    set_name: 'Speed Duel GX: Midterm Destruction'
+    rarities:
+    - Common
+  de:
+  - set_number: SD09-DE019
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-DE163
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: SD09-SP019
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-SP163
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: SD09-FR019
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-FR163
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: SD09-IT019
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-IT163
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT163
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  ja:
+  - set_number: SD09-JP019
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  ko:
+  - set_number: SD09-KR019
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 8983
+master_duel_rarity: N

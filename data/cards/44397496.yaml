@@ -1,0 +1,201 @@
+konami_id: 11898
+password: 44397496
+name:
+  en: Red-Eyes Spirit
+  de: Rotäugiger Geist
+  es: Espíritu de los Ojos Rojos
+  fr: Esprit des Yeux Rouges
+  it: Spirito Occhi Rossi
+  pt: Espírito de Olhos Vermelhos
+  ja: レッドアイズ・スピリッツ
+  ja_romaji: Reddoaizu Supirittsu
+  ko: 붉은 눈 스피릿
+  ko_rr:
+  zh-TW: 真紅眼靈魂
+  zh-CN: 真红眼灵魂
+text:
+  en: |-
+    Target 1 "Red-Eyes" monster in your GY; Special Summon it.
+  de: |-
+    Wähle 1 „Rotäugig“-Monster in deinem Friedhof; beschwöre es als Spezialbeschwörung.
+  es: |-
+    Selecciona 1 monstruo "Ojos Rojos" en tu Cementerio; Invócalo de Modo Especial.
+  fr: |-
+    Ciblez 1 monstre "Yeux Rouges" dans votre Cimetière ; Invoquez-le Spécialement.
+  it: |-
+    Scegli come bersaglio 1 mostro "Occhi Rossi" nel tuo Cimitero; Evocalo Specialmente.
+  pt: |-
+    Escolha 1 monstro "Olhos Vermelhos" no seu Cemitério; Invoque-o por Invocação-Especial.
+  ja: |-
+    ①：自分の墓地の「レッドアイズ」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。
+  ko: |-
+    ①: 자신 묘지의 "붉은 눈" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己墓地1只「真红眼」怪兽为对象才能发动。那只怪兽特殊召唤。
+card_type: Trap
+property: Normal
+series:
+- Red-Eyes
+images:
+- index: 1
+  image: RedEyesSpirit-SGX3-EN-C-1E.png
+sets:
+  en:
+  - set_number: DRL2-EN020
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: LDK2-ENJ35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SS02-ENB19
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: DLCS-EN071
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX3-ENB19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  de:
+  - set_number: DRL2-DE020
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: LDK2-DEJ35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SS02-DEB19
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: DLCS-DE071
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX3-DEB19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  es:
+  - set_number: DRL2-SP020
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: LDK2-SPJ35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SS02-SPB19
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: DLCS-SP071
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX3-SPB19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  fr:
+  - set_number: DRL2-FR020
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: LDK2-FRJ35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SS02-FRB19
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: DLCS-FR071
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX3-FRB19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  it:
+  - set_number: DRL2-IT020
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: LDK2-ITJ35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SS02-ITB19
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: DLCS-IT071
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX3-ITB19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  pt:
+  - set_number: DRL2-PT020
+    set_name: Dragons of Legend 2
+    rarities:
+    - Super Rare
+  - set_number: LDK2-PTJ35
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SS02-PTB19
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: DLCS-PT071
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX3-PTB19
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  ja:
+  - set_number: CPD1-JP020
+    set_name: 'Collectors Pack: Duelist of Destiny Version'
+    rarities:
+    - Rare
+  - set_number: 22YJ-JPY01
+    set_name: Red-Eyes Duel Set
+    rarities:
+    - Secret Rare
+  - set_number: QCCP-JP118
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  ko:
+  - set_number: CPD1-KR020
+    set_name: 'Collectors Pack: Duelist of Destiny Version'
+    rarities:
+    - Rare
+  - set_number: QCCP-KR118
+    set_name: Quarter Century Chronicle side:Pride
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 352726
+master_duel_rarity: R

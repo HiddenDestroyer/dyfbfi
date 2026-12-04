@@ -1,0 +1,80 @@
+konami_id: 7327
+password: 57384901
+name:
+  en: Interdimensional Warp
+  de: Interdimensionale Verzerrung
+  es: Distorsión Interdimensional
+  fr: Trou Interdimensionnel
+  it: Spostamento Interdimensionale
+  pt: Deformação Interdimensional
+  ja: <ruby>亜<rt>あ</rt></ruby><ruby>空<rt>くう</rt></ruby><ruby>間<rt>かん</rt></ruby>ジャンプ<ruby>装<rt>そう</rt></ruby><ruby>置<rt>ち</rt></ruby>
+  ja_romaji: Akūkan Janpu Sōchi
+  ko: 아공간 점프 장치
+  ko_rr:
+  zh-TW: 亞空間跳躍裝置
+  zh-CN: 亚空间跳跃装置
+text:
+  en: |-
+    Select a monster you control and a monster with an A-Counter(s) your opponent controls. Switch control of those monsters.
+  de: |-
+    Wähle ein Monster, das du kontrollierst, und ein Monster mit einer oder mehreren A-Zählmarken, das dein Gegner kontrolliert. Vertausche die Kontrolle über diese Monster.
+  es: |-
+    Selecciona 1 monstruo que tú controles y un monstruo con "Contadores A" que controle tu adversario. Intercambia el control de esos monstruos.
+  fr: |-
+    Sélectionnez un monstre que vous contrôlez et un monstre avec un ou plusieurs Compteurs-A contrôlé par votre adversaire. Échangez le contrôle de ces monstres.
+  it: |-
+    Scegli un mostro che controlli e un mostro con uno o più Segnalini-A controllato dall'avversario. Scambia il controllo di questi due mostri.
+  pt:
+  ja: |-
+    自分フィールド上モンスター１体と、相手フィールド上のＡカウンターが乗ったモンスター１体のコントロールを入れ替える。
+  ko: |-
+    자신 필드 위 몬스터 1장과 상대 필드 위의 A 카운터가 얹혀진 몬스터 1장의 컨트롤을 맞바꾼다.
+  zh-TW:
+  zh-CN: |-
+    自己场上1只怪兽和对方场上有Ａ指示物放置的1只怪兽的控制权交换。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: InterdimensionalWarp-GLAS-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: GLAS-EN078
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  de:
+  - set_number: GLAS-DE078
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  es:
+  - set_number: GLAS-SP078
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  fr:
+  - set_number: GLAS-FR078
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  it:
+  - set_number: GLAS-IT078
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ja:
+  - set_number: GLAS-JP078
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ko:
+  - set_number: GLAS-KR078
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 505255
+master_duel_rarity: N

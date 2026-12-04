@@ -1,0 +1,154 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 16257
+password: 26237713
+name:
+  en: Pendulum Treasure
+  de: Pendelschatz
+  es: Tesoro del Péndulo
+  fr: Trésor Pendule
+  it: Tesoro Pendulum
+  pt: Tesouro Pêndulo
+  ja: ペンデュラム・トレジャー
+  ja_romaji: Pendyuramu Torejā
+  ko: 펜듈럼 트레져
+  ko_rr: Pendyulleom Teurejyeo
+  zh-TW: 鐘擺 寶藏
+  zh-CN: 灵摆宝藏
+text:
+  en: |-
+    Add 1 Pendulum Monster from your Deck to your Extra Deck face-up. You can only activate 1 "Pendulum Treasure" per turn.
+  de: |-
+    Füge deinem Extra Deck 1 Pendelmonster von deinem Deck offen hinzu. Du kannst nur 1 „Pendelschatz“ pro Spielzug aktivieren.
+  es: |-
+    Añade a tu Deck Extra, boca arriba, 1 Monstruo de Péndulo en tu Deck. Sólo puedes activar 1 "Tesoro del Péndulo" por turno.
+  fr: |-
+    Ajoutez face recto 1 Monstre Pendule depuis votre Deck à votre Extra Deck. Vous ne pouvez activer qu'1 "Trésor Pendule" par tour.
+  it: |-
+    Aggiungi 1 Mostro Pendulum dal tuo Deck al tuo Extra Deck scoperto. Puoi attivare solo 1 "Tesoro Pendulum" per turno.
+  pt: |-
+    Adicione 1 Monstro Pêndulo do seu Deck ao seu Deck Adicional com a face para cima. Você só pode ativar 1 "Tesouro Pêndulo" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：デッキからＰモンスター１体をＥＸデッキに表側で加える。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 덱에서 펜듈럼 몬스터 1장을 엑스트라 덱에 앞면으로 넣는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：从牌组将1只灵摆怪兽以表侧加入额外牌组。
+card_type: Spell
+property: Normal
+series:
+- Pendulum
+images:
+- index: 1
+  image: PendulumTreasure-UP01-EN-C-LE.png
+sets:
+  en:
+  - set_number: DAMA-EN068
+    set_name: Dawn of Majesty
+    rarities:
+    - Super Rare
+  - set_number: MP22-EN165
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Rare
+  - set_number: UP01-EN046
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  de:
+  - set_number: DAMA-DE068
+    set_name: Dawn of Majesty
+    rarities:
+    - Super Rare
+  - set_number: MP22-DE165
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Rare
+  - set_number: UP01-DE046
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  es:
+  - set_number: DAMA-SP068
+    set_name: Dawn of Majesty
+    rarities:
+    - Super Rare
+  - set_number: MP22-SP165
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Rare
+  - set_number: UP01-SP046
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  fr:
+  - set_number: DAMA-FR068
+    set_name: Dawn of Majesty
+    rarities:
+    - Super Rare
+  - set_number: MP22-FR165
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Rare
+  - set_number: UP01-FR046
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  it:
+  - set_number: DAMA-IT068
+    set_name: Dawn of Majesty
+    rarities:
+    - Super Rare
+  - set_number: MP22-IT165
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Rare
+  - set_number: UP01-IT046
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  pt:
+  - set_number: DAMA-PT068
+    set_name: Dawn of Majesty
+    rarities:
+    - Super Rare
+  - set_number: MP22-PT165
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Rare
+  - set_number: UP01-PT046
+    set_name: Ultimate Tournament Pack 1
+    rarities:
+    - Common
+  ja:
+  - set_number: DAMA-JP068
+    set_name: Dawn of Majesty
+    rarities:
+    - Rare
+  - set_number: 25WP-JP404
+    set_name: Winner's Pack 2025 Vol.4
+    rarities:
+    - Ultra Parallel Rare
+  ko:
+  - set_number: DAMA-KR068
+    set_name: Dawn of Majesty
+    rarities:
+    - Rare
+  - set_number: AE25-KR022
+    set_name: Advanced Event Pack 2026 Vol.2 Version 1
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP6-SC097
+    set_name: Mega Pack 06
+    rarities:
+    - Common
+  - set_number: 26SP-SC103
+    set_name: Tournament Pack 2026 Vol.1 (Simplified Chinese)
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 716194
+master_duel_rarity: SR

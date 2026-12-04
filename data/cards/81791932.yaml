@@ -1,0 +1,80 @@
+konami_id: 7165
+password: 81791932
+name:
+  en: Snake Whistle
+  de: Schlangenpfeife
+  es: Silbato de Serpiente
+  fr: Sifflet des Serpents
+  it: Sibilo del Serpente
+  pt: Sibilar de Serpente
+  ja: スネーク・ホイッスル
+  ja_romaji: Sunēku Hoissuru
+  ko: 스네이크 휘슬
+  ko_rr:
+  zh-TW: 蛇哨
+  zh-CN: 蛇哨
+text:
+  en: |-
+    Activate only when a Reptile-Type monster you control is destroyed. Special Summon 1 Level 4 or lower Reptile-Type monster from your Deck.
+  de: |-
+    Aktiviere diese Karte nur, wenn ein Monster vom Typ Reptil, das du kontrollierst, zerstört wird. Beschwöre 1 Monster der Stufe 4 oder niedriger vom Typ Reptil als Spezialbeschwörung von deinem Deck.
+  es: |-
+    Activa esta carta sólo cuando un monstruo de Tipo Reptil que tú controles sea destruido. Invoca de Modo Especial de tu Deck 1 monstruo de Tipo Reptil de Nivel 4 o menor.
+  fr: |-
+    Activable uniquement lorsqu'un monstre de Type Reptile que vous contrôlez est détruit. Invoquez Spécialement 1 monstre de Type Reptile de Niveau 4 ou moins depuis votre Deck.
+  it: |-
+    Attiva solo quando un mostro di Tipo Rettile che controlli è distrutto. Evoca tramite Evocazione Speciale 1 mostro di Tipo Rettile di Livello 4 o inferiore dal tuo Deck.
+  pt:
+  ja: |-
+    自分フィールド上に存在する爬虫類族モンスターが破壊された時に発動する事ができる。自分のデッキからレベル４以下の爬虫類族モンスター１体を自分フィールド上に特殊召喚する。
+  ko: |-
+    자신 필드 위에 존재하는 파충류족 몬스터가 파괴되었을 때 발동할 수 있다. 자신의 덱에서 레벨 4 이하의 파충류족 몬스터 1장을 자신 필드 위에 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上存在的爬虫类族怪兽被破坏时才能发动。从自己卡组把1只4星以下的爬虫类族怪兽在自己场上特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SnakeWhistle-TAEV-EN-C-1E.jpg
+sets:
+  en:
+  - set_number: TAEV-EN066
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  de:
+  - set_number: TAEV-DE066
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  es:
+  - set_number: TAEV-SP066
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  fr:
+  - set_number: TAEV-FR066
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  it:
+  - set_number: TAEV-IT066
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  ja:
+  - set_number: TAEV-JP066
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  ko:
+  - set_number: TAEV-KR066
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 21157
+master_duel_rarity: N

@@ -1,0 +1,320 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4838
+password: 51482758
+name:
+  en: Remove Trap
+  de: Falle entfernen
+  es: Trampa de Eliminación
+  fr: Piège Supprimé
+  it: Rimuovi Trappola
+  pt: Remover Armadilha
+  ja: <ruby>罠<rt>わな</rt></ruby>はずし
+  ja_romaji: Wanahazushi
+  ko: 함정 해제
+  ko_rr:
+  zh-TW: 拆陷阱
+  zh-CN: 拆陷阱
+text:
+  en: |-
+    Target 1 face-up Trap on the field; destroy it.
+  de: |-
+    Wähle 1 offene Fallenkarte auf dem Spielfeld und zerstöre sie.
+  es: |-
+    Destruye 1 Carta de Trampa boca arriba en el campo.
+  fr: |-
+    Détruit 1 Carte Piège face recto sur le Terrain.
+  it: |-
+    Distruggi 1 Carta Trappola scoperta sul Terreno.
+  pt: |-
+    Destrói 1 Card de Armadilha que está no Campo com a face para cima.
+  ja: |-
+    表側表示でフィールド上に存在する罠カードを１枚選択して破壊する。
+  ko: |-
+    앞면 표시로 필드 위에 존재하는 함정 카드를 1장 선택하여 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    选择表侧表示在场上存在的1张陷阱卡破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: RemoveTrap-SBC2-NA-C-1E.png
+sets:
+  en:
+  - set_number: SYE-033
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: LOB-EN060
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-EN060
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-060
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SDY-048
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-048
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDJ-034
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-034
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SBC2-END17
+    set_name: 'Speed Duel: Battle City Finals'
+    rarities:
+    - Common
+  - set_number: LOB-E048
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SDY-E044
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-E044
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: LOB-A060
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SDK-A048
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDY-A048
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  de:
+  - set_number: LOB-G048
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SDY-G044
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-G044
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDJ-G034
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-G034
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-DE033
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: LOB-DE060
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S060
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: BIY-S048
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: BIK-S048
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: BIJ-S034
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: BIP-S034
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-SP033
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: LOB-SP060
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F048
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: DDY-F044
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DDK-F044
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: DDJ-F034
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DDP-F034
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-FR033
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: LOB-FR060
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C060
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: DDY-C048
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DDK-C048
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  it:
+  - set_number: LDD-I048
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: MIY-I044
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: MIK-I044
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: MIJ-I034
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: MIP-I034
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-IT033
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: LOB-IT060
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P060
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: DIY-P048
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: DIK-P048
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: DIJ-P034
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: DIP-P034
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-PT033
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+  - set_number: LOB-PT060
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: 'Starter Box: Theatrical Release'
+    rarities:
+    - Common
+  - set_number: ''
+    set_name: Starter Box
+    rarities:
+    - Common
+  - set_number: ''
+    set_name: EX Starter Box
+    rarities:
+    - Common
+  - set_number: LB-59
+    set_name: Legend of Blue Eyes White Dragon (Japanese)
+    rarities:
+    - Common
+  - set_number: EX-46
+    set_name: EX-R Starter Box
+    rarities:
+    - Common
+  - set_number: DL2-041
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  - set_number: SY2-034
+    set_name: 'Structure Deck: Yugi Volume 2'
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K060
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: SDY-K048
+    set_name: 'Starter Deck: Yugi'
+    rarities:
+    - Common
+  - set_number: SDK-K048
+    set_name: 'Starter Deck: Kaiba'
+    rarities:
+    - Common
+  - set_number: SDJ-KR034
+    set_name: 'Starter Deck: Joey'
+    rarities:
+    - Common
+  - set_number: SDP-KR034
+    set_name: 'Starter Deck: Pegasus'
+    rarities:
+    - Common
+  - set_number: SYE-KR033
+    set_name: 'Starter Deck: Yugi Evolution'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 506619
+master_duel_rarity: N

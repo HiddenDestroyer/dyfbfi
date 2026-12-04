@@ -1,0 +1,170 @@
+konami_id: 7127
+password: 7153114
+name:
+  en: Field Barrier
+  de: Feld-Barriere
+  es: Barrera del Campo
+  fr: Barrière de Terrain
+  it: Barriera Terreno
+  pt: Barreira de Campo
+  ja: フィールドバリア
+  ja_romaji: Fīrudo Baria
+  ko: 필드 베리어
+  ko_rr:
+  zh-TW: 場地屏障
+  zh-CN: 场地屏障
+text:
+  en: |-
+    Field Spells on the field cannot be destroyed. Neither player can activate a new Field Spell Card. You can only control 1 "Field Barrier".
+  de: |-
+    Spielfeldzauber auf dem Spielfeld können nicht zerstört werden. Kein Spieler kann eine neue Spielfeldzauberkarte aktivieren. Du kannst nur 1 „Feld-Barriere“ kontrollieren.
+  es: |-
+    Las Mágicas de Campo en el Campo no pueden ser destruidas. Ningún jugador puede activar una Carta Mágica de Campo nueva. Sólo puedes controlar 1 "Barrera del Campo".
+  fr: |-
+    Les Magies de Terrain sur le Terrain ne peuvent pas être détruites. Aucun joueur ne peut activer de nouvelles Cartes Magie de Terrain. Vous ne pouvez contrôler qu'1 "Barrière de Terrain".
+  it: |-
+    Le Magie Terreno sul Terreno non possono essere distrutte. Nessun giocatore può attivare una nuova Carta Magia Terreno. Puoi controllare solo 1 "Barriera Terreno".
+  pt: |-
+    Magias de Campo no campo não podem ser destruídas. Nenhum duelista pode ativar um novo Card de Magia de Campo. Você só pode controlar 1 "Barreira de Campo".
+  ja: |-
+    このカードがフィールド上に存在する限り、お互いにフィールド魔法カードを破壊できず、フィールド魔法カードの発動もできない。「フィールドバリア」は自分フィールド上に１枚しか表側表示で存在できない。
+  ko: |-
+    이 카드가 필드 위에 존재하는 한, 서로 필드 마법 카드를 파괴할 수 없으며, 필드 마법 카드의 발동도 할 수 없다. "필드 베리어"는 자신 필드 위에 1장밖에 앞면 표시로 존재할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    只要这张卡在场上存在，双方不能把场地魔法卡破坏，也不能作场地魔法卡的发动。「场地防护罩」在自己场上只能有1张表侧表示存在。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: FieldBarrier-SDSA-EN-C-1E.png
+sets:
+  en:
+  - set_number: FOTB-EN042
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: SDZW-EN028
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSC-EN034
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSA-EN031
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  de:
+  - set_number: FOTB-DE042
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: SDZW-DE028
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSC-DE034
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSA-DE031
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  es:
+  - set_number: FOTB-SP042
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: SDZW-SP028
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSC-SP034
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSA-SP031
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  fr:
+  - set_number: FOTB-FR042
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: SDZW-FR028
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSC-FR034
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSA-FR031
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  it:
+  - set_number: FOTB-IT042
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: SDZW-IT028
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSC-IT034
+    set_name: Spellcaster's Command Structure Deck
+    rarities:
+    - Common
+  - set_number: SDSA-IT031
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  pt:
+  - set_number: SDSA-PT031
+    set_name: 'Structure Deck: Sacred Beasts'
+    rarities:
+    - Common
+  ja:
+  - set_number: FOTB-JP042
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-JP020
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: SD15-JP029
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: DE01-JP148
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: FOTB-KR042
+    set_name: Force of the Breaker
+    rarities:
+    - Common
+  - set_number: DP07-KR020
+    set_name: 'Duelist Pack: Jesse Anderson'
+    rarities:
+    - Common
+  - set_number: SD15-KR029
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: PC02-KR071
+    set_name: Precious Pack Volume 2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 505982
+master_duel_rarity: SR

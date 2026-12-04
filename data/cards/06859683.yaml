@@ -1,0 +1,109 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6623
+password: 6859683
+name:
+  en: Success Probability 0%
+  de: Siegeswahrscheinlichkeit 0%
+  es: Probabilidad de Éxito 0%
+  fr: 'Probabilité de Succès : 0%'
+  it: Probabilità di Successo 0%
+  pt: Probabilidade de Sucesso 0%
+  ja: <ruby>成<rt>せい</rt></ruby><ruby>功<rt>こう</rt></ruby><ruby>確<rt>かく</rt></ruby><ruby>率<rt>りつ</rt></ruby>０％
+  ja_romaji: Seikō Kakuritsu Zero Pāsento
+  ko: 성공확률 0%
+  ko_rr:
+  zh-TW: 成功機率０％
+  zh-CN: 成功概率０%
+text:
+  en: |-
+    Send 2 random Fusion Monsters from your opponent's Extra Deck to the Graveyard.
+  de: |-
+    Lege 2 zufällige Fusionsmonster vom Extra Deck deines Gegners auf den Friedhof.
+  es: |-
+    Manda 2 Monstruos de Fusión al azar del Deck Extra de tu adversario a su Cementerio.
+  fr: |-
+    Envoyez 2 Monstres de Fusion choisis au hasard depuis l'Extra Deck de votre adversaire au Cimetière.
+  it: |-
+    Manda 2 Mostri Fusione a caso dall'Extra Deck del tuo avversario al Cimitero.
+  pt:
+  ja: |-
+    相手の融合デッキから融合モンスター２体をランダムに墓地に送る。
+  ko: |-
+    상대의 융합 덱에서 융합 몬스터 2장을 무작위로 묘지로 보낸다.
+  zh-TW:
+  zh-CN: |-
+    从对方的融合卡组把2只融合怪兽随机送去墓地。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: SuccessProbability0-EE04-JP-C.jpg
+  illustration: SuccessProbability0-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: SuccessProbability0-LCGX-EN-C-UE.png
+  illustration: SuccessProbability0-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: SOI-EN057
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  - set_number: LCGX-EN261
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: DR04-EN177
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: SOI-DE057
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  - set_number: LCGX-DE261
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  es:
+  - set_number: SOI-SP057
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  fr:
+  - set_number: SOI-FR057
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  it:
+  - set_number: SOI-IT057
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  - set_number: LCGX-IT261
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  ja:
+  - set_number: SOI-JP057
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  - set_number: EE04-JP177
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: SOI-KR057
+    set_name: Shadow of Infinity
+    rarities:
+    - Common
+  - set_number: HGP4-KR177
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10443
+master_duel_rarity: R

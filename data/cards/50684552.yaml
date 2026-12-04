@@ -1,0 +1,107 @@
+konami_id: 6749
+password: 50684552
+name:
+  en: Wonder Garage
+  de: Wunderwerkstatt
+  es: Garaje Maravilloso
+  fr: Garage Miracle
+  it: Garage delle Meraviglie
+  pt: Garagem das Maravilhas
+  ja: ワンダーガレージ
+  ja_romaji: Wandāgarēji
+  ko: 신비한 차고
+  ko_rr:
+  zh-TW: 神奇車庫
+  zh-CN: 神奇车库
+text:
+  en: |-
+    When this Set card is destroyed and sent to the GY: You can Special Summon 1 Level 4 or lower Machine "roid" monster from your hand.
+  de: |-
+    Wenn diese verdeckte Karte zerstört und auf den Friedhof gelegt wird, kannst du von deiner Hand ein Monster vom Typ Maschine der Stufe 4 oder niedriger, dessen Kartenname „roid“ enthält, als Spezialbeschwörung beschwören.
+  es: |-
+    Cuando esta carta boca abajo es destruida y mandada al Cementerio, puedes Invocar mediante una Invocación Especial de tu mano 1 monstruo de Tipo Máquina de Nivel 4 o menor que incluya "roid" en su nombre.
+  fr: |-
+    Lorsque cette carte Posée est détruite et envoyée au Cimetière : vous pouvez Invoquer Spécialement 1 monstre "roid" Machine de max. Niveau 4 depuis votre main.
+  it: |-
+    Quando questa carta coperta viene distrutta e mandata al Cimitero puoi Evocare tramite Evocazione Speciale dalla tua mano 1 mostro di Livello 4 o inferiore di Tipo Macchina e che include "roid" nel suo nome.
+  pt: |-
+    Quando este card Baixado for destruído e enviado para o Cemitério: você pode Invocar por Invocação-Especial 1 monstro Máquina "roide" de Nível 4 ou menos da sua mão.
+  ja: |-
+    セットされたこのカードが破壊され墓地へ送られた時、手札からレベル４以下の「ロイド」と名のついた機械族モンスター１体を特殊召喚する事ができる。
+  ko: |-
+    세트된 이 카드가 파괴되어 묘지로 보내졌을 때, 패에서 레벨 4 이하의 "로이드"라는 이름이 붙은 기계족 몬스터 1장을 특수 소환할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    盖放的这张卡被破坏送去墓地时，可以从手卡把1只4星以下的名字带有「机人」的机械族怪兽特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: WonderGarage-SGX2-EN-C-1E.png
+sets:
+  en:
+  - set_number: POTD-EN055
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SGX2-ENB19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  de:
+  - set_number: POTD-DE055
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SGX2-DEB19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  es:
+  - set_number: POTD-SP055
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SGX2-SPB19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  fr:
+  - set_number: POTD-FR055
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SGX2-FRB19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  it:
+  - set_number: POTD-IT055
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  - set_number: SGX2-ITB19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  pt:
+  - set_number: SGX2-PTB19
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  ja:
+  - set_number: POTD-JP055
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+  ko:
+  - set_number: POTD-KR055
+    set_name: Power of the Duelist
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 14583
+master_duel_rarity: N

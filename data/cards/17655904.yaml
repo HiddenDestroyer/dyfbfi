@@ -1,0 +1,407 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5979
+password: 17655904
+name:
+  en: Burst Stream of Destruction
+  de: Drachenodem der Zerstörung
+  es: Rayo Explosivo de Destrucción
+  fr: Flot Rugissant de Destruction
+  it: Soffio Esplosivo di Distruzione
+  pt: Raio Explosivo de Destruição
+  ja: <ruby>滅<rt>ほろ</rt></ruby>びの<ruby>爆裂疾風弾<rt>バーストストリーム</rt></ruby>
+  ja_romaji: Horobi no Bāsuto Sutorīmu
+  ko: 멸망의 폭렬질풍탄
+  ko_rr:
+  zh-TW: 毀滅的爆裂疾風彈
+  zh-CN: 毁灭的爆裂疾风弹
+text:
+  en: |-
+    If you control "Blue-Eyes White Dragon": Destroy all monsters your opponent controls. "Blue-Eyes White Dragon" you control cannot attack the turn you activate this card.
+  de: |-
+    Falls du „Blauäugiger w. Drache“ kontrollierst: Zerstöre alle Monster, die dein Gegner kontrolliert. „Blauäugiger w. Drache“, den du kontrollierst, kann nicht in dem Spielzug angreifen, in dem du diese Karte aktivierst.
+  es: |-
+    Si controlas "Dragón Blanco de Ojos Azules": destruye todos los monstruos que controle tu adversario. Los "Dragón Blanco de Ojos Azules" que controles no pueden atacar el turno en que activas esta carta.
+  fr: |-
+    Si vous contrôlez "Dragon Blanc aux Yeux Bleus" : détruisez tous les monstres contrôlés par votre adversaire. "Dragon Blanc aux Yeux Bleus" que vous contrôlez ne peut pas attaquer le tour où vous activez cette carte.
+  it: |-
+    Se controlli "Drago Bianco Occhi Blu": distruggi tutti i mostri controllati dal tuo avversario. I "Drago Bianco Occhi Blu" che controlli non possono attaccare nel turno in cui attivi questa carta.
+  pt: |-
+    Se você controlar "Dragão Branco de Olhos Azuis": destrua todos os monstros que seu oponente controla. "Dragão Branco de Olhos Azuis" que você controla não pode atacar no turno em que você ativar este card.
+  ja: |-
+    このカードを発動するターン、自分は「青眼の白龍」で攻撃できない。①：自分フィールドに「青眼の白龍」が存在する場合に発動できる。相手フィールドのモンスターを全て破壊する。
+  ko: |-
+    이 카드를 발동하는 턴에, 자신은 "푸른 눈의 백룡"으로 공격할 수 없다. ①: 자신 필드에 "푸른 눈의 백룡"이 존재할 경우에 발동할 수 있다. 상대 필드의 몬스터를 전부 파괴한다.
+  zh-TW: |-
+    若是我方场上存在「青眼白龍」的情形可以发动。破坏对手场上的全部怪兽。发动此卡的回合，「青眼白龍」不可以进行攻击。
+  zh-CN: |-
+    发动此卡的回合中，自己的“青眼白龙”不可攻击。①：自己场上存在“青眼白龙”的情况下可以发动。将对手场上的怪兽全部破坏。
+card_type: Spell
+property: Normal
+series:
+- Signature move
+images:
+- index: 1
+  image: BurstStreamofDestruction-SDWD-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR2-EN150
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Super Rare
+  - set_number: SDDC-EN025
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDBE-EN021
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-EN036
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: LDK2-ENK19
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-EN022
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-EN025
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SS02-ENA13
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LDS2-EN021
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDWD-EN024
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  - set_number: AST-038
+    set_name: Ancient Sanctuary
+    rarities:
+    - Ultra Rare
+  - set_number: DTP1-EN013
+    set_name: Duel Terminal - Preview Wave 1
+    rarities:
+    - Duel Terminal Rare Parallel Rare
+  - set_number: DTP1-EN013
+    set_name: Duel Terminal - Preview Wave 2
+    rarities:
+    - Duel Terminal Rare Parallel Rare
+  - set_number: DT01-EN039
+    set_name: Duel Terminal 1
+    rarities:
+    - Duel Terminal Rare Parallel Rare
+  de:
+  - set_number: AST-DE038
+    set_name: Ancient Sanctuary
+    rarities:
+    - Ultra Rare
+  - set_number: DR2-DE150
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Super Rare
+  - set_number: SDDC-DE025
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDBE-DE021
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-DE036
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: LDK2-DEK19
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-DE022
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-DE025
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SS02-DEA13
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LDS2-DE021
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDWD-DE024
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP038
+    set_name: Ancient Sanctuary
+    rarities:
+    - Ultra Rare
+  - set_number: DR2-SP150
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Super Rare
+  - set_number: SDDC-SP025
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDBE-SP021
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-SP036
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: LDK2-SPK19
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-SP022
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-SP025
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SS02-SPA13
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LDS2-SP021
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDWD-SP024
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR038
+    set_name: Ancient Sanctuary
+    rarities:
+    - Ultra Rare
+  - set_number: DR2-FR150
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Super Rare
+  - set_number: SDDC-FR025
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDBE-FR021
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-FR036
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: LDK2-FRK19
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-FR022
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-FR025
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SS02-FRA13
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LDS2-FR021
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDWD-FR024
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT038
+    set_name: Ancient Sanctuary
+    rarities:
+    - Ultra Rare
+  - set_number: DR2-IT150
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Super Rare
+  - set_number: SDDC-IT025
+    set_name: Dragons Collide Structure Deck
+    rarities:
+    - Common
+  - set_number: SDBE-IT021
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-IT036
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: LDK2-ITK19
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-IT022
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-IT025
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SS02-ITA13
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LDS2-IT021
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDWD-IT024
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT038
+    set_name: Ancient Sanctuary
+    rarities:
+    - Ultra Rare
+  - set_number: SDBE-PT021
+    set_name: Saga of Blue-Eyes White Dragon Structure Deck
+    rarities:
+    - Common
+  - set_number: YSKR-PT036
+    set_name: 'Starter Deck: Kaiba Reloaded'
+    rarities:
+    - Common
+  - set_number: LDK2-PTK19
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: SDKS-PT022
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LCKC-PT025
+    set_name: Legendary Collection Kaiba Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SS02-PTA13
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Common
+  - set_number: LDS2-PT021
+    set_name: 'Legendary Duelists: Season 2'
+    rarities:
+    - Common
+  - set_number: SDWD-PT024
+    set_name: 'Structure Deck: Blue-Eyes White Destiny'
+    rarities:
+    - Common
+  ja:
+  - set_number: 308-038
+    set_name: The Sanctuary in the Sky (set)
+    rarities:
+    - Super Rare
+  - set_number: EE2-JP150
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Super Rare
+  - set_number: DT01-JP039
+    set_name: Duel Terminal - Synchro Awakening!!
+    rarities:
+    - Duel Terminal Rare Parallel Rare
+  - set_number: SD22-JP024
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  - set_number: SD25-JP022
+    set_name: "Structure Deck: The Blue-Eyed Dragon's Thundering Descent"
+    rarities:
+    - Common
+  - set_number: SDKS-JP022
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: LG02-JP011
+    set_name: 'Yu-Gi-Oh! Duel Links Legend Deck Guide: Yami Yugi VS Seto Kaiba promotional cards'
+    rarities:
+    - Common
+  - set_number: SD47-JP024
+    set_name: 'Structure Deck: Advent of the Eyes of Blue'
+    rarities:
+    - Common
+  - set_number: YAC1-JP051
+    set_name: Original Artwork Collection
+    rarities:
+    - Super Rare
+    - Secret Rare
+    - Ultimate Rare
+  ko:
+  - set_number: AST-KR038
+    set_name: Ancient Sanctuary
+    rarities:
+    - Ultra Rare
+  - set_number: HGP2-KR150
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Super Rare
+  - set_number: ESP3-KR034
+    set_name: Expansion Pack Vol.3
+    rarities:
+    - Rare
+  - set_number: SD22-KR024
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+  - set_number: SD25-KR022
+    set_name: "Structure Deck: The Blue-Eyed Dragon's Thundering Descent"
+    rarities:
+    - Common
+  - set_number: SDKS-KR022
+    set_name: 'Structure Deck: Seto Kaiba'
+    rarities:
+    - Common
+  - set_number: SD47-KR024
+    set_name: 'Structure Deck: Advent of the Eyes of Blue'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SD25-TC022
+    set_name: "Structure Deck: The Blue-Eyed Dragon's Thundering Descent"
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD25-SC022
+    set_name: "Structure Deck: The Blue-Eyed Dragon's Thundering Descent"
+    rarities:
+    - Common
+  - set_number: SD47-SC024
+    set_name: 'Structure Deck: Advent of the Eyes of Blue'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 504795
+master_duel_rarity: N

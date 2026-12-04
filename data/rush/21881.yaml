@@ -1,0 +1,67 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 21881
+name:
+  en: Bluefin Oath
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ブルーフィン・オース
+  ja_romaji: Burūfin Ōsu
+  ko: 블루핀 오스
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    During a turn you have not Special Summoned a monster.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分がモンスターを特殊召喚していないターンに発動できる。
+  ko: |-
+    자신이 몬스터를 특수 소환하고 있지 않은 턴에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Ritual Summon "Tide-Ride Bluefin" by sending face-up monsters whose total Levels equal 4 or more from your field to the Graveyard as material (cannot use additional monsters as material).
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    レベルの合計が４以上になるように、自分フィールドの表側表示モンスターを素材として墓地へ送り、「タイドライド・ブルーフィン」をリチュアル召喚する（余分にモンスターを素材にできない）。
+  ko: |-
+    레벨의 합계가 4 이상이 되도록, 자신 필드의 앞면 표시 몬스터를 소재로서 묘지로 보내고, "타이드라이드 블루핀"을 리추얼 소환한다(여분의 몬스터를 소재로 할 수 없다).
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Ritual
+images:
+- index: 1
+  image: BluefinOath-RDAP01-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/AP01-JP085
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/AP01-KR085
+    set_name: "Advance Pack: Devil's Ceremony"
+    rarities:
+    - Super Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1133805

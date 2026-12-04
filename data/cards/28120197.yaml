@@ -1,0 +1,84 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6642
+password: 28120197
+name:
+  en: Canyon
+  de: Canyon
+  es: Cañón
+  fr: Canyon
+  it: Canyon
+  pt: Desfiladeiro
+  ja: <ruby>断<rt>だん</rt></ruby><ruby>層<rt>そう</rt></ruby><ruby>地<rt>ち</rt></ruby><ruby>帯<rt>たい</rt></ruby>
+  ja_romaji: Dansōchitai
+  ko: 단층지대
+  ko_rr:
+  zh-TW: 斷層地帶
+  zh-CN: 断层地带
+text:
+  en: |-
+    If a Rock-Type monster in Defense Position is attacked, double any Battle Damage to the controller of the attacking monster.
+  de: |-
+    Falls ein Monster vom Typ Fels in Verteidigungsposition angegriffen wird, verdoppele allen Kampfschaden, den der Beherrscher des angreifenden Monsters erhält.
+  es: |-
+    Si un monstruo de Tipo Roca en Posición de Defensa es atacado, dobla el daño de batalla que recibe el controlador del monstruo atacante.
+  fr: |-
+    Si un monstre de Type Rocher en Position de Défense est attaqué, doublez tous les dommages de combat que le contrôleur du monstre attaquant reçoit.
+  it: |-
+    Se un mostro di Tipo Roccia viene attaccato, raddoppia qualsiasi danno da combattimento che il controllore del mostro attaccante riceve.
+  pt:
+  ja: |-
+    守備表示の岩石族モンスターが攻撃され、攻撃モンスターのコントローラーが戦闘ダメージを受ける場合、その戦闘ダメージは倍になる。
+  ko: |-
+    수비 표시의 암석족 몬스터가 공격받아, 공격 몬스터의 컨트롤러가 전투 데미지를 받을 경우, 그 전투 데미지는 배가 된다.
+  zh-TW:
+  zh-CN: |-
+    守备表示的岩石族怪兽被攻击，攻击怪兽的控制者受到战斗伤害的场合，那个战斗伤害变成2倍。
+card_type: Spell
+property: Field
+images:
+- index: 1
+  image: Canyon-SD7-EN-C-UE.png
+sets:
+  en:
+  - set_number: SD7-EN016
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  de:
+  - set_number: SD7-DE016
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  fr:
+  - set_number: SD7-FR016
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  it:
+  - set_number: SD7-IT016
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  ja:
+  - set_number: SD7-JP016
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: TP21-JP009
+    set_name: Tournament Pack 2012 Vol.1
+    rarities:
+    - Common
+  ko:
+  - set_number: SD7-KR016
+    set_name: 'Structure Deck: Invincible Fortress'
+    rarities:
+    - Common
+  - set_number: TP14-KR009
+    set_name: Tournament Pack 2012 Vol.14
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 2949
+master_duel_rarity: R

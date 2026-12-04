@@ -1,0 +1,302 @@
+konami_id: 5276
+password: 33550694
+name:
+  en: Fusion Gate
+  de: Fusionstor
+  es: Puerta de Fusión
+  fr: Portail de Fusion
+  it: Cancello della Fusione
+  pt: Portal de Fusão
+  ja: フュージョン・ゲート
+  ja_romaji: Fyūjon Gēto
+  ko: 퓨전 게이트
+  ko_rr: Pyujeon Geiteu
+  zh-TW: 結合之門
+  zh-CN: 结合之门
+text:
+  en: |-
+    During the Main Phase: The turn player can Fusion Summon 1 Fusion Monster from their Extra Deck, by banishing Fusion Materials mentioned on it from their hand or field.
+  de: |-
+    Während der Main Phase: Der Zugspieler kann 1 Fusionsmonster als Fusionsbeschwörung von seinem Extra Deck beschwören, indem er das auf ihm erwähnte Fusionsmaterial von seiner Hand oder Spielfeldseite verbannt.
+  es: |-
+    Durante la Main Phase: el jugador en turno puede Invocar por Fusión 1 Monstruo de Fusión desde su Deck Extra, desterrando de su mano o Campo los Materiales de Fusión mencionados en él.
+  fr: |-
+    Durant la Main Phase : le joueur du tour peut Invoquer par Fusion 1 Monstre Fusion depuis son Extra Deck, en bannissant les Matériels Fusion mentionnés sur celui-ci depuis sa main ou Terrain.
+  it: |-
+    Durante la Main Phase: il giocatore di turno può Evocare tramite Fusione 1 Mostro Fusione dal suo Extra Deck, bandendo i Materiali da Fusione menzionati su di esso dalla sua mano o Terreno.
+  pt: |-
+    Durante a Fase Principal: o duelista do turno pode Invocar por Invocação-Fusão 1 Monstro de Fusão do Deck Adicional dele, banindo as Matérias de Fusão mencionadas nele da sua mão ou do campo.
+  ja: |-
+    ①：お互いのプレイヤーは、自分メインフェイズに発動できる。自分の手札・フィールドから、融合モンスターカードによって決められた融合素材モンスターを除外し、その融合モンスター１体をＥＸデッキから融合召喚する。
+  ko: |-
+    ①: 양쪽 플레이어는, 자신 메인 페이즈에 발동할 수 있다. 자신의 패 / 필드에서, 융합 몬스터 카드에 기재된 융합 소재 몬스터를 제외하고, 그 융합 몬스터 1장을 엑스트라 덱에서 융합 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：双方玩家可在自己的主要阶段发动。从自己的手牌・场上，将由融合怪兽卡决定的融合素材怪兽除外，从额外牌组将１只该融合怪兽融合召唤。
+card_type: Spell
+property: Field
+series:
+- Fusion
+images:
+- index: 1
+  image: FusionGate-SDAZ-EN-C-1E.png
+sets:
+  en:
+  - set_number: LON-EN098
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  - set_number: HL1-EN005
+    set_name: Hobby League 1 participation cards C
+    rarities:
+    - Common
+  - set_number: DB2-EN030
+    set_name: Dark Beginning 2
+    rarities:
+    - Rare
+  - set_number: DL11-EN016
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: TU06-EN012
+    set_name: 'Turbo Pack: Booster Six'
+    rarities:
+    - Common
+  - set_number: LCYW-EN268
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: FUEN-EN050
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: SS02-ENV02
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-EN024
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: SDAZ-EN024
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  - set_number: LON-098
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  - set_number: LON-E098
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  de:
+  - set_number: LON-G098
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  - set_number: DB2-DE030
+    set_name: Dark Beginning 2
+    rarities:
+    - Rare
+  - set_number: DL11-DE016
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: TU06-DE012
+    set_name: 'Turbo Pack: Booster Six'
+    rarities:
+    - Common
+  - set_number: LCYW-DE268
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: FUEN-DE050
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: SS02-DEV02
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-DE024
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: SDAZ-DE024
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP030
+    set_name: Dark Beginning 2
+    rarities:
+    - Rare
+  - set_number: DL11-SP016
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: TU06-SP012
+    set_name: 'Turbo Pack: Booster Six'
+    rarities:
+    - Common
+  - set_number: LCYW-SP268
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: FUEN-SP050
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: SS02-SPV02
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-SP024
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: SDAZ-SP024
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  fr:
+  - set_number: LDC-F098
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  - set_number: DB2-FR030
+    set_name: Dark Beginning 2
+    rarities:
+    - Rare
+  - set_number: DL11-FR016
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: TU06-FR012
+    set_name: 'Turbo Pack: Booster Six'
+    rarities:
+    - Common
+  - set_number: LCYW-FR268
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: FUEN-FR050
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: SS02-FRV02
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-FR024
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: SDAZ-FR024
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  it:
+  - set_number: LDI-I098
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Short Print
+  - set_number: DB2-IT030
+    set_name: Dark Beginning 2
+    rarities:
+    - Rare
+  - set_number: DL11-IT016
+    set_name: Duelist League 2 participation cards
+    rarities:
+    - Rare
+  - set_number: TU06-IT012
+    set_name: 'Turbo Pack: Booster Six'
+    rarities:
+    - Common
+  - set_number: LCYW-IT268
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Super Rare
+  - set_number: FUEN-IT050
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: SS02-ITV02
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-IT024
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: SDAZ-IT024
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  pt:
+  - set_number: FUEN-PT050
+    set_name: Fusion Enforcers
+    rarities:
+    - Super Rare
+  - set_number: SS02-PTV02
+    set_name: 'Speed Duel Starter Decks: Duelists of Tomorrow'
+    rarities:
+    - Ultra Rare
+  - set_number: STP3-PT024
+    set_name: Speed Duel Tournament Pack 3
+    rarities:
+    - Common
+  - set_number: SDAZ-PT024
+    set_name: 'Structure Deck: Albaz Strike'
+    rarities:
+    - Common
+  ja:
+  - set_number: LN-47
+    set_name: Labyrinth of Nightmare (Japanese)
+    rarities:
+    - Common
+  - set_number: DL3-130
+    set_name: Duelist Legacy Volume.3
+    rarities:
+    - Rare
+  - set_number: SY2-049
+    set_name: 'Structure Deck: Yugi Volume 2'
+    rarities:
+    - Common
+  - set_number: BE2-JP030
+    set_name: Beginner's Edition 2
+    rarities:
+    - Rare
+  - set_number: BE02-JP027
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: SD43-JP024
+    set_name: 'Structure Deck: Alba Strike'
+    rarities:
+    - Common
+  ko:
+  - set_number: LON-KR098
+    set_name: Labyrinth of Nightmare
+    rarities:
+    - Common
+  - set_number: BP2-KR030
+    set_name: Beginner's Edition 2
+    rarities:
+    - Rare
+  - set_number: SD43-KR024
+    set_name: 'Structure Deck: Alba Strike'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD43-SC024
+    set_name: 'Structure Deck: Alba Strike'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 86
+master_duel_rarity: SR

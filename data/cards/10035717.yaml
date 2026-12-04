@@ -1,0 +1,170 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5981
+password: 10035717
+name:
+  en: Weapon Change
+  de: Waffenwechsel
+  es: Cambio de Arma
+  fr: Changement d'Arme
+  it: Cambio-Arma
+  pt: Mudança de Arma
+  ja: ウェポンチェンジ
+  ja_romaji: Wepon Chenji
+  ko: 웨폰 체인지
+  ko_rr:
+  zh-TW: 武器交換
+  zh-CN: 武器交换
+text:
+  en: |-
+    Once during each of your Standby Phases: You can pay 700 LP, then target 1 Warrior or Machine monster you control; switch the current ATK and DEF of that target until the end of your opponent's next turn.
+  de: |-
+    Du kannst einmal in deinem Spielzug während deiner Standby Phase 700 Life Points zahlen, um den Effekt dieser Karte zu aktivieren. Tausche die ATK und DEF eines Monsters vom Typ Krieger oder Maschine auf deiner Spielfeldseite bis zum Ende des nächsten Spielzugs deines Gegners. Wenn diese Karte zerstört wird, wird dieser Effekt annulliert.
+  es: |-
+    Puedes pagar 700 Life Points sólo una vez por turno durante tu Standby Phase para activar el efecto de esta carta. Intercambia el ATK y la DEF de 1 monstruo de Tipo Guerrero o de Tipo Máquina en tu Campo hasta el final de la próxima End Phase de tu adversario. Cuando esta carta es destruida, el efecto es negado.
+  fr: |-
+    Une fois uniquement durant chacune de vos Standby Phases, Vous pouvez payer 700 Life Points pour activer l'effet de cette carte. Echangez l'ATK et la DEF d'1 monstre de Type Guerrier ou Machine sur votre Terrain jusqu'à la fin du prochain tour de votre adversaire. Lorsque cette carte est détruite, l'effet est annulé.
+  it: |-
+    Una volta durante ogni tua Standby Phase, puoi pagare 700 Life Points per attivare l'effetto di questa carta. Scambia ATK e DEF di 1 mostro di Tipo Guerriero o Macchina sul tuo Terreno, fino alla fine del prossimo turno del tuo avversario. Quando questa carta viene distrutta, l'effetto è annullato.
+  pt: |-
+    Você pode pagar 700 Life Points, apenas uma vez por turno, durante a sua Standby Phase, para activar o efeito deste card. Troque o ATK e o DEF de 1 monstro do Tipo Guerreiro ou do Tipo Máquina no seu Campo, até ao final da próxima End Phase do seu adversário. Quando este card é destruído, o efeito é anulado.
+  ja: |-
+    １ターンに１度だけ自分のスタンバイフェイズに７００ライフポイントを払って発動する事ができる。自分フィールド上の戦士族か機械族モンスター１体の攻撃力と守備力を次の相手のエンドフェイズ終了時まで入れ替える。このカードが破壊された時、その効果は無効になる。
+  ko: |-
+    1턴에 1번만 자신의 스텐바이 페이즈에 700 라이프 포인트를 지불하고 발동할 수 있다. 자신 필드 위의 전사족이나 기계족 몬스터 1장의 공격력과 수비력을 다음 상대의 엔드 페이즈 종료시까지 맞바꾼다. 이 카드가 파괴되었을 때, 그 효과는 무효가 된다.
+  zh-TW:
+  zh-CN: |-
+    1回合只有1次在自己的准备阶段支付700基本分才能发动。自己场上1只战士族或机械族怪兽的攻击力和守备力直到下次的对方的结束阶段结束时交换。这张卡破坏时，那个效果无效。
+card_type: Spell
+property: Continuous
+series:
+- Change
+images:
+- index: 1
+  image: WeaponChange-SGX2-EN-C-1E.png
+sets:
+  en:
+  - set_number: DR2-EN153
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SD10-EN028
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SGX2-ENB14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: AST-041
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  de:
+  - set_number: AST-DE041
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-DE153
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SD10-DE028
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SGX2-DEB14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  es:
+  - set_number: AST-SP041
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-SP153
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SD10-SP028
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SGX2-SPB14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  fr:
+  - set_number: AST-FR041
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-FR153
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SD10-FR028
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SGX2-FRB14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  it:
+  - set_number: AST-IT041
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: DR2-IT153
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: SD10-IT028
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  - set_number: SGX2-ITB14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  pt:
+  - set_number: AST-PT041
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: SGX2-PTB14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  ja:
+  - set_number: 308-041
+    set_name: The Sanctuary in the Sky (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP153
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD10-JP028
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+  ko:
+  - set_number: AST-KR041
+    set_name: Ancient Sanctuary
+    rarities:
+    - Common
+  - set_number: HGP2-KR153
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: SD10-KR028
+    set_name: 'Structure Deck: Machine Re-Volt'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 18193
+master_duel_rarity: N

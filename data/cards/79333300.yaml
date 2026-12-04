@@ -1,0 +1,195 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6442
+password: 79333300
+name:
+  en: Spiritual Wind Art - Miyabi
+  de: Spiritistische Windkunst - Miyabi
+  es: Arte Espiritual del Viento - Miyabi
+  fr: Miyabi, Artiste du Vent Spirituel
+  it: Arte Spirituale del Vento - Miyabi
+  pt: Miyabi - Arte Espiritual do Vento
+  ja: <ruby>風<rt>ふう</rt></ruby><ruby>霊<rt>れい</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>－「<ruby>雅<rt>みやび</rt></ruby>」
+  ja_romaji: Fūreijutsu - "Miyabi"
+  ko: 풍령술－「아」
+  ko_rr: Pungnyeongsul - "A"
+  zh-TW: 風靈術－「雅」
+  zh-CN: 风灵术－「雅」
+text:
+  en: |-
+    Tribute 1 WIND monster, then target 1 card your opponent controls; place that opponent's card on the bottom of the Deck.
+  de: |-
+    Biete 1 WIND Monster als Tribut an und wähle dann 1 Karte, die dein Gegner kontrolliert; lege die Karte des Gegners unters Deck.
+  es: |-
+    Sacrifica 1 monstruo de VIENTO, y después selecciona 1 carta que controle tu adversario; pon esa carta del adversario en el fondo del Deck.
+  fr: |-
+    Sacrifiez 1 monstre VENT, puis ciblez 1 carte contrôlée par votre adversaire ; placez la carte de l'adversaire au-dessous du Deck.
+  it: |-
+    Offri come Tributo 1 mostro VENTO, poi scegli come bersaglio 1 carta controllata dal tuo avversario; metti quella carta dell'avversario in fondo al Deck.
+  pt: |-
+    Ofereça 1 monstro de VENTO como Tributo e, depois, escolha 1 card que seu oponente controla; coloque esse card do oponente no fundo do Deck.
+  ja: |-
+    ①：自分フィールドの風属性モンスター１体をリリースし、相手フィールドのカード１枚を対象として発動できる。その相手のカードをデッキの一番下に戻す。
+  ko: |-
+    ①: 자신 필드의 바람 속성 몬스터 1장을 릴리스하고, 상대 필드의 카드 1장을 대상으로 하여 발동할 수 있다. 그 상대의 카드를 주인의 덱 맨 아래로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    ①：解放自己场上的1只风属性怪兽，以对手场上的1张卡为对象可以发动。将该对手的卡放回持有者牌组的最下面。
+card_type: Trap
+property: Normal
+series:
+- Spiritual Art
+- Spiritual Wind Art
+images:
+- index: 1
+  image: SpiritualWindArtMiyabi-SDCH-EN-C-1E.png
+sets:
+  en:
+  - set_number: CRV-EN053
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: SDDL-EN038
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: AP07-EN024
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: SDCH-EN033
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  - set_number: DR04-EN053
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: CRV-DE053
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: SDDL-DE038
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: AP07-DE024
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: SDCH-DE033
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  es:
+  - set_number: CRV-SP053
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: SDDL-SP038
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: AP07-SP024
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: SDCH-SP033
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  fr:
+  - set_number: CRV-FR053
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: SDDL-FR038
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: AP07-FR024
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: SDCH-FR033
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  it:
+  - set_number: CRV-IT053
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: SDDL-IT038
+    set_name: Dragunity Legion Structure Deck
+    rarities:
+    - Common
+  - set_number: AP07-IT024
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: SDCH-IT033
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  pt:
+  - set_number: CRV-PT053
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: AP07-PT024
+    set_name: Astral Pack Seven
+    rarities:
+    - Common
+  - set_number: SDCH-PT033
+    set_name: 'Structure Deck: Spirit Charmers'
+    rarities:
+    - Common
+  ja:
+  - set_number: CRV-JP053
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: EE04-JP053
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  - set_number: SD19-JP037
+    set_name: 'Structure Deck: Dragunity Drive'
+    rarities:
+    - Common
+  - set_number: SD39-JP036
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+  - set_number: TDS1-JP036
+    set_name: 'Structure Deck: Masters of the Spiritual Arts - The Legend of Duelist Quarter Century Edition'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: CRV-KR053
+    set_name: Cybernetic Revolution
+    rarities:
+    - Common
+  - set_number: HGP4-KR053
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  - set_number: SD19-KR037
+    set_name: 'Structure Deck: Dragunity Drive'
+    rarities:
+    - Common
+  - set_number: SD39-KR036
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD39-SC036
+    set_name: 'Structure Deck: Masters of the Spiritual Arts'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 16926
+master_duel_rarity: R

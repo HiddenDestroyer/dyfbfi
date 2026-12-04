@@ -1,0 +1,128 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5616
+password: 91781589
+name:
+  en: Thunder of Ruler
+  de: Donner des Herrschers
+  es: Trueno del Señor
+  fr: Tonnerre du Maître
+  it: Tuono del Sovrano
+  pt: Trovão do Senhor
+  ja: <ruby>覇<rt>は</rt></ruby><ruby>者<rt>しゃ</rt></ruby>の<ruby>一<rt>いっ</rt></ruby><ruby>括<rt>かつ</rt></ruby>
+  ja_romaji: Hasha no Ikkatsu
+  ko: 지배자의 일괄
+  ko_rr:
+  zh-TW: 霸者的獨攬
+  zh-CN: 霸者的横扫
+text:
+  en: |-
+    During your opponent's Standby Phase: You can activate this card; there is no Battle Phase this turn.
+  de: |-
+    Während der Standby Phase deines Gegners: Du kannst diese Karte aktivieren; in diesem Spielzug gibt es keine Battle Phase.
+  es: |-
+    Durante la Standby Phase de tu adversario: puedes activar esta carta; este turno no hay Battle Phase.
+  fr: |-
+    Durant la Standby Phase de votre adversaire : vous pouvez activer cette carte ; il n'y a pas de Battle Phase ce tour.
+  it: |-
+    Durante la Standby Phase del tuo avversario: puoi attivare questa carta; in questo turno non c'è nessuna Battle Phase.
+  pt: |-
+    Durante a Fase de Apoio do seu oponente: você pode ativar este card; não há Fase de Batalha neste turno.
+  ja: |-
+    相手スタンバイフェイズで発動する事ができる。発動ターン相手はバトルフェイズを行う事ができない。
+  ko: |-
+    상대 스텐바이 페이즈에 발동할 수 있다. 발동 턴, 상대는 배틀 페이즈를 실행할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：在对手的准备阶段可以发动。此回合，对手无法进行战斗阶段。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: ThunderofRuler-AP01-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR1-EN097
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: AP01-EN023
+    set_name: Astral Pack One
+    rarities:
+    - Common
+  - set_number: MFC-042
+    set_name: Magician's Force
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE097
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: AP01-DE023
+    set_name: Astral Pack One
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP097
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: AP01-SP023
+    set_name: Astral Pack One
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR097
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: AP01-FR023
+    set_name: Astral Pack One
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT097
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: AP01-IT023
+    set_name: Astral Pack One
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT097
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: AP01-PT023
+    set_name: Astral Pack One
+    rarities:
+    - Common
+  ja:
+  - set_number: 302-042
+    set_name: Advent of Union
+    rarities:
+    - Common
+  - set_number: EE1-JP097
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR042
+    set_name: Magician's Force
+    rarities:
+    - Common
+  - set_number: HGP1-KR097
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 26SP-SC220
+    set_name: Tournament Pack 2026 Vol.2 (Simplified Chinese)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 8943
+master_duel_rarity: N

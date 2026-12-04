@@ -1,0 +1,144 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5391
+password: 36562627
+name:
+  en: Second Coin Toss
+  de: Erneuter Münzwurf
+  es: Segundo Lanzamiento de Moneda
+  fr: Deuxième Pile ou Face
+  it: Secondo Lancio della Moneta
+  pt: Segundo Atirar de Moeda
+  ja: セカンド・チャンス
+  ja_romaji: Sekando Chansu
+  ko: 세컨드 찬스
+  ko_rr:
+  zh-TW: 第二次機會
+  zh-CN: 第二次机会
+text:
+  en: |-
+    When a coin toss is performed, you can choose to redo the coin toss. (If the toss involved multiple coin flips, redo all of them.) You can only use the effect of "Second Coin Toss" once per turn.
+  de: |-
+    Wenn ein Münzwurf durchgeführt wird, kannst du bestimmen, dass der Münzwurf wiederholt wird. (Falls der Wurf aus dem Werfen mehrerer Münzen besteht, werden alle Würfe wiederholt.) Du kannst den Effekt von „Erneuter Münzwurf“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Cuando se realiza un lanzamiento de monedas, puedes elegir hacerlo de nuevo. (Si el lanzamiento involucró múltiples lanzamientos, vuelves a hacer todos). Sólo puedes usar el efecto de "Segundo Lanzamiento de Moneda" una vez por turno.
+  fr: |-
+    Lorsqu'un lancer de pièce est effectué, vous pouvez choisir de le relancer. (Si plusieurs lancers étaient impliqués, refaites-les tous.) Vous ne pouvez utiliser l'effet de "Deuxième Pile ou Face" qu'une fois par tour.
+  it: |-
+    Quando viene effettuato un lancio di moneta, puoi scegliere di rifare il lancio. (Se il lancio comprendeva diversi lanci di monete, rifalli tutti.) Puoi utilizzare l'effetto di "Secondo Lancio della Moneta" una sola volta per turno.
+  pt: |-
+    Quando um desafio de moedas for realizado, você pode decidir refazer o desafio. (Se esse desafio envolvia vários lances de moeda, refaça todos.) Você só pode usar o efeito de "Segundo Atirar de Moeda" uma vez por turno.
+  ja: |-
+    このカード名の①の効果は１ターンに１度しか適用できない。①：自分がコイントスを行う効果を適用する際に、コイントスを最初からやり直す事ができる。
+  ko: |-
+    이 카드가 필드 위에 존재하는 한, 자신이 코인 토스를 실행하는 효과를 1턴에 1번만 무효로 하여, 코인 토스를 다시 할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的①效果１回合仅可适用１次。①：自己掷硬币的效果适用之际，可从最开始重新掷硬币。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: SecondCoinToss-LCJW-EN-C-1E.png
+sets:
+  en:
+  - set_number: LOD-EN083
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  - set_number: DB2-EN192
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LCJW-EN268
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LOD-083
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  de:
+  - set_number: DB2-DE192
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LCJW-DE268
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  es:
+  - set_number: DB2-SP192
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LCJW-SP268
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  fr:
+  - set_number: DB2-FR192
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LCJW-FR268
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  it:
+  - set_number: DB2-IT192
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: LCJW-IT268
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT268
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  ja:
+  - set_number: MA-35
+    set_name: Mythological Age
+    rarities:
+    - Rare
+  - set_number: DL5-074
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Rare
+  - set_number: SJ2-048
+    set_name: 'Structure Deck: Joey Volume 2'
+    rarities:
+    - Common
+  - set_number: BE2-JP192
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP157
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: 18TP-JP109
+    set_name: Tournament Pack 2018 Vol.1
+    rarities:
+    - Common
+  ko:
+  - set_number: LOD-KR083
+    set_name: Legacy of Darkness
+    rarities:
+    - Rare
+  - set_number: BP2-KR192
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 24SP-SC420
+    set_name: Entry Pack 2024 Vol.4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 10300
+master_duel_rarity: R

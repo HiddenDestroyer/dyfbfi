@@ -1,0 +1,164 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5787
+password: 69313735
+name:
+  en: Checkmate
+  de: Schachmatt
+  es: Jaque Mate
+  fr: Échec et Mat
+  it: Scacco Matto
+  pt: Xeque-Mate
+  ja: ディスカバード・アタック
+  ja_romaji: Disukabādo Atakku
+  ko: 디스커버드 어택
+  ko_rr:
+  zh-TW: 閃擊
+  zh-CN: 闪击
+text:
+  en: |-
+    Tribute 1 "Archfiend" monster, then target 1 "Terrorking Archfiend" you control; it can attack directly this turn.
+  de: |-
+    Biete 1 „Erzunterweltler“-Monster als Tribut an und wähle dann 1 „König des Schreckens, Erzunterweltler“, den du kontrollierst; er kann in diesem Spielzug direkt angreifen.
+  es: |-
+    Sacrifica 1 monstruo "Archidemonio", y después selecciona 1 "Archidemonio Rey del Terror" que controles; éste puede atacar directamente este turno.
+  fr: |-
+    Sacrifiez 1 monstre "Archdémon", puis ciblez 1 "Roi de la Terreur - Archdémon" que vous contrôlez ; ce tour, il peut attaquer directement.
+  it: |-
+    Offri come Tributo 1 mostro "Arcidemone", poi scegli come bersaglio 1 "Arcidemone Re del Terrore" che controlli; esso può attaccare direttamente in questo turno.
+  pt: |-
+    Ofereça 1 monstro "Arquidemônio" como Tributo e, depois, escolha 1 "Rei do Terror Arquidemônio" que você controla; ele pode atacar diretamente neste turno.
+  ja: |-
+    自分フィールド上に存在する「デーモン」という名のついたモンスター１体を生け贄に捧げる。このターン自分フィールド上の「ジェノサイドキングデーモン」１体は相手プレイヤーに直接攻撃をする事ができる。
+  ko: |-
+    자신 필드 위에 존재하는 "데몬"이라는 이름이 붙은 몬스터 1장을 제물로 바친다. 이 턴, 자신 필드 위의 "제노사이드킹 데몬" 1장은 상대 플레이어를 직접 공격할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    把自己场上存在的1只名字带有「恶魔」的怪兽作为祭品。这个回合自己场上的1只「灭绝国王恶魔」可以直接攻击对方玩家。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Checkmate-DCR-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR1-EN251
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-EN089
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: SGX3-ENE15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-EN089
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: DCR-089
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE251
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-DE089
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: SGX3-DEE15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-DE089
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP251
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SGX3-SPE15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-SP089
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR251
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-FR089
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: SGX3-FRE15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-FR089
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT251
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-IT089
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: SGX3-ITE15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-IT089
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT251
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: SGX3-PTE15
+    set_name: 'Speed Duel GX: Duelists of Shadows'
+    rarities:
+    - Common
+  - set_number: DCR-PT089
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 305-036
+    set_name: Threat of the Dark Demon World
+    rarities:
+    - Common
+  - set_number: EE1-JP251
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: DCR-KR089
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: HGP1-KR251
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 11290
+master_duel_rarity: N

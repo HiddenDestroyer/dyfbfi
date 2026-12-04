@@ -1,0 +1,270 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5743
+password: 81510157
+name:
+  en: Soul Taker
+  de: Seelennehmer
+  es: Toma Almas
+  fr: Voleur d'Esprit
+  it: Ruba-Anime
+  pt: Rouba Almas
+  ja: ソウルテイカー
+  ja_romaji: Souru Teikā
+  ko: 소울 테이커
+  ko_rr: Soul Teikeo
+  zh-TW: 靈魂捕獲者
+  zh-CN: 灵魂捕获者
+text:
+  en: |-
+    Target 1 face-up monster your opponent controls; destroy that target, then your opponent gains 1000 LP.
+  de: |-
+    Wähle 1 offenes Monster, das dein Gegner kontrolliert; zerstöre das gewählte Ziel, dann erhält dein Gegner 1000 LP.
+  es: |-
+    Selecciona 1 monstruo boca arriba que controle tu adversario; destruye ese objetivo, y después tu adversario gana 1000 LP.
+  fr: |-
+    Ciblez 1 monstre face recto contrôlé par votre adversaire ; détruisez la cible, puis votre adversaire gagne 1000 LP.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto controllato dal tuo avversario; distruggi quel bersaglio, poi il tuo avversario guadagna 1000 LP.
+  pt: |-
+    Escolha 1 monstro com a face para cima que seu oponente controla; destrua o alvo e, depois, seu oponente ganha 1000 PV.
+  ja: |-
+    ①：相手フィールドの表側表示モンスター１体を対象として発動できる。その相手の表側表示モンスターを破壊する。その後、相手は１０００ＬＰ回復する。
+  ko: |-
+    ①: 상대 필드의 앞면 표시 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 상대의 앞면 표시 몬스터를 파괴한다. 그 후, 상대는 1000 LP 회복한다.
+  zh-TW: |-
+    选择以表侧表示存在于对手场上的1只怪兽并破坏。之后，对手恢复1000点生命点数。
+  zh-CN: |-
+    ①：以对手场上的1只表侧表示怪兽为对象可以发动。将对手的该表侧表示怪兽破坏。然后，对手恢复1000LP。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: SoulTaker-YGLD-EN-C-UE-Reprint.png
+sets:
+  en:
+  - set_number: GLAS-EN092
+    set_name: Gladiator's Assault
+    rarities:
+    - Secret Rare
+  - set_number: SDZW-EN029
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: DL09-EN016
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-EN081
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YSYR-EN036
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: DEM2-EN016
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  - set_number: YGLD-ENB25
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: 26DE-ENA13
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: GLAS-DE092
+    set_name: Gladiator's Assault
+    rarities:
+    - Secret Rare
+  - set_number: SDZW-DE029
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: DL09-DE016
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-DE081
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YSYR-DE036
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: YGLD-DEB25
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DEM2-DE016
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  - set_number: 26DE-DEA13
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: GLAS-SP092
+    set_name: Gladiator's Assault
+    rarities:
+    - Secret Rare
+  - set_number: SDZW-SP029
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: DL09-SP016
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-SP081
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YSYR-SP036
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: YGLD-SPB25
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DEM2-SP016
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  - set_number: 26DE-SPA13
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: GLAS-FR092
+    set_name: Gladiator's Assault
+    rarities:
+    - Secret Rare
+  - set_number: SDZW-FR029
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: DL09-FR016
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-FR081
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YSYR-FR036
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: YGLD-FRB25
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DEM2-FR016
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  - set_number: 26DE-FRA13
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: GLAS-IT092
+    set_name: Gladiator's Assault
+    rarities:
+    - Secret Rare
+  - set_number: SDZW-IT029
+    set_name: Zombie World Structure Deck
+    rarities:
+    - Common
+  - set_number: DL09-IT016
+    set_name: Duelist League 2010 participation cards
+    rarities:
+    - Rare
+  - set_number: LCYW-IT081
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: YSYR-IT036
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: YGLD-ITB25
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DEM2-IT016
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  - set_number: 26DE-ITA13
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: YSYR-PT036
+    set_name: 'Starter Deck: Yugi Reloaded'
+    rarities:
+    - Common
+  - set_number: DEM2-PT016
+    set_name: Demo Deck 2015
+    rarities:
+    - Common
+  - set_number: YGLD-PTB25
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: LE5-003
+    set_name: 'Limited Edition 5: Yugi Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: SD15-JP019
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: 15AY-JPB25
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Common
+  - set_number: SSD2-JP013
+    set_name: Speed Start Deck Synchro Edition
+    rarities:
+    - Common
+  - set_number: DR01-JPA20
+    set_name: Duel Royale Deck Set EX
+    rarities:
+    - Common
+  ko:
+  - set_number: SD15-KR019
+    set_name: 'Structure Deck: Undead World'
+    rarities:
+    - Common
+  - set_number: 15AY-KRB25
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Common
+  - set_number: SSD2-KR013
+    set_name: Speed Start Deck Synchro Edition
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: SP03-TC043
+    set_name: Starter Pack Volume 3
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: ST21-SC029
+    set_name: Starter Deck 2021
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 14288
+master_duel_rarity: R

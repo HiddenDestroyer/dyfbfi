@@ -1,0 +1,116 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 15769
+password: 17427333
+name:
+  en: E.M.R.
+  de: E.M.S.
+  es: C.E.M.
+  fr: F.E.M.
+  it: C.E.M.
+  pt: C.E.M.
+  ja: <ruby>Ｅ．Ｍ．Ｒ．<rt>エレクトロ・マグネティック・レールガン</rt></ruby>
+  ja_romaji: Erekutoro Magunetikku Rērugan
+  ko: <ruby>E.M.R.<rt>엘렉트로 마그네틱 레일건</rt></ruby>
+  ko_rr: Ellekteuro Mageunetik Reilgeon
+  zh-TW: 電磁軌道砲
+  zh-CN: 电磁轨道炮
+text:
+  en: |-
+    Tribute 1 Machine monster, then target 1 card on the field for every 1000 original ATK of the Tributed monster; destroy those cards.
+  de: |-
+    Biete 1 Maschine-Monster als Tribut an und wähle dann für jede 1000 Grund-ATK des als Tribut angebotenen Monsters 1 Karte auf dem Spielfeld; zerstöre jene Karten.
+  es: |-
+    Sacrifica 1 monstruo Máquina, y después selecciona 1 carta en el Campo por cada 1000 ATK original del monstruo Sacrificado; destruye esas cartas.
+  fr: |-
+    Sacrifiez 1 monstre Machine, puis ciblez 1 carte sur le Terrain pour chaque 1000 ATK d'origine du monstre Sacrifié ; détruisez ces cartes.
+  it: |-
+    Offri come Tributo 1 mostro Macchina, poi scegli come bersaglio 1 carta sul Terreno per ogni 1000 di ATK originale del mostro offerto come Tributo; distruggi quelle carte.
+  pt: |-
+    Ofereça como Tributo 1 monstro Máquina e, depois, escolha 1 card no campo para cada 1000 de ATK original do monstro oferecido como Tributo; destrua esses cards.
+  ja: |-
+    ①：自分フィールドの機械族モンスター１体をリリースし、リリースしたモンスターの元々の攻撃力１０００につき１枚まで、フィールドのカードを対象として発動できる。そのカードを破壊する。
+  ko: |-
+    ①: 자신 필드의 기계족 몬스터 1장을 릴리스하고, 릴리스한 몬스터의 원래 공격력 1000 당 1장까지, 필드의 카드를 대상으로 하여 발동할 수 있다. 그 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：解放自己场上的1只机械族怪兽，以场上的卡为对象可以发动，对象数量最多为解放怪兽原本攻击力除以1000的整数位数值。将该卡破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: EMR-MP22-EN-C-1E.png
+sets:
+  en:
+  - set_number: BLVO-EN078
+    set_name: Blazing Vortex
+    rarities:
+    - Super Rare
+  - set_number: MP22-EN043
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  de:
+  - set_number: BLVO-DE078
+    set_name: Blazing Vortex
+    rarities:
+    - Super Rare
+  - set_number: MP22-DE043
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  es:
+  - set_number: BLVO-SP078
+    set_name: Blazing Vortex
+    rarities:
+    - Super Rare
+  - set_number: MP22-SP043
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  fr:
+  - set_number: BLVO-FR078
+    set_name: Blazing Vortex
+    rarities:
+    - Super Rare
+  - set_number: MP22-FR043
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  it:
+  - set_number: BLVO-IT078
+    set_name: Blazing Vortex
+    rarities:
+    - Super Rare
+  - set_number: MP22-IT043
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  pt:
+  - set_number: BLVO-PT078
+    set_name: Blazing Vortex
+    rarities:
+    - Super Rare
+  - set_number: MP22-PT043
+    set_name: 2022 Tin of the Pharaoh's Gods
+    rarities:
+    - Common
+  ja:
+  - set_number: BLVO-JP078
+    set_name: Blazing Vortex
+    rarities:
+    - Common
+  ko:
+  - set_number: BLVO-KR078
+    set_name: Blazing Vortex
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: TM01-SC097
+    set_name: 'Theme Pack: War of Infinite Machine'
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 714747
+master_duel_rarity: R

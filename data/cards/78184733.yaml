@@ -1,0 +1,141 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11401
+password: 78184733
+name:
+  en: Command Performance
+  de: Anordnung des Künstlers
+  es: Representación Excelente
+  fr: Ordre de Représentation
+  it: Comando Artistico
+  pt: Comandar Performance
+  ja: エンタメ・フラッシュ
+  ja_romaji: Entame Furasshu
+  ko: 엔터메 플래시
+  ko_rr:
+  zh-TW: 娛樂閃光
+  zh-CN: 娱乐闪光
+text:
+  en: |-
+    If you control a "Performapal" monster: Change all face-up Attack Position monsters your opponent controls to Defense Position. Monsters changed to Defense Position by this effect cannot change their battle positions until the end of the next turn.
+  de: |-
+    Falls du ein „Künstlerkumpel“-Monster kontrollierst: Ändere alle Monster in offener Angriffsposition, die dein Gegner kontrolliert, in die Verteidigungsposition. Die Kampfpositionen von Monstern, die durch diesen Effekt in die Verteidigungsposition geändert werden, kann bis zum Ende des nächsten Spielzugs nicht geändert werden.
+  es: |-
+    Si controlas un monstruo "Artistamigo": cambia a Posición de Defensa todos los monstruos en Posición de Ataque boca arriba que controle tu adversario. Hasta el final del próximo turno, los monstruos cambiados a Posición de Defensa por este efecto no pueden cambiar sus posiciones de batalla.
+  fr: |-
+    Si vous contrôlez un monstre "Potartiste" : changez tous les monstres en Position d'Attaque face recto contrôlés par votre adversaire en Position de Défense. Jusqu'à la fin du prochain tour, les monstres changés en Position de Défense par cet effet ne peuvent pas changer leur position de combat.
+  it: |-
+    Se controlli un mostro "Artistamico": metti in Posizione di Difesa tutti i mostri scoperti in Posizione di Attacco controllati dal tuo avversario. I mostri messi in Posizione di Difesa da questo effetto non possono cambiare posizione fino alla fine del prossimo turno.
+  pt: |-
+    Se você controlar um monstro "Camarartista": coloque em Posição de Defesa todos os monstros com a face para cima e em Posição de Ataque que seu oponente controla. Os monstros colocados em Posição de Defesa por este efeito não podem mudar suas posições de batalha até o final do próximo turno.
+  ja: |-
+    ①：自分フィールドに「ＥＭ」モンスターが存在する場合に発動できる。相手フィールドの表側攻撃表示モンスターは全て守備表示になり、そのモンスターは次のターンの終了時まで表示形式を変更できない。
+  ko: |-
+    ①: 자신 필드에 "EM(엔터메이트)" 몬스터가 존재할 경우에 발동할 수 있다. 상대 필드의 앞면 공격 표시 몬스터는 전부 수비 표시가 되고, 그 몬스터는 다음 턴의 종료시까지 표시 형식을 변경할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上有「娱乐伙伴」怪兽存在的场合才能发动。对方场上的表侧攻击表示怪兽全部变成守备表示，那些怪兽直到下个回合的结束时不能把表示形式变更。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: CommandPerformance-MP15-EN-C-1E.png
+sets:
+  en:
+  - set_number: NECH-EN069
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-EN046
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-EN178
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: NECH-DE069
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-DE046
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-DE178
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: NECH-SP069
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-SP046
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-SP178
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: NECH-FR069
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-FR046
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-FR178
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: NECH-IT069
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-IT046
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-IT178
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: NECH-PT069
+    set_name: The New Challengers
+    rarities:
+    - Common
+  - set_number: SP15-PT046
+    set_name: Star Pack ARC-V
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: MP15-PT178
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: NECH-JP069
+    set_name: The New Challengers
+    rarities:
+    - Common
+  ko:
+  - set_number: NECH-KR069
+    set_name: The New Challengers
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 354560
+master_duel_rarity: N

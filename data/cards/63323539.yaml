@@ -1,0 +1,96 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6860
+password: 63323539
+name:
+  en: Trojan Blast
+  de: Trojanische Explosion
+  es: Explosión Troyana
+  fr: Explosion Troyenne
+  it: Esplosione Troiana
+  pt: Explosão Troiana
+  ja: トロイボム
+  ja_romaji: Toroibomu
+  ko: 트로이 폭탄
+  ko_rr:
+  zh-TW: 特洛伊炸彈
+  zh-CN: 特洛伊炸弹
+text:
+  en: |-
+    Activate only when an opponent's card effect shifts control of a monster from your side of the field to theirs. Destroy that 1 monster and inflict damage to your opponent equal to its ATK.
+  de: |-
+    Aktiviere nur, wenn durch den Effekt einer Karte deines Gegners die Kontrolle über ein Monster von deiner Spielfeldseite auf seine übergeht. Zerstöre dieses 1 Monster und füge deinem Gegner Schaden in Höhe seiner ATK zu.
+  es: |-
+    Activa esta carta sólo cuando el efecto de una carta de tu adversario cambia el control de un monstruo en tu Campo al suyo. Destruye ese monstruo e inflige daño a tu adversario igual a su ATK.
+  fr: |-
+    Activable uniquement lorsque l'effet d'une carte de l'adversaire passe le contrôle d'un monstre sur votre Terrain au sien. Détruisez ce 1 monstre et infligez des dommages à votre adversaire égaux à son ATK.
+  it: |-
+    Attiva questa carta solo quando l'effetto di una carta dell'avversario cambia il controllo di un mostro dal tuo Terreno al suo. Distruggi quel mostro e infliggi danni al tuo avversario uguale al suo ATK.
+  pt:
+  ja: |-
+    自分フィールド上のモンスターのコントロールが相手のカードの効果によって相手に移った時に発動できる。そのモンスター１体を破壊し、破壊したモンスターの攻撃力分のダメージを相手ライフに与える。
+  ko: |-
+    자신 필드 위 몬스터의 컨트롤이 상대 카드의 효과에 의해서 상대에게 옮겨졌을 때에 발동할 수 있다. 그 몬스터 1장을 파괴하고, 파괴한 몬스터의 공격력만큼의 데미지를 상대 라이프에 준다.
+  zh-TW:
+  zh-CN: |-
+    自己场上的怪兽的控制权因对方的卡的效果移给对方时才能发动。那1只怪兽破坏，给与对方基本分破坏的怪兽的攻击力数值的伤害。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: TrojanBlast-CDIP-EN-SR-1E.jpg
+sets:
+  en:
+  - set_number: CDIP-EN056
+    set_name: Cyberdark Impact
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  de:
+  - set_number: CDIP-DE056
+    set_name: Cyberdark Impact
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  es:
+  - set_number: CDIP-SP056
+    set_name: Cyberdark Impact
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  fr:
+  - set_number: CDIP-FR056
+    set_name: Cyberdark Impact
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  it:
+  - set_number: CDIP-IT056
+    set_name: Cyberdark Impact
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  ja:
+  - set_number: CDIP-JP056
+    set_name: Cyberdark Impact
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DE01-JP071
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Common
+  ko:
+  - set_number: CDIP-KR056
+    set_name: Cyberdark Impact
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: PC01-KR073
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12734
+master_duel_rarity: N

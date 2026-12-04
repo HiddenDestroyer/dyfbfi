@@ -1,0 +1,148 @@
+konami_id: 9781
+password: 32065885
+name:
+  en: Heartfelt Appeal
+  de: Von Herzen kommende Bitte
+  es: Apelación Sentida
+  fr: Appel Chaleureux
+  it: Appello Accorato
+  pt: Apelo Sincero
+  ja: <ruby>痛<rt>つう</rt></ruby><ruby>恨<rt>こん</rt></ruby>の<ruby>訴<rt>うった</rt></ruby>え
+  ja_romaji: Tsūkon no Uttae
+  ko: 통한의 호소
+  ko_rr:
+  zh-TW: 痛恨的控訴
+  zh-CN: 痛恨的控诉
+text:
+  en: |-
+    When you take battle damage from your opponent's direct attack: Take control of the 1 face-up monster your opponent controls with the highest DEF, until your next End Phase. (If it's a tie, you get to choose.) Its effects are negated, also it cannot declare an attack.
+  de: |-
+    Wenn du Kampfschaden durch einen direkten Angriff deines Gegners erhältst: Übernimm bis zu deiner nächsten End Phase die Kontrolle über das 1 offene Monster mit den höchsten DEF, das dein Gegner kontrolliert. (Bei Gleichstand darfst du eins bestimmen.) Seine Effekte werden annulliert und es kann keinen Angriff deklarieren.
+  es: |-
+    Cuando recibes daño de batalla por un ataque directo de tu adversario: toma el control del monstruo boca arriba con DEF más alta que controle tu adversario, hasta tu próxima End Phase. (Si hay más de uno, tú eliges cuál). Sus efectos son negados y no puede declarar ataques.
+  fr: |-
+    Lorsque vous recevez des dommages de combat par une attaque directe de votre adversaire : jusqu'à votre prochaine End Phase, prenez le contrôle du monstre face recto contrôlé par votre adversaire avec la plus haute DEF. (En cas d'égalité, vous choisissez.) Ses effets sont annulés, et aussi, il ne peut pas déclarer d'attaque.
+  it: |-
+    Quando subisci danno da combattimento da un attacco diretto del tuo avversario: prendi il controllo di 1 mostro scoperto controllato dal tuo avversario con il DEF più alto, fino alla tua prossima End Phase. (In caso di parità, scegli tu.) I suoi effetti vengono annullati e inoltre esso non può dichiarare un attacco.
+  pt: |-
+    Quando você sofre dano de batalha de um ataque direto do oponente: até sua próxima Fase Final, assuma o controle do 1 monstro com a face para cima que seu oponente controla com a maior DEF. (Em caso de empate, você pode escolher.) Seus efeitos são negados e ele não pode declarar ataque.
+  ja: |-
+    相手モンスターの直接攻撃によって自分が戦闘ダメージを受けた時に発動できる。相手フィールド上に表側表示で存在する守備力が一番高いモンスター１体のコントロールを次の自分のエンドフェイズ時まで得る。この効果でコントロールを得たモンスターの効果は無効化され、攻撃宣言できない。
+  ko: |-
+    상대 몬스터의 직접 공격에 의해서 자신이 전투 데미지를 받았을 때 발동할 수 있다. 상대 필드 위에 앞면 표시로 존재하는 수비력이 가장 높은 몬스터 1장의 컨트롤을 다음 자신의 엔드 페이즈시까지 얻는다. 이 효과로 컨트롤을 얻은 몬스터의 효과는 무효화되어, 공격 선언을 할 수도 없다.
+  zh-TW:
+  zh-CN: |-
+    对方怪兽的直接攻击让自己受到战斗伤害时才能发动。对方场上表侧表示存在的1只守备力最高的怪兽的控制权直到下次的自己的结束阶段时得到。这个效果得到控制权的怪兽的效果无效化，也不能攻击宣言。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: HeartfeltAppeal-SP13-EN-C-1E.png
+sets:
+  en:
+  - set_number: PHSW-EN063
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: YS12-EN029
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: SP13-EN036
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  de:
+  - set_number: PHSW-DE063
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: YS12-DE029
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: SP13-DE036
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  es:
+  - set_number: PHSW-SP063
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: YS12-SP029
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: SP13-SP036
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  fr:
+  - set_number: PHSW-FR063
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: YS12-FR029
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: SP13-FR036
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  it:
+  - set_number: PHSW-IT063
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: YS12-IT029
+    set_name: 'Starter Deck: Xyz Symphony'
+    rarities:
+    - Common
+  - set_number: SP13-IT036
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  pt:
+  - set_number: SP13-PT036
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  ja:
+  - set_number: PHSW-JP063
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: DP12-JP025
+    set_name: 'Duelist Pack: Yuma'
+    rarities:
+    - Rare
+  - set_number: ST12-JP029
+    set_name: Starter Deck 2012
+    rarities:
+    - Common
+  ko:
+  - set_number: PHSW-KR063
+    set_name: Photon Shockwave
+    rarities:
+    - Common
+  - set_number: DP12-KR025
+    set_name: 'Duelist Pack: Yuma'
+    rarities:
+    - Rare
+  - set_number: ST12-KR029
+    set_name: Starter Deck 2012
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 161855
+master_duel_rarity: N

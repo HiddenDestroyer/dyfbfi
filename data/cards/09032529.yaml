@@ -1,0 +1,115 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12352
+password: 9032529
+name:
+  en: Graceful Tear
+  de: Elegante Träne
+  es: Lágrima Grácil
+  fr: Larme Gracieuse
+  it: Lacrima Graziosa
+  pt: Lágrima Graciosa
+  ja: <ruby>天<rt>てん</rt></ruby><ruby>使<rt>し</rt></ruby>の<ruby>涙<rt>なみだ</rt></ruby>
+  ja_romaji: Tenshi no Namida
+  ko: 천사의 눈물
+  ko_rr:
+  zh-TW: 天使之淚
+  zh-CN: 天使之泪
+text:
+  en: |-
+    Add 1 card from your hand to your opponent's hand, then gain 2000 LP.
+  de: |-
+    Füge der Hand deines Gegners 1 Karte von deiner Hand hinzu, dann erhältst du 2000 LP.
+  es: |-
+    Añade a la mano de tu adversario 1 carta en tu mano, y después gana 2000 LP.
+  fr: |-
+    Ajoutez 1 carte depuis votre main à la main de votre adversaire, puis gagnez 2000 LP.
+  it: |-
+    Aggiungi 1 carta dalla tua mano alla mano del tuo avversario, poi guadagni 2000 LP.
+  pt: |-
+    Adicione 1 card da sua mão à mão do seu oponente e, depois, ganha 2000 PV.
+  ja: |-
+    ①：自分の手札を１枚選んで相手の手札に加える。その後、自分は２０００ＬＰ回復する。
+  ko: |-
+    ①: 자신의 패를 1장 고르고 상대의 패에 넣는다. 그 후, 자신은 2000 LP 회복한다.
+  zh-TW:
+  zh-CN: |-
+    ①：选自己1张手卡加入对方手卡。那之后，自己回复2000基本分。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: GracefulTear-SHVI-JP-NR.png
+  illustration: GracefulTear-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: GracefulTear-MP17-EN-C-1E.png
+  illustration: GracefulTear-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: SHVI-EN080
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-EN045
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: SHVI-DE080
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-DE045
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: SHVI-SP080
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-SP045
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: SHVI-FR080
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-FR045
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: SHVI-IT080
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-IT045
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: SHVI-PT080
+    set_name: Shining Victories
+    rarities:
+    - Short Print
+  - set_number: MP17-PT045
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: SHVI-JP080
+    set_name: Shining Victories
+    rarities:
+    - Normal Rare
+  ko:
+  - set_number: SHVI-KR080
+    set_name: Shining Victories
+    rarities:
+    - Normal Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 399901
+master_duel_rarity: SR

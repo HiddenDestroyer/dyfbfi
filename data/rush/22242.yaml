@@ -1,0 +1,69 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 22242
+name:
+  en: Dark-Piercing Sword
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>闇<rt>やみ</rt></ruby>をかき<ruby>消<rt>け</rt></ruby>す<ruby>剣<rt>つるぎ</rt></ruby>
+  ja_romaji: Yami o Kakikesu Tsurugi
+  ko: 어둠을 없애는 검
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Your opponent has a monster on their field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手フィールドにモンスターがいる場合に発動できる。
+  ko: |-
+    상대 필드에 몬스터가 있을 경우에 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Add 1 Level 4 LIGHT or DARK Attribute monster with 500 ATK/1000 DEF from your Graveyard to your hand. Then, you can change 1 monster on your opponent's field to face-up Defense Position.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分の墓地のモンスター（レベル４／光属性・闇属性／攻撃力５００／守備力１０００）１体を選んで手札に加える。その後、相手フィールドのモンスター１体を選んで表側守備表示にできる。
+  ko: |-
+    자신 묘지의 몬스터(레벨 4 / 빛 속성・어둠 속성 / 공격력 500 / 수비력 1000) 1장을 고르고 패에 넣는다. 그 후, 상대 필드의 몬스터 1장을 고르고 앞면 수비 표시로 할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Black Luster Soldier
+images:
+- index: 1
+  image: DarkPiercingSword-RDORP3-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/ORP3-JP041
+    set_name: Over Rush Pack 3
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/ORP3-KR041
+    set_name: Over Rush Pack 3
+    rarities:
+    - Super Rare
+    - Secret Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1146140

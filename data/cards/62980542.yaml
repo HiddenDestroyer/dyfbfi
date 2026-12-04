@@ -1,0 +1,127 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6677
+password: 62980542
+name:
+  en: Destruction of Destiny
+  de: Zerstörung des Schicksals
+  es: Destrucción del Destino
+  fr: Destruction de la Destinée
+  it: Distruzione del Destino
+  pt: Destruição de Destino
+  ja: デステニー・デストロイ
+  ja_romaji: Desutenī Desutoroi
+  ko: 운명의 파괴
+  ko_rr:
+  zh-TW: 命運毀滅
+  zh-CN: 命运毁灭
+text:
+  en: |-
+    Send 3 cards from the top of your Deck to the Graveyard, and take 1000 damage for each Spell or Trap Card sent to the Graveyard this way.
+  de: |-
+    Lege die 3 obersten Karten von deinem Deck auf den Friedhof. Du erhältst 1000 Punkte Schaden für jede Zauber- oder Fallenkarte, die durch diesen Effekt auf den Friedhof gelegt wurde.
+  es: |-
+    Manda 3 cartas de la parte superior de tu Deck al Cementerio, y recibe 1000 puntos de daño por cada Carta Mágica o de Trampa que mandaste al Cementerio por este efecto.
+  fr: |-
+    Envoyez 3 cartes du dessus de votre Deck au Cimetière et recevez 1000 points de dommages pour chaque Carte Magie ou Piège envoyée au Cimetière de cette manière.
+  it: |-
+    Manda 3 carte dalla cima del tuo Deck al Cimitero, e ricevi 1000 danni per ogni Carta Magia o Trappola mandata al Cimitero per questo effetto.
+  pt:
+  ja: |-
+    自分のデッキのカードを上から３枚墓地へ送る。この効果で墓地へ送った魔法・罠カード１枚につき、自分は１０００ポイントダメージを受ける。
+  ko: |-
+    자신 덱의 카드를 위에서 3장 묘지로 보낸다. 이 효과로 묘지로 보낸 마법/함정 카드 1장당, 자신은 1000 포인트 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    自己卡组3张卡从上面送去墓地。这个效果送去墓地的魔法·陷阱卡每有1张，自己受到1000分伤害。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DestructionofDestiny-DR04-NA-C-UE.png
+sets:
+  en:
+  - set_number: EOJ-EN051
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-EN023
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: DR04-EN231
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: EOJ-DE051
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-DE023
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  es:
+  - set_number: EOJ-SP051
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-SP023
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  fr:
+  - set_number: EOJ-FR051
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-FR023
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  it:
+  - set_number: EOJ-IT051
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-IT023
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  ja:
+  - set_number: EOJ-JP051
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+  - set_number: DP05-JP023
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: EE04-JP231
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  ko:
+  - set_number: EOJ-KR051
+    set_name: Enemy of Justice
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP05-KR023
+    set_name: 'Duelist Pack: Aster Phoenix'
+    rarities:
+    - Common
+  - set_number: HGP4-KR231
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 510531
+master_duel_rarity: N

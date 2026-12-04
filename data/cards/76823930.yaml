@@ -1,0 +1,155 @@
+konami_id: 18753
+password: 76823930
+name:
+  en: Ultimeat Offering
+  de: Allerletztes Angebot
+  es: Ofrenda Carfinitiva
+  fr: Offrande Ultime
+  it: Ulticarne Offerta
+  pt: Oferenda Fomedeira
+  ja: <ruby>血<rt>ち</rt></ruby><ruby>肉<rt>にく</rt></ruby>の<ruby>代<rt>だい</rt></ruby><ruby>償<rt>しょう</rt></ruby>
+  ja_romaji: Chiniku no Daishō
+  ko: 혈육의 제물
+  ko_rr: Hyeol-yuk-ui Jemul
+  zh-TW: 血肉的代價
+  zh-CN: 血肉的代价
+text:
+  en: |-
+    During your Main Phase: You can pay 1000 LP; you can conduct up to 3 Normal Summons/Sets this turn, not just 1. During your opponent's Battle Phase: You can pay 500 LP; immediately after this effect resolves, Normal Summon 1 monster. You can only use each effect of "Ultimeat Offering" once per turn.
+  de: |-
+    Während deiner Main Phase: Du kannst 1000 LP zahlen; du kannst in diesem Spielzug bis zu 3 Normalbeschwörungen/Setzen durchführen, nicht nur 1. Während der Battle Phase deines Gegners: Du kannst 500 LP zahlen; sofort nachdem dieser Effekt aufgelöst wurde, beschwöre 1 Monster als Normalbeschwörung. Du kannst jeden Effekt von „Allerletztes Angebot“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Durante tu Main Phase: puedes pagar 1000 LP; puedes realizar hasta 3 Invocaciones Normales/Colocaciones este turno, no sólo 1. Durante la Battle Phase de tu adversario: puedes pagar 500 LP; inmediatamente después de que se resuelva este efecto, Invoca 1 monstruo de Modo Normal. Sólo puedes usar cada efecto de "Ofrenda Carfinitiva" una vez por turno.
+  fr: |-
+    Durant votre Main Phase : vous pouvez payer 1000 LP ; ce tour, vous pouvez mener max. 3 Invocations/Poses Normales, pas uniquement 1. Durant la Battle Phase de votre adversaire : vous pouvez payer 500 LP ; immédiatement après la résolution de cet effet, Invoquez Normalement 1 monstre. Vous ne pouvez utiliser chaque effet de "Offrande Ultime" qu'une fois par tour.
+  it: |-
+    Durante la tua Main Phase: puoi pagare 1000 LP; puoi effettuare fino a 3 Evocazioni Normali/Posizionamenti in questo turno, non solo 1. Durante la Battle Phase del tuo avversario: puoi pagare 500 LP; immediatamente dopo che questo effetto si è risolto, Evoca Normalmente 1 mostro. Puoi utilizzare ogni effetto di "Ulticarne Offerta" una sola volta per turno.
+  pt: |-
+    Durante sua Fase Principal: você pode pagar 1000 PV; você pode conduzir até 3 Invocações-Normal/Baixar neste turno, não apenas 1. Durante a Fase de Batalha do seu oponente: você pode pagar 500 PV; imediatamente depois que este efeito resolver, Invoque 1 monstro por Invocação-Normal. Você só pode usar cada efeito de "Oferenda Fomedeira" uma vez por turno.
+  ja: |-
+    このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分メインフェイズに１０００ＬＰを払って発動できる。このターン、自分は通常召喚を３回まで行う事ができる。②：相手バトルフェイズに５００ＬＰを払って発動できる。モンスター１体の召喚を行う。
+  ko: |-
+    이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. ①: 자신 메인 페이즈에 1000 LP를 지불하고 발동할 수 있다. 이 턴에, 자신은 통상 소환을 3회까지 실행할 수 있다. ②: 상대 배틀 페이즈에 500 LP를 지불하고 발동할 수 있다. 몬스터 1장의 일반 소환을 실행한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的①②效果1回合仅可各使用1次。①：在自己的主要阶段支付1000LP可以发动。此回合，自己可进行最多3次通常召唤。②：在对手的战斗阶段支付500LP可以发动。进行1只怪兽的召唤。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: UltimeatOffering-LART-EN-UR-LE.png
+  illustration: UltimeatOffering-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: UltimeatOffering-MP25-EN-C-1E.png
+  illustration: UltimeatOffering-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: PHNI-EN100
+    set_name: Phantom Nightmare
+    rarities:
+    - Common
+  - set_number: LART-EN071
+    set_name: The Lost Art Promotion 2024 E
+    rarities:
+    - Ultra Rare
+  - set_number: MP25-EN341
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  de:
+  - set_number: PHNI-DE100
+    set_name: Phantom Nightmare
+    rarities:
+    - Common
+  - set_number: LART-DE071
+    set_name: The Lost Art Promotion 2024 E
+    rarities:
+    - Ultra Rare
+  - set_number: MP25-DE341
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  es:
+  - set_number: PHNI-SP100
+    set_name: Phantom Nightmare
+    rarities:
+    - Common
+  - set_number: LART-SP071
+    set_name: The Lost Art Promotion 2024 E
+    rarities:
+    - Ultra Rare
+  - set_number: MP25-SP341
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  fr:
+  - set_number: PHNI-FR100
+    set_name: Phantom Nightmare
+    rarities:
+    - Common
+  - set_number: LART-FR071
+    set_name: The Lost Art Promotion 2024 E
+    rarities:
+    - Ultra Rare
+  - set_number: MP25-FR341
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  it:
+  - set_number: PHNI-IT100
+    set_name: Phantom Nightmare
+    rarities:
+    - Common
+  - set_number: LART-IT071
+    set_name: The Lost Art Promotion 2024 E
+    rarities:
+    - Ultra Rare
+  - set_number: MP25-IT341
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  pt:
+  - set_number: PHNI-PT100
+    set_name: Phantom Nightmare
+    rarities:
+    - Common
+  - set_number: LART-PT071
+    set_name: The Lost Art Promotion 2024 E
+    rarities:
+    - Ultra Rare
+  - set_number: MP25-PT341
+    set_name: 2025 Mega-Pack Tin
+    rarities:
+    - Common
+  ja:
+  - set_number: VJMP-JP234
+    set_name: V Jump May 2023 promotional card
+    rarities:
+    - Ultra Rare
+  - set_number: 24PP-JP032
+    set_name: Premium Pack 2024
+    rarities:
+    - Secret Rare
+    - Secret Rare (Special Red Version)
+  ko:
+  - set_number: SYP1-KR105
+    set_name: 'Synergy Pack 01: Syncro Acceleration'
+    rarities:
+    - Common
+    - Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 24PP-KRA32
+    set_name: Premium Pack 2024 1st Wave
+    rarities:
+    - Secret Rare
+    - Secret Rare (Special Red Version)
+  zh-CN:
+  - set_number: SGP1-SC080
+    set_name: Time Leap Pack
+    rarities:
+    - Super Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 717028
+master_duel_rarity: SR

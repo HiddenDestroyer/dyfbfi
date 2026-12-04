@@ -1,0 +1,87 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23449
+name:
+  en: Journeying Priage
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>旅<rt>たび</rt></ruby><ruby>立<rt>だ</rt></ruby>ちのプリアージュ
+  ja_romaji: Tabidachi no Puriāju
+  ko: 여정의 프리아쥬
+  ko_rr:
+  zh-TW:
+  zh-CN:
+summoning_condition:
+  en: |-
+    This card's name becomes "Priage of the Shooting Star" while in the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    墓地にいるこのカードのカード名は「流聖のプリアージュ」になる。
+  ko: |-
+    묘지에 있는 이 카드의 카드명은 "류성의 프리아쥬"가 된다.
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Send the top card of your Deck to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    デッキの一番上のカードを墓地へ送って発動できる。
+  ko: |-
+    덱 맨 위의 카드를 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    This turn, this card's name becomes "Priage of the Shooting Star". Then, you can add 1 Normal Monster or 1 "Fusion" from your Graveyard to your hand.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードのカード名はこのターン、「流聖のプリアージュ」になる。その後、自分の墓地の通常モンスター１体または「フュージョン」１枚を選んで手札に加える事ができる。
+  ko: |-
+    이 카드의 카드명은 이 턴에, "류성의 프리아쥬"가 된다. 그 후, 자신 묘지의 일반 몬스터 1장 또는 "퓨전" 1장을 고르고 패에 넣을 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Psychic / Effect
+attribute: LIGHT
+level: 3
+atk: 1000
+def: 1000
+series:
+- Priage
+images:
+- index: 1
+  image: JourneyingPriage-RDAP03-JP-UR.png
+sets:
+  ja:
+  - set_number: RD/AP03-JP018
+    set_name: 'Advance Pack: Union Base'
+    rarities:
+    - Ultra Rare
+    - Over Rush Rare
+  ko:
+  - set_number: RD/AP03-KR018
+    set_name: 'Advance Pack: Union Base'
+    rarities:
+    - Ultra Rare
+    - Over Rush Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1196058

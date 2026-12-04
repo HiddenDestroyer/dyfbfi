@@ -1,0 +1,166 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4334
+password: 77027445
+name:
+  en: Power of Kaishin
+  de: Macht von Kaishin
+  es: Poder de Kaishin
+  fr: Puissance de Kaishin
+  it: Potere di Kaishin
+  pt: Poder de Kaishin
+  ja: ポセイドンの<ruby>力<rt>ちから</rt></ruby>
+  ja_romaji: Poseidon no Chikara
+  ko: 포세이돈의 힘
+  ko_rr:
+  zh-TW: 海神之力
+  zh-CN: 海神之力
+text:
+  en: |-
+    Equip only to an Aqua monster. It gains 300 ATK/DEF.
+  de: |-
+    Rüste nur ein Aqua-Monster mit dieser Karte aus. Es erhält 300 ATK/DEF.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo Aqua. Éste gana 300 ATK/DEF.
+  fr: |-
+    Équipable uniquement à un monstre Aqua. Il gagne 300 ATK/DEF.
+  it: |-
+    Equipaggia solo a un mostro Acqua. Esso guadagna 300 ATK/DEF.
+  pt: |-
+    Só pode ser equipado a um monstro Aqua. Ele ganha 300 de ATK/DEF.
+  ja: |-
+    <ruby>水<rt>みず</rt></ruby><ruby>族<rt>ぞく</rt></ruby>のみ<ruby>装<rt>そう</rt></ruby><ruby>備<rt>び</rt></ruby><ruby>可<rt>か</rt></ruby><ruby>能<rt>のう</rt></ruby>。<ruby>装<rt>そう</rt></ruby><ruby>備<rt>び</rt></ruby>モンスター１<ruby>体<rt>たい</rt></ruby>の<ruby>攻<rt>こう</rt></ruby><ruby>撃<rt>げき</rt></ruby><ruby>力<rt>りょく</rt></ruby>と<ruby>守<rt>しゆ</rt></ruby><ruby>備<rt>び</rt></ruby><ruby>力<rt>りょく</rt></ruby>は３００ポイントアップする。
+  ko: |-
+    물족만 장착 가능. 장착 몬스터 1장의 공격력과 수비력은 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    水族才能装备。1只装备怪兽的攻击力和守备力上升300。
+card_type: Spell
+property: Equip
+series:
+- Type Booster
+images:
+- index: 1
+  image: PowerofKaishin-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: LOB-EN044
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBAD-EN030
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-EN044
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-044
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: MRL-E118
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: LOB-A044
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  de:
+  - set_number: SRL-G118
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SBAD-DE030
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-DE044
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S044
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBAD-SP030
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-SP044
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: MDM-F118
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SBAD-FR030
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-FR044
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C044
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  it:
+  - set_number: SDM-I118
+    set_name: Spell Ruler
+    rarities:
+    - Common
+  - set_number: SBAD-IT030
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-IT044
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P044
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBAD-PT030
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  - set_number: LOB-PT044
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.1
+    rarities:
+    - Rare
+  - set_number: ''
+    set_name: Booster 1
+    rarities:
+    - Rare
+  - set_number: LB-43
+    set_name: Legend of Blue Eyes White Dragon (Japanese)
+    rarities:
+    - Common
+  - set_number: DL2-025
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K044
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 506181
+master_duel_rarity: N

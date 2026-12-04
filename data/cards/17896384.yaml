@@ -1,0 +1,164 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 8056
+password: 17896384
+name:
+  en: Arcane Barrier
+  de: Arkane Barriere
+  es: Barrera Arcana
+  fr: Barrière Arcane
+  it: Barriera Arcana
+  pt: Barreira Arcana
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>法<rt>ほう</rt></ruby><ruby>族<rt>ぞく</rt></ruby>の<ruby>結<rt>けっ</rt></ruby><ruby>界<rt>かい</rt></ruby>
+  ja_romaji: Mahōzoku no Kekkai
+  ko: 마법족의 결계
+  ko_rr: Mabeopjok-ui Gyeolgye
+  zh-TW: 魔法族的結界
+  zh-CN: 魔法族的结界
+text:
+  en: |-
+    Each time a face-up Spellcaster monster(s) on the field is destroyed, place 1 Spell Counter on this card (max. 4). You can send this card and 1 face-up Spellcaster monster you control to the GY; draw 1 card for each Spell Counter that was on this card.
+  de: |-
+    Jedes Mal, wenn ein oder mehr offene Hexer-Monster auf dem Spielfeld zerstört werden, lege 1 Zauberzählmarke auf diese Karte (max. 4). Du kannst diese Karte und 1 offenes Hexer-Monster, das du kontrollierst, auf den Friedhof legen; ziehe 1 Karte für jede Zauberzählmarke, die auf dieser Karte lag.
+  es: |-
+    Cada vez que uno o más monstruos Lanzador de Conjuros boca arriba en el Campo son destruidos, pon 1 Contador Mágico en esta carta (máx. 4). Puedes mandar al Cementerio esta carta y 1 monstruo Lanzador de Conjuros boca arriba que controles; roba 1 carta por cada Contador Mágico que tenía esta carta.
+  fr: |-
+    Chaque fois qu'un ou plusieurs monstres Magicien face recto sur le Terrain sont détruits, placez 1 Compteur Magie sur cette carte (max. 4). Vous pouvez envoyer cette carte et 1 monstre Magicien face recto que vous contrôlez au Cimetière ; piochez 1 carte pour chaque Compteur Magie qui était sur cette carte.
+  it: |-
+    Ogni volta che uno o più mostri Incantatore scoperti sul Terreno vengono distrutti, metti 1 Segnalino Magia su questa carta (massimo 4). Puoi mandare questa carta e 1 mostro Incantatore scoperto che controlli al Cimitero; pesca 1 carta per ogni Segnalino Magia che c'era su questa carta.
+  pt: |-
+    Sempre que um ou mais monstros Mago com a face para cima no campo forem destruídos, coloque 1 Marcador de Magia neste card (máx. 4). Você pode enviar este card e 1 monstro Mago com a face para cima que você controla para o Cemitério; compre 1 card para cada Marcador de Magia que estava neste card.
+  ja: |-
+    ①：フィールドの表側表示の魔法使い族モンスターが破壊される度にこのカードに魔力カウンターを１つ置く（最大４つまで）。②：魔力カウンターが置かれているこのカードと自分フィールドの表側表示の魔法使い族モンスター１体を墓地へ送って発動できる。このカードに置かれていた魔力カウンターの数だけ、自分はデッキからドローする。
+  ko: |-
+    ①: 필드의 앞면 표시의 마법사족 몬스터가 파괴될 때마다 이 카드에 마력 카운터를 1개 놓는다(최대 4개까지). ②: 마력 카운터가 놓여 있는 이 카드와 자신 필드의 앞면 표시 마법사족 몬스터 1장을 묘지로 보내고 발동할 수 있다. 이 카드에 놓여 있던 마력 카운터의 수만큼, 자신은 덱에서 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    ①：每次场上的表侧表示的魔法师族怪兽被破坏给这张卡放置1个魔力指示物（最多4个）。②：把有魔力指示物放置的这张卡和自己场上1只表侧表示的魔法师族怪兽送去墓地才能发动。自己从卡组抽出这张卡放置的魔力指示物的数量。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: ArcaneBarrier-SBAD-EN-C-1E.png
+sets:
+  en:
+  - set_number: CRMS-EN061
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: DL14-EN014
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: SR08-EN026
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: SBAD-EN005
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  de:
+  - set_number: CRMS-DE061
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: DL14-DE014
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: SR08-DE026
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: SBAD-DE005
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  es:
+  - set_number: CRMS-SP061
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: DL14-SP014
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: SR08-SP026
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: SBAD-SP005
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  fr:
+  - set_number: CRMS-FR061
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: DL14-FR014
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: SR08-FR026
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: SBAD-FR005
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  it:
+  - set_number: CRMS-IT061
+    set_name: Crimson Crisis
+    rarities:
+    - Rare
+  - set_number: DL14-IT014
+    set_name: Duelist League 14 participation cards
+    rarities:
+    - Rare
+  - set_number: SR08-IT026
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: SBAD-IT005
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  pt:
+  - set_number: SR08-PT026
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  - set_number: SBAD-PT005
+    set_name: 'Speed Duel: Attack from the Deep'
+    rarities:
+    - Common
+  ja:
+  - set_number: CRMS-JP061
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: DE03-JP104
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  - set_number: SR08-JP026
+    set_name: 'Structure Deck R: Lord of Magician'
+    rarities:
+    - Common
+  ko:
+  - set_number: CRMS-KR061
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: SR08-KR026
+    set_name: 'Structure Deck R: Lord of Magician'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 49582
+master_duel_rarity: N

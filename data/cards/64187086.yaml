@@ -1,0 +1,158 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8600
+password: 64187086
+name:
+  en: Earthbound Immortal Revival
+  de: Erdgebundener Unsterblicher wiederbelebt
+  es: Resurrección del Inmortal Terrestre
+  fr: Résurrection de l'Esprit de la Terre Immortel
+  it: Rinascita Immortale Terrestre
+  pt: Renascimento do Imortal Terrestre
+  ja: <ruby>地<rt>じ</rt></ruby><ruby>縛<rt>ばく</rt></ruby><ruby>神<rt>しん</rt></ruby>の<ruby>復<rt>ふっ</rt></ruby><ruby>活<rt>かつ</rt></ruby>
+  ja_romaji: Jibakushin no Fukkatsu
+  ko: 지박신의 부활
+  ko_rr:
+  zh-TW: 地縛神的復活
+  zh-CN: 地缚神的复活
+text:
+  en: |-
+    Discard 1 card, then target 1 "Earthbound Immortal" monster and 1 Field Spell in your GY; add those targets to your hand.
+  de: |-
+    Wirf 1 Karte ab und wähle dann 1 „Erdgebundener Unsterblicher“-Monster und 1 Spielfeldzauber in deinem Friedhof; füge jene gewählten Ziele deiner Hand hinzu.
+  es: |-
+    Descarta 1 carta, y después selecciona 1 monstruo "Inmortal Terrestre" y 1 Mágica de Campo en tu Cementerio; añade esos objetivos a tu mano.
+  fr: |-
+    Défaussez 1 carte, puis ciblez 1 monstre "Esprit de la Terre Immortel" et 1 Magie de Terrain dans votre Cimetière ; ajoutez les cibles à votre main.
+  it: |-
+    Scarta 1 carta, poi scegli come bersaglio 1 mostro "Immortale Terrestre" e 1 Magia Terreno nel tuo Cimitero; aggiungi quei bersagli alla tua mano.
+  pt: |-
+    Descarte 1 card e, depois, escolha 1 monstro "Imortal Terrestre" e 1 Magia de Campo no seu Cemitério; adicione os alvos à sua mão.
+  ja: |-
+    手札を１枚捨てて発動する。自分の墓地に存在する「地縛神」と名のついたモンスター１体とフィールド魔法カード１枚を選択して手札に加える。
+  ko: |-
+    패를 1장 버리고 발동한다. 자신의 묘지에 존재하는 "지박신"이라는 이름이 붙은 몬스터 1장과 필드 마법 카드 1장을 선택하고 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    丢弃1张手卡发动。选择自己墓地存在的1只名字带有「地缚神」的怪兽和1张场地魔法卡加入手卡。
+card_type: Spell
+property: Normal
+series:
+- Earthbound
+- Earthbound Immortal
+images:
+- index: 1
+  image: EarthboundImmortalRevival-LDS3-EN-C-1E.png
+sets:
+  en:
+  - set_number: SOVR-EN087
+    set_name: Stardust Overdrive
+    rarities:
+    - Rare
+  - set_number: LC5D-EN156
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED5-EN056
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-EN055
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  de:
+  - set_number: SOVR-DE087
+    set_name: Stardust Overdrive
+    rarities:
+    - Rare
+  - set_number: LC5D-DE156
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED5-DE056
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-DE055
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  es:
+  - set_number: SOVR-SP087
+    set_name: Stardust Overdrive
+    rarities:
+    - Rare
+  - set_number: LC5D-SP156
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED5-SP056
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-SP055
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  fr:
+  - set_number: SOVR-FR087
+    set_name: Stardust Overdrive
+    rarities:
+    - Rare
+  - set_number: LC5D-FR156
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED5-FR056
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-FR055
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  it:
+  - set_number: SOVR-IT087
+    set_name: Stardust Overdrive
+    rarities:
+    - Rare
+  - set_number: LC5D-IT156
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED5-IT056
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-IT055
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT156
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  - set_number: LED5-PT056
+    set_name: 'Legendary Duelists: Immortal Destiny'
+    rarities:
+    - Common
+  - set_number: LDS3-PT055
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  ja:
+  - set_number: EXP3-JP028
+    set_name: Extra Pack Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: EXP3-KR028
+    set_name: Extra Pack Volume 3
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 116796
+master_duel_rarity: N

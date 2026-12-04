@@ -1,0 +1,84 @@
+konami_id: 7315
+password: 64163367
+name:
+  en: '"A" Cell Incubator'
+  de: „A“-Zellen-Inkubator
+  es: Incubador de Celdas "A"
+  fr: Incubateur de Cellules "A"
+  it: Cella Incubatrice "A"
+  pt: Incubadora de Células "A"
+  ja: 「<ruby>Ａ<rt>エー</rt></ruby>」<ruby>細<rt>さい</rt></ruby><ruby>胞<rt>ぼう</rt></ruby><ruby>培<rt>ばい</rt></ruby><ruby>養<rt>よう</rt></ruby><ruby>装<rt>そう</rt></ruby><ruby>置<rt>ち</rt></ruby>
+  ja_romaji: Ē Saibō Baiyō Sōchi
+  ko: '"A" 세포 배양 장치'
+  ko_rr:
+  zh-TW: 「A」細胞培養裝置
+  zh-CN: 「A」细胞培养装置
+text:
+  en: |-
+    Each time an A-Counter(s) is removed from play by a card effect, place 1 A-Counter on this card. When this card is destroyed, distribute the A-Counters on this card among face-up monsters.
+  de: |-
+    Jedes Mal, wenn eine A-Zählmarke durch einen Karteneffekt aus dem Spiel entfernt wird, lege 1 A-Zählmarke auf diese Karte. Wenn diese Karte zerstört wird, verteile die A-Zählmarken auf dieser Karte auf die offenen Monster.
+  es: |-
+    Cada vez que un "Contador A" es retirado del juego por el efecto de una carta, pon 1 "Contador A" en esta carta. Cuando esta carta es destruida, distribuye los "Contadores A" en esta carta entre monstruos boca arriba.
+  fr: |-
+    Chaque fois qu'un Compteur-A est retiré du jeu par l'effet d'une carte, placez 1 Compteur-A sur cette carte. Lorsque cette carte est détruite, distribuez les Compteurs-A de cette carte entre les monstres face recto.
+  it: |-
+    Ogni volta che un Segnalino-A viene rimosso dal gioco da un effetto di una carta, metti 1 Segnalino-A su questa carta. Quando questa carta è distrutta, distribuisci i Segnalini-A presenti su questa carta tra i mostri scoperti.
+  pt:
+  ja: |-
+    フィールド上のＡカウンターが取り除かれる度に、このカードにＡカウンターを１つ置く。フィールド上のこのカードが破壊された時、このカードに乗っていた全てのＡカウンターを、フィールド上に表側表示で存在するモンスターに置く。
+  ko: |-
+    필드 위에서 A 카운터가 제거될 때마다, 이 카드에 A 카운터를 1개 놓는다. 이 카드가 파괴되었을 때, 이 카드에 얹혀 있는 모든 A 카운터를 필드 위에 앞면 표시로 존재하는 몬스터에 놓는다.
+  zh-TW:
+  zh-CN: |-
+    每次场上的Ａ指示物被取除，给这张卡放置1个Ａ指示物。场上的这张卡被破坏时，这张卡放置的全部Ａ指示物给场上表侧表示存在的怪兽放置。
+card_type: Spell
+property: Continuous
+images:
+- index: 1
+  image: ACellIncubator-GLAS-EN-C-1E.png
+sets:
+  en:
+  - set_number: GLAS-EN062
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  de:
+  - set_number: GLAS-DE062
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  es:
+  - set_number: GLAS-SP062
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  fr:
+  - set_number: GLAS-FR062
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  it:
+  - set_number: GLAS-IT062
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  ja:
+  - set_number: GLAS-JP062
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+  - set_number: DE02-JP056
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: GLAS-KR062
+    set_name: Gladiator's Assault
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 540003
+master_duel_rarity: N

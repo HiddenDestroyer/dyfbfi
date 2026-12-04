@@ -1,0 +1,164 @@
+konami_id: 9856
+password: 18446701
+name:
+  en: Gagagashield
+  de: Gagaga-Schild
+  es: Gagagaescudo
+  fr: Gagagabouclier
+  it: Gagagascudo
+  pt: Gagagaescudo
+  ja: ガガガシールド
+  ja_romaji: Gagaga Shīrudo
+  ko: 가가가 실드
+  ko_rr: Gagaga Sildeu
+  zh-TW: 我我我護盾
+  zh-CN: 我我我护盾
+text:
+  en: |-
+    Target 1 Spellcaster monster you control; equip this card to that target. Twice per turn, it cannot be destroyed by battle or card effects.
+  de: |-
+    Wähle 1 Hexer-Monster, das du kontrollierst; rüste das gewählte Ziel mit dieser Karte aus. Zweimal pro Spielzug kann es weder durch Kampf noch durch Karteneffekte zerstört werden.
+  es: |-
+    Selecciona 1 monstruo Lanzador de Conjuros que controles; equipa esta carta a ese objetivo. Dos veces por turno, éste no puede ser destruido en batalla o por efectos de cartas.
+  fr: |-
+    Ciblez 1 monstre Magicien que vous contrôlez ; équipez cette carte à la cible. Deux fois par tour, il ne peut être détruit ni au combat ni par des effets de carte.
+  it: |-
+    Scegli come bersaglio 1 mostro Incantatore che controlli; equipaggia questa carta a quel bersaglio. Due volte per turno, esso non può essere distrutto in battaglia o dagli effetti delle carte.
+  pt: |-
+    Escolha 1 monstro Mago que você controla; equipe este card no alvo. Duas vezes por turno, ele não pode ser destruído em batalha ou por efeitos de card.
+  ja: |-
+    ①：自分フィールドの魔法使い族モンスター１体を対象としてこのカードを発動できる。このカードを装備カード扱いとしてその自分の魔法使い族モンスターに装備する。装備モンスターは１ターンに２度まで、戦闘・効果では破壊されない。
+  ko: |-
+    ①: 자신 필드의 마법사족 몬스터 1장을 대상으로 하고 이 카드를 발동할 수 있다. 이 카드를 장착 카드로 취급하여 그 자신의 마법사족 몬스터에 장착한다. 장착 몬스터는 1턴에 2번까지, 전투 / 효과로는 파괴되지 않는다.
+  zh-TW: |-
+    发动后，此卡转为装备卡，并装备我方场上的1只魔法师族怪兽。装备怪兽1回合中最多2次不会因战斗及卡牌效果而破坏。
+  zh-CN: |-
+    ①：以自己场上的1只魔法师族怪兽为对象可以发动此卡。将此卡视为拥有以下效果的装备卡，装备于该自己的魔法师族怪兽。
+    ●装备怪兽1回合最多2次不会因战斗・效果被破坏。
+card_type: Trap
+property: Normal
+series:
+- Gagaga
+images:
+- index: 1
+  image: Gagagashield-SR08-EN-C-1E.png
+sets:
+  en:
+  - set_number: ZTIN-EN005
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: YS13-EN032
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: SR08-EN038
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  de:
+  - set_number: ZTIN-DE005
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: YS13-DE032
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: SR08-DE038
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  es:
+  - set_number: ZTIN-SP005
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: YS13-SP032
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: SR08-SP038
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  fr:
+  - set_number: ZTIN-FR005
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: YS13-FR032
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: SR08-FR038
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  it:
+  - set_number: ZTIN-IT005
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: YS13-IT032
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: SR08-IT038
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  pt:
+  - set_number: ZTIN-PT005
+    set_name: Zexal Collection Tin
+    rarities:
+    - Ultra Rare
+  - set_number: YS13-PT032
+    set_name: 'Super Starter: V for Victory'
+    rarities:
+    - Common
+  - set_number: SR08-PT038
+    set_name: 'Structure Deck: Order of the Spellcasters'
+    rarities:
+    - Common
+  ja:
+  - set_number: DP12-JP030
+    set_name: 'Duelist Pack: Yuma'
+    rarities:
+    - Super Rare
+  - set_number: ST13-JP032
+    set_name: Starter Deck 2013
+    rarities:
+    - Common
+  - set_number: SR08-JP038
+    set_name: 'Structure Deck R: Lord of Magician'
+    rarities:
+    - Common
+  ko:
+  - set_number: DP12-KR030
+    set_name: 'Duelist Pack: Yuma'
+    rarities:
+    - Super Rare
+  - set_number: ST13-KR032
+    set_name: Starter Deck 2013
+    rarities:
+    - Common
+  - set_number: SR08-KR038
+    set_name: 'Structure Deck R: Lord of Magician'
+    rarities:
+    - Common
+  zh-TW:
+  - set_number: PR01-TC006
+    set_name: Special Promotional Pack 2015 Volume 1
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: 25BZ-SC111
+    set_name: Duelist Advance Patchwork Pack
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 177123
+master_duel_rarity: R

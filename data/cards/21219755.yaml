@@ -1,0 +1,139 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5912
+password: 21219755
+name:
+  en: Destruction Ring
+  de: Zerstörungsring
+  es: Anillo de la Destrucción
+  fr: Anneau de Dévastation
+  it: Anello Distruttivo
+  pt: Anel Destruidor
+  ja: <ruby>破<rt>は</rt></ruby><ruby>壊<rt>かい</rt></ruby><ruby>指輪<rt>リング</rt></ruby>
+  ja_romaji: Hakai Ringu
+  ko: 파괴 반지
+  ko_rr:
+  zh-TW: 破壞戒指
+  zh-CN: 破坏戒指
+text:
+  en: |-
+    Destroy 1 face-up monster on your side of the field to inflict 1000 points of damage to both players' Life Points.
+  de: |-
+    Zerstöre 1 offen liegendes Monster auf deiner Spielfeldseite um den Life Points beider Spieler 1000 Punkte Schaden zuzufügen.
+  es: |-
+    Destruye 1 monstruo boca arriba en tu Campo y ambos jugadores reciben 1000 puntos de daño.
+  fr: |-
+    Détruisez 1 monstre face recto sur votre Terrain pour infliger 1000 points de dommages aux Life Points de chaque joueur.
+  it: |-
+    Distruggi 1 mostro scoperto sul tuo Terreno per infliggere 1000 punti di danno ai Life Points di entrambi i giocatori.
+  pt: |-
+    Destrua 1 monstro com a face para cima no seu campo para causar 1000 de dano aos PV dos dois duelistas.
+  ja: |-
+    自分フィールド上の表側表示モンスター１体を破壊し、お互いに１０００ポイントダメージを受ける。
+  ko: |-
+    자신 필드 위의 앞면 표시 몬스터 1장을 파괴하여, 서로 1000 포인트 데미지를 받는다.
+  zh-TW:
+  zh-CN: |-
+    自己场上1只表侧表示怪兽破坏，双方受到1000分伤害。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: DestructionRing-IOC-EN-R-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR2-EN102
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-EN101
+    set_name: Invasion of Chaos
+    rarities:
+    - Rare
+  - set_number: IOC-EN101
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Rare
+  - set_number: IOC-101
+    set_name: Invasion of Chaos
+    rarities:
+    - Rare
+  de:
+  - set_number: DR2-DE102
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE101
+    set_name: Invasion of Chaos
+    rarities:
+    - Rare
+  - set_number: IOC-DE101
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Rare
+  es:
+  - set_number: DR2-SP102
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP101
+    set_name: Invasion of Chaos
+    rarities:
+    - Rare
+  - set_number: IOC-SP101
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Rare
+  fr:
+  - set_number: DR2-FR102
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR101
+    set_name: Invasion of Chaos
+    rarities:
+    - Rare
+  - set_number: IOC-FR101
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Rare
+  it:
+  - set_number: DR2-IT102
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT101
+    set_name: Invasion of Chaos
+    rarities:
+    - Rare
+  - set_number: IOC-IT101
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Rare
+  pt:
+  - set_number: IOC-PT101
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Rare
+  ja:
+  - set_number: 307-046
+    set_name: Invader of Darkness (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP102
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Rare
+  ko:
+  - set_number: IOC-KR101
+    set_name: Invasion of Chaos
+    rarities:
+    - Rare
+  - set_number: HGP2-KR102
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12605
+master_duel_rarity: R

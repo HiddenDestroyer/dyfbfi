@@ -1,0 +1,119 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 15551
+password: 13364097
+name:
+  en: Virtual World Gate - Chuche
+  de: Tor der Virtualwelt - Chuche
+  es: Puerta del Mundo Virtual - Chuche
+  fr: Porte du Monde Virtuel - Chuche
+  it: Cancello Mondo Virtuale - Chuche
+  pt: Portão do Mundo Virtual - Chuche
+  ja: <ruby>電<rt>でん</rt></ruby><ruby>脳<rt>のう</rt></ruby><ruby>堺<rt>かい</rt></ruby><ruby>門<rt>もん</rt></ruby>－<ruby>朱<rt>チュ</rt></ruby><ruby>雀<rt>チュエ</rt></ruby>
+  ja_romaji: Dennōkaimon - Chuchue
+  ko: 전뇌계문－쭈치에
+  ko_rr:
+  zh-TW: 電腦堺門－朱雀
+  zh-CN: 电脑堺门－朱雀
+text:
+  en: |-
+    You can target 1 face-up card on the field; shuffle 2 of your banished "Virtual World" cards with different names from each other into the Deck, then destroy that card. During your Main Phase: You can banish this card from your GY, then target 1 "Virtual World" monster you control; increase or decrease its Level/Rank by 3 until the end of this turn. You can only use each effect of "Virtual World Gate - Chuche" once per turn.
+  de: |-
+    Du kannst 1 offene Karte auf dem Spielfeld wählen; mische 2 deiner verbannten „Virtualwelt“-Karten mit unterschiedlichen Namen voneinander ins Deck, dann zerstöre die Karte. Während deiner Main Phase: Du kannst diese Karte von deinem Friedhof verbannen und dann 1 „Virtualwelt“-Monster wählen, das du kontrollierst; erhöhe oder verringere seine/n Stufe/Rang bis zum Ende dieses Spielzugs um 3. Du kannst jeden Effekt von „Tor der Virtualwelt - Chuche“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Puedes seleccionar 1 carta boca arriba en el Campo; baraja al Deck 2 de tus cartas "Mundo Virtual" desterradas con nombres diferentes entre sí, y después destruye esa carta. Durante tu Main Phase: puedes desterrar esta carta en tu Cementerio, y después seleccionar 1 monstruo "Mundo Virtual" que controles; hasta el final de este turno aumenta o reduce su Nivel/Rango en 3. Sólo puedes usar cada efecto de "Puerta del Mundo Virtual - Chuche" una vez por turno.
+  fr: |-
+    Vous pouvez cibler 1 carte face recto sur le Terrain ; mélangez 2 de vos cartes "Monde Virtuel" bannies de noms différents l'une de l'autre dans le Deck, puis détruisez la carte. Durant votre Main Phase : vous pouvez bannir cette carte depuis votre Cimetière, puis ciblez 1 monstre "Monde Virtuel" que vous contrôlez ; jusqu'à la fin de ce tour, augmentez ou réduisez son Niveau/Rang de 3. Vous ne pouvez utiliser chaque effet de "Porte du Monde Virtuel - Chuche" qu'une fois par tour.
+  it: |-
+    Puoi scegliere come bersaglio 1 carta scoperta sul Terreno; mischia 2 delle tue carte "Mondo Virtuale" bandite con nomi diversi l'una dall'altra nel Deck, poi distruggi quella carta. Durante la tua Main Phase: puoi bandire questa carta dal tuo Cimitero, poi scegliere come bersaglio 1 mostro "Mondo Virtuale" che controlli; aumenta o diminuisci il suo Livello/Rango di 3 fino alla fine di questo turno. Puoi utilizzare ogni effetto di "Cancello Mondo Virtuale - Chuche" una sola volta per turno.
+  pt: |-
+    Você pode escolher 1 card com a face para cima no campo; embaralhe 2 dos seus cards "Mundo Virtual" banidos com nomes diferentes um do outro no Deck e, depois, destrua esse card. Durante sua Fase Principal: você pode banir este card do seu Cemitério e, depois, escolha 1 monstro "Mundo Virtual" que você controla; até o final deste turno, aumente ou diminua o Nível/Classe dele em 3. Você só pode usar cada efeito de "Portão do Mundo Virtual - Chuche" uma vez por turno.
+  ja: |-
+    このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：フィールドの表側表示のカード１枚を対象として発動できる。除外されている自分の「電脳堺」カード２枚を選んでデッキに戻す（同名カードは１枚まで）。その後、対象のカードを破壊する。②：自分メインフェイズに墓地のこのカードを除外し、自分フィールドの「電脳堺」モンスター１体を対象として発動できる。そのモンスターのレベルまたはランクをターン終了時まで３つ上げる、または下げる。
+  ko: |-
+    이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. ①: 필드의 앞면 표시의 카드 1장을 대상으로 하고 발동할 수 있다. 제외되어 있는 자신의 "전뇌계" 카드 2장을 고르고 덱으로 되돌린다(같은 이름의 카드는 1장까지). 그 후, 대상 카드를 파괴한다. ②: 자신 메인 페이즈에 묘지의 이 카드를 제외하고, 자신 필드의 "전뇌계" 몬스터 1장을 대상으로 하여 발동할 수 있다. 그 몬스터의 레벨 또는 랭크를 턴 종료시까지 3개 올리거나 또는 내린다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的①②效果１回合仅可各使用１次。①：以场上的１张表侧表示卡为对象可以发动。挑选２张自己被除外的“电脑堺”卡放回牌组（同名卡最多１张）。然后破坏对象卡。②：在自己的主要阶段将墓地的此卡除外，以自己场上的１只“电脑堺”怪兽为对象可以发动。该怪兽的等级或阶级直至回合结束时为止上升或下降３。
+card_type: Trap
+property: Continuous
+series:
+- Virtual World
+- Virtual World Gate
+images:
+- index: 1
+  image: VirtualWorldGateChuche-MP21-EN-R-1E.png
+sets:
+  en:
+  - set_number: PHRA-EN072
+    set_name: Phantom Rage
+    rarities:
+    - Super Rare
+  - set_number: MP21-EN214
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Rare
+  de:
+  - set_number: PHRA-DE072
+    set_name: Phantom Rage
+    rarities:
+    - Super Rare
+  - set_number: MP21-DE214
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Rare
+  es:
+  - set_number: PHRA-SP072
+    set_name: Phantom Rage
+    rarities:
+    - Super Rare
+  - set_number: MP21-SP214
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Rare
+  fr:
+  - set_number: PHRA-FR072
+    set_name: Phantom Rage
+    rarities:
+    - Super Rare
+  - set_number: MP21-FR214
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Rare
+  it:
+  - set_number: PHRA-IT072
+    set_name: Phantom Rage
+    rarities:
+    - Super Rare
+  - set_number: MP21-IT214
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Rare
+  pt:
+  - set_number: PHRA-PT072
+    set_name: Phantom Rage
+    rarities:
+    - Super Rare
+  - set_number: MP21-PT214
+    set_name: 2021 Tin of Ancient Battles
+    rarities:
+    - Rare
+  ja:
+  - set_number: PHRA-JP072
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  ko:
+  - set_number: PHRA-KR072
+    set_name: Phantom Rage
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP5-SC109
+    set_name: Mega Pack 05
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 717394
+master_duel_rarity: R

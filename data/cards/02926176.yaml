@@ -1,0 +1,138 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5441
+password: 2926176
+name:
+  en: Curse of Royal
+  de: Fluch der Königsfamilie
+  es: Maldición Real
+  fr: Malédiction du Roi
+  it: Maledizione Reale
+  pt: Maldição Real
+  ja: <ruby>王<rt>おう</rt></ruby><ruby>家<rt>け</rt></ruby>の<ruby>呪<rt>のろ</rt></ruby>い
+  ja_romaji: Ōke no Noroi
+  ko: 왕가의 저주
+  ko_rr:
+  zh-TW: 王家的詛咒
+  zh-CN: 王家的诅咒
+text:
+  en: |-
+    Negate the activation and the effect of a Spell or Trap Card that includes the effect of destroying 1 Spell or Trap Card and destroy it.
+  de: |-
+    Annulliere die Aktivierung einer Zauber- oder Fallenkarte, die einen Effekt, der 1 Zauber- oder Fallenkarte zerstört, enthält und zerstöre die Karte.
+  es: |-
+    Niega la activación de una carta que incluya el efecto de destruir 1 Carta Mágica o de Trampa y destrúyela.
+  fr: |-
+    Annulez l'activation d'une Carte Magie ou Piège qui inclut comme effet la destruction d'1 Carte Magie ou Piège et détruisez-la.
+  it: |-
+    Annulla l'attivazione di 1 Carta Magia o Trappola che abbia come effetto la distruzione di 1 Carta Magia o Trappola e distruggila.
+  pt: |-
+    Negue a ativação de um Spell ou Trap Card que destrói 1 Spell ou Trap Card e destrua aquela carta.
+  ja: |-
+    ①：フィールドの魔法・罠カード１枚のみを対象として、そのカードを破壊する魔法・罠カードが発動した時に発動できる。その発動を無効にし破壊する。
+  ko: |-
+    마법/함정 카드 1장을 파괴하는 효과를 포함하는 마법/함정 카드의 발동과 효과를 무효로 하고, 그 카드를 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：只以场上的魔法·陷阱卡1张为对象并要把那张卡破坏的魔法·陷阱卡发动时才能发动。那个发动无效并破坏。
+card_type: Trap
+property: Counter
+images:
+- index: 1
+  image: CurseofRoyal-DB2-EN-C-UE.png
+sets:
+  en:
+  - set_number: TP5-EN018
+    set_name: Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: DB2-EN241
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  - set_number: PGD-044
+    set_name: Pharaonic Guardian
+    rarities:
+    - Rare
+  de:
+  - set_number: TP5-DE018
+    set_name: Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: DB2-DE241
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  es:
+  - set_number: TP5-SP018
+    set_name: Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: DB2-SP241
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  fr:
+  - set_number: TP5-FR018
+    set_name: Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: DB2-FR241
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  it:
+  - set_number: TP5-IT018
+    set_name: Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: DB2-IT241
+    set_name: Dark Beginning 2
+    rarities:
+    - Common
+  ja:
+  - set_number: PH-43
+    set_name: Pharaonic Guardian (Japanese)
+    rarities:
+    - Rare
+  - set_number: DL5-128
+    set_name: Duelist Legacy Volume.5
+    rarities:
+    - Common
+  - set_number: SDM-053
+    set_name: 'Structure Deck: Marik (OCG)'
+    rarities:
+    - Common
+  - set_number: BE2-JP241
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: BE02-JP196
+    set_name: Beginner's Edition 2 (2011)
+    rarities:
+    - Common
+  - set_number: 17TP-JP311
+    set_name: Tournament Pack 2017 Vol.3
+    rarities:
+    - Common
+  ko:
+  - set_number: PGD-KR044
+    set_name: Pharaonic Guardian
+    rarities:
+    - Rare
+  - set_number: TP5-KR018
+    set_name: Tournament Pack 5
+    rarities:
+    - Common
+  - set_number: BP2-KR241
+    set_name: Beginner's Edition 2
+    rarities:
+    - Common
+  - set_number: ESP2-KR058
+    set_name: Expansion Pack Vol.2
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 8629
+master_duel_rarity: N

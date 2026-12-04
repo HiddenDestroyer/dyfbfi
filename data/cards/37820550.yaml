@@ -1,0 +1,137 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4322
+password: 37820550
+name:
+  en: Electro-Whip
+  de: Elektropeitsche
+  es: Electro-Látigo
+  fr: Électrofouet
+  it: Elettro-Frusta
+  pt: Chicote Elétrico
+  ja: <ruby>電<rt>でん</rt></ruby><ruby>撃<rt>げき</rt></ruby><ruby>鞭<rt>むち</rt></ruby>
+  ja_romaji: Dengeki Muchi
+  ko: 전기 채찍
+  ko_rr:
+  zh-TW: 電擊鞭
+  zh-CN: 电击鞭
+text:
+  en: |-
+    A Thunder-Type monster equipped with this card increases its ATK and DEF by 300 points.
+  de: |-
+    Ein Monster vom Typ Donner, das mit dieser Karte ausgerüstet wird, erhöht seine ATK und DEF um 300 Punkte.
+  es: |-
+    Un monstruo de Tipo Trueno equipado con esta carta aumenta su ATK y su DEF en 300 puntos.
+  fr: |-
+    Un monstre de Type Tonnerre équipé de cette carte augmente son ATK et sa DEF de 300 points.
+  it: |-
+    Un mostro di Tipo Tuono equipaggiato con questa carta aumenta i propri ATK e DEF di 300 punti.
+  pt: |-
+    Um monstro do Tipo Trovão equipado com este card aumenta o seu ATK e DEF em 300 pontos.
+  ja: |-
+    雷族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。
+  ko: |-
+    번개족만 장착 가능. 장착 몬스터 1장의 공격력과 수비력은 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    雷族才能装备。1只装备怪兽的攻击力和守备力上升300。
+card_type: Spell
+property: Equip
+series:
+- Type Booster
+images:
+- index: 1
+  image: ElectroWhip-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: LOB-EN093
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-EN093
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-093
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-E073
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-A093
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  de:
+  - set_number: LOB-G073
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-DE093
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S093
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-SP093
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F073
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-FR093
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C093
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  it:
+  - set_number: LDD-I073
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-IT093
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P093
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+  - set_number: LOB-PT093
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.3
+    rarities:
+    - Common
+  - set_number: PG-32
+    set_name: Phantom God
+    rarities:
+    - Rare
+  - set_number: DL2-062
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K093
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 506413
+master_duel_rarity: N

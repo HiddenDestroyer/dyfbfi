@@ -1,0 +1,446 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 4664
+password: 68540058
+name:
+  en: Metalmorph
+  de: Metallwandler
+  es: Metalmorph
+  fr: Métalmorphe
+  it: Metalmorph
+  pt: Metalmorfo
+  ja: メタル<ruby>化<rt>か</rt></ruby>・<ruby>魔<rt>ま</rt></ruby><ruby>法<rt>ほう</rt></ruby><ruby>反<rt>はん</rt></ruby><ruby>射<rt>しゃ</rt></ruby><ruby>装<rt>そう</rt></ruby><ruby>甲<rt>こう</rt></ruby>
+  ja_romaji: Metaru-ka Mahō Hansha Sōkō
+  ko: 메탈화 마법반사장갑
+  ko_rr: Metalhwa Mabeopbansajanggap
+  zh-TW: 金屬化・魔法反射裝甲
+  zh-CN: 钢铁化・魔法反射装甲
+text:
+  en: |-
+    Target 1 face-up monster on the field; equip this card to that target. It gains 300 ATK/DEF. If it attacks, it gains ATK equal to half the ATK of the attack target, during damage calculation only.
+  de: |-
+    Wähle 1 offenes Monster auf dem Spielfeld; rüste jenes gewählte Ziel mit dieser Karte aus. Es erhält 300 ATK/DEF. Falls es angreift, erhält es nur während der Schadensberechnung ATK in Höhe der Hälfte der ATK des Angriffsziels.
+  es: |-
+    Selecciona 1 monstruo boca arriba en el Campo; equipa esta carta a ese objetivo. Éste gana 300 ATK/DEF. Si ataca, éste gana ATK igual a la mitad del ATK del objetivo del ataque, sólo durante el cálculo de daño.
+  fr: |-
+    Ciblez 1 monstre face recto sur le Terrain ; équipez cette carte à la cible. Il gagne 300 ATK/DEF. S'il attaque, il gagne une ATK égale à la moitié de l'ATK de la cible de l'attaque durant le calcul des dommages uniquement.
+  it: |-
+    Scegli come bersaglio 1 mostro scoperto sul Terreno; equipaggia questa carta a quel bersaglio. Esso guadagna 300 ATK/DEF. Se attacca, esso guadagna ATK pari alla metà dell'ATK del bersaglio dell'attacco, solamente durante il calcolo dei danni.
+  pt: |-
+    (Este card deve ser sempre considerado como um card "Metalmorfe".)
+    Escolha 1 monstro com a face para cima no campo; equipe este card no alvo. Ele ganha 300 de ATK/DEF. Se ele atacar, ele ganha ATK igual à metade do ATK do alvo do ataque, apenas durante o cálculo de dano.
+  ja: |-
+    ①：フィールドの表側表示モンスター１体を対象としてこのカードを発動できる。このカードを攻撃力・守備力３００アップの装備カード扱いでそのモンスターに装備する。②：このカードの効果でこのカードを装備したモンスターの攻撃力は、モンスターに攻撃するダメージ計算時のみ、その攻撃対象モンスターの攻撃力の半分だけアップする。
+  ko: |-
+    ①: 필드의 앞면 표시 몬스터 1장을 대상으로 하고 이 카드를 발동할 수 있다. 이 카드를 공격력 / 수비력 300 올리는 장착 카드로 취급하고 그 몬스터에 장착한다. ②: 이 카드의 효과로 이 카드를 장착한 몬스터의 공격력은, 몬스터에 공격하는 데미지 계산시에만, 그 공격 대상 몬스터의 공격력 절반만큼 올린다.
+  zh-TW: |-
+    发动后，此卡变为提升攻击力、防御力各300点的装备卡，装备场上的1只怪兽。仅在装备怪兽攻击怪兽并进行伤害计算时，装备怪兽的攻击力提升相当于攻击对象怪兽攻击力的一半数值。
+  zh-CN: |-
+    ①：以场上1只表侧表示怪兽为对象才能把这张卡发动。这张卡当作攻击力·守备力上升300的装备卡使用，给那只怪兽装备。②：用这张卡的效果把这张卡装备的怪兽的攻击力只在向怪兽攻击的伤害计算时，上升那只攻击对象怪兽的攻击力一半的数值。
+card_type: Trap
+property: Normal
+series:
+- Metalmorph
+images:
+- index: 1
+  image: Metalmorph-OP26-EN-C-UE.png
+  illustration: Metalmorph-MADU-EN-VG-artwork.png
+- index: 2
+  image: Metalmorph-MIL1-EN-C-1E.png
+  illustration: Metalmorph-TF05-JP-VG-2-artwork.png
+sets:
+  en:
+  - set_number: PP01-EN014
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SDMM-EN033
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: WP11-EN020
+    set_name: World Championship 2011 Card Pack
+    rarities:
+    - Super Rare
+  - set_number: SP13-EN042
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-EN173
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-EN075
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: BP03-EN189
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDGR-EN031
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-EN045
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: SBSC-EN030
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-END17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-ENF17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: OP26-EN026
+    set_name: OTS Tournament Pack 26
+    rarities:
+    - Common
+  - set_number: FMR-003
+    set_name: Yu-Gi-Oh! Forbidden Memories Premium Edition promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: DT02-EN046
+    set_name: Duel Terminal 2
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: PP01-DE014
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SDMM-DE033
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: SP13-DE042
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-DE173
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-DE075
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: BP03-DE189
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDGR-DE031
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-DE045
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: SBSC-DE030
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-DED17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-DEF17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: OP26-DE026
+    set_name: OTS Tournament Pack 26
+    rarities:
+    - Common
+  es:
+  - set_number: TSC-S003
+    set_name: Yu-Gi-Oh! The Sacred Cards promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SDMM-SP033
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: SP13-SP042
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-SP173
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-SP075
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: BP03-SP189
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDGR-SP031
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-SP045
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: SBSC-SP030
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-SPD17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-SPF17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: OP26-SP026
+    set_name: OTS Tournament Pack 26
+    rarities:
+    - Common
+  fr:
+  - set_number: PP01-FR014
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SDMM-FR033
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: SP13-FR042
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-FR173
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-FR075
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: BP03-FR189
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDGR-FR031
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-FR045
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: SBSC-FR030
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-FRD17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-FRF17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: OP26-FR026
+    set_name: OTS Tournament Pack 26
+    rarities:
+    - Common
+  it:
+  - set_number: PP01-IT014
+    set_name: Premium Pack (TCG)
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: SDMM-IT033
+    set_name: Machina Mayhem Structure Deck
+    rarities:
+    - Common
+  - set_number: SP13-IT042
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-IT173
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-IT075
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: BP03-IT189
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDGR-IT031
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-IT045
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: SBSC-IT030
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-ITD17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-ITF17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: OP26-IT026
+    set_name: OTS Tournament Pack 26
+    rarities:
+    - Common
+  pt:
+  - set_number: SP13-PT042
+    set_name: Star Pack 2013
+    rarities:
+    - Common
+    - Starfoil Rare
+  - set_number: BP02-PT173
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-PT075
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: BP03-PT189
+    set_name: 'Battle Pack 3: Monster League'
+    rarities:
+    - Common
+    - Shatterfoil Rare
+  - set_number: SDGR-PT031
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: MIL1-PT045
+    set_name: Millennium Pack
+    rarities:
+    - Common
+  - set_number: SBSC-PT030
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Ultra Rare
+  - set_number: SGX1-PTD17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: SBC1-PTF17
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+  - set_number: OP26-PT026
+    set_name: OTS Tournament Pack 26
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: 'Yu-Gi-Oh! True Duel Monsters: Sealed Memories promotional cards'
+    rarities:
+    - Ultra Rare
+  - set_number: P5-06
+    set_name: Premium Pack 5
+    rarities:
+    - Ultra Rare
+    - Ultra Parallel Rare
+  - set_number: TP02-JP011
+    set_name: Tournament Pack 2007 Vol.2
+    rarities:
+    - Common
+  - set_number: DT03-JP046
+    set_name: Duel Terminal - Justice Strikes Back!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: SD18-JP033
+    set_name: 'Structure Deck: Machiners Command'
+    rarities:
+    - Common
+  - set_number: DS14-JPM27
+    set_name: 'Duelist Set: Version Machine-Gear Troopers'
+    rarities:
+    - Ultra Rare
+  - set_number: 15AX-JPM52
+    set_name: 'Duelist Road -Piece of Memory- Side: Yugi Muto'
+    rarities:
+    - Common
+    - Millennium Rare
+  - set_number: DR01-JPC28
+    set_name: Duel Royale Deck Set EX
+    rarities:
+    - Common
+  - set_number: 24TP-JP310
+    set_name: Tournament Pack 2024 Vol.3
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: TP02-KR011
+    set_name: Tournament Pack 2008 Vol.2 (Korean)
+    rarities:
+    - Common
+  - set_number: SD18-KR033
+    set_name: 'Structure Deck: Machiners Command'
+    rarities:
+    - Common
+  - set_number: DS14-KRM30
+    set_name: 'Duelist Set: Version Machine-Gear Troopers'
+    rarities:
+    - Ultra Rare
+  - set_number: 15AX-KRM52
+    set_name: 'Duelist Road -Piece of Memory- Side: Yugi Muto'
+    rarities:
+    - Common
+    - Millennium Rare
+  - set_number: AE21-KR012
+    set_name: Advanced Event Pack 2024 Vol.2 Version 1
+    rarities:
+    - Super Rare
+  - set_number: AE21-KRS12
+    set_name: Advanced Event Pack 2024 Vol.2 Version 2
+    rarities:
+    - Super Rare
+  zh-TW:
+  - set_number: SD18-TC033
+    set_name: 'Structure Deck: Machiners Command'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 1682
+master_duel_rarity: N

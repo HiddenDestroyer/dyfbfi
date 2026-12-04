@@ -1,0 +1,227 @@
+konami_id: 5218
+password: 5556668
+name:
+  en: Exchange
+  de: Austausch
+  es: Intercambio
+  fr: Échange
+  it: Scambio Illuminato
+  pt: Troca
+  ja: エクスチェンジ
+  ja_romaji: Ekusuchenji
+  ko: 익스체인지
+  ko_rr: Ikseucheinji
+  zh-TW: 手牌交換
+  zh-CN: 手牌交换
+text:
+  en: |-
+    Both players reveal their hands and add 1 card from each other's hand to their hand.
+  de: |-
+    Beide Spieler zeigen ihre Hände vor und fügen ihrer Hand 1 Karte von der Hand des anderen Spielers hinzu.
+  es: |-
+    Ambos jugadores muestran sus manos y añaden a su mano 1 carta de la mano del otro.
+  fr: |-
+    Chaque joueur révèle sa main et ajoute 1 carte de la main de son adversaire à sa main.
+  it: |-
+    Entrambi i giocatori rivelano la loro mano e aggiungono 1 carta dalla mano del loro avversario alla loro mano.
+  pt: |-
+    Os dois duelistas revelam suas mãos e adicionam à sua própria mão 1 card da mão do outro.
+  ja: |-
+    お互いのプレイヤーは手札を公開し、それぞれ相手のカード１枚を選んで自分の手札に加える。
+  ko: |-
+    ①: 양쪽 플레이어는 패를 공개하고, 각각 상대가 되는 플레이어의 패에서 카드 1장을 골라 자신의 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    双方玩家把手卡公开，各自选1张对方的卡加入自己手卡。
+card_type: Spell
+property: Normal
+series:
+- Change
+images:
+- index: 1
+  image: Exchange-G5-JP-ScR.jpg
+  illustration: ''
+- index: '1.1'
+  image: Exchange-15AY-JP-C.png
+  illustration: Exchange-MADU-JP-VG-artwork.png
+- index: '1.2'
+  image: Exchange-SBC1-EN-C-1E.png
+  illustration: Exchange-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DB1-EN170
+    set_name: Dark Beginning 1
+    rarities:
+    - Super Rare
+  - set_number: DPYG-EN021
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: LCYW-EN125
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: YGLD-ENB28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBC1-ENI16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: EDS-001
+    set_name: Yu-Gi-Oh! The Eternal Duelist Soul promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: TSC-E001
+    set_name: Yu-Gi-Oh! The Sacred Cards promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  de:
+  - set_number: TSC-G001
+    set_name: Yu-Gi-Oh! The Sacred Cards promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: DB1-DE170
+    set_name: Dark Beginning 1
+    rarities:
+    - Super Rare
+  - set_number: DPYG-DE021
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: LCYW-DE125
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: YGLD-DEB28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBC1-DEI16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+    - Secret Rare
+  es:
+  - set_number: WC4-S001
+    set_name: Yu-Gi-Oh! World Championship Tournament 2004 promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: DB1-SP170
+    set_name: Dark Beginning 1
+    rarities:
+    - Super Rare
+  - set_number: DPYG-SP021
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: LCYW-SP125
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: YGLD-SPB28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBC1-SPI16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+    - Secret Rare
+  fr:
+  - set_number: TSC-F001
+    set_name: Yu-Gi-Oh! The Sacred Cards promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: DPYG-FR021
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: LCYW-FR125
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: YGLD-FRB28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBC1-FRI16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+    - Secret Rare
+  it:
+  - set_number: TSC-I001
+    set_name: Yu-Gi-Oh! The Sacred Cards promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: DPYG-IT021
+    set_name: 'Duelist Pack: Yugi'
+    rarities:
+    - Rare
+  - set_number: LCYW-IT125
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: YGLD-ITB28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBC1-ITI16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+    - Secret Rare
+  pt:
+  - set_number: YGLD-PTB28
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: SBC1-PTI16
+    set_name: 'Speed Duel: Streets of Battle City'
+    rarities:
+    - Common
+    - Secret Rare
+  ja:
+  - set_number: G5-03
+    set_name: 'Yu-Gi-Oh! Duel Monsters 5: Expert 1 promotional cards'
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+  - set_number: DL2-136
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Ultimate Rare
+  - set_number: BE1-JP170
+    set_name: Beginner's Edition 1
+    rarities:
+    - Super Rare
+  - set_number: BE01-JP143
+    set_name: Beginner's Edition 1 (2011)
+    rarities:
+    - Rare
+  - set_number: 15AY-JPB28
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Common
+  ko:
+  - set_number: BP1-KR170
+    set_name: Beginner's Edition 1
+    rarities:
+    - Super Rare
+  - set_number: DP00-KR022
+    set_name: 'Duelist Pack: Yugi (OCG)'
+    rarities:
+    - Common
+  - set_number: 15AY-KRB28
+    set_name: 'Memories of the Duel King: Battle City Arc'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 450
+master_duel_rarity: SR

@@ -1,0 +1,162 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 4331
+password: 25769732
+name:
+  en: Machine Conversion Factory
+  de: Maschinenumwandlungsfabrik
+  es: Fábrica de Conversión de Máquinas
+  fr: Usine de Convertisseurs
+  it: Fabbrica di Macchine
+  pt: Fábrica de Conversão de Máquina
+  ja: <ruby>機<rt>き</rt></ruby><ruby>械<rt>かい</rt></ruby><ruby>改<rt>かい</rt></ruby><ruby>造<rt>ぞう</rt></ruby><ruby>工<rt>こう</rt></ruby><ruby>場<rt>じょう</rt></ruby>
+  ja_romaji: Kikai Kaizō Kōjō
+  ko: 기계 개조 공장
+  ko_rr:
+  zh-TW: 機械改造工廠
+  zh-CN: 机械改造工厂
+text:
+  en: |-
+    Equip only to a Machine monster. It gains 300 ATK/DEF.
+  de: |-
+    Rüste nur ein Maschine-Monster mit dieser Karte aus. Es erhält 300 ATK/DEF.
+  es: |-
+    Sólo puedes equipar esta carta a un monstruo Máquina. Éste gana 300 ATK/DEF.
+  fr: |-
+    Équipable uniquement à un monstre Machine. Il gagne 300 ATK/DEF.
+  it: |-
+    Equipaggia solo a un mostro Macchina. Esso guadagna 300 ATK/DEF.
+  pt: |-
+    Só pode ser equipado a um monstro Máquina. Ele ganha 300 de ATK/DEF.
+  ja: |-
+    機械族のみ装備可能。装備モンスター１体の攻撃力と守備力は３００ポイントアップする。
+  ko: |-
+    기계족만 장착 가능. 장착 몬스터 1장의 공격력과 수비력은 300 포인트 올린다.
+  zh-TW:
+  zh-CN: |-
+    机械族才能装备。1只装备怪兽的攻击力和守备力上升300。
+card_type: Spell
+property: Equip
+series:
+- Type Booster
+images:
+- index: 1
+  image: MachineConversionFactory-LOB-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: LOB-EN096
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBSC-EN028
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: LOB-EN096
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LOB-096
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-E076
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: LOB-A096
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  de:
+  - set_number: LOB-G076
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBSC-DE028
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: LOB-DE096
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: LDD-S096
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBSC-SP028
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: LOB-SP096
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: LDD-F076
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBSC-FR028
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: LOB-FR096
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: LDD-C096
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  it:
+  - set_number: LDD-I076
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBSC-IT028
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: LOB-IT096
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: LDB-P096
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Short Print
+  - set_number: SBSC-PT028
+    set_name: 'Speed Duel: Scars of Battle'
+    rarities:
+    - Common
+  - set_number: LOB-PT096
+    set_name: Legend of Blue Eyes White Dragon (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: ''
+    set_name: Vol.2
+    rarities:
+    - Rare
+  - set_number: PG-35
+    set_name: Phantom God
+    rarities:
+    - Rare
+  - set_number: DL2-065
+    set_name: Duelist Legacy Volume.2
+    rarities:
+    - Common
+  ko:
+  - set_number: LOB-K096
+    set_name: Legend of Blue Eyes White Dragon
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 506464
+master_duel_rarity: N

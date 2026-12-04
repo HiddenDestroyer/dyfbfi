@@ -1,0 +1,76 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23090
+name:
+  en: Plasmatic Model Another Rising Braun
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>Ｐ・Ｍ<rt>プラズマティックモデル</rt></ruby> <ruby>ＡＲ<rt>アナザーライジング</rt></ruby>－ブラウ
+  ja_romaji: Purazumatikku Moderu Anazā Raijingu - Burau
+  ko: P·M AR－브라우
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect_types:
+- Continuous
+effect:
+  en: |-
+    Face-up monsters on your opponent's field lose 600 ATK/DEF.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    相手フィールドの表側表示モンスターの攻撃力・守備力は６００ダウンする。
+  ko: |-
+    상대 필드의 앞면 표시 몬스터의 공격력 / 수비력은 600 내린다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Thunder / Ritual / Effect
+attribute: LIGHT
+level: 8
+atk: 2500
+def: 1600
+ritual_spell: Plasmatic Model Another Play
+series:
+- Plasmatic Model
+images:
+- index: 1
+  image: PlasmaticModelAnotherRisingBraun-RDORP4-JP-UR.png
+sets:
+  ja:
+  - set_number: RD/ORP4-JP068
+    set_name: Over Rush Pack 4
+    rarities:
+    - Ultra Rare
+    - Over Rush Rare
+  ko:
+  - set_number: RD/ORP4-KR068
+    set_name: Over Rush Pack 4
+    rarities:
+    - Ultra Rare
+    - Over Rush Rare
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1180902

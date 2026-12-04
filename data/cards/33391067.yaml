@@ -1,0 +1,88 @@
+konami_id: 17639
+password: 33391067
+name:
+  en: Curse Reflection Doll
+  de: Fluchreflexionspuppe
+  es: Muñeca Reflejadora de Maldiciones
+  fr: Poupée de la Malédiction du Reflet
+  it: Bambola Rifletti Maledizione
+  pt: Boneca de Reflexo de Maldição
+  ja: <ruby>呪詛<rt>のろい</rt></ruby><ruby>返<rt>がえ</rt></ruby>しのヒトガタ
+  ja_romaji: Noroigaeshi no Hitogata
+  ko: 저주반사의 인형
+  ko_rr: Jeojubansa-ui Inhyeong
+  zh-TW: 反彈詛咒的偶人
+  zh-CN: 反弹诅咒的偶人
+text:
+  en: |-
+    When a monster effect is activated that would inflict damage to you: Your opponent takes that damage instead. When you take battle damage, while this card is in your GY: You can Set this card. You can only use this effect of "Curse Reflection Doll" once per turn.
+  de: |-
+    Wenn ein Monstereffekt aktiviert wird, der dir Schaden zufügen würde: Stattdessen erhält dein Gegner jenen Schaden. Wenn du Kampfschaden erhältst, solange sich diese Karte in deinem Friedhof befindet: Du kannst diese Karte setzen. Du kannst diesen Effekt von „Fluchreflexionspuppe“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Cuando es activado un efecto de monstruo que fuera a infligirte daño: tu adversario recibe ese daño en tu lugar. Cuando recibes daño de batalla, mientras esta carta esté en tu Cementerio: puedes Colocar esta carta. Sólo puedes usar este efecto de "Muñeca Reflejadora de Maldiciones" una vez por turno.
+  fr: |-
+    Lorsqu'un effet de monstre qui va vous infliger des dommages est activé : votre adversaire reçoit ces dommages à la place. Lorsque vous recevez des dommages de combat, tant que cette carte est dans votre Cimetière : vous pouvez Poser cette carte. Vous ne pouvez utiliser cet effet de "Poupée de la Malédiction du Reflet" qu'une fois par tour.
+  it: |-
+    Quando viene attivato l'effetto di un mostro che sta per infliggerti danno: il tuo avversario subisce invece quel danno. Quando subisci danno da combattimento, mentre questa carta è nel tuo Cimitero: puoi Posizionare questa carta. Puoi utilizzare questo effetto di "Bambola Rifletti Maledizione" una sola volta per turno.
+  pt: |-
+    Quando um efeito de monstro que causaria dano a você for ativado: em vez disso, seu oponente sofre esse dano. Quando você sofrer dano de batalha, enquanto este card estiver no seu Cemitério: você pode Baixar este card. Você só pode usar este efeito de "Boneca de Reflexo de Maldição" uma vez por turno.
+  ja: |-
+    このカード名の②の効果は１ターンに１度しか使用できない。①：自分にダメージを与えるモンスターの効果が発動した時に発動できる。その効果で発生する自分への効果ダメージは代わりに相手が受ける。②：このカードが墓地に存在し、自分が戦闘ダメージを受けた時に発動できる。このカードを自分フィールドにセットする。
+  ko: |-
+    이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다. ①: 자신에게 데미지를 주는 몬스터 효과가 발동했을 때에 발동할 수 있다. 그 효과로 발생하는 자신에게로의 효과 데미지는 대신에 상대가 받는다. ②: 이 카드가 묘지에 존재하고, 자신이 전투 데미지를 받았을 때에 발동할 수 있다. 이 카드를 자신 필드에 세트한다.
+  zh-TW:
+  zh-CN: |-
+    这个卡名的②效果1回合只能使用1次。①：给予自己伤害的怪兽的效果发动时可以发动。使那个效果发生的对自己的效果伤害由对手代为承受。②：这张卡在墓地存在，自己受到战斗伤害时可以发动。将这张卡盖放到自己的场上。
+card_type: Spell
+property: Quick-Play
+images:
+- index: 1
+  image: CurseReflectionDoll-BLCR-EN-UR-1E.png
+sets:
+  en:
+  - set_number: BLCR-EN023
+    set_name: 'Battles of Legend: Crystal Revenge'
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: BLCR-DE023
+    set_name: 'Battles of Legend: Crystal Revenge'
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: BLCR-SP023
+    set_name: 'Battles of Legend: Crystal Revenge'
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: BLCR-FR023
+    set_name: 'Battles of Legend: Crystal Revenge'
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: BLCR-IT023
+    set_name: 'Battles of Legend: Crystal Revenge'
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: BLCR-PT023
+    set_name: 'Battles of Legend: Crystal Revenge'
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: AC02-JP023
+    set_name: Animation Chronicle 2022
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: AC02-KR023
+    set_name: Animation Chronicle 2022
+    rarities:
+    - Common
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 708564
+master_duel_rarity: R

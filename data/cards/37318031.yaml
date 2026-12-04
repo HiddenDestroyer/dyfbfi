@@ -1,0 +1,285 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6673
+password: 37318031
+name:
+  en: R - Righteous Justice
+  de: R - Rechtschaffenes Urteil
+  es: R- Justicia Honesta
+  fr: R - Justice Vertueuse
+  it: R - Retta Giustizia
+  pt: R - Justiça Honrada
+  ja: <ruby>Ｒ<rt>アール</rt></ruby>－ライトジャスティス
+  ja_romaji: Āru - Raito Jasutisu
+  ko: R－라이트 저스티스
+  ko_rr:
+  zh-TW: R－公平正義
+  zh-CN: R－公平正义
+text:
+  en: |-
+    Destroy Spells/Traps on the field equal to the number of "Elemental HERO" cards you control.
+  de: |-
+    Zerstöre Zauber/Fallen auf dem Spielfeld in Höhe der Anzahl der „Elementar-HELD“-Karten, die du kontrollierst.
+  es: |-
+    Destruye tantas Mágicas/Trampas en el Campo igual al número de cartas "HÉROE Elemental" que controles.
+  fr: |-
+    Détruisez un nombre de Magies/Pièges sur le Terrain égal au nombre de cartes "HÉROS Élémentaire" que vous contrôlez.
+  it: |-
+    Distruggi Magie/Trappole sul Terreno pari al numero di carte "EROE Elementale" che controlli.
+  pt: |-
+    Destrua Magias/Armadilhas no campo igual ao número de cards "HERÓI do Elemento" que você controla.
+  ja: |-
+    ①：自分フィールドの「Ｅ・ＨＥＲＯ」カードの数だけ、フィールドの魔法・罠カードを選んで破壊する。
+  ko: |-
+    ①: 자신 필드의 "엘리멘틀 히어로" 카드의 수만큼, 필드의 마법 / 함정 카드를 고르고 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    ①：依自己场上“元素-英雄”卡的数量，挑选场上的魔法・陷阱卡破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: RRighteousJustice-SGX2-EN-C-1E.png
+sets:
+  en:
+  - set_number: EOJ-EN040
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP03-EN018
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: YSDJ-EN031
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-EN090
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-EN025
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDHS-EN030
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX1-ENA17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-EN109
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-ENA14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: DR04-EN220
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: EOJ-DE040
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP03-DE018
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: YSDJ-DE031
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-DE090
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-DE025
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDHS-DE030
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX1-DEA17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-DE109
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-DEA14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  es:
+  - set_number: EOJ-SP040
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP03-SP018
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: YSDJ-SP031
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: RYMP-SP025
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDHS-SP030
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX1-SPA17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-SP109
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-SPA14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  fr:
+  - set_number: EOJ-FR040
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP03-FR018
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: YSDJ-FR031
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: RYMP-FR025
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDHS-FR030
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX1-FRA17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-FR109
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-FRA14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  it:
+  - set_number: EOJ-IT040
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP03-IT018
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: YSDJ-IT031
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: LCGX-IT090
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-IT025
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: SDHS-IT030
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX1-ITA17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-IT109
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-ITA14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  pt:
+  - set_number: SDHS-PT030
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: SGX1-PTA17
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: LDS3-PT109
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-PTA14
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  ja:
+  - set_number: EOJ-JP040
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP03-JP018
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: EE04-JP220
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  - set_number: SD27-JP029
+    set_name: "Structure Deck: HERO's Strike"
+    rarities:
+    - Common
+  ko:
+  - set_number: EOJ-KR040
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: DP03-KR018
+    set_name: 'Duelist Pack: Jaden Yuki 2'
+    rarities:
+    - Common
+  - set_number: HGP4-KR220
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  - set_number: SD27-KR029
+    set_name: "Structure Deck: HERO's Strike"
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: SD27-SC030
+    set_name: "Structure Deck: HERO's Strike"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 2693
+master_duel_rarity: N

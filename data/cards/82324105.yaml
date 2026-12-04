@@ -1,0 +1,132 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8507
+password: 82324105
+name:
+  en: Limit Impulse
+  de: Impuls begrenzen
+  es: Impulso Límite
+  fr: Impulsion Extrême
+  it: Impulso Limite
+  pt: Impulso Limite
+  ja: <ruby>極<rt>きょく</rt></ruby><ruby>限<rt>げん</rt></ruby>への<ruby>衝<rt>しょう</rt></ruby><ruby>動<rt>どう</rt></ruby>
+  ja_romaji: Kyokugen e no Shōdō
+  ko: 극한으로의 충동
+  ko_rr:
+  zh-TW: 對極限的衝動
+  zh-CN: 对极限的冲动
+text:
+  en: |-
+    Send 2 cards from your hand to the GY; Special Summon 2 "Soul Tokens" (Fiend/DARK/Level 1/ATK 0/DEF 0). They cannot be Tributed except for a Tribute Summon.
+  de: |-
+    Lege 2 Karten von deiner Hand auf den Friedhof; beschwöre 2 „Seele-Spielmarken“ (Unterweltler/FINSTERNIS/Stufe 1/ATK 0/DEF 0) als Spezialbeschwörung. Sie können nicht als Tribut angeboten werden, außer für eine Tributbeschwörung.
+  es: |-
+    Manda al Cementerio 2 cartas en tu mano; Invoca de Modo Especial 2 "Fichas Alma" (Demonio/OSCURIDAD/Nivel 1/ATK 0/DEF 0). No pueden ser Sacrificadas excepto para una Invocación por Sacrificio.
+  fr: |-
+    Envoyez 2 cartes depuis votre main au Cimetière ; Invoquez Spécialement 2 "Jeton Âme" (Démon/TÉNÈBRES/Niveau 1/ATK 0/DEF 0). Ils ne peuvent pas être Sacrifiés, sauf pour une Invocation Sacrifice.
+  it: |-
+    Manda 2 carte dalla tua mano al Cimitero; Evoca Specialmente 2 "Segna-Anima" (Demone/OSCURITÀ/Livello 1/ATK 0/DEF 0). Essi non possono essere offerti come Tributo, eccetto che per un'Evocazione tramite Tributo.
+  pt: |-
+    Envie 2 cards da sua mão para o Cemitério; Invoque por Invocação-Especial 2 "Fichas de Alma" (Demônio/TREVAS/Nível 1/ATK 0/DEF 0). Elas não podem ser oferecidas como Tributo, exceto para uma Invocação-Tributo.
+  ja: |-
+    手札を２枚墓地へ送って発動する。自分フィールド上に「ソウルトークン」（悪魔族・闇・星１・攻／守０）２体を特殊召喚する。このトークンはアドバンス召喚以外のためにはリリースできない。
+  ko: |-
+    패를 2장 묘지로 보내고 발동한다. 자신 필드 위에 "소울 토큰"(악마족/어둠 속성/레벨 1/공격력 0/수비력 0) 2장을 특수 소환한다. 이 토큰은 어드밴스 소환을 위해서만 릴리스할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    把2张手卡送去墓地发动。在自己场上把2只「灵魂衍生物」（恶魔族·暗·1星·攻／守0）特殊召唤。这衍生物不能为上级召唤以外而解放。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: LimitImpulse-SS03-EN-C-1E.png
+sets:
+  en:
+  - set_number: SOVR-EN072
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SBLS-EN045
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: SS03-ENA28
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  de:
+  - set_number: SOVR-DE072
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SBLS-DE045
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: SS03-DEA28
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  es:
+  - set_number: SOVR-SP072
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SBLS-SP045
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: SS03-SPA28
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  fr:
+  - set_number: SOVR-FR072
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SBLS-FR045
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: SS03-FRA28
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  it:
+  - set_number: SOVR-IT072
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  - set_number: SBLS-IT045
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: SS03-ITA28
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  pt:
+  - set_number: SBLS-PT045
+    set_name: 'Speed Duel: Arena of Lost Souls'
+    rarities:
+    - Common
+  - set_number: SS03-PTA28
+    set_name: 'Speed Duel Starter Decks: Ultimate Predators'
+    rarities:
+    - Common
+  ja:
+  - set_number: SOVR-JP072
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+  ko:
+  - set_number: SOVR-KR072
+    set_name: Stardust Overdrive
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 98523
+master_duel_rarity: N

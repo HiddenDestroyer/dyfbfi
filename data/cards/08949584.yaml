@@ -1,0 +1,395 @@
+konami_id: 7187
+password: 8949584
+name:
+  en: A Hero Lives
+  de: Ein Held lebt
+  es: Un Héroe Vive
+  fr: Héros Vivant
+  it: Un Eroe Sopravvive
+  pt: Um Herói Vive
+  ja: ヒーローアライブ
+  ja_romaji: Hīrō Araibu
+  ko: 히어로 얼라이브
+  ko_rr: Hieoro Eollaibeu
+  zh-TW: 英雄到來
+  zh-CN: 英雄到来
+text:
+  en: |-
+    If you control no face-up monsters: Pay half your LP; Special Summon 1 Level 4 or lower "Elemental HERO" monster from your Deck.
+  de: |-
+    Falls du keine offenen Monster kontrollierst: Zahle die Hälfte deiner LP; beschwöre 1 „Elementar-HELD“-Monster der Stufe 4 oder niedriger als Spezialbeschwörung von deinem Deck.
+  es: |-
+    Si no controlas monstruos boca arriba: paga la mitad de tus LP; Invoca de Modo Especial, desde tu Deck, 1 monstruo "HÉROE Elemental" de Nivel 4 o menor.
+  fr: |-
+    Si vous ne contrôlez aucun monstre face recto : payez la moitié de vos LP ; Invoquez Spécialement 1 monstre "HÉROS Élémentaire" de max. Niveau 4 depuis votre Deck.
+  it: |-
+    Se non controlli nessun mostro scoperto: paga la metà dei tuoi LP; Evoca Specialmente 1 mostro "EROE Elementale" di Livello 4 o inferiore dal tuo Deck.
+  pt: |-
+    Se você não controlar nenhum monstro com a face para cima: pague metade dos seus PV; Invoque por Invocação-Especial 1 monstro "HERÓI do Elemento" de Nível 4 ou menos do seu Deck.
+  ja: |-
+    ①：自分フィールドに表側表示モンスターが存在しない場合、ＬＰを半分払って発動できる。デッキからレベル４以下の「Ｅ・ＨＥＲＯ」モンスター１体を特殊召喚する。
+  ko: |-
+    ①: 자신 필드에 앞면 표시 몬스터가 존재하지 않을 경우, LP를 절반 지불하고 발동할 수 있다. 덱에서 레벨 4 이하의 "엘리멘틀 히어로" 몬스터 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    ①：自己场上不存在表侧表示怪兽的情况下，支付一半LP可以发动。从牌组将1只等级4以下的“元素－英雄”怪兽特殊召唤。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: AHeroLives-RA04-EN-SR-1E.png
+sets:
+  en:
+  - set_number: GENF-EN098
+    set_name: Generation Force
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: SDHS-EN026
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-EN087
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LED6-EN022
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: LDS3-EN112
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-ENA16
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: MAMA-EN081
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-EN158
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  - set_number: RA04-EN087
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  de:
+  - set_number: GENF-DE098
+    set_name: Generation Force
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: SDHS-DE026
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-DE087
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LED6-DE022
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: LDS3-DE112
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-DEA16
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: MAMA-DE081
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-DE158
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  - set_number: RA04-DE087
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  es:
+  - set_number: GENF-SP098
+    set_name: Generation Force
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: SDHS-SP026
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-SP087
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LED6-SP022
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: LDS3-SP112
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-SPA16
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: MAMA-SP081
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-SP158
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  - set_number: RA04-SP087
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  fr:
+  - set_number: GENF-FR098
+    set_name: Generation Force
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: SDHS-FR026
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-FR087
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LED6-FR022
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: LDS3-FR112
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-FRA16
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: MAMA-FR081
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-FR158
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  - set_number: RA04-FR087
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  it:
+  - set_number: GENF-IT098
+    set_name: Generation Force
+    rarities:
+    - Ultra Rare
+    - Ultimate Rare
+  - set_number: SDHS-IT026
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-IT087
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LED6-IT022
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: LDS3-IT112
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-ITA16
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: MAMA-IT081
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-IT158
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  - set_number: RA04-IT087
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  pt:
+  - set_number: SDHS-PT026
+    set_name: HERO Strike Structure Deck
+    rarities:
+    - Common
+  - set_number: DUSA-PT087
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LED6-PT022
+    set_name: 'Legendary Duelists: Magical Hero'
+    rarities:
+    - Common
+  - set_number: LDS3-PT112
+    set_name: 'Legendary Duelists: Season 3'
+    rarities:
+    - Common
+  - set_number: SGX2-PTA16
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+    - Secret Rare
+  - set_number: MAMA-PT081
+    set_name: Magnificent Mavens
+    rarities:
+    - Ultra Rare
+  - set_number: BLC1-PT158
+    set_name: 'Battles of Legend: Chapter 1'
+    rarities:
+    - Common
+  - set_number: RA04-PT087
+    set_name: Quarter Century Stampede
+    rarities:
+    - Super Rare
+    - Ultra Rare
+    - Secret Rare
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+    - Ultimate Rare
+    - Collector's Rare
+  ja:
+  - set_number: PP13-JP010
+    set_name: Premium Pack 13
+    rarities:
+    - Secret Rare
+  - set_number: SD27-JP025
+    set_name: "Structure Deck: HERO's Strike"
+    rarities:
+    - Common
+  - set_number: 20AP-JP082
+    set_name: 20th Anniversary Pack 2nd Wave
+    rarities:
+    - Normal Parallel Rare
+  - set_number: DP23-JP022
+    set_name: 'Duelist Pack: Legend Duelist 6'
+    rarities:
+    - Common
+  - set_number: QCCU-JP023
+    set_name: Quarter Century Chronicle side:Unity
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TTP1-JP055
+    set_name: 'Tactical-Try Pack: Dark Magic / HERO / Mikanko'
+    rarities:
+    - Common
+    - Ultimate Rare
+  ko:
+  - set_number: PP06-KR030
+    set_name: Premium Pack Vol.6
+    rarities:
+    - Ultra Rare
+  - set_number: SD27-KR025
+    set_name: "Structure Deck: HERO's Strike"
+    rarities:
+    - Common
+  - set_number: 20AP-KR082
+    set_name: 20th Anniversary Pack 2nd Wave
+    rarities:
+    - Normal Parallel Rare
+  - set_number: DP23-KR022
+    set_name: 'Duelist Pack: Legend Duelist 6'
+    rarities:
+    - Common
+  - set_number: QCCU-KR023
+    set_name: Quarter Century Chronicle side:Unity
+    rarities:
+    - Ultra Rare
+    - Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TTP1-KR055
+    set_name: 'Tactical-Try Pack: Dark Magic / HERO / Mikanko'
+    rarities:
+    - Common
+    - Ultimate Rare
+  - set_number: SYP2-KR067
+    set_name: 'Synergy Pack 02: The Generation Next'
+    rarities:
+    - Normal Parallel Rare
+    - Super Rare
+  zh-CN:
+  - set_number: SD27-SC027
+    set_name: "Structure Deck: HERO's Strike"
+    rarities:
+    - Common
+  - set_number: 23RC-SC054
+    set_name: Rarity Collection Quarter Century Edition
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+    - Collector's Rare
+    - Secret Rare
+    - Extra Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: TTP1-SC057
+    set_name: 'Tactical-Try Pack: Dark Magic / HERO / Mikanko'
+    rarities:
+    - Common
+  - set_number: SGD1-SCA06
+    set_name: Classic Times Deck
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 21804
+master_duel_rarity: UR

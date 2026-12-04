@@ -1,0 +1,69 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 22618
+name:
+  en: The Trojan Horse
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: トロイホース
+  ja_romaji:
+  ko: 트로이 목마
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    None
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    なし
+  ko: |-
+    없음
+  zh-TW:
+  zh-CN:
+effect_types:
+- Continuous
+effect:
+  en: |-
+    This face-up card can be treated as 2 Tributes for the Tribute Summon of a Level 7 or 8 EARTH Attribute monster in Attack Position.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    モンスター（レベル７・８／地属性）を攻撃表示でアドバンス召喚する場合、表側表示のこのカードは２体分のリリースにできる。
+  ko: |-
+    몬스터(레벨 7・8 / 땅 속성)를 공격 표시로 어드밴스 소환할 경우, 앞면 표시인 이 카드는 2장만큼의 릴리스로 할 수 있다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Beast / Effect
+attribute: EARTH
+level: 4
+atk: 1600
+def: 1200
+images:
+- index: 1
+  image: TheTrojanHorse-RDSJMP-JP-NPR.png
+sets:
+  ja:
+  - set_number: RD/SJMP-JP059
+    set_name: Saikyō Jump February 2026 promotional card
+    rarities:
+    - Normal Parallel Rare
+  ko:
+  - set_number: RD/EV09-KR011
+    set_name: Rush Duel Event Pack 2026 Vol.1
+    rarities:
+    - Common
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1161621

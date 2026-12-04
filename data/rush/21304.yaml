@@ -1,0 +1,67 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 21304
+name:
+  en: Evasive Chaos Ninjutsu Art of I Want You
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>昆<rt>こん</rt></ruby><ruby>遁<rt>とん</rt></ruby><ruby>忍<rt>にん</rt></ruby><ruby>法<rt>ぽう</rt></ruby>－<ruby>藍<rt>あい</rt></ruby><ruby>隠<rt>おん</rt></ruby><ruby>虫<rt>ちゅう</rt></ruby>
+  ja_romaji: Konton Ninpō - Aionchū
+  ko: 곤둔인법－남은충
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Send 1 Normal Monster or 1 Level 4 or lower Insect Type monster from your hand to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    手札の通常モンスターまたはモンスター（レベル４以下／昆虫族）１体を墓地へ送って発動できる。
+  ko: |-
+    패의 일반 몬스터 또는 몬스터(레벨 4 이하 / 곤충족) 1장을 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Special Summon 1 Level 5-8 DARK Attribute Insect Type monster with 400 DEF and a Continuous Effect from your Graveyard face-up to your field.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    永続効果を持つ自分の墓地のモンスター（レベル５～８／闇属性／昆虫族／守備力４００）１体を選び、自分フィールドに表側表示で特殊召喚する。
+  ko: |-
+    지속 효과를 가지는 자신 묘지의 몬스터(레벨 5~8 / 어둠 속성 / 곤충족 / 수비력 400) 1장을 고르고, 자신 필드에 앞면 표시로 특수 소환한다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Evasive Chaos Ninsect
+images:
+- index: 1
+  image: EvasiveChaosNinjutsuArtofIWantYou-RDKP20-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP20-JP053
+    set_name: Galactica of Eternity
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP20-KR053
+    set_name: Galactica of Eternity
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1107527

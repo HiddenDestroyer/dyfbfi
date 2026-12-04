@@ -1,0 +1,133 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6280
+password: 9744376
+name:
+  en: Good Goblin Housekeeping
+  de: Guter Goblin Hauswirtschafter
+  es: Buena Administración del Hogar Goblin
+  fr: Goblin, Gestionnaire Avisé
+  it: Buon Contabile Goblin
+  pt: Boa Gestão Caseira dos Goblins
+  ja: ゴブリンのやりくり<ruby>上<rt>じょう</rt></ruby><ruby>手<rt>ず</rt></ruby>
+  ja_romaji: Goburin no Yarikuri Jōzu
+  ko: 고블린의 운영 실력
+  ko_rr:
+  zh-TW: 格布林的安排高手
+  zh-CN: 格布林的安排高手
+text:
+  en: |-
+    Draw cards equal to the number of "Good Goblin Housekeeping" cards in your Graveyard +1, then select 1 card from your hand and return it to the bottom of your Deck.
+  de: |-
+    Ziehe eine Anzahl von Karten in Höhe der Anzahl von „Guter Goblin Hauswirtschafter“-Karten in deinem Friedhof + 1 von deinem Deck. Wähle 1 Karte aus deiner Hand und lege sie unter dein Deck zurück.
+  es: |-
+    Roba un número de cartas de tu Deck igual al número de cartas "Buena Administración del Hogar Goblin" en tu Cementerio +1, selecciona 1 carta de tu mano, y devuélvela al fondo de tu Deck.
+  fr: |-
+    Piochez un nombre de cartes de votre Deck égal au nombre de "Goblin, Gestionnaire Avisé" dans votre Cimetière + 1, sélectionnez 1 carte de votre main et renvoyez-la sous votre Deck.
+  it: |-
+    Pesca dal tuo Deck un numero di carte pari al numero di "Buon Contabile Goblin" nel tuo Cimitero +1, scegli 1 carta dalla tua mano e rimettila in fondo al tuo Deck.
+  pt: |-
+    Compre o número de "Boa Gestão Caseira dos Goblins" no seu Cemitério + 1 card do seu Deck, escolha 1 card da sua mão e devolva-o para o fundo do seu Deck.
+  ja: |-
+    自分の墓地に存在する「ゴブリンのやりくり上手」の枚数＋１枚を自分のデッキからドローし、自分の手札を１枚選択してデッキの一番下に戻す。
+  ko: |-
+    자신의 묘지에 존재하는 "고블린의 운영 실력"의 매수 ＋ 1장을 덱에서 드로우하고, 패에서 카드를 1장 선택하여 덱의 맨 아래로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    从自己卡组抽出自己墓地存在的「哥布林的经营手腕」数量＋1张，选择自己1张手卡回到卡组最下面。
+card_type: Trap
+property: Normal
+series:
+- Goblin
+images:
+- index: 1
+  image: GoodGoblinHousekeeping-DR3-EN-C-UE.png
+sets:
+  en:
+  - set_number: FET-EN054
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-EN174
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  de:
+  - set_number: FET-DE054
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-DE174
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  es:
+  - set_number: FET-SP054
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-SP174
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  fr:
+  - set_number: FET-FR054
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-FR174
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  it:
+  - set_number: FET-IT054
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: DR3-IT174
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Common
+  pt:
+  - set_number: FET-PT054
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  ja:
+  - set_number: FET-JP054
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: EE3-JP174
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  - set_number: SD13-JP036
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  - set_number: YSD3-JP039
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+  ko:
+  - set_number: FET-KR054
+    set_name: Flaming Eternity
+    rarities:
+    - Common
+  - set_number: SD13-KR036
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  - set_number: HGP3-KR174
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Common
+  - set_number: YSD3-KR039
+    set_name: Starter Deck 2008
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1491
+master_duel_rarity: R

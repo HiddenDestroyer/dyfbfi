@@ -1,0 +1,141 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6824
+password: 42175079
+name:
+  en: Volcanic Eruption
+  de: Vulkanausbruch
+  es: Erupción Volcánica
+  fr: Éruption Volcanique
+  it: Eruzione Vulcanica
+  pt: Erupção Vulcânica
+  ja: <ruby>大<rt>だい</rt></ruby><ruby>噴<rt>ふん</rt></ruby><ruby>火<rt>か</rt></ruby>
+  ja_romaji: Daifunka
+  ko: 대분화
+  ko_rr:
+  zh-TW: 大噴火
+  zh-CN: 大喷火
+text:
+  en: |-
+    (This card is not treated as a "Volcanic" card.)
+    During your End Phase, if you control "Jurassic World": Destroy all cards on the field.
+  de: |-
+    Während deiner End Phase, falls du „Jurassische Welt“ kontrollierst: Zerstöre alle Karten auf dem Spielfeld.
+  es: |-
+    (Esta carta no se trata como una carta "Volcánico/a").
+    Durante tu End Phase, si controlas "Mundo Jurásico": destruye todas las cartas en el Campo.
+  fr: |-
+    (Cette carte n'est pas traitée comme une carte "Volcanique".)
+    Durant votre End Phase, si vous contrôlez "Monde Jurassique" : détruisez toutes les cartes sur le Terrain.
+  it: |-
+    (Questa carta non viene considerata come una carta "Vulcanico".)
+    Durante la tua End Phase, se controlli "Mondo Giurassico": distruggi tutte le carte sul Terreno.
+  pt: |-
+    (Este card não é considerado como um card "Vulcânico(a)".)
+    Durante sua Fase Final, se você controlar "Mundo Jurássico": destrua todos os cards no campo.
+  ja: |-
+    自分フィールド上に「ジュラシックワールド」が存在している場合、自分のエンドフェイズ時に発動する事ができる。フィールド上のカードを全て破壊する。
+  ko: |-
+    자신 필드 위에 "쥐라기 월드"가 존재하고 있을 경우, 자신의 엔드 페이즈시에 발동할 수 있다. 필드 위의 카드를 전부 파괴한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上有「侏罗纪世界」存在的场合，自己的结束阶段时才能发动。场上的卡全部破坏。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: VolcanicEruption-SGX4-NA-C-1E.png
+sets:
+  en:
+  - set_number: SD09-EN030
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-EN168
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LD10-EN061
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  - set_number: SGX4-ENC19
+    set_name: 'Speed Duel GX: Midterm Destruction'
+    rarities:
+    - Common
+  de:
+  - set_number: SD09-DE030
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-DE168
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LD10-DE061
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  es:
+  - set_number: SD09-SP030
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-SP168
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LD10-SP061
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  fr:
+  - set_number: SD09-FR030
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-FR168
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LD10-FR061
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  it:
+  - set_number: SD09-IT030
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: LCJW-IT168
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LD10-IT061
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  pt:
+  - set_number: LCJW-PT168
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LD10-PT061
+    set_name: 'Legendary Duelists: Soulburning Volcano'
+    rarities:
+    - Common
+  ja:
+  - set_number: SD09-JP030
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  ko:
+  - set_number: SD09-KR030
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 15839
+master_duel_rarity: N

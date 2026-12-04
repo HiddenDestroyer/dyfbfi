@@ -1,0 +1,165 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 6159
+password: 12117532
+name:
+  en: Shattered Axe
+  de: Zerbrochene Axt
+  es: Hacha Destrozada
+  fr: Hache Brisée
+  it: Ascia Frantumata
+  pt: Machado Despedaçado
+  ja: <ruby>罅<rt>ひび</rt></ruby><ruby>割<rt>わ</rt></ruby>れゆく<ruby>斧<rt>おの</rt></ruby>
+  ja_romaji: Hibiwareyuku Ono
+  ko: 금가는 도끼
+  ko_rr: Geumga-neun Dokki
+  zh-TW: 逐漸龜裂之斧
+  zh-CN: 逐渐龟裂之斧
+text:
+  en: |-
+    Activate this card by targeting 1 face-up monster on the field. During each of your Standby Phases: It loses 500 ATK. When that target is destroyed, destroy this card.
+  de: |-
+    Aktiviere diese Karte, indem du 1 offenes Monster auf dem Spielfeld wählst. Während jeder deiner Standby Phasen: Es verliert 500 ATK. Wenn das gewählte Ziel zerstört wird, zerstöre diese Karte.
+  es: |-
+    Activa esta carta seleccionando 1 monstruo boca arriba en el Campo. Durante cada una de tus Standby Phases: éste pierde 500 ATK. Cuando ese objetivo es destruido, destruye esta carta.
+  fr: |-
+    Activez cette carte en ciblant 1 monstre face recto sur le Terrain. Durant chacune de vos Standby Phases : il perd 500 ATK. Lorsque la cible est détruite, détruisez cette carte.
+  it: |-
+    Attiva questa carta scegliendo come bersaglio 1 mostro scoperto sul Terreno. Durante ogni tua Standby Phase: esso perde 500 ATK. Quando quel bersaglio viene distrutto, distruggi questa carta.
+  pt: |-
+    Ative este card ao escolher 1 monstro com a face para cima no campo. Durante cada uma das suas Fases de Apoio: ele perde 500 de ATK. Quando o alvo for destruído, destrua este card.
+  ja: |-
+    フィールドの表側表示モンスター１体を対象としてこのカードを発動できる。①：このカードが魔法＆罠ゾーンに存在する限り、対象のモンスターの攻撃力は自分スタンバイフェイズ毎に５００ダウンする。そのモンスターが破壊された時にこのカードは破壊される。
+  ko: |-
+    필드의 앞면 표시 몬스터 1장을 대상으로 하고 이 카드를 발동할 수 있다. ①: 이 카드가 마법 & 함정 존에 존재하는 한, 대상 몬스터의 공격력은 자신 스탠바이 페이즈마다 500 내린다. 그 몬스터가 파괴되었을 때에 이 카드는 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    ①：以场上1只表侧表示怪兽为对象才能把这张卡发动。只要这张卡在魔法与陷阱区域存在，作为对象的怪兽的攻击力在每次自己准备阶段下降500。那只怪兽破坏时这张卡破坏。
+card_type: Trap
+property: Continuous
+images:
+- index: 1
+  image: ShatteredAxe-YGLD-EN-C-1E.png
+sets:
+  en:
+  - set_number: EOJ-EN059
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: BP02-EN187
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-ENC38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  - set_number: DR04-EN239
+    set_name: Dark Revelation Volume 4
+    rarities:
+    - Common
+  de:
+  - set_number: EOJ-DE059
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: BP02-DE187
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-DEC38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  es:
+  - set_number: EOJ-SP059
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: BP02-SP187
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-SPC38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: EOJ-FR059
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: BP02-FR187
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-FRC38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  it:
+  - set_number: EOJ-IT059
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: BP02-IT187
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-ITC38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: BP02-PT187
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: YGLD-PTC38
+    set_name: Yugi's Legendary Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: EOJ-JP059
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: EE04-JP239
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  - set_number: 15AY-JPC38
+    set_name: 'Memories of the Duel King: Ceremonial Battle Arc'
+    rarities:
+    - Common
+  - set_number: MB01-JP038
+    set_name: Millennium Box Gold Edition
+    rarities:
+    - Millennium Rare
+  ko:
+  - set_number: EOJ-KR059
+    set_name: Enemy of Justice
+    rarities:
+    - Common
+  - set_number: HGP4-KR239
+    set_name: Expert Edition Volume 4
+    rarities:
+    - Common
+  - set_number: MB01-KR038
+    set_name: Millennium Deck
+    rarities:
+    - Millennium Rare
+  - set_number: 15AY-KRC38
+    set_name: 'Memories of the Duel King: Ceremonial Battle Arc'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 11485
+master_duel_rarity: N

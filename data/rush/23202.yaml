@@ -1,0 +1,69 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23202
+name:
+  en: Vanishing Solitius
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: バニシング・ソリティウス
+  ja_romaji: Banishingu Soritiusu
+  ko: 버니싱 솔리티우스
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    Send the top card of your Deck to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    デッキの一番上のカードを墓地へ送って発動できる。
+  ko: |-
+    덱 맨 위의 카드를 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    This turn, this card's name becomes "Vanishing Heliacal Riser". Then, you can add 1 "Fusion" or 1 Field Spell Card from your Graveyard to your hand. If you do, you cannot activate the effect of "Vanishing Solitius" this turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカードのカード名はこのターン、「バニシング・ヘリアカルライザー」になる。その後、自分の墓地の「フュージョン」またはフィールド魔法カード１枚を選んで手札に加える事ができる。加えた場合、このターン、自分は「バニシング・ソリティウス」の効果を発動できない。
+  ko: |-
+    이 카드의 카드명은 이 턴에, "버니싱 헬리어컬라이저"가 된다. 그 후, 자신 묘지의 "퓨전" 또는 필드 마법 카드 1장을 고르고 패에 넣을 수 있다. 넣었을 경우, 이 턴에, 자신은 "버니싱 솔리티우스"의 효과를 발동할 수 없다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Galaxy / Effect
+attribute: LIGHT
+level: 6
+atk: 1700
+def: 1500
+images:
+- index: 1
+  image: VanishingSolitius-RDKP25-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP25-JP005
+    set_name: Rising of the Aurora
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP25-KR005
+    set_name: Rising of the Aurora
+    rarities:
+    - Common
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1184150

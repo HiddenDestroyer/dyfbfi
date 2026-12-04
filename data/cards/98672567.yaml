@@ -1,0 +1,150 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 10796
+password: 98672567
+name:
+  en: Pot of Dichotomy
+  de: Topf des Zwiespalts
+  es: Olla de la Dicotomía
+  fr: Pot de Dichotomie
+  it: Giara della Dicotomia
+  pt: Pote da Dicotomia
+  ja: <ruby>貪<rt>どん</rt></ruby><ruby>欲<rt>よく</rt></ruby>で<ruby>無<rt>む</rt></ruby><ruby>欲<rt>よく</rt></ruby>な<ruby>壺<rt>つぼ</rt></ruby>
+  ja_romaji: Don'yoku de Muyoku na Tsubo
+  ko: 탐욕과 무욕의 항아리
+  ko_rr:
+  zh-TW: 貪欲而無欲之壺
+  zh-CN: 贪欲而无欲之壶
+text:
+  en: |-
+    At the start of your Main Phase 1: Target 3 monsters with different Types in your GY; shuffle all 3 into the Deck, then draw 2 cards. You cannot conduct your Battle Phase the turn you activate this card.
+  de: |-
+    Am Beginn deiner Main Phase 1: Wähle 3 Monster mit unterschiedlichen Typen in deinem Friedhof; mische alle 3 ins Deck, dann ziehe 2 Karten. Du kannst in dem Spielzug, in dem du diese Karte aktivierst, keine Battle Phase durchführen.
+  es: |-
+    Al comienzo de tu Main Phase 1: selecciona 3 monstruos con Tipos diferentes en tu Cementerio; baraja los 3 al Deck, y después roba 2 cartas. El turno en el que activas esta carta no puedes realizar tu Battle Phase.
+  fr: |-
+    Au début de votre Main Phase 1 : ciblez 3 monstres de Types différents dans votre Cimetière ; mélangez-les tous les 3 dans le Deck, puis piochez 2 cartes. Vous ne pouvez pas mener votre Battle Phase le tour où vous activez cette carte.
+  it: |-
+    All'inizio della tua Main Phase 1: scegli come bersaglio 3 mostri con Tipi diversi nel tuo Cimitero; mischia tutti e 3 nel Deck, poi pesca 2 carte. Non puoi effettuare la tua Battle Phase nel turno in cui attivi questa carta.
+  pt: |-
+    No começo da sua Fase Principal 1: escolha 3 monstros com Tipos diferentes no seu Cemitério; embaralhe os 3 no Deck e, depois, compre 2 cards. Você não pode conduzir sua Fase de Batalha no turno em que ativar este card.
+  ja: |-
+    このカードを発動するターン、自分はバトルフェイズを行えない。①：自分メインフェイズ１開始時に、自分の墓地のモンスター３体を対象として発動できる（同じ種族は１体まで）。そのモンスター３体をデッキに戻してシャッフルする。その後、自分は２枚ドローする。
+  ko: |-
+    메인 페이즈 1의 개시시에 자신의 묘지에서 다른 종족의 몬스터 3장을 선택하고 발동할 수 있다. 선택한 몬스터 3장을 덱에 넣고 셔플한다. 그 후, 덱에서 카드를 2장 드로우한다. 이 카드를 발동하는 턴에, 자신은 배틀 페이즈를 실행할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    发动此卡的回合中，自己无法进行战斗阶段。①：自己的主要阶段１开始时，以自己墓地的３只怪兽为对象可以发动（同种族最多１只）。将该３只怪兽放回牌组并洗牌。然后，自己从牌组抽２张。
+card_type: Spell
+property: Normal
+series:
+- Greed
+images:
+- index: 1
+  image: PotofDichotomy-TBC1-EN-UPR-LE.png
+sets:
+  en:
+  - set_number: SHSP-EN065
+    set_name: Shadow Specters
+    rarities:
+    - Secret Rare
+  - set_number: MP14-EN172
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-ENK30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  - set_number: TBC1-EN008
+    set_name: The Pot Collection
+    rarities:
+    - Ultra Parallel Rare
+  de:
+  - set_number: SHSP-DE065
+    set_name: Shadow Specters
+    rarities:
+    - Secret Rare
+  - set_number: MP14-DE172
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-DEK30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  es:
+  - set_number: SHSP-SP065
+    set_name: Shadow Specters
+    rarities:
+    - Secret Rare
+  - set_number: MP14-SP172
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-SPK30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  fr:
+  - set_number: SHSP-FR065
+    set_name: Shadow Specters
+    rarities:
+    - Secret Rare
+  - set_number: MP14-FR172
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-FRK30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  it:
+  - set_number: SHSP-IT065
+    set_name: Shadow Specters
+    rarities:
+    - Secret Rare
+  - set_number: MP14-IT172
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-ITK30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  pt:
+  - set_number: SHSP-PT065
+    set_name: Shadow Specters
+    rarities:
+    - Secret Rare
+  - set_number: MP14-PT172
+    set_name: 2014 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LDK2-PTK30
+    set_name: Legendary Decks II
+    rarities:
+    - Common
+  ja:
+  - set_number: SHSP-JP065
+    set_name: Shadow Specters
+    rarities:
+    - Super Rare
+  - set_number: TBC1-JP008
+    set_name: The Pot Collection
+    rarities:
+    - Ultra Parallel Rare
+  ko:
+  - set_number: SHSP-KR065
+    set_name: Shadow Specters
+    rarities:
+    - Super Rare
+  zh-CN:
+  - set_number: TBC1-SCS08
+    set_name: The Pot Collection
+    rarities:
+    - Ultra Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 271268
+master_duel_rarity: SR

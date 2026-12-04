@@ -1,0 +1,215 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6266
+password: 49140998
+name:
+  en: A Feather of the Phoenix
+  de: Eine Feder vom Phönix
+  es: Una Pluma del Fénix
+  fr: Une Plume de Phœnix
+  it: Una Piuma di Fenice
+  pt: Uma Pena da Fénix
+  ja: <ruby>鳳<rt>ほう</rt></ruby><ruby>凰<rt>おう</rt></ruby><ruby>神<rt>しん</rt></ruby>の<ruby>羽<rt>は</rt></ruby><ruby>根<rt>ね</rt></ruby>
+  ja_romaji: Hōōshin no Hane
+  ko: 봉황신의 깃털
+  ko_rr:
+  zh-TW: 鳳凰神的羽毛
+  zh-CN: 凤凰神的羽毛
+text:
+  en: |-
+    Discard 1 card, then target 1 card in your GY; return that target to the top of your Deck.
+  de: |-
+    Wirf 1 Karte ab und wähle dann 1 Karte in deinem Friedhof; lege das gewählte Ziel auf dein Deck zurück.
+  es: |-
+    Descarta 1 carta, y después selecciona 1 carta en tu Cementerio; devuelve ese objetivo a la parte superior de tu Deck.
+  fr: |-
+    Défaussez 1 carte, puis ciblez 1 carte dans votre Cimetière ; renvoyez la cible au-dessus de votre Deck.
+  it: |-
+    Scarta 1 carta, poi scegli come bersaglio 1 carta nel tuo Cimitero; fai ritornare quel bersaglio in cima al tuo Deck.
+  pt: |-
+    Descarte 1 card e, depois, escolha 1 card no seu Cemitério; devolva o alvo para o topo do seu Deck.
+  ja: |-
+    手札を１枚捨て、自分の墓地のカード１枚を選択して発動できる。選択したカードをデッキの一番上に戻す。
+  ko: |-
+    패를 1장 버리고, 자신 묘지의 카드 1장을 선택하여 발동할 수 있다. 선택한 카드를 덱의 맨 위로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    丢弃1张手卡，选择自己墓地1张卡才能发动。选择的卡回到卡组最上面。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: AFeatherofthePhoenix-LEHD-EN-C-1E.png
+sets:
+  en:
+  - set_number: FET-EN037
+    set_name: Flaming Eternity
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-EN157
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: CP03-EN018
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Common
+  - set_number: YSDS-EN029
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: LCYW-EN280
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: LEHD-ENA26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  de:
+  - set_number: FET-DE037
+    set_name: Flaming Eternity
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-DE157
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: CP03-DE018
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Common
+  - set_number: YSDS-DE029
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: LCYW-DE280
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: LEHD-DEA26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  es:
+  - set_number: FET-SP037
+    set_name: Flaming Eternity
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-SP157
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: YSDS-SP029
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: LCYW-SP280
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: LEHD-SPA26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  fr:
+  - set_number: FET-FR037
+    set_name: Flaming Eternity
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-FR157
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: CP03-FR018
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Common
+  - set_number: YSDS-FR029
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: LCYW-FR280
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: LEHD-FRA26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  it:
+  - set_number: FET-IT037
+    set_name: Flaming Eternity
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: DR3-IT157
+    set_name: Dark Revelation Volume 3
+    rarities:
+    - Super Rare
+  - set_number: CP03-IT018
+    set_name: 'Champion Pack: Game Three'
+    rarities:
+    - Common
+  - set_number: YSDS-IT029
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: LCYW-IT280
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Secret Rare
+  - set_number: LEHD-ITA26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  pt:
+  - set_number: FET-PT037
+    set_name: Flaming Eternity
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: LEHD-PTA26
+    set_name: Legendary Hero Decks
+    rarities:
+    - Common
+  ja:
+  - set_number: FET-JP037
+    set_name: Flaming Eternity
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: EE3-JP157
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Super Rare
+  - set_number: AT04-JP007
+    set_name: Advanced Tournament Pack 2013 Vol.4
+    rarities:
+    - Common
+  ko:
+  - set_number: FET-KR037
+    set_name: Flaming Eternity
+    rarities:
+    - Super Rare
+    - Ultimate Rare
+  - set_number: HGP3-KR157
+    set_name: Expert Edition Volume 3
+    rarities:
+    - Super Rare
+  - set_number: ESP4-KR034
+    set_name: Expansion Pack Vol.4
+    rarities:
+    - Rare
+  - set_number: AE03-KR017
+    set_name: Advanced Event Pack 2014 Vol.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 505969
+master_duel_rarity: N

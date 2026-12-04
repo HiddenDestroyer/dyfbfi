@@ -1,0 +1,186 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7551
+password: 80108118
+name:
+  en: X-Saber Urbellum
+  de: X-Säbel Urbellum
+  es: Sable-X Urbellum
+  fr: Urbellum, Sabre X
+  it: Sciabola-X Urbellum
+  pt: Sabre-X Urbellum
+  ja: <ruby>Ｘ<rt>エックス</rt></ruby>－セイバー ウルベルム
+  ja_romaji: Ekkusu-Seibā Uruberumu
+  ko: X－세이버 울벨룸
+  ko_rr:
+  zh-TW: X－軍刀 烏魯貝魯姆
+  zh-CN: X－军刀 乌尔贝尔姆
+text:
+  en: |-
+    1 Tuner + 1+ non-Tuners
+    When this card inflicts battle damage to your opponent, while they have 4 or more cards in their hand: Place 1 random card from their hand on top of the Deck.
+  de: |-
+    1 Empfänger + 1+ Nicht-Empfänger
+    Wenn diese Karte deinem Gegner Kampfschaden zufügt, solange er 4 oder mehr Karten in seiner Hand hat: Lege 1 zufällige Karte von seiner Hand aufs Deck.
+  es: |-
+    1 Cantante + 1+ no Cantantes
+    Cuando esta carta inflige daño de batalla a tu adversario, mientras éste tenga 4 o más cartas en su mano: pon 1 carta al azar de su mano en la parte superior del Deck.
+  fr: |-
+    1 Syntoniseur + 1+ non-Syntoniseur
+    Lorsque cette carte inflige des dommages de combat à votre adversaire, tant qu'il a min. 4 cartes dans sa main : placez 1 carte au hasard depuis sa main au-dessus du Deck.
+  it: |-
+    1 Tuner + 1+ non-Tuner
+    Quando questa carta infligge danno da combattimento al tuo avversario, mentre lui ha 4 o più carte nella sua mano: metti 1 carta a caso dalla sua mano in cima al Deck.
+  pt: |-
+    1 Regulador + 1+ não-Reguladores
+    Quando este card causar dano de batalha ao seu oponente, enquanto ele tiver 4 ou mais cards na mão dele: coloque 1 card aleatório da mão dele no topo do Deck.
+  ja: |-
+    チューナー＋チューナー以外のモンスター１体以上
+    相手の手札が４枚以上の場合、このカードが相手ライフに戦闘ダメージを与えた時、相手の手札をランダムに１枚選んで持ち主のデッキの一番上に戻す。
+  ko: |-
+    튜너 ＋ 튜너 이외의 몬스터 1장 이상
+    상대의 패가 4장 이상일 경우, 이 카드가 상대 라이프에 전투 데미지를 주었을 때, 상대의 패를 무작위로 1장 덱의 맨 위로 놓는다.
+  zh-TW:
+  zh-CN: |-
+    协调＋协调以外的怪兽1只以上
+    ①：此卡给予对手战斗伤害的情况下，如果对手手牌为4张以上则发动。随机将对手的1张手牌放回牌组最上面。
+card_type: Monster
+monster_type_line: Warrior / Synchro / Effect
+attribute: EARTH
+level: 7
+atk: 2200
+def: 1300
+materials: 1 Tuner + 1 or more non-Tuner monsters
+series:
+- Saber
+- X-Saber
+images:
+- index: 1
+  image: XSaberUrbellum-L26D-EN-C-1E.png
+sets:
+  en:
+  - set_number: 5DS2-EN043
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Super Rare
+  - set_number: HA01-EN025
+    set_name: Hidden Arsenal
+    rarities:
+    - Secret Rare
+  - set_number: 5DS3-EN040
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: L26D-ENX30
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  - set_number: DT01-EN034
+    set_name: Duel Terminal 1
+    rarities:
+    - Duel Terminal Ultra Parallel Rare
+  de:
+  - set_number: 5DS2-DE043
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Super Rare
+  - set_number: HA01-DE025
+    set_name: Hidden Arsenal
+    rarities:
+    - Secret Rare
+  - set_number: 5DS3-DE040
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: L26D-DEX30
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: 5DS2-SP043
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Super Rare
+  - set_number: HA01-SP025
+    set_name: Hidden Arsenal
+    rarities:
+    - Secret Rare
+  - set_number: 5DS3-SP040
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: L26D-SPX30
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: 5DS2-FR043
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Super Rare
+  - set_number: HA01-FR025
+    set_name: Hidden Arsenal
+    rarities:
+    - Secret Rare
+  - set_number: 5DS3-FR040
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: L26D-FRX30
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: 5DS2-IT043
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's 2009"
+    rarities:
+    - Super Rare
+  - set_number: HA01-IT025
+    set_name: Hidden Arsenal
+    rarities:
+    - Secret Rare
+  - set_number: 5DS3-IT040
+    set_name: 'Starter Deck: Duelist Toolbox'
+    rarities:
+    - Common
+  - set_number: L26D-ITX30
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: L26D-PTX30
+    set_name: Legendary Modern Decks 2026
+    rarities:
+    - Common
+  ja:
+  - set_number: DT01-JP034
+    set_name: Duel Terminal - Synchro Awakening!!
+    rarities:
+    - Duel Terminal Ultra Parallel Rare
+  - set_number: YSD4-JP043
+    set_name: Starter Deck 2009
+    rarities:
+    - Common
+  - set_number: DTC1-JP025
+    set_name: Duel Terminal Chronicle 1 - Chapter of Awakening
+    rarities:
+    - Duel Terminal Ultra Parallel Rare
+    - Duel Terminal Secret Parallel Rare
+  ko:
+  - set_number: YSD4-KR043
+    set_name: Starter Deck 2009
+    rarities:
+    - Common
+  - set_number: HA01-KR025
+    set_name: Hidden Arsenal
+    rarities:
+    - Secret Rare
+  zh-CN:
+  - set_number: TW03-SC016
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 86299
+master_duel_rarity: N

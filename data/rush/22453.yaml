@@ -1,0 +1,62 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 22453
+name:
+  en: Rolling Rings
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: ローリング×ローリング
+  ja_romaji: Rōringu × Rōringu
+  ko: 롤링×롤링
+  ko_rr:
+  zh-TW:
+  zh-CN:
+requirement:
+  en: |-
+    If you have not drawn a card during the Main Phase, you can send 2 monsters (Dragon and/or Spellcaster Type monsters with 0 ATK and 1400 DEF) from your hand to the Graveyard.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分がこのメインフェイズにドローしていない場合、手札のモンスター（ドラゴン族・魔法使い族／攻撃力０／守備力１４００）を合計２体墓地へ送って発動できる。
+  ko: |-
+    자신이 이 메인 페이즈에 드로우하고 있지 않을 경우, 패의 몬스터(드래곤족・마법사족 / 공격력 0 / 수비력 1400)를 합계 2장 묘지로 보내고 발동할 수 있다.
+  zh-TW:
+  zh-CN:
+effect:
+  en: |-
+    Draw 3 cards.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    自分は３枚ドローする。
+  ko: |-
+    자신은 3장 드로우한다.
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Normal
+series:
+- Draco
+images:
+- index: 1
+  image: RollingRings-RDKP23-JP-C.png
+sets:
+  ja:
+  - set_number: RD/KP23-JP048
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Common
+  ko:
+  - set_number: RD/KP23-KR048
+    set_name: Gias Charge of the Nova
+    rarities:
+    - Common
+yugipedia_page_id: 1152719

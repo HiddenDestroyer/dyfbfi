@@ -1,0 +1,477 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5905
+password: 97169186
+name:
+  en: Smashing Ground
+  de: Aufschlagen
+  es: Aplastando el Suelo
+  fr: Destruction Terrestre
+  it: Schiacciare
+  pt: Esmagando o Chão
+  ja: <ruby>地<rt>じ</rt></ruby><ruby>砕<rt>くだ</rt></ruby>き
+  ja_romaji: Jikudaki
+  ko: 대지 분쇄
+  ko_rr:
+  zh-TW: 地碎
+  zh-CN: 地碎
+text:
+  en: |-
+    Destroy the 1 face-up monster your opponent controls with the highest DEF (your choice, if tied).
+  de: |-
+    Zerstöre das 1 offene Monster mit den höchsten DEF, das dein Gegner kontrolliert (bei Gleichstand bestimmst du eins).
+  es: |-
+    Destruye el monstruo boca arriba con DEF más alta que controle tu adversario (si hay empate, eliges tú).
+  fr: |-
+    Détruisez le monstre face recto contrôlé par votre adversaire avec la plus haute DEF (en cas d'égalité, vous choisissez).
+  it: |-
+    Distruggi 1 mostro scoperto controllato dal tuo avversario con il DEF più alto (in caso di parità, scegli tu).
+  pt: |-
+    Destrua o 1 monstro com a face para cima que seu oponente controla com a maior DEF (em caso de empate, você seleciona).
+  ja: |-
+    ①：相手フィールドの守備力が一番高いモンスター１体を破壊する。
+  ko: |-
+    ①: 상대 필드의 수비력이 가장 높은 몬스터 1장을 파괴한다.
+  zh-TW: |-
+    破坏对手场上守备力最高的1只怪兽。
+  zh-CN: |-
+    ①：对方场上的守备力最高的1只怪兽破坏。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: SmashingGround-RA03-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: IOC-EN093
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: DR2-EN094
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: CP02-EN005
+    set_name: 'Champion Pack: Game Two'
+    rarities:
+    - Super Rare
+  - set_number: YSDJ-EN026
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: YSDS-EN026
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: 5DS1-EN024
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: GLD3-EN042
+    set_name: Gold Series 3
+    rarities:
+    - Gold Rare
+  - set_number: SDLS-EN026
+    set_name: Lost Sanctuary Structure Deck
+    rarities:
+    - Common
+  - set_number: LCYW-EN275
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: SDGR-EN025
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-EN075
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: IOC-EN093
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-EN135
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: IOC-093
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: DT03-EN043
+    set_name: Duel Terminal 3
+    rarities:
+    - Duel Terminal Rare Parallel Rare
+  - set_number: YS15-ENF14
+    set_name: Saber Force Starter Deck
+    rarities:
+    - Shatterfoil Rare
+  - set_number: YS15-ENL15
+    set_name: Dark Legion Starter Deck
+    rarities:
+    - Shatterfoil Rare
+  - set_number: YS15-END12
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: 26DE-ENA14
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: DR2-DE094
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-DE093
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: CP02-DE005
+    set_name: 'Champion Pack: Game Two'
+    rarities:
+    - Super Rare
+  - set_number: YSDJ-DE026
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: YSDS-DE026
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: 5DS1-DE024
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: GLD3-DE042
+    set_name: Gold Series 3
+    rarities:
+    - Gold Rare
+  - set_number: SDLS-DE026
+    set_name: Lost Sanctuary Structure Deck
+    rarities:
+    - Common
+  - set_number: LCYW-DE275
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: SDGR-DE025
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-DE075
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: YS15-DED12
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: IOC-DE093
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-DE135
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-DEA14
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: DR2-SP094
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-SP093
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: YSDJ-SP026
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: YSDS-SP026
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: 5DS1-SP024
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: GLD3-SP042
+    set_name: Gold Series 3
+    rarities:
+    - Gold Rare
+  - set_number: SDLS-SP026
+    set_name: Lost Sanctuary Structure Deck
+    rarities:
+    - Common
+  - set_number: LCYW-SP275
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: SDGR-SP025
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-SP075
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: YS15-SPD12
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: IOC-SP093
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-SP135
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-SPA14
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: DR2-FR094
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-FR093
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: CP02-FR005
+    set_name: 'Champion Pack: Game Two'
+    rarities:
+    - Super Rare
+  - set_number: YSDJ-FR026
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: YSDS-FR026
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: 5DS1-FR024
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: GLD3-FR042
+    set_name: Gold Series 3
+    rarities:
+    - Gold Rare
+  - set_number: SDLS-FR026
+    set_name: Lost Sanctuary Structure Deck
+    rarities:
+    - Common
+  - set_number: LCYW-FR275
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: SDGR-FR025
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-FR075
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: YS15-FRD12
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: IOC-FR093
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-FR135
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-FRA14
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: DR2-IT094
+    set_name: Dark Revelation Volume 2
+    rarities:
+    - Common
+  - set_number: IOC-IT093
+    set_name: Invasion of Chaos
+    rarities:
+    - Short Print
+  - set_number: CP02-IT005
+    set_name: 'Champion Pack: Game Two'
+    rarities:
+    - Super Rare
+  - set_number: YSDJ-IT026
+    set_name: 'Starter Deck: Jaden Yuki'
+    rarities:
+    - Common
+  - set_number: YSDS-IT026
+    set_name: 'Starter Deck: Syrus Truesdale'
+    rarities:
+    - Common
+  - set_number: 5DS1-IT024
+    set_name: "Starter Deck: Yu-Gi-Oh! 5D's"
+    rarities:
+    - Common
+  - set_number: GLD3-IT042
+    set_name: Gold Series 3
+    rarities:
+    - Gold Rare
+  - set_number: SDLS-IT026
+    set_name: Lost Sanctuary Structure Deck
+    rarities:
+    - Common
+  - set_number: LCYW-IT275
+    set_name: "Legendary Collection 3: Yugi's World Mega Pack"
+    rarities:
+    - Ultra Rare
+  - set_number: SDGR-IT025
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-IT075
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: YS15-ITD12
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: IOC-IT093
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-IT135
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: 26DE-ITA14
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: SDGR-PT025
+    set_name: Geargia Rampage Structure Deck
+    rarities:
+    - Common
+  - set_number: PGL2-PT075
+    set_name: 'Premium Gold: Return of the Bling'
+    rarities:
+    - Gold Rare
+  - set_number: YS15-PTD12
+    set_name: '2-Player Starter Deck: Yuya & Declan'
+    rarities:
+    - Common
+  - set_number: IOC-PT093
+    set_name: Invasion of Chaos (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: RA03-PT135
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: 307-038
+    set_name: Invader of Darkness (set)
+    rarities:
+    - Common
+  - set_number: EE2-JP094
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: YSD2-JP027
+    set_name: Starter Deck 2007
+    rarities:
+    - Common
+  - set_number: DT05-JP043
+    set_name: Duel Terminal - Champion of Chaos!!
+    rarities:
+    - Duel Terminal Rare Parallel Rare
+  - set_number: SD20-JP026
+    set_name: 'Structure Deck: Lost Sanctuary'
+    rarities:
+    - Common
+  - set_number: DB12-JP022
+    set_name: Duelist Box 2012
+    rarities:
+    - Common
+  - set_number: DS14-JPM21
+    set_name: 'Duelist Set: Version Machine-Gear Troopers'
+    rarities:
+    - Ultra Rare
+  - set_number: DC01-JP021
+    set_name: Deck Custom Pack 01
+    rarities:
+    - Common
+    - Normal Parallel Rare
+    - Ultra Parallel Rare
+  - set_number: VS15-JPS15
+    set_name: Duelist Entry Deck VS
+    rarities:
+    - Normal Parallel Rare
+  - set_number: VS15-JPD16
+    set_name: Duelist Entry Deck VS
+    rarities:
+    - Normal Parallel Rare
+  - set_number: 22TP-JP412
+    set_name: Tournament Pack 2022 Vol.4
+    rarities:
+    - Common
+  ko:
+  - set_number: IOC-KR093
+    set_name: Invasion of Chaos
+    rarities:
+    - Common
+  - set_number: HGP2-KR094
+    set_name: Expert Edition Volume.2
+    rarities:
+    - Common
+  - set_number: ESP3-KR035
+    set_name: Expansion Pack Vol.3
+    rarities:
+    - Common
+  - set_number: SD20-KR026
+    set_name: 'Structure Deck: Lost Sanctuary'
+    rarities:
+    - Common
+  - set_number: XS12-KR026
+    set_name: 'X-Saber: Special Edition'
+    rarities:
+    - Common
+  - set_number: DS14-KRM23
+    set_name: 'Duelist Set: Version Machine-Gear Troopers'
+    rarities:
+    - Ultra Rare
+  - set_number: VS15-KRS15
+    set_name: 'Duelist Entry Deck VS: Saber Force'
+    rarities:
+    - Normal Parallel Rare
+  - set_number: VS15-KRD16
+    set_name: 'Duelist Entry Deck VS: Dark Legion'
+    rarities:
+    - Normal Parallel Rare
+  zh-TW:
+  - set_number: SD22-TC027
+    set_name: 'Structure Deck: Dragonic Legion'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 578
+master_duel_rarity: N

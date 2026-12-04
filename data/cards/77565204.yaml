@@ -1,0 +1,343 @@
+konami_id: 6782
+password: 77565204
+name:
+  en: Future Fusion
+  de: Zukunftsfusion
+  es: Fusión Futura
+  fr: Fusion du Futur
+  it: Fusione Futura
+  pt: Fusão Futura
+  ja: <ruby>未<rt>み</rt></ruby><ruby>来<rt>らい</rt></ruby><ruby>融<rt>ゆう</rt></ruby><ruby>合<rt>ごう</rt></ruby>－フューチャー・フュージョン
+  ja_romaji: Mirai Yūgō - Fyūchā Fyūjon
+  ko: 미래융합－퓨처 퓨전
+  ko_rr: Miraeyunghap - Pyucheo Pyujeon
+  zh-TW: 未來結合
+  zh-CN: 未来融合－永望结合
+text:
+  en: |-
+    During your 1st Standby Phase after this card's activation: Show 1 Fusion Monster in your Extra Deck and send the Fusion Materials listed on it from your Main Deck to the GY. During your 2nd Standby Phase after this card's activation: Fusion Summon 1 Fusion Monster from your Extra Deck with the same name as the monster you showed, and target it with this card. When this card leaves the field, destroy that target. When that target is destroyed, destroy this card.
+  de: |-
+    Während deiner 1. Standby Phase nach der Aktivierung dieser Karte: Zeige 1 Fusionsmonster in deinem Extra Deck und lege das auf ihm aufgeführte Fusionsmaterial von deinem Main Deck auf den Friedhof. Während deiner 2. Standby Phase nach der Aktivierung dieser Karte: Beschwöre 1 Fusionsmonster mit demselben Namen wie das gezeigte Monster als Fusionsbeschwörung von deinem Extra Deck und wähle es als Ziel für diese Karte. Wenn diese Karte das Spielfeld verlässt, zerstöre jenes gewählte Ziel. Wenn jenes gewählte Ziel zerstört wird, zerstöre diese Karte.
+  es: |-
+    Durante tu 1er. Standby Phase después de la activación de esta carta: enseña 1 Monstruo de Fusión en tu Deck Extra y manda al Cementerio, desde tu Deck Principal, los Materiales de Fusión listados en él. Durante tu 2da. Standby Phase después de la activación de esta carta: Invoca por Fusión, desde tu Deck Extra, 1 Monstruo de Fusión con el mismo nombre que el monstruo que enseñaste, y selecciónalo con esta carta. Cuando esta carta deja el Campo, destruye ese objetivo. Cuando ese objetivo es destruido, destruye esta carta.
+  fr: |-
+    Durant votre 1re Standby Phase après activation de cette carte : montrez 1 Monstre Fusion dans votre Extra Deck et envoyez les Matériels Fusion listés sur celui-ci depuis votre Main Deck au Cimetière. Durant votre 2e Standby Phase après activation de cette carte : Invoquez par Fusion 1 Monstre Fusion depuis votre Extra Deck du même nom que le monstre que vous avez montré, et ciblez-le avec cette carte. Lorsque cette carte quitte le Terrain, détruisez la cible. Lorsque la cible est détruite, détruisez cette carte.
+  it: |-
+    Durante la tua 1ª Standby Phase dopo l'attivazione di questa carta: mostra 1 Mostro Fusione nel tuo Extra Deck e manda i Materiali da Fusione indicati su di esso dal tuo Main Deck al Cimitero. Durante la tua 2ª Standby Phase dopo l'attivazione di questa carta: Evoca tramite Fusione dal tuo Extra Deck 1 Mostro Fusione con lo stesso nome del mostro che hai mostrato e sceglilo come bersaglio con questa carta. Quando questa carta lascia il Terreno, distruggi quel bersaglio. Quando quel bersaglio viene distrutto, distruggi questa carta.
+  pt: |-
+    Durante sua 1ª Fase de Apoio depois da ativação deste card: mostre 1 Monstro de Fusão no seu Deck Adicional e envie as Matérias de Fusão listadas nele do seu Deck Principal para o Cemitério. Durante sua 2ª Fase de Apoio depois da ativação deste card: Invoque por Invocação-Fusão 1 Monstro de Fusão do seu Deck Adicional com o mesmo nome que o monstro que você mostrou e escolha-o como alvo deste card. Quando este card deixar o campo, destrua o alvo. Quando o alvo for destruído, destrua este card.
+  ja: |-
+    ①：このカードの発動後１回目の自分スタンバイフェイズに発動する。ＥＸデッキの融合モンスター１体を相手に見せ、そのモンスターによって決められた融合素材モンスターをデッキから墓地へ送る。②：このカードの発動後２回目の自分スタンバイフェイズに発動する。このカードの①の効果で見せたモンスターと同名の融合モンスター１体を融合召喚する。このカードがフィールドから離れる時にそのモンスターは破壊される。そのモンスターが破壊される時にこのカードは破壊される。
+  ko: |-
+    ①: 이 카드의 발동 후 1번째의 자신 스탠바이 페이즈에 발동한다. 엑스트라 덱의 융합 몬스터 1장을 상대에게 보여주고, 그 몬스터에 기재된 융합 소재 몬스터를 덱에서 묘지로 보낸다. ②: 이 카드의 발동 후 2번째의 자신 스탠바이 페이즈에 발동한다. 이 카드의 ①의 효과로 보여준 몬스터와 같은 이름의 융합 몬스터 1장을 융합 소환한다. 이 카드가 필드에서 벗어날 때에 그 몬스터는 파괴된다. 그 몬스터가 파괴될 때에 이 카드는 파괴된다.
+  zh-TW:
+  zh-CN: |-
+    ①：此卡发动后将在自己的第1次的准备阶段发动。向对手出示额外牌组的1只融合怪兽，从牌组将由该怪兽决定的融合素材怪兽送至墓地。②：此卡发动后将在自己的第2次的准备阶段发动。将以此卡的①效果出示的怪兽的1只同名融合怪兽融合召唤。此卡从场上离开时该怪兽将被破坏。该怪兽被破坏时将此卡破坏。
+card_type: Spell
+property: Continuous
+series:
+- Polymerization
+- Fusion
+images:
+- index: 1
+  image: FutureFusion-RA03-EN-PlScR-1E.png
+sets:
+  en:
+  - set_number: POTD-EN044
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP04-EN023
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Common
+  - set_number: GLD2-EN039
+    set_name: Gold Series 2009
+    rarities:
+    - Gold Rare
+  - set_number: LCGX-EN186
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: RYMP-EN064
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: DUSA-EN062
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LEDD-ENB17
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCS-EN029
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  - set_number: SGX1-ENG13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: RA03-EN168
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  - set_number: DT06-EN041
+    set_name: Duel Terminal 6a
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  de:
+  - set_number: POTD-DE044
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP04-DE023
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Common
+  - set_number: GLD2-DE039
+    set_name: Gold Series 2009
+    rarities:
+    - Gold Rare
+  - set_number: LCGX-DE186
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: RYMP-DE064
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: DUSA-DE062
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LEDD-DEB17
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCS-DE029
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  - set_number: SGX1-DEG13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: RA03-DE168
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  es:
+  - set_number: POTD-SP044
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP04-SP023
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Common
+  - set_number: GLD2-SP039
+    set_name: Gold Series 2009
+    rarities:
+    - Gold Rare
+  - set_number: RYMP-SP064
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: DUSA-SP062
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LEDD-SPB17
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCS-SP029
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  - set_number: SGX1-SPG13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: RA03-SP168
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  fr:
+  - set_number: POTD-FR044
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP04-FR023
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Common
+  - set_number: GLD2-FR039
+    set_name: Gold Series 2009
+    rarities:
+    - Gold Rare
+  - set_number: RYMP-FR064
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: DUSA-FR062
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LEDD-FRB17
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCS-FR029
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  - set_number: SGX1-FRG13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: RA03-FR168
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  it:
+  - set_number: POTD-IT044
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+    - Ultimate Rare
+  - set_number: DP04-IT023
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Common
+  - set_number: GLD2-IT039
+    set_name: Gold Series 2009
+    rarities:
+    - Gold Rare
+  - set_number: LCGX-IT186
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Ultra Rare
+  - set_number: RYMP-IT064
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Ultra Rare
+  - set_number: DUSA-IT062
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LEDD-ITB17
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCS-IT029
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  - set_number: SGX1-ITG13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: RA03-IT168
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  pt:
+  - set_number: DUSA-PT062
+    set_name: Duelist Saga
+    rarities:
+    - Ultra Rare
+  - set_number: LEDD-PTB17
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: SDCS-PT029
+    set_name: 'Structure Deck: Cyber Strike'
+    rarities:
+    - Common
+  - set_number: SGX1-PTG13
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: RA03-PT168
+    set_name: Quarter Century Bonanza
+    rarities:
+    - Platinum Secret Rare
+    - Quarter Century Secret Rare
+  ja:
+  - set_number: POTD-JP044
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+  - set_number: DP04-JP023
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Common
+  - set_number: DT11-JP041
+    set_name: Duel Terminal - Judgment of Omega!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: DE01-JP033
+    set_name: Duelist Edition Volume 1
+    rarities:
+    - Ultra Rare
+  - set_number: 20AP-JP037
+    set_name: 20th Anniversary Pack 1st Wave
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: SD41-JP029
+    set_name: "Structure Deck: Cyber Style's Successor"
+    rarities:
+    - Common
+  - set_number: LPG1-JP053
+    set_name: 'Limited Pack GX: Slifer Red'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: POTD-KR044
+    set_name: Power of the Duelist
+    rarities:
+    - Rare
+  - set_number: DP04-KR023
+    set_name: 'Duelist Pack: Zane Truesdale'
+    rarities:
+    - Common
+  - set_number: PC01-KR034
+    set_name: Precious Pack Volume 1
+    rarities:
+    - Ultra Rare
+  - set_number: 20AP-KR037
+    set_name: 20th Anniversary Pack 1st Wave
+    rarities:
+    - Ultra Parallel Rare
+  - set_number: SD41-KR029
+    set_name: "Structure Deck: Cyber Style's Successor"
+    rarities:
+    - Common
+  - set_number: SYP3-KR080
+    set_name: 'Synergy Pack 03: Heroes Universe'
+    rarities:
+    - Secret Rare
+    - Prismatic Secret Rare
+  zh-CN:
+  - set_number: ALIN-SC111
+    set_name: Alliance Insight
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 6933
+master_duel_rarity: SR

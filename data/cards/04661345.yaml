@@ -1,0 +1,79 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 24014
+password: 4661345
+name:
+  en: Cubic Defense
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>方<rt>ほう</rt></ruby><ruby>界<rt>かい</rt></ruby><ruby>防<rt>ぼう</rt></ruby><ruby>陣<rt>じん</rt></ruby>
+  ja_romaji: Hōkai Bōjin
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN: 方界防阵
+text:
+  en: |-
+    When an opponent's monster declares an attack: Negate that attack, then you can Special Summon up to 2 "Cubic" monsters from your hand and/or Deck, ignoring their Summoning conditions. You can banish this card from your GY, then target 1 "Cubic" card you control; this turn, negate any card or effect activated by your opponent that targeted that card.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    ①：相手モンスターの攻撃宣言時に発動できる。その攻撃を無効にする。その後、手札・デッキから「方界」モンスターを２体まで召喚条件を無視して特殊召喚できる。②：墓地のこのカードを除外し、自分フィールドの「方界」カード１枚を対象として発動できる。このターン、そのカードを対象として相手が発動した効果は無効化される。
+  ko:
+  zh-TW:
+  zh-CN: |-
+    ①：对手怪兽攻击宣言时可以发动。将该攻击无效。然后，可从手牌・牌组将最多2只“方界”怪兽无视召唤条件特殊召唤。②：将墓地的此卡除外，以自己场上的1张“方界”卡为对象可以发动。此回合，对手以该卡为对象发动的效果无效化。
+card_type: Trap
+property: Counter
+series:
+- Cubic
+images:
+- index: 1
+  image: CubicDefense-RV02-JP-SR.png
+sets:
+  en:
+  - set_number: MZMC-EN0??
+    set_name: Maze of Machines
+    rarities:
+  de:
+  - set_number: MZMC-DE0??
+    set_name: Maze of Machines
+    rarities:
+  es:
+  - set_number: MZMC-SP0??
+    set_name: Maze of Machines
+    rarities:
+  fr:
+  - set_number: MZMC-FR0??
+    set_name: Maze of Machines
+    rarities:
+  it:
+  - set_number: MZMC-IT0??
+    set_name: Maze of Machines
+    rarities:
+  pt:
+  - set_number: MZMC-PT0??
+    set_name: Maze of Machines
+    rarities:
+  ja:
+  - set_number: RV02-JP007
+    set_name: 'Revolution Booster: Cubic / Marincess / Ghostrick'
+    rarities:
+    - Super Rare
+    - Secret Rare
+  zh-CN:
+  - set_number: RV02-SC007
+    set_name: 'Revolution Booster: Cubic / Marincess / Ghostrick'
+    rarities:
+limit_regulation:
+  tcg: Not yet released
+  ocg: Unlimited
+is_translation_unofficial:
+  text:
+    en: true
+yugipedia_page_id: 1238870

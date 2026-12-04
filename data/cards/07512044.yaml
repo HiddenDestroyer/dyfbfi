@@ -1,0 +1,99 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5670
+password: 7512044
+name:
+  en: Gather Your Mind
+  de: Sammle deinen Geist
+  es: Une tu Mente
+  fr: Rassemblement Cérébral
+  it: Concentrazione
+  pt: Junte a sua Mente
+  ja: <ruby>精<rt>せい</rt></ruby><ruby>神<rt>しん</rt></ruby><ruby>統<rt>とう</rt></ruby><ruby>一<rt>いつ</rt></ruby>
+  ja_romaji: Seishin Tōitsu
+  ko: 정신통일
+  ko_rr:
+  zh-TW: 精神統一
+  zh-CN: 精神统一
+text:
+  en: |-
+    Add 1 "Gather Your Mind" card from your Deck to your hand. Your Deck is then shuffled. You can only use 1 "Gather Your Mind" per turn.
+  de: |-
+    Füge 1 „Sammle deinen Geist“-Karte aus deinem Deck deiner Hand hinzu. Mische dein Deck anschließend. Du kannst nur 1 „Sammle deinen Geist“-Karte pro Spielzug benutzen.
+  es: |-
+    Añade 1 carta "Une tu Mente" de tu Deck a tu mano. Luego baraja tu Deck. Solo puedes usar 1 "Une tu Mente" por turno.
+  fr: |-
+    Ajoutez 1 carte "Rassemblement Cérébral" de votre Deck à votre main. Vous ne pouvez utiliser qu'1 "Rassemblement Cérébral" par tour.
+  it: |-
+    Aggiungi 1 carta "Concentrazione" dal tuo Deck alla tua mano. Quindi mischia il tuo Deck. Puoi usare solo 1 "Concentrazione" per turno.
+  pt: |-
+    Adicione 1 card "Junte a sua Mente" do seu Deck à sua mão. Em seguida, embaralhe o seu Deck. Você pode usar apenas 1 "Junte a sua Mente" por turno.
+  ja: |-
+    デッキから「精神統一」を１枚手札に加える。このカードは１ターンに１枚しか使用できない。
+  ko: |-
+    덱에서 "정신통일"을 1장 패에 넣는다. 이 카드는 1턴에 1장밖에 사용할 수 없다.
+  zh-TW:
+  zh-CN: |-
+    从卡组把1张「精神统一」加入手卡。这张卡1回合只能使用1张。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: GatherYourMind-DR1-EN-C-UE.png
+sets:
+  en:
+  - set_number: DR1-EN142
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: MFC-087
+    set_name: Magician's Force
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE142
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP142
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR142
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT142
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT142
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  ja:
+  - set_number: 303-033
+    set_name: Champion of Black Magic
+    rarities:
+    - Common
+  - set_number: EE1-JP142
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: MFC-KR087
+    set_name: Magician's Force
+    rarities:
+    - Common
+  - set_number: HGP1-KR142
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 12975
+master_duel_rarity: N

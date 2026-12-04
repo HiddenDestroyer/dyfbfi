@@ -1,0 +1,231 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 12347
+password: 47475363
+name:
+  en: Drowning Mirror Force
+  de: Ertränkende Spiegelkraft
+  es: Fuerza del Espejo Ahogante
+  fr: Force de Miroir de la Noyade
+  it: Forza Riflessa Annegante
+  pt: Força do Espelho do Afogamento
+  ja: <ruby>波<rt>は</rt></ruby><ruby>紋<rt>もん</rt></ruby>のバリア －ウェーブ・フォース－
+  ja_romaji: Hamon no Baria -Wēbu Fōsu-
+  ko: 파문의 베리어 －웨이브 포스－
+  ko_rr:
+  zh-TW: 波紋屏障－波動之力－
+  zh-CN: 波纹防护罩－波动之力
+text:
+  en: |-
+    When an opponent's monster declares a direct attack: Shuffle all your opponent's Attack Position monsters into the Deck.
+  de: |-
+    Wenn ein Monster eines Gegners einen direkten Angriff deklariert: Mische alle Monster deines Gegners in Angriffsposition ins Deck.
+  es: |-
+    Cuando un monstruo del adversario declara un ataque directo: baraja al Deck todos los monstruos en Posición de Ataque de tu adversario.
+  fr: |-
+    Lorsqu'un monstre de l'adversaire déclare une attaque directe : mélangez tous les monstres en Position d'Attaque de votre adversaire dans le Deck.
+  it: |-
+    Quando un mostro dell'avversario dichiara un attacco diretto: mischia nel Deck tutti i mostri in Posizione di Attacco del tuo avversario.
+  pt: |-
+    Quando um monstro do oponente declarar um ataque direto: embaralhe no Deck todos os monstros em Posição de Ataque do seu oponente.
+  ja: |-
+    ①：相手モンスターの直接攻撃宣言時に発動できる。相手フィールドの攻撃表示モンスターを全て持ち主のデッキに戻す。
+  ko: |-
+    ①: 상대 몬스터의 직접 공격 선언시에 발동할 수 있다. 상대 필드의 공격 표시 몬스터를 전부 주인의 덱으로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    ①：对手怪兽的直接攻击宣言时可以发动。对手场上的攻击表示怪兽全部放回持有者的牌组。
+card_type: Trap
+property: Normal
+series:
+- Mirror Trap
+images:
+- index: 1
+  image: DrowningMirrorForce-EGO1-EN-C-1E.png
+sets:
+  en:
+  - set_number: SHVI-EN075
+    set_name: Shining Victories
+    rarities:
+    - Secret Rare
+  - set_number: MP17-EN041
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LEDD-ENB24
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: DASA-EN045
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MAGO-EN097
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: EGO1-EN035
+    set_name: 'Egyptian God Deck: Obelisk the Tormentor'
+    rarities:
+    - Common
+  de:
+  - set_number: SHVI-DE075
+    set_name: Shining Victories
+    rarities:
+    - Secret Rare
+  - set_number: MP17-DE041
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LEDD-DEB24
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: DASA-DE045
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MAGO-DE097
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: EGO1-DE035
+    set_name: 'Egyptian God Deck: Obelisk the Tormentor'
+    rarities:
+    - Common
+  es:
+  - set_number: SHVI-SP075
+    set_name: Shining Victories
+    rarities:
+    - Secret Rare
+  - set_number: MP17-SP041
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LEDD-SPB24
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: DASA-SP045
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MAGO-SP097
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: EGO1-SP035
+    set_name: 'Egyptian God Deck: Obelisk the Tormentor'
+    rarities:
+    - Common
+  fr:
+  - set_number: SHVI-FR075
+    set_name: Shining Victories
+    rarities:
+    - Secret Rare
+  - set_number: MP17-FR041
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LEDD-FRB24
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: DASA-FR045
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MAGO-FR097
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: EGO1-FR035
+    set_name: 'Egyptian God Deck: Obelisk the Tormentor'
+    rarities:
+    - Common
+  it:
+  - set_number: SHVI-IT075
+    set_name: Shining Victories
+    rarities:
+    - Secret Rare
+  - set_number: MP17-IT041
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LEDD-ITB24
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: DASA-IT045
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MAGO-IT097
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: EGO1-IT035
+    set_name: 'Egyptian God Deck: Obelisk the Tormentor'
+    rarities:
+    - Common
+  pt:
+  - set_number: SHVI-PT075
+    set_name: Shining Victories
+    rarities:
+    - Secret Rare
+  - set_number: MP17-PT041
+    set_name: 2017 Mega-Tin Mega Pack
+    rarities:
+    - Secret Rare
+  - set_number: LEDD-PTB24
+    set_name: Legendary Dragon Decks
+    rarities:
+    - Common
+  - set_number: DASA-PT045
+    set_name: Dark Saviors
+    rarities:
+    - Super Rare
+  - set_number: MAGO-PT097
+    set_name: Maximum Gold
+    rarities:
+    - Rare
+  - set_number: EGO1-PT035
+    set_name: 'Egyptian God Deck: Obelisk the Tormentor'
+    rarities:
+    - Common
+  ja:
+  - set_number: SHVI-JP075
+    set_name: Shining Victories
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: DBDS-JP045
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: SHVI-KR075
+    set_name: Shining Victories
+    rarities:
+    - Super Rare
+    - Secret Rare
+  - set_number: DBDS-KR045
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-CN:
+  - set_number: DBDS-SC045
+    set_name: 'Deck-Build Pack: Dark Saviors'
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  - set_number: EGO1-SC035
+    set_name: "Structure Deck: Egyptian Gods' Advent: Slifer the Sky Dragon & Obelisk the Tormentor"
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 360119
+master_duel_rarity: SR

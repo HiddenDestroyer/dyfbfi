@@ -1,0 +1,121 @@
+konami_id: 21209
+password: 64998567
+name:
+  en: Curse of Diabell
+  de: Diabells Fluch
+  es: Maldición de Diabell
+  fr: Malédiction de Diabell
+  it: Maledizione di Diabell
+  pt: Maldição de Diabell
+  ja: カース・オブ・ディアベル
+  ja_romaji: Kāsu Obu Diaberu
+  ko: 커스 오브 디아벨
+  ko_rr:
+  zh-TW: 迪亞貝爾的詛咒
+  zh-CN: 迪亚贝尔的诅咒
+text:
+  en: |-
+    If you control 2 or more "Diabell" monsters: Send 1 monster you control to the GY; destroy all face-up cards your opponent controls. If this card is sent to the GY, or banished, from the hand or Deck: You can add 1 "Diabell" Spell/Trap from your Deck to your hand, except "Curse of Diabell". You can only use each effect of "Curse of Diabell" once per turn.
+  de: |-
+    Falls du 2 oder mehr „Diabell“-Monster kontrollierst: Lege 1 Monster, das du kontrollierst, auf den Friedhof; zerstöre alle offenen Karten, die dein Gegner kontrolliert. Falls diese Karte von der Hand oder dem Deck auf den Friedhof gelegt oder verbannt wird: Du kannst deiner Hand 1 „Diabell“-Zauber/Falle von deinem Deck hinzufügen, außer „Diabells Fluch“. Du kannst jeden Effekt von „Diabells Fluch“ nur einmal pro Spielzug verwenden.
+  es: |-
+    Si controlas 2 o más monstruos "Diabell": manda 1 monstruo que controles al Cementerio; destruye todas las cartas boca arriba que controle tu adversario. Si esta carta en la mano o Deck es mandada al Cementerio o desterrada: puedes añadir a tu mano 1 Mágica/Trampa "Diabell" en tu Deck, excepto "Maldición de Diabell". Sólo puedes usar cada efecto de "Maldición de Diabell" una vez por turno.
+  fr: |-
+    Si vous contrôlez min. 2 monstres "Diabell" : envoyez 1 monstre que vous contrôlez au Cimetière ; détruisez toutes les cartes face recto contrôlées par votre adversaire. Si cette carte est envoyée au Cimetière ou bannie, depuis la main ou Deck : vous pouvez ajouter 1 Magie/Piège "Diabell" ("Malédiction de Diabell" exclu) depuis votre Deck à votre main. Vous ne pouvez utiliser chaque effet de "Malédiction de Diabell" qu'une fois par tour.
+  it: |-
+    Se controlli 2 o più mostri "Diabell": manda 1 mostro che controlli al Cimitero; distruggi tutte le carte scoperte controllate dal tuo avversario. Se questa carta viene mandata al Cimitero, o bandita, dalla mano o Deck: puoi aggiungere 1 Magia/Trappola "Diabell" dal tuo Deck alla tua mano, eccetto "Maledizione di Diabell". Puoi utilizzare ogni effetto di "Maledizione di Diabell" una sola volta per turno.
+  pt: |-
+    Se você controlar 2 ou mais monstros "Diabell": envie 1 monstro que você controla para o Cemitério; destrua todos os cards com a face para cima que seu oponente controla. Se este card for enviado para o Cemitério, ou banido, da mão ou do Deck: você pode adicionar 1 Magia/Armadilha "Diabell" do seu Deck à sua mão, exceto "Maldição de Diabell". Você só pode usar cada efeito de "Maldição de Diabell" uma vez por turno.
+  ja: |-
+    このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドに「ディアベル」モンスターが２体以上存在する場合、自分フィールドのモンスター１体を墓地へ送って発動できる。相手フィールドの表側表示カードを全て破壊する。②：このカードが手札・デッキから、墓地へ送られた場合または除外された場合に発動できる。デッキから「カース・オブ・ディアベル」以外の「ディアベル」魔法・罠カード１枚を手札に加える。
+  ko: |-
+    이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. ①: 자신 필드에 "디아벨" 몬스터가 2장 이상 존재할 경우, 자신 필드의 몬스터 1장을 묘지로 보내고 발동할 수 있다. 상대 필드의 앞면 표시 카드를 전부 파괴한다. ②: 이 카드가 패 / 덱에서, 묘지로 보내졌을 경우 또는 제외되었을 경우에 발동할 수 있다. 덱에서 "커스 오브 디아벨" 이외의 "디아벨" 마법 / 함정 카드 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的①②效果1回合仅可各使用1次。①：自己场上存在2只以上“迪亚贝尔”怪兽的情况下，将自己场上的1只怪兽送至墓地可以发动。将对手场上的表侧表示卡全部破坏。②：此卡从手牌・牌组被送至墓地的情况下，或被除外的情况下可以发动。从牌组将“迪亚贝尔的诅咒”以外的1张“迪亚贝尔”魔法・陷阱卡加入手牌。
+card_type: Trap
+property: Normal
+series:
+- Diabell
+images:
+- index: 1
+  image: CurseofDiabell-MAMS-EN-UR-1E.png
+sets:
+  en:
+  - set_number: ALIN-EN072
+    set_name: Alliance Insight
+    rarities:
+    - Common
+  - set_number: MAMS-EN117
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  de:
+  - set_number: ALIN-DE072
+    set_name: Alliance Insight
+    rarities:
+    - Common
+  - set_number: MAMS-DE117
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  es:
+  - set_number: ALIN-SP072
+    set_name: Alliance Insight
+    rarities:
+    - Common
+  - set_number: MAMS-SP117
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  fr:
+  - set_number: ALIN-FR072
+    set_name: Alliance Insight
+    rarities:
+    - Common
+  - set_number: MAMS-FR117
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  it:
+  - set_number: ALIN-IT072
+    set_name: Alliance Insight
+    rarities:
+    - Common
+  - set_number: MAMS-IT117
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  pt:
+  - set_number: ALIN-PT072
+    set_name: Alliance Insight
+    rarities:
+    - Common
+  - set_number: MAMS-PT117
+    set_name: Magnificent Maestros
+    rarities:
+    - Ultra Rare
+  ja:
+  - set_number: ALIN-JP072
+    set_name: Alliance Insight
+    rarities:
+    - Common
+  - set_number: CF02-JP072
+    set_name: 'Complete File: Seeker of Sinful Spoils'
+    rarities:
+    - Ultra Rare
+  ko:
+  - set_number: ALIN-KR072
+    set_name: Alliance Insight
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: ALIN-SC072
+    set_name: Alliance Insight
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 1106092
+master_duel_rarity: SR

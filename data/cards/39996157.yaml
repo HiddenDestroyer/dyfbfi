@@ -1,0 +1,236 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 6850
+password: 39996157
+name:
+  en: Machine Angel Ritual
+  de: Maschinenengel-Ritual
+  es: Ritual del Ángel Mecánico
+  fr: Rituel de l'Ange Machine
+  it: Rituale dell'Angelo Macchina
+  pt: Ritual Máquina de Anjo
+  ja: <ruby>機<rt>き</rt></ruby><ruby>械<rt>かい</rt></ruby><ruby>天<rt>てん</rt></ruby><ruby>使<rt>し</rt></ruby>の<ruby>儀<rt>ぎ</rt></ruby><ruby>式<rt>しき</rt></ruby>
+  ja_romaji: Kikaitenshi no Gishiki
+  ko: 기계천사의 의식
+  ko_rr: Gigyeheonsa-ui Uisin
+  zh-TW: 機械天使的儀式
+  zh-CN: 机械天使的仪式
+text:
+  en: |-
+    This card can be used to Ritual Summon any "Cyber Angel" Ritual Monster. You must also Tribute monsters from your hand or field whose total Levels equal or exceed the Level of the Ritual Monster you Ritual Summon. If a LIGHT monster(s) you control would be destroyed by battle or card effect while this card is in your GY, you can banish this card instead.
+  de: |-
+    Diese Karte kann verwendet werden, um ein beliebiges „Cyberengel“-Ritualmonster als Ritualbeschwörung zu beschwören. Du musst zusätzlich Monster von deiner Hand oder Spielfeldseite als Tribut anbieten, deren gemeinsame Stufe größer oder gleich der Stufe des Ritualmonsters ist, das du als Ritualbeschwörung beschwörst. Falls ein oder mehr LICHT Monster, die du kontrollierst, durch Kampf oder einen Karteneffekt zerstört würden, solange sich diese Karte in deinem Friedhof befindet, kannst du stattdessen diese Karte verbannen.
+  es: |-
+    Esta carta puede ser usada para Invocar por Ritual cualquier Monstruo de Ritual "Ciber Ángel". También debes Sacrificar monstruos en tu mano o Campo cuyos Niveles totales sean iguales o superen el Nivel del Monstruo de Ritual que Invocas por Ritual. Si uno o más monstruos de LUZ que controlas fueran a ser destruidos en batalla o por el efecto de una carta mientras esta carta está en tu Cementerio, puedes desterrar esta carta en su lugar.
+  fr: |-
+    Cette carte peut être utilisée pour Invoquer Rituellement un Monstre Rituel "Ange Cyber". Vous devez aussi Sacrifier des monstres depuis votre main ou Terrain dont le Niveau total est supérieur ou égal au Niveau du Monstre Rituel que vous Invoquez Rituellement. Si un ou plusieurs monstres LUMIÈRE que vous contrôlez vont être détruits au combat ou par un effet de carte tant que cette carte est dans votre Cimetière, vous pouvez bannir cette carte à la place.
+  it: |-
+    Questa carta può essere utilizzata per Evocare tramite Rituale qualsiasi Mostro Rituale "Cyber Angelo". Devi anche offrire come Tributo mostri dalla tua mano o Terreno con Livello totale pari o superiore al Livello del Mostro Rituale che stai Evocando tramite Rituale. Se uno o più mostri LUCE che controlli stanno per essere distrutti in battaglia o dall'effetto di una carta mentre questa carta è nel tuo Cimitero, puoi invece bandire questa carta.
+  pt: |-
+    Este card pode ser usado para a Invocação-Ritual de qualquer Monstro de Ritual "Ciber Anjo(a)". Você também deve oferecer como Tributo monstros da sua mão ou do campo cuja soma dos Níveis seja igual ou exceda o Nível do Monstro de Ritual que você Invocar por Invocação-Ritual. Se um ou mais monstros de LUZ que você controla seriam destruídos em batalha ou por um efeito de card enquanto este card estiver no seu Cemitério, em vez disso, você pode banir este card.
+  ja: |-
+    「サイバー・エンジェル」儀式モンスターの降臨に必要。①：レベルの合計が儀式召喚するモンスターのレベル以上になるように、自分の手札・フィールドのモンスターをリリースし、手札から「サイバー・エンジェル」儀式モンスター１体を儀式召喚する。②：自分フィールドの光属性モンスターが戦闘・効果で破壊される場合、代わりに墓地のこのカードを除外できる。
+  ko: |-
+    ①: 레벨의 합계가 의식 소환할 몬스터의 레벨 이상이 되도록, 자신의 패 / 필드의 몬스터를 릴리스하고, 패에서 "사이버 엔젤" 의식 몬스터 1장을 의식 소환한다. ②: 자신 필드의 빛 속성 몬스터가 전투 / 효과로 파괴될 경우, 대신에 묘지의 이 카드를 제외할 수 있다.
+  zh-TW:
+  zh-CN: |-
+    "电子天使"仪式怪兽降临所必需。①：为使合计等级为仪式召唤的怪兽以上，解放自己手牌・场上的怪兽，从手牌将1只"电子天使"仪式怪兽仪式召唤。②：自己场上的光属性怪兽将被战斗・效果破坏的情况下，可将墓地的此卡除外作为代替。
+card_type: Spell
+property: Ritual
+series:
+- Machine Angel
+images:
+- index: 1
+  image: MachineAngelRitual-DP21-JP-C.png
+  illustration: MachineAngelRitual-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: MachineAngelRitual-STP5-EN-SR-UE.png
+  illustration: MachineAngelRitual-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DRL3-EN015
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DPDG-EN017
+    set_name: 'Duelist Pack: Dimensional Guardians'
+    rarities:
+    - Common
+  - set_number: LED4-EN021
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-EN111
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX1-ENE15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-EN014
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  de:
+  - set_number: DRL3-DE015
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DPDG-DE017
+    set_name: 'Duelist Pack: Dimensional Guardians'
+    rarities:
+    - Common
+  - set_number: LED4-DE021
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-DE111
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX1-DEE15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-DE014
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  es:
+  - set_number: DRL3-SP015
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DPDG-SP017
+    set_name: 'Duelist Pack: Dimensional Guardians'
+    rarities:
+    - Common
+  - set_number: LED4-SP021
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-SP111
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX1-SPE15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-SP014
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  fr:
+  - set_number: DRL3-FR015
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DPDG-FR017
+    set_name: 'Duelist Pack: Dimensional Guardians'
+    rarities:
+    - Common
+  - set_number: LED4-FR021
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-FR111
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX1-FRE15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-FR014
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  it:
+  - set_number: DRL3-IT015
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DPDG-IT017
+    set_name: 'Duelist Pack: Dimensional Guardians'
+    rarities:
+    - Common
+  - set_number: LED4-IT021
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-IT111
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX1-ITE15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-IT014
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  pt:
+  - set_number: DRL3-PT015
+    set_name: 'Dragons of Legend: Unleashed'
+    rarities:
+    - Ultra Rare
+  - set_number: DPDG-PT017
+    set_name: 'Duelist Pack: Dimensional Guardians'
+    rarities:
+    - Common
+  - set_number: LED4-PT021
+    set_name: 'Legendary Duelists: Sisters of the Rose'
+    rarities:
+    - Common
+  - set_number: DLCS-PT111
+    set_name: 'Dragons of Legend: The Complete Series'
+    rarities:
+    - Common
+  - set_number: SGX1-PTE15
+    set_name: 'Speed Duel GX: Duel Academy Box'
+    rarities:
+    - Common
+  - set_number: STP5-PT014
+    set_name: Speed Duel Tournament Pack 5
+    rarities:
+    - Super Rare
+  ja:
+  - set_number: CPF1-JP015
+    set_name: 'Collectors Pack: Duelist of Flash Version'
+    rarities:
+    - Common
+  - set_number: DP21-JP021
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  ko:
+  - set_number: CPF1-KR015
+    set_name: 'Collectors Pack: Duelist of Flash Version'
+    rarities:
+    - Common
+  - set_number: DP21-KR021
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+  - set_number: SYP2-KR070
+    set_name: 'Synergy Pack 02: The Generation Next'
+    rarities:
+    - Normal Parallel Rare
+    - Super Rare
+  zh-CN:
+  - set_number: SCTP-SC079
+    set_name: Entry Pack Volume 5
+    rarities:
+    - Common
+  - set_number: DP21-SC027
+    set_name: 'Duelist Pack: Legend Duelist 4'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Limited 2
+yugipedia_page_id: 14698
+master_duel_rarity: R

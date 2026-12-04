@@ -1,0 +1,108 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 10425
+password: 82263578
+name:
+  en: After the Storm
+  de: Nach dem Sturm
+  es: Después de la Tormenta
+  fr: Après la Tempête
+  it: Dopo la Tempesta
+  pt: Depois da Tempestade
+  ja: <ruby>戦<rt>せん</rt></ruby><ruby>火<rt>か</rt></ruby>の<ruby>残<rt>ざん</rt></ruby><ruby>滓<rt>し</rt></ruby>
+  ja_romaji: Senka no Zanshi
+  ko: 전화의 잔재
+  ko_rr:
+  zh-TW: 戰火殘渣
+  zh-CN: 战火的残渣
+text:
+  en: |-
+    If there are no other cards on the field: Target 1 WATER or WIND monster in your Graveyard; add that target to your hand.
+  de: |-
+    Falls keine anderen Karten auf dem Spielfeld liegen: Wähle 1 WASSER oder WIND Monster in deinem Friedhof; füge das gewählte Ziel deiner Hand hinzu.
+  es: |-
+    Si no hay otras cartas en el Campo: selecciona 1 monstruo de AGUA o VIENTO en tu Cementerio; añade ese objetivo a tu mano.
+  fr: |-
+    S'il n'y a aucune autre carte sur le Terrain : ciblez 1 monstre EAU ou VENT dans votre Cimetière ; ajoutez la cible à votre main.
+  it: |-
+    Se non ci sono altre carte sul Terreno: scegli come bersaglio 1 mostro ACQUA o VENTO nel tuo Cimitero; aggiungi quel bersaglio alla tua mano.
+  pt: |-
+    Se não houverem outros cards no campo: escolha 1 monstro de ÁGUA ou VENTO em seu Cemitério; adicione o alvo à sua mão.
+  ja: |-
+    ①：お互いのフィールドに他のカードが存在しない場合、自分の墓地の水・風属性モンスター１体を対象として発動できる。その水・風属性モンスターを手札に加える。
+  ko: |-
+    ①: 서로의 필드에 다른 카드가 존재하지 않을 경우, 자신 묘지의 물 / 바람 속성 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 물 / 바람 속성 몬스터를 패에 넣는다.
+  zh-TW: |-
+    双方场上不存在其他卡牌的场合可发动。从我方墓地选择1只水属性或风属性怪兽加入手牌。
+  zh-CN: |-
+    ①：双方场上不存在其他卡的情况下，以自己墓地的１只水・风属性怪兽为对象可以发动。将该水・风属性怪兽加入手牌。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: AftertheStorm-CBLZ-EN-C-1E.png
+sets:
+  en:
+  - set_number: CBLZ-EN066
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  de:
+  - set_number: CBLZ-DE066
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  es:
+  - set_number: CBLZ-SP066
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  fr:
+  - set_number: CBLZ-FR066
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  it:
+  - set_number: CBLZ-IT066
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  pt:
+  - set_number: CBLZ-PT066
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  ja:
+  - set_number: CBLZ-JP066
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  - set_number: TW01-JP046
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  ko:
+  - set_number: CBLZ-KR066
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  - set_number: TW01-KR046
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+    - Normal Parallel Rare
+  zh-TW:
+  - set_number: CBLZ-TC066
+    set_name: Cosmo Blazer
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: TW01-SC046
+    set_name: Terminal World (set)
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 229684
+master_duel_rarity: R

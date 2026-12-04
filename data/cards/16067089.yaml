@@ -1,0 +1,147 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 7169
+password: 16067089
+name:
+  en: Rise of the Snake Deity
+  de: Aufstieg der Schlangengottheit
+  es: Ascenso del Dios Serpiente
+  fr: Avènement du Dieu Serpent
+  it: Ascesa della Divinità dei Serpenti
+  pt: Ascenção da Divindade Serpente
+  ja: <ruby>蛇<rt>じゃ</rt></ruby><ruby>神<rt>しん</rt></ruby><ruby>降<rt>こう</rt></ruby><ruby>臨<rt>りん</rt></ruby>
+  ja_romaji: Jashin Kōrin
+  ko: 사신강림
+  ko_rr:
+  zh-TW: 蛇神降臨
+  zh-CN: 蛇神降临
+text:
+  en: |-
+    When a face-up "Vennominon the King of Poisonous Snakes" you control is destroyed, except by battle: Special Summon 1 "Vennominaga the Deity of Poisonous Snakes" from your hand or Deck.
+  de: |-
+    Wenn ein offener „Vennominon der König der giftigen Schlangen“, den du kontrollierst, zerstört wird, außer durch Kampf: Beschwöre 1 „Vennominaga die Gottheit der giftigen Schlangen“ als Spezialbeschwörung von deiner Hand oder deinem Deck.
+  es: |-
+    Cuando un "Vennominon, Rey de las Serpientes Venenosas" boca arriba que controles es destruido, excepto en batalla: Invoca de Modo Especial, desde tu mano o Deck, 1 "Vennominaga, Dios de las Serpientes Venenosas".
+  fr: |-
+    Lorsque "Vénominon, Roi des Serpents Venimeux" face recto que vous contrôlez est détruit, sauf au combat : Invoquez Spécialement 1 "Vénominaga, Déesse des Serpents Venimeux" depuis votre main ou Deck.
+  it: |-
+    Quando un "Vennominon, il Re dei Serpenti Velenosi" scoperto che controlli viene distrutto, eccetto che in battaglia: Evoca Specialmente 1 "Vennominaga, la Divinità dei Serpenti Velenosi" dalla tua mano o Deck.
+  pt: |-
+    Quando um "Vennominon, o Rei das Serpentes Venenosas" com a face para cima que você controla for destruído, exceto em batalha: Invoque por Invocação-Especial 1 "Vennominaga, a Divindade das Serpentes Venenosas" da sua mão ou do Deck.
+  ja: |-
+    自分フィールド上に表側表示で存在する「毒蛇王ヴェノミノン」が戦闘以外で破壊された時に発動できる。手札・デッキから「毒蛇神ヴェノミナーガ」１体を特殊召喚する。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "독사왕 베노미논"이 파괴되었을 때 발동할 수 있다. 자신의 패 또는 덱에서 "독사신 베노미너거" 1장을 특수 소환한다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的「毒蛇王 维诺米隆」被战斗以外破坏时才能发动。从手卡·卡组把1只「毒蛇神 维诺米纳迦」特殊召唤。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: RiseoftheSnakeDeity-DE02-JP-C.png
+  illustration: RiseoftheSnakeDeity-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: RiseoftheSnakeDeity-ANGU-EN-R-1E.png
+  illustration: RiseoftheSnakeDeity-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: TAEV-EN069
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: LCGX-EN219
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-EN083
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: ANGU-EN059
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  de:
+  - set_number: TAEV-DE069
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: LCGX-DE219
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-DE083
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: ANGU-DE059
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  es:
+  - set_number: TAEV-SP069
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: RYMP-SP083
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: ANGU-SP059
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  fr:
+  - set_number: TAEV-FR069
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: RYMP-FR083
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: ANGU-FR059
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  it:
+  - set_number: TAEV-IT069
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: LCGX-IT219
+    set_name: 'Legendary Collection 2: The Duel Academy Years Mega Pack'
+    rarities:
+    - Common
+  - set_number: RYMP-IT083
+    set_name: Ra Yellow Mega Pack
+    rarities:
+    - Common
+  - set_number: ANGU-IT059
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  pt:
+  - set_number: ANGU-PT059
+    set_name: Ancient Guardians
+    rarities:
+    - Rare
+  ja:
+  - set_number: TAEV-JP069
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+  - set_number: DE02-JP028
+    set_name: Duelist Edition Volume 2
+    rarities:
+    - Common
+  ko:
+  - set_number: TAEV-KR069
+    set_name: Tactical Evolution
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 21233
+master_duel_rarity: R

@@ -1,0 +1,54 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 23469
+name:
+  en: X-Head Cannon
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>Ｘ<rt>エックス</rt></ruby>－ヘッド・キャノン
+  ja_romaji:
+  ko: X－헤드 캐논
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    A monster with a mighty cannon barrel, it is able to integrate its attacks. It attacks in many ways by combining and separating with other monsters.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    強力なキャノン砲を装備した、合体能力を持つモンスター。合体と分離を駆使して様々な攻撃を繰り出す。
+  ko: |-
+    강력한 캐논 포를 장착한 합체 능력을 가진 몬스터. 합체와 분리를 구사하여 다양한 공격을 퍼붓는다.
+  zh-TW:
+  zh-CN:
+card_type: Monster
+monster_type_line: Machine / Normal
+attribute: LIGHT
+level: 4
+atk: 1800
+def: 1500
+series:
+- XYZ
+images:
+- index: 1
+  image: XHeadCannon-RDAP03-JP-SR.png
+sets:
+  ja:
+  - set_number: RD/AP03-JP056
+    set_name: 'Advance Pack: Union Base'
+    rarities:
+    - Super Rare
+    - Secret Rare
+  ko:
+  - set_number: RD/AP03-KR056
+    set_name: 'Advance Pack: Union Base'
+    rarities:
+    - Super Rare
+    - Secret Rare
+yugipedia_page_id: 1196060

@@ -1,0 +1,106 @@
+konami_id: 9146
+password: 70391588
+name:
+  en: Star Siphon
+  de: Sternensauger
+  es: Drenador Estelar
+  fr: Étoile Siphon
+  it: Sifone di Stelle
+  pt: Sifão Estrela
+  ja: <ruby>星<rt>せい</rt></ruby><ruby>蝕<rt>しょく</rt></ruby>－レベル・クライム－
+  ja_romaji: Seishoku - Reberu Kuraimu
+  ko: 성식－레벨 클라임－
+  ko_rr:
+  zh-TW: 星蝕－等級攀升－
+  zh-CN: 星蚀－等级攀升－
+text:
+  en: |-
+    When a Synchro Monster(s) is Special Summoned: Target 1 of them; Special Summon 1 "Siphon Token" (Spellcaster-Type/DARK/Level 1/ATK 0/DEF 0). Its Level becomes that monster's current Level and that monster's Level becomes 1.
+  de: |-
+    Wenn ein oder mehr Synchromonster als Spezialbeschwörung beschworen werden: Wähle 1 von ihnen; beschwöre 1 „Sauger-Spielmarke“ (Typ Hexer/FINSTERNIS/Stufe 1/ATK 0/DEF 0) als Spezialbeschwörung. Ihre Stufe wird dieselbe wie die derzeitige Stufe des Monsters und die Stufe des Monsters wird zu 1.
+  es: |-
+    Cuando uno o más Monstruos de Sincronía son Invocados de Modo Especial: selecciona 1 de ellos; Invoca de Modo Especial 1 "Ficha Drenadora" (Tipo Lanzador de Conjuros/OSCURIDAD/Nivel 1/ATK 0/DEF 0). Su Nivel se convierte en el Nivel de ese monstruo en este momento y el Nivel de ese monstruo se convierte en 1.
+  fr: |-
+    Lorsqu'un ou plusieurs Monstres Synchro sont Invoqués Spécialement : ciblez-en 1 ; Invoquez Spécialement 1 "Jeton Siphon" (Type Magicien/TÉNÈBRES/Niveau 1/ATK 0/DEF 0). Son Niveau devient du Niveau actuel du monstre et le Niveau du monstre devient 1.
+  it: |-
+    Quando uno o più Mostri Synchro vengono Evocati Specialmente: scegli come bersaglio 1 di essi; Evoca Specialmente 1 "Segna-Sifone" (Tipo Incantatore/OSCURITÀ/Livello 1/ATK 0/DEF 0). Il suo Livello diventa il Livello attuale di quel mostro, e il Livello di quel mostro diventa 1.
+  pt: |-
+    Quando um ou mais Monstros Sincro forem Invocados por Invocação-Especial: escolha 1 deles; Invoque por Invocação-Especial 1 "Ficha Sifão" (Tipo Mago/TREVAS/Nível 1/ATK 0/DEF 0). O Nível dela se torna o Nível atual desse monstro e o Nível desse monstro se torna 1.
+  ja: |-
+    シンクロモンスターが特殊召喚された時、そのモンスター１体を選択して発動する。自分フィールド上に「星蝕トークン」（魔法使い族・闇・星１・攻／守０）１体を特殊召喚する。このトークンのレベルは、選択したモンスターと同じレベルになり、選択したモンスターのレベルは１になる。
+  ko: |-
+    싱크로 몬스터가 특수 소환되었을 때, 그 몬스터 1장을 선택하고 발동한다. 자신 필드 위에 "성식 토큰"(마법사족/어둠 속성/레벨 1/공격력 0/수비력 0) 1장을 특수 소환한다. 이 토큰의 레벨은, 선택한 몬스터와 같은 레벨이 되고, 선택한 몬스터의 레벨은 1이 된다.
+  zh-TW:
+  zh-CN: |-
+    同调怪兽特殊召唤时，选择那1只怪兽发动。在自己场上把1只「星食衍生物」（魔法师族·暗·1星·攻／守0）特殊召唤。这衍生物的等级变成和选择的怪兽相同等级，选择的怪兽的等级变成1星。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: StarSiphon-LC5D-EN-C-1E.png
+sets:
+  en:
+  - set_number: STBL-EN069
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: LC5D-EN109
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  de:
+  - set_number: STBL-DE069
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: LC5D-DE109
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  es:
+  - set_number: STBL-SP069
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: LC5D-SP109
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  fr:
+  - set_number: STBL-FR069
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: LC5D-FR109
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  it:
+  - set_number: STBL-IT069
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  - set_number: LC5D-IT109
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT109
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Common
+  ja:
+  - set_number: STBL-JP069
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+  ko:
+  - set_number: STBL-KR069
+    set_name: Starstrike Blast
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 125720
+master_duel_rarity: N

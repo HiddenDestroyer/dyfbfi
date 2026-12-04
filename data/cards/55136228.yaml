@@ -1,0 +1,93 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 8051
+password: 55136228
+name:
+  en: Indomitable Gladiator Beast
+  de: Unbezwingbares Gladiatorungeheuer
+  es: Bestia Gladiador Indomable
+  fr: Courage des Bêtes Gladiateurs
+  it: Gladiatore Bestia Indomito
+  pt: Besta Gladiadora Indomável
+  ja: <ruby>剣闘獣<rt>グラディアルビースト</rt></ruby>の<ruby>底<rt>そこ</rt></ruby><ruby>力<rt>ぢから</rt></ruby>
+  ja_romaji: Guradiaru Bīsuto no Sokojikara
+  ko: 검투수의 저력
+  ko_rr:
+  zh-TW: 劍鬥獸的真實力
+  zh-CN: 剑斗兽的潜力
+text:
+  en: |-
+    Target face-up "Gladiator Beast" monster you control gains 500 ATK until the End Phase. While this card is in your Graveyard, you can return 2 "Gladiator Beast" cards from your Graveyard to the Deck to return this card to your hand.
+  de: |-
+    Ein offenes „Gladiatorungeheuer“-Karten deiner Wahl, das du kontrollierst, erhält bis zur End Phase 500 ATK. Solange diese Karte in deinem Friedhof liegt, kannst du 2 „Gladiatorungeheuer“-Monster von deinem Friedhof ins Deck zurücklegen, um diese Karte auf deine Hand zurückzugeben.
+  es: |-
+    El monstruo boca arriba "Bestia Gladiador" objetivo que controlas gana 500 ATK hasta la End Phase. Mientras esta carta esté en tu Cementerio, puedes devolver 2 cartas "Bestia Gladiador" desde tu Cementerio a tu Deck para devolver esta carta a tu mano.
+  fr: |-
+    Ciblez un monstre "Bête Gladiateur" face recto que vous contrôlez, il gagne 500 points d'ATK jusqu'à la End Phase. Tant que cette carte est dans votre Cimetière, vous pouvez renvoyer 2 cartes "Bête Gladiateur" depuis votre Cimetière au Deck pour renvoyer cette carte à votre main.
+  it: |-
+    Un mostro bersaglio scoperto "Gladiatore Bestia" che controlli guadagna 500 ATK fino alla End Phase. Fino a quando questa carta è nel tuo Cimitero, puoi far ritornare 2 carte "Gladiatore Bestia" dal tuo Cimitero al Deck per far ritornare questa carta nella tua mano.
+  pt:
+  ja: |-
+    自分フィールド上の「剣闘獣」と名のついたモンスター１体を選択し、その攻撃力をエンドフェイズ時まで５００ポイントアップする。また、このカードが墓地に存在する場合、自分のメインフェイズ時にこのカード以外の自分の墓地の「剣闘獣」と名のついたカード２枚をデッキに戻す事で、墓地のこのカードを手札に戻す。
+  ko: |-
+    자신 필드 위에 앞면 표시로 존재하는 "검투수"라는 이름이 붙은 몬스터 1장의 공격력은 엔드 페이즈시까지 500 포인트 올린다. 자신의 묘지에 존재하는 "검투수"라는 이름이 붙은 카드 2장을 덱으로 되돌리는 것으로, 자신의 묘지에 존재하는 이 카드를 패로 되돌린다.
+  zh-TW:
+  zh-CN: |-
+    ①：以自己场上的１只“剑斗兽”怪兽为对象可以发动。该自己的“剑斗兽”怪兽的攻击力直至回合结束时为止上升５００。②：在自己的主要阶段，此卡存在于墓地的情况下，从自己墓地将２张其他的“剑斗兽”卡放回牌组可以发动。将此卡加入手牌。
+card_type: Spell
+property: Quick-Play
+series:
+- Gladiator
+- Gladiator Beast
+images:
+- index: 1
+  image: IndomitableGladiatorBeast-CRMS-EN-SP-UE-Reprint.png
+sets:
+  en:
+  - set_number: CRMS-EN056
+    set_name: Crimson Crisis
+    rarities:
+    - Short Print
+  de:
+  - set_number: CRMS-DE056
+    set_name: Crimson Crisis
+    rarities:
+    - Short Print
+  es:
+  - set_number: CRMS-SP056
+    set_name: Crimson Crisis
+    rarities:
+    - Short Print
+  fr:
+  - set_number: CRMS-FR056
+    set_name: Crimson Crisis
+    rarities:
+    - Short Print
+  it:
+  - set_number: CRMS-IT056
+    set_name: Crimson Crisis
+    rarities:
+    - Short Print
+  ja:
+  - set_number: CRMS-JP056
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  - set_number: DE03-JP101
+    set_name: Duelist Edition Volume 3
+    rarities:
+    - Common
+  ko:
+  - set_number: CRMS-KR056
+    set_name: Crimson Crisis
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: WPS1-SC100
+    set_name: World Premiere Pack 2024
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 57771
+master_duel_rarity: N

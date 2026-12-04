@@ -1,0 +1,404 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 5009
+password: 34016756
+name:
+  en: Riryoku
+  de: Riryoku
+  es: Riryoku
+  fr: Riryoku
+  it: Riryoku
+  pt: Riryoku
+  ja: フォース
+  ja_romaji: Fōsu
+  ko: 포스
+  ko_rr:
+  zh-TW: 力量
+  zh-CN: 力量
+text:
+  en: |-
+    Target 2 face-up monsters on the field; halve the ATK of 1 monster, and if you do, add that lost ATK to the other monster. These effects last until the end of this turn.
+  de: |-
+    Wähle 2 offene Monster auf dem Spielfeld; halbiere die ATK von 1 Monster und falls du dies tust, füge dem anderen Monster jene verlorenen ATK hinzu. Diese Effekte dauern bis zum Ende dieses Spielzugs an.
+  es: |-
+    Selecciona 2 monstruos boca arriba en el Campo; divide a la mitad el ATK de 1 monstruo y, si lo haces, añade ese ATK perdido al otro monstruo. Estos efectos duran hasta el final de este turno.
+  fr: |-
+    Ciblez 2 monstres face recto sur le Terrain ; divisez par deux l'ATK d'1 monstre, et si vous le faites, ajoutez l'ATK perdue à l'autre monstre. Ces effets durent jusqu'à la fin de ce tour.
+  it: |-
+    Scegli come bersaglio 2 mostri scoperti sul Terreno; dimezza l'ATK di 1 mostro e, se lo fai, aggiungi quell'ATK perso all'altro mostro. Questi effetti durano fino alla fine di questo turno.
+  pt: |-
+    Escolha 2 monstros com a face para cima no campo; diminua pela metade o ATK de 1 monstro e, se isso acontecer, adicione esse ATK perdido ao outro monstro. Esses efeitos duram até o final deste turno.
+  ja: |-
+    ①：フィールドの表側表示モンスター２体を対象として発動できる。ターン終了時まで、対象のモンスター１体の攻撃力を半分にし、その数値分もう１体のモンスターの攻撃力をアップする。
+  ko: |-
+    ①: 필드의 앞면 표시 몬스터 2장을 대상으로 하고 발동할 수 있다. 턴 종료시까지, 대상 몬스터 1장의 공격력을 절반으로 하고, 그 수치만큼 나머지 1장의 몬스터의 공격력을 올린다.
+  zh-TW:
+  zh-CN: |-
+    ①：以场上2只表侧表示怪兽为对象才能发动。直到回合结束时，作为对象的1只怪兽的攻击力变成一半，另1只怪兽的攻击力上升那个数值。
+card_type: Spell
+property: Normal
+images:
+- index: 1
+  image: Riryoku-SGX2-EN-C-1E.png
+sets:
+  en:
+  - set_number: SD09-EN021
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: BP02-EN142
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-EN234
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LEDU-EN047
+    set_name: Legendary Duelists
+    rarities:
+    - Common
+  - set_number: SS01-ENA12
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-EN008
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: SBTK-ENSP4
+    set_name: 'Speed Duel: Trials of the Kingdom Sneak Peek participation cards'
+    rarities:
+    - Common
+  - set_number: DEM6-EN018
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: SGX2-ENC11
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: TSC-002
+    set_name: Yu-Gi-Oh! The Sacred Cards promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SOI-ENSE2
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Secret Rare
+  - set_number: DT01-EN092
+    set_name: Duel Terminal 1
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: SOI-ENSE2
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: DEM3-EN013
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  - set_number: 26DE-ENB13
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  de:
+  - set_number: ROD-DE002
+    set_name: Yu-Gi-Oh! Reshef of Destruction promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SOI-DESE2
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: SD09-DE021
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: BP02-DE142
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-DE234
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DEM3-DE013
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  - set_number: LEDU-DE047
+    set_name: Legendary Duelists
+    rarities:
+    - Common
+  - set_number: SS01-DEA12
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-DE008
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: SBTK-DESP4
+    set_name: 'Speed Duel: Trials of the Kingdom Sneak Peek participation cards'
+    rarities:
+    - Common
+  - set_number: DEM6-DE018
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: SGX2-DEC11
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: 26DE-DEB13
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  es:
+  - set_number: ROD-SP002
+    set_name: Yu-Gi-Oh! Reshef of Destruction promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SOI-SPSE2
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: SD09-SP021
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: BP02-SP142
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-SP234
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LEDU-SP047
+    set_name: Legendary Duelists
+    rarities:
+    - Common
+  - set_number: SS01-SPA12
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-SP008
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: SBTK-SPSP4
+    set_name: 'Speed Duel: Trials of the Kingdom Sneak Peek participation cards'
+    rarities:
+    - Common
+  - set_number: DEM6-SP018
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: SGX2-SPC11
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: 26DE-SPB13
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  fr:
+  - set_number: ROD-FR002
+    set_name: Yu-Gi-Oh! Reshef of Destruction promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SOI-FRSE2
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: SD09-FR021
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: BP02-FR142
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-FR234
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DEM3-FR013
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  - set_number: LEDU-FR047
+    set_name: Legendary Duelists
+    rarities:
+    - Common
+  - set_number: SS01-FRA12
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-FR008
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: SBTK-FRSP4
+    set_name: 'Speed Duel: Trials of the Kingdom Sneak Peek participation cards'
+    rarities:
+    - Common
+  - set_number: DEM6-FR018
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: SGX2-FRC11
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: 26DE-FRB13
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  it:
+  - set_number: ROD-IT002
+    set_name: Yu-Gi-Oh! Reshef of Destruction promotional cards
+    rarities:
+    - Prismatic Secret Rare
+  - set_number: SOI-ITSE2
+    set_name: 'Shadow of Infinity: Special Edition'
+    rarities:
+    - Ultra Rare
+  - set_number: SD09-IT021
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: BP02-IT142
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-IT234
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: DEM3-IT013
+    set_name: Demo Deck 2016
+    rarities:
+    - Common
+  - set_number: LEDU-IT047
+    set_name: Legendary Duelists
+    rarities:
+    - Common
+  - set_number: SS01-ITA12
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-IT008
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: SBTK-ITSP4
+    set_name: 'Speed Duel: Trials of the Kingdom Sneak Peek participation cards'
+    rarities:
+    - Common
+  - set_number: DEM6-IT018
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: SGX2-ITC11
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  - set_number: 26DE-ITB13
+    set_name: Demo Decks 2026
+    rarities:
+    - Common
+  pt:
+  - set_number: BP02-PT142
+    set_name: 'Battle Pack 2: War of the Giants'
+    rarities:
+    - Common
+    - Mosaic Rare
+  - set_number: LCJW-PT234
+    set_name: "Legendary Collection 4: Joey's World Mega Pack"
+    rarities:
+    - Common
+  - set_number: LEDU-PT047
+    set_name: Legendary Duelists
+    rarities:
+    - Common
+  - set_number: SS01-PTA12
+    set_name: 'Speed Duel Starter Decks: Destiny Masters'
+    rarities:
+    - Common
+  - set_number: DEM5-PT008
+    set_name: Speed Duel Demo Deck
+    rarities:
+    - Common
+  - set_number: SBTK-PTSP4
+    set_name: 'Speed Duel: Trials of the Kingdom Sneak Peek participation cards'
+    rarities:
+    - Common
+  - set_number: DEM6-PT018
+    set_name: Speed Duel Demo Deck 2020
+    rarities:
+    - Common
+  - set_number: SGX2-PTC11
+    set_name: 'Speed Duel GX: Midterm Paradox'
+    rarities:
+    - Common
+  ja:
+  - set_number: G4-08
+    set_name: 'Yu-Gi-Oh! Duel Monsters 4: Battle of Great Duelist: Kaiba Deck promotional cards'
+    rarities:
+    - Ultra Rare
+  - set_number: SD09-JP021
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: SD13-JP028
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  - set_number: DT02-JP042
+    set_name: Duel Terminal - Invasion of Worms!!
+    rarities:
+    - Duel Terminal Normal Parallel Rare
+  - set_number: GS03-JP014
+    set_name: Gold Series 2011
+    rarities:
+    - Common
+    - Gold Rare
+  - set_number: GDB1-JP054
+    set_name: The Gold Box
+    rarities:
+    - Gold Rare
+  - set_number: DP18-JP047
+    set_name: 'Duelist Pack: Legend Duelist'
+    rarities:
+    - Common
+  ko:
+  - set_number: SD13-KR028
+    set_name: 'Structure Deck: Revival of the Great Dragon'
+    rarities:
+    - Common
+  - set_number: SD09-KR021
+    set_name: "Structure Deck: Dinosaur's Rage"
+    rarities:
+    - Common
+  - set_number: GS03-KR014
+    set_name: Gold Series 2011
+    rarities:
+    - Common
+    - Gold Rare
+  - set_number: DP18-KR047
+    set_name: 'Duelist Pack: Legend Duelist'
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+  speed: Unlimited
+yugipedia_page_id: 1779
+master_duel_rarity: R

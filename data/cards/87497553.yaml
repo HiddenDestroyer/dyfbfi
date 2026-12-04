@@ -1,0 +1,142 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+konami_id: 14311
+password: 87497553
+name:
+  en: Crusadia Testament
+  de: Crusadia-Testament
+  es: Testamento Cruzadia
+  fr: Testament Croisédia
+  it: Testamento Crociatia
+  pt: Testamento Crusadia
+  ja: テスタメント・パラディオン
+  ja_romaji: Tesutamento Paradion
+  ko: 테스터먼트 파라디온
+  ko_rr: Teseuteomeonteu Paradion
+  zh-TW: 聖約・聖騎聯盟
+  zh-CN: 圣约・圣骑联盟
+text:
+  en: |-
+    Activate 1 of these effects.
+    ● Your opponent cannot activate cards or effects in response to the activation of your "Crusadia" monster effects this turn.
+    ● After damage calculation, if your "Crusadia" Link Monster destroys an opponent's monster by battle: Draw cards equal to your monster's Link Rating.
+    You can only activate 1 "Crusadia Testament" per turn.
+  de: |-
+    Aktiviere 1 dieser Effekte.
+    ● Dein Gegner kann in diesem Spielzug als Reaktion auf die Aktivierung deiner „Crusadia“-Monstereffekte weder Karten noch Effekte aktivieren.
+    ● Nach der Schadensberechnung, falls dein „Crusadia“-Linkmonster ein Monster eines Gegners durch Kampf zerstört: Ziehe Karten in Höhe der Linkzahl deines Monsters.
+    Du kannst nur 1 „Crusadia-Testament“ pro Spielzug aktivieren.
+  es: |-
+    Activa 1 de estos efectos.
+    ● Este turno, tu adversario no puede activar cartas o efectos en respuesta a la activación de los efectos de tu monstruo "Cruzadia".
+    ● Después del cálculo de daño, si tu Monstruo de Enlace "Cruzadia" destruye un monstruo del adversario en batalla: roba tantas cartas como el Rating de Enlace de tu monstruo.
+    Sólo puedes activar 1 "Testamento Cruzadia" por turno.
+  fr: |-
+    Activez 1 de ces effets.
+    ● Ce tour, votre adversaire ne peut activer ni de cartes ni d'effets en réponse à l'activation des effets de votre monstre "Croisédia".
+    ● Après le calcul des dommages, si votre Monstre Lien "Croisédia" détruit un monstre de l'adversaire au combat : piochez un nombre de cartes égal à la Classification Lien de votre monstre.
+    Vous ne pouvez activer qu'1 "Testament Croisédia" par tour.
+  it: |-
+    Attiva 1 di questi effetti.
+    ● Il tuo avversario non può attivare carte o effetti in risposta all'attivazione degli effetti dei tuoi mostri "Crociatia" in questo turno.
+    ● Dopo il calcolo dei danni, se un tuo Mostro Link "Crociatia" distrugge un mostro dell'avversario in battaglia: pesca carte pari alla Classificazione Link del tuo mostro.
+    Puoi attivare solo 1 "Testamento Crociatia" per turno.
+  pt: |-
+    Ative 1 desses efeitos.
+    ● Neste turno, seu oponente não pode ativar cards ou efeitos em resposta à ativação dos efeitos dos seus monstros "Crusadia".
+    ● Depois do cálculo de dano, se um Monstro Link "Crusadia" seu destruir um monstro do oponente em batalha: compre cards igual ao Valor Link do seu monstro.
+    Você só pode ativar 1 "Testamento Crusadia" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：以下の効果から１つを選択して発動できる。●このターン、自分の「パラディオン」モンスターの効果の発動に対して相手は魔法・罠・モンスターの効果を発動できない。●自分の「パラディオン」リンクモンスターが戦闘で相手モンスターを破壊したダメージ計算後に発動できる。その自分のモンスターのリンクマーカーの数だけ自分はデッキからドローする。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 이하의 효과에서 1개를 선택하고 발동할 수 있다.
+    ●이 턴에, 자신의 "파라디온" 몬스터의 효과 발동에 대하여 상대는 마법 / 함정 / 몬스터의 효과를 발동할 수 없다.
+    ●자신의 "파라디온" 링크 몬스터가 전투로 상대 몬스터를 파괴한 데미지 계산 후에 발동할 수 있다. 그 자신 몬스터의 링크 마커의 수만큼 자신은 덱에서 드로우한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：可从以下效果中选择1个发动。●此回合，应对自己的"圣骑联盟"怪兽的效果发动，对手不可发动魔法・陷阱・怪兽的效果。●自己的"圣骑联盟"连接怪兽战斗破坏对手怪兽的伤害计算后可以发动。自己从牌组抽自己的该怪兽连接标记的数量的卡。
+card_type: Spell
+property: Quick-Play
+series:
+- Crusadia
+images:
+- index: 1
+  image: CrusadiaTestament-DANE-JP-C.png
+  illustration: CrusadiaTestament-MADU-JP-VG-artwork.png
+- index: '1.1'
+  image: CrusadiaTestament-MP20-EN-R-1E.png
+  illustration: CrusadiaTestament-MADU-EN-VG-artwork.png
+sets:
+  en:
+  - set_number: DANE-EN061
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-EN078
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  de:
+  - set_number: DANE-DE061
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-DE078
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  es:
+  - set_number: DANE-SP061
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-SP078
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  fr:
+  - set_number: DANE-FR061
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-FR078
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  it:
+  - set_number: DANE-IT061
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-IT078
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  pt:
+  - set_number: DANE-PT061
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  - set_number: MP20-PT078
+    set_name: 2020 Tin of Lost Memories
+    rarities:
+    - Rare
+  ja:
+  - set_number: DANE-JP061
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  ko:
+  - set_number: DANE-KR061
+    set_name: Dark Neostorm
+    rarities:
+    - Common
+  zh-CN:
+  - set_number: MGP3-SC088
+    set_name: Mega Pack 03
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 588749
+master_duel_rarity: N

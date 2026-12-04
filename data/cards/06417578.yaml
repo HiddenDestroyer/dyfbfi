@@ -1,0 +1,222 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 11396
+password: 6417578
+name:
+  en: El Shaddoll Fusion
+  de: El Schattenpuppen-Fusion
+  es: Fusión El Sombrañeca
+  fr: Fusion Marionnette de l'Ombre El
+  it: Fusione El Bambolaombra
+  pt: Fusão do El Sombraneco
+  ja: <ruby>神の写し身との接触<rt>エルシャドール・フュージョン</rt></ruby>
+  ja_romaji: Erushadōru Fyūjon
+  ko: 엘섀도르 퓨전
+  ko_rr: Elsyaedoreu Pyujeon
+  zh-TW: 與神影依的接觸與結合
+  zh-CN: 神影依结合
+text:
+  en: |-
+    Fusion Summon 1 "Shaddoll" Fusion Monster from your Extra Deck, using monsters from your hand or field. You can only activate 1 "El Shaddoll Fusion" per turn.
+  de: |-
+    Beschwöre 1 „Schattenpuppe“-Fusionsmonster als Fusionsbeschwörung von deinem Extra Deck, indem du Monster von deiner Hand oder Spielfeldseite verwendest. Du kannst nur 1 „El Schattenpuppen-Fusion“ pro Spielzug aktivieren.
+  es: |-
+    Invoca por Fusión 1 Monstruo de Fusión "Sombrañeca" desde tu Deck Extra, usando monstruos en tu mano o Campo. Sólo puedes activar 1 "Fusión El Sombrañeca" por turno.
+  fr: |-
+    Invoquez par Fusion 1 Monstre Fusion "Marionnette de l'Ombre" depuis votre Extra Deck, en utilisant des monstres depuis votre main ou Terrain. Vous ne pouvez activer qu'1 "Fusion Marionnette de l'Ombre El" par tour.
+  it: |-
+    Evoca tramite Fusione 1 Mostro Fusione "Bambolaombra" dal tuo Extra Deck, utilizzando mostri dalla tua mano o Terreno. Puoi attivare solo 1 "Fusione El Bambolaombra" per turno.
+  pt: |-
+    Invoque por Invocação-Fusão 1 Monstro de Fusão "Sombraneco" do seu Deck Adicional, usando monstros da sua mão ou do campo. Você só pode ativar 1 "Fusão do El Sombraneco" por turno.
+  ja: |-
+    このカード名のカードは１ターンに１枚しか発動できない。①：自分の手札・フィールドのモンスターを融合素材とし、「シャドール」融合モンスター１体を融合召喚する。
+  ko: |-
+    이 카드명의 카드는 1턴에 1장밖에 발동할 수 없다. ①: 자신의 패 / 필드의 몬스터를 융합 소재로 하고, "섀도르" 융합 몬스터 1장을 융합 소환한다.
+  zh-TW:
+  zh-CN: |-
+    此卡名的卡1回合仅可发动1张。①：将自己手牌・场上的怪兽作为融合素材，将1只“影依”融合怪兽融合召唤。
+card_type: Spell
+property: Quick-Play
+series:
+- Shaddoll
+- Fusion
+images:
+- index: 1
+  image: ElShaddollFusion-BLGG-EN-ScR-1E.png
+sets:
+  en:
+  - set_number: NECH-EN064
+    set_name: The New Challengers
+    rarities:
+    - Super Rare
+  - set_number: NECH-ENS11
+    set_name: 'The New Challengers: Super Edition'
+    rarities:
+    - Super Rare
+  - set_number: MP15-EN174
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUPO-EN096
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-EN024
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: BLGG-EN112
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+  de:
+  - set_number: NECH-DE064
+    set_name: The New Challengers
+    rarities:
+    - Super Rare
+  - set_number: NECH-DES11
+    set_name: 'The New Challengers: Super Edition'
+    rarities:
+    - Super Rare
+  - set_number: MP15-DE174
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUPO-DE096
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-DE024
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: BLGG-DE112
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+  es:
+  - set_number: NECH-SP064
+    set_name: The New Challengers
+    rarities:
+    - Super Rare
+  - set_number: MP15-SP174
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUPO-SP096
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-SP024
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: BLGG-SP112
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+  fr:
+  - set_number: NECH-FR064
+    set_name: The New Challengers
+    rarities:
+    - Super Rare
+  - set_number: MP15-FR174
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUPO-FR096
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-FR024
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: BLGG-FR112
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+  it:
+  - set_number: NECH-IT064
+    set_name: The New Challengers
+    rarities:
+    - Super Rare
+  - set_number: MP15-IT174
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUPO-IT096
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-IT024
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: BLGG-IT112
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+  pt:
+  - set_number: NECH-PT064
+    set_name: The New Challengers
+    rarities:
+    - Super Rare
+  - set_number: MP15-PT174
+    set_name: 2015 Mega-Tin Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: DUPO-PT096
+    set_name: Duel Power
+    rarities:
+    - Ultra Rare
+  - set_number: SDSH-PT024
+    set_name: 'Structure Deck: Shaddoll Showdown'
+    rarities:
+    - Common
+  - set_number: BLGG-PT112
+    set_name: 'Battles of Legend: Glorious Gallery'
+    rarities:
+    - Secret Rare
+  ja:
+  - set_number: NECH-JP064
+    set_name: The New Challengers
+    rarities:
+    - Rare
+  - set_number: SD37-JP024
+    set_name: 'Structure Deck: Rebirth of Shaddoll'
+    rarities:
+    - Common
+  - set_number: TW03-JP082
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+    - Secret Parallel Rare
+  ko:
+  - set_number: NECH-KR064
+    set_name: The New Challengers
+    rarities:
+    - Rare
+  - set_number: SD37-KR024
+    set_name: 'Structure Deck: Rebirth of Shaddoll'
+    rarities:
+    - Common
+  - set_number: TW03-KR082
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+    - Secret Parallel Rare
+  zh-CN:
+  - set_number: SD37-SC024
+    set_name: 'Structure Deck: Rebirth of Shaddoll'
+    rarities:
+    - Common
+  - set_number: TW03-SC102
+    set_name: Terminal World 3
+    rarities:
+    - Normal Parallel Rare
+    - Secret Parallel Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 352852
+master_duel_rarity: SR

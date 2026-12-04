@@ -1,0 +1,145 @@
+konami_id: 9267
+password: 67328336
+name:
+  en: Meklord Fortress
+  de: Meklord-Festung
+  es: Fortaleza Meklord
+  fr: Forteresse Meklord
+  it: Fortezza Meklord
+  pt: Fortaleza Senhormek
+  ja: <ruby>機<rt>き</rt></ruby><ruby>皇<rt>こう</rt></ruby><ruby>城<rt>じょう</rt></ruby>
+  ja_romaji: Kikōjō
+  ko: 기황성
+  ko_rr: Gihwangseong
+  zh-TW: 機皇城
+  zh-CN: 机皇城
+text:
+  en: |-
+    Neither player can target "Meklord Emperor" monsters you control with Synchro Monster effects. When this card on the field is destroyed and sent to the GY: You can add 1 "Meklord Emperor" monster from your Deck to your hand.
+  de: |-
+    Kein Spieler kann „Meklord-Imperator“-Monster, die du kontrollierst, als Ziel für Synchromonster-Effekte wählen. Wenn diese Karte auf dem Spielfeld zerstört und auf den Friedhof gelegt wird: Du kannst deiner Hand 1 „Meklord-Imperator“-Monster von deinem Deck hinzufügen.
+  es: |-
+    Ningún jugador puede seleccionar monstruos "Emperador Meklord" que controles con efectos de Monstruos de Sincronía. Cuando esta carta en el Campo es destruida y mandada al Cementerio: puedes añadir a tu mano 1 monstruo "Emperador Meklord" en tu Deck.
+  fr: |-
+    Aucun joueur ne peut cibler de monstres "Empereur Meklord" que vous contrôlez avec des effets de Monstre Synchro. Lorsque cette carte sur le Terrain est détruite et envoyée au Cimetière : vous pouvez ajouter 1 monstre "Empereur Meklord" depuis votre Deck à votre main.
+  it: |-
+    Nessun giocatore può scegliere come bersaglio i mostri "Imperatore Meklord" che controlli con gli effetti dei Mostri Synchro. Quando questa carta sul Terreno viene distrutta e mandata al Cimitero: puoi aggiungere 1 mostro "Imperatore Meklord" dal tuo Deck alla tua mano.
+  pt: |-
+    Nenhum duelista pode escolher monstros "Senhormek Imperador" que você controla como alvo de efeitos de Monstros Sincro. Quando este card no campo for destruído e enviado para o Cemitério: você pode adicionar 1 monstro "Senhormek Imperador" do seu Deck à sua mão.
+  ja: |-
+    ①：自分フィールドの「機皇帝」モンスターはＳモンスターの効果の対象にならない。②：フィールドのこのカードが破壊され墓地へ送られた時に発動できる。デッキから「機皇帝」モンスター１体を手札に加える。
+  ko: |-
+    ①: 이 카드가 필드 존에 존재하는 한, 서로 자신 필드의 "기황제" 몬스터를 싱크로 몬스터의 효과의 대상으로 할 수 없다. ②: 필드의 이 카드가 파괴되어 묘지로 보내졌을 때에 발동할 수 있다. 덱에서 "기황제" 몬스터 1장을 패에 넣는다.
+  zh-TW:
+  zh-CN: |-
+    自己场上表侧表示存在的名字带有「机皇帝」的怪兽不会成为同调怪兽的效果的对象。场上存在的这张卡被破坏送去墓地时，可以从自己卡组把1只名字带有「机皇帝」的怪兽加入手卡。
+card_type: Spell
+property: Field
+series:
+- Meklord
+images:
+- index: 1
+  image: MeklordFortress-LED7-EN-C-1E.png
+sets:
+  en:
+  - set_number: EXVC-EN095
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: LC5D-EN173
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-EN029
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  de:
+  - set_number: EXVC-DE095
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: LC5D-DE173
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-DE029
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  es:
+  - set_number: EXVC-SP095
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: LC5D-SP173
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-SP029
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  fr:
+  - set_number: EXVC-FR095
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: LC5D-FR173
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-FR029
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  it:
+  - set_number: EXVC-IT095
+    set_name: Extreme Victory
+    rarities:
+    - Rare
+  - set_number: LC5D-IT173
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-IT029
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  pt:
+  - set_number: LC5D-PT173
+    set_name: Legendary Collection 5D's Mega Pack
+    rarities:
+    - Super Rare
+  - set_number: LED7-PT029
+    set_name: 'Legendary Duelists: Rage of Ra'
+    rarities:
+    - Common
+  ja:
+  - set_number: VB13-JP002
+    set_name: The Valuable Book 13 promotional cards
+    rarities:
+    - Ultra Rare
+  - set_number: DP24-JP029
+    set_name: 'Duelist Pack: Duelists of Gloom'
+    rarities:
+    - Common
+  ko:
+  - set_number: PP07-KR011
+    set_name: Premium Pack Vol.7
+    rarities:
+    - Ultra Rare
+  - set_number: DP24-KR029
+    set_name: 'Duelist Pack: Duelists of Gloom'
+    rarities:
+    - Common
+  - set_number: SYP1-KR074
+    set_name: 'Synergy Pack 01: Syncro Acceleration'
+    rarities:
+    - Super Rare
+    - Secret Rare
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 133192
+master_duel_rarity: SR

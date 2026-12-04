@@ -1,0 +1,143 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+konami_id: 5737
+password: 92854392
+name:
+  en: Staunch Defender
+  de: Standfester Verteidiger
+  es: Defensor Acérrimo
+  fr: Défenseur Résolu
+  it: Difensore Incrollabile
+  pt: Defensor Estanque
+  ja: <ruby>立<rt>た</rt></ruby>ちはだかる<ruby>強<rt>きょう</rt></ruby><ruby>敵<rt>てき</rt></ruby>
+  ja_romaji: Tachihadakaru Kyōteki
+  ko: 가로막는 강적
+  ko_rr:
+  zh-TW: 攔路強敵
+  zh-CN: 拦路强敌
+text:
+  en: |-
+    You can only activate this card when your opponent declares an attack. Select 1 face-up monster on your side of the field. During this turn, your opponent can only designate the selected monster as an attack target and your opponent must attack the selected monster with all face-up monsters.
+  de: |-
+    Du kannst diese Karte nur aktivieren, wenn dein Gegner einen Angriff deklariert. Wähle 1 offenes Monster auf deiner Spielfeldseite. In diesem Spielzug kann dein Gegner nur das gewählte Monster angreifen. Dein Gegner muss das gewählte Monster mit allen Monstern in offener Angriffsposition auf seiner Spielfeldseite angreifen.
+  es: |-
+    Solo puedes activar esta carta cuando tu adversario declara un ataque. Selecciona 1 monstruo boca arriba en tu Campo. Durante este turno, tu adversario solo puede atacar con el monstruo que tu seleccionaste. Tu adversario debe atacar al monstruo seleccionado con todos los monstruos boca arriba en su Campo.
+  fr: |-
+    Vous ne pouvez activer cette carte que lorsque votre adversaire déclare une attaque. Sélectionnez 1 monstre face recto sur votre Terrain. Durant ce tour, votre adversaire ne peut désigner le monstre sélectionné que comme cible d'une attaque et votre adversaire doit attaquer le monstre sélectionné avec tous les monstres face recto.
+  it: |-
+    Puoi attivare questa carta solo quando il tuo avversario dichiara un attacco. Scegli 1 mostro scoperto sul tuo Terreno. Durante questo turno, il tuo avversario può attaccare solo il mostro che hai scelto. Il tuo avversario deve attaccare il mostro scelto con tutti i mostri scoperti sul suo Terreno.
+  pt: |-
+    Você pode activar este card apenas quando o seu adversário declara um ataque. Escolha 1 monstro no seu Campo com a face para cima. Durante este turno o seu adversário pode apenas atacar o monstro que você escolheu. O seu adversário tem de atacar o monstro escolhido com todos os monstros no Campo do seu adversário em Posição de Ataque com a face para cima.
+  ja: |-
+    相手の攻撃宣言時に発動する事ができる。自分フィールド上の表側表示モンスター１体を選択する。発動ターン相手は選択したモンスターしか攻撃対象にできず、全ての表側攻撃表示モンスターで選択したモンスターを攻撃しなければならない。
+  ko: |-
+    상대의 공격 선언시에 발동할 수 있다. 자신 필드 위의 앞면 표시 몬스터 1장을 선택한다. 발동 턴, 상대는 선택한 몬스터밖에 공격 대상으로 할 수 없으며, 모든 앞면 공격 표시 몬스터로 선택한 몬스터를 공격해야 한다.
+  zh-TW:
+  zh-CN: |-
+    对方的攻击宣言时才能发动。选择自己场上1只表侧表示怪兽。发动回合对方只能把选择的怪兽作为攻击对象，必须用全部表侧攻击表示怪兽向选择的怪兽攻击。
+card_type: Trap
+property: Normal
+images:
+- index: 1
+  image: StaunchDefender-DCR-EN-C-UE-25thAnniversaryEdition.png
+sets:
+  en:
+  - set_number: DR1-EN208
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-EN046
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-EN046
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  - set_number: DCR-046
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  de:
+  - set_number: DR1-DE208
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-DE046
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-DE046
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  es:
+  - set_number: DR1-SP208
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-SP046
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  fr:
+  - set_number: DR1-FR208
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-FR046
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-FR046
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  it:
+  - set_number: DR1-IT208
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-IT046
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: DCR-IT046
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  pt:
+  - set_number: DR1-PT208
+    set_name: Dark Revelation Volume 1
+    rarities:
+    - Common
+  - set_number: DCR-PT046
+    set_name: Dark Crisis (25th Anniversary Edition)
+    rarities:
+    - Common
+  ja:
+  - set_number: 304-046
+    set_name: Power of the Guardian
+    rarities:
+    - Common
+  - set_number: SDM-054
+    set_name: 'Structure Deck: Marik (OCG)'
+    rarities:
+    - Common
+  - set_number: EE1-JP208
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+  ko:
+  - set_number: DCR-KR046
+    set_name: Dark Crisis
+    rarities:
+    - Common
+  - set_number: HGP1-KR208
+    set_name: Expert Edition Volume.1
+    rarities:
+    - Common
+limit_regulation:
+  tcg: Unlimited
+  ocg: Unlimited
+yugipedia_page_id: 11112
+master_duel_rarity: N

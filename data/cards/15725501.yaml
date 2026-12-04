@@ -1,0 +1,53 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+konami_id: 23318
+password: 15725501
+name:
+  en: Makourai, the Lightning Strike
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: <ruby>魔<rt>ま</rt></ruby><ruby>降<rt>こう</rt></ruby><ruby>雷<rt>らい</rt></ruby>
+  ja_romaji: Makōrai
+  ko:
+  ko_rr:
+  zh-TW:
+  zh-CN:
+text:
+  en: |-
+    (This card is always treated as an "Archfiend" card.)
+    Target 1 "Archfiend" monster you control; it gains 600 ATK, then you can destroy all monsters your opponent controls with lower original ATK than that monster's ATK. During your Main Phase: You can banish this card from your GY, then target 1 Level 6 Fiend monster with 2500 ATK in your GY; add it to your hand. You can only use each effect of "Makourai, the Lightning Strike" once per turn.
+  de:
+  es:
+  fr:
+  it:
+  pt:
+  ja: |-
+    このカード名はルール上「デーモン」カードとしても扱う。このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドの「デーモン」モンスター１体を対象として発動できる。そのモンスターの攻撃力は６００アップする。その後、そのモンスターの攻撃力より低い元々の攻撃力を持つ相手フィールドのモンスターを全て破壊できる。②：自分メインフェイズに墓地のこのカードを除外し、自分の墓地の攻撃力２５００の悪魔族・レベル６モンスター１体を対象として発動できる。そのモンスターを手札に加える。
+  ko:
+  zh-TW:
+  zh-CN:
+card_type: Spell
+property: Quick-Play
+series:
+- Archfiend
+- Signature move
+images:
+- index: 1
+  image: MakouraitheLightningStrike-VP26-JP-UR.png
+sets:
+  ja:
+  - set_number: VP26-JP003
+    set_name: 30th Anniversary Demon's Pack
+    rarities:
+    - Ultra Rare
+limit_regulation:
+  tcg: Not yet released
+  ocg: Unlimited
+is_translation_unofficial:
+  name:
+    en: true
+  text:
+    en: true
+yugipedia_page_id: 1188017
